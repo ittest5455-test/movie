@@ -55,35 +55,74 @@ export async function onRequest(context) {
   try {
     const body = await request.json();
     const credential = body && body.credential;
-    if (!credential) {
+    const accessToken = body && body.accessToken;
+
+    if (!credential && !accessToken) {
       return new Response(JSON.stringify({ success: false, message: "ไม่พบข้อมูลยืนยันจาก Google" }), {
         status: 400,
         headers: corsHeaders
       });
     }
 
-    // Verify Google ID Token via Google's tokeninfo endpoint
-    const verifyRes = await fetch(
-      `https://oauth2.googleapis.com/tokeninfo?id_token=${encodeURIComponent(credential)}`
-    );
-    const tokenInfo = await verifyRes.json();
+    let email = "";
+    let displayName = "";
+    let picture = "";
 
-    if (!verifyRes.ok || !tokenInfo || !tokenInfo.email) {
-      return new Response(JSON.stringify({ success: false, message: "โทเค็น Google ไม่ถูกต้องหรือหมดอายุ" }), {
-        status: 401,
-        headers: corsHeaders
+    if (accessToken) {
+      // Verify Google OAuth2 Access Token audience matches our GOOGLE_CLIENT_ID
+      const verifyRes = await fetch(
+        `https://oauth2.googleapis.com/tokeninfo?access_token=${encodeURIComponent(accessToken)}`
+      );
+      const tokenInfo = await verifyRes.json();
+
+      if (!verifyRes.ok || !tokenInfo || (tokenInfo.aud !== clientId && tokenInfo.azp !== clientId)) {
+        return new Response(JSON.stringify({ success: false, message: "โทเค็น Google ไม่ถูกต้องหรือหมดอายุ" }), {
+          status: 401,
+          headers: corsHeaders
+        });
+      }
+
+      // Fetch user profile (email, name, picture)
+      const userInfoRes = await fetch("https://www.googleapis.com/oauth2/v3/userinfo", {
+        headers: { Authorization: `Bearer ${accessToken}` }
       });
-    }
+      const userInfo = await userInfoRes.json();
 
-    if (tokenInfo.aud !== clientId) {
-      return new Response(JSON.stringify({ success: false, message: "Google Client ID ไม่ตรงกัน" }), {
-        status: 401,
-        headers: corsHeaders
-      });
-    }
+      if (!userInfoRes.ok || !userInfo || !userInfo.email) {
+        return new Response(JSON.stringify({ success: false, message: "ไม่สามารถดึงข้อมูลอีเมลจาก Google ได้" }), {
+          status: 401,
+          headers: corsHeaders
+        });
+      }
 
-    const email = String(tokenInfo.email).trim().toLowerCase();
-    const displayName = tokenInfo.name || email.split("@")[0];
+      email = String(userInfo.email).trim().toLowerCase();
+      displayName = userInfo.name || email.split("@")[0];
+      picture = userInfo.picture || "";
+    } else {
+      // Verify Google ID Token via Google's tokeninfo endpoint
+      const verifyRes = await fetch(
+        `https://oauth2.googleapis.com/tokeninfo?id_token=${encodeURIComponent(credential)}`
+      );
+      const tokenInfo = await verifyRes.json();
+
+      if (!verifyRes.ok || !tokenInfo || !tokenInfo.email) {
+        return new Response(JSON.stringify({ success: false, message: "โทเค็น Google ไม่ถูกต้องหรือหมดอายุ" }), {
+          status: 401,
+          headers: corsHeaders
+        });
+      }
+
+      if (tokenInfo.aud !== clientId) {
+        return new Response(JSON.stringify({ success: false, message: "Google Client ID ไม่ตรงกัน" }), {
+          status: 401,
+          headers: corsHeaders
+        });
+      }
+
+      email = String(tokenInfo.email).trim().toLowerCase();
+      displayName = tokenInfo.name || email.split("@")[0];
+      picture = tokenInfo.picture || "";
+    }
 
     // Sync / Login with Google Apps Script (Google Sheet)
     const gasRes = await fetch(gasUrl, {
@@ -95,7 +134,7 @@ export async function onRequest(context) {
         socialId: `google:${email}`,
         displayName: displayName,
         email: email,
-        picture: tokenInfo.picture || "",
+        picture: picture,
         watchlist: body.watchlist || "[]",
         history: body.history || "[]"
       })

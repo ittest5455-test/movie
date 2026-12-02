@@ -3784,7 +3784,6 @@ function initMovieStreamApp() {
     const socialAuthContainer = document.getElementById("socialAuthContainer");
     const lineLoginBtn = document.getElementById("lineLoginBtn");
     const googleLoginBtn = document.getElementById("googleLoginBtn");
-    const googleGsiButtonHost = document.getElementById("googleGsiButtonHost");
 
     if (pendingBackBtn) {
 
@@ -4010,19 +4009,24 @@ function initMovieStreamApp() {
         });
       }
 
-      // 3. ปุ่มเข้าสู่ระบบด้วย Google (ดึง GOOGLE_CLIENT_ID จาก /api/google-auth อัตโนมัติ)
+      // 3. ปุ่มเข้าสู่ระบบด้วย Google (คลิกเดียวเปิดหน้าเลือกบัญชี Gmail ทันที ไม่ต้องแสดงปุ่มซ้อน)
       let cachedGoogleClientId = "";
-      let googleGsiReady = false;
+      let googleTokenClient = null;
 
-      async function handleGoogleCredential(response) {
-        if (!response || !response.credential) return;
+      async function handleGoogleTokenResponse(tokenResponse) {
+        if (!tokenResponse || tokenResponse.error || !tokenResponse.access_token) {
+          if (tokenResponse && tokenResponse.error && tokenResponse.error !== "access_denied") {
+            showToast("⚠️ ไม่สามารถเข้าสู่ระบบด้วย Google ได้ กรุณาลองใหม่", "error");
+          }
+          return;
+        }
         showToast("⏳ กำลังยืนยันบัญชี Google...", "info");
         try {
           const res = await fetch(`${apiOrigin}/api/google-auth`, {
             method: "POST",
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify({
-              credential: response.credential,
+              accessToken: tokenResponse.access_token,
               watchlist: JSON.stringify(watchlist || []),
               history: JSON.stringify(continueWatchingList || [])
             })
@@ -4034,47 +4038,56 @@ function initMovieStreamApp() {
         }
       }
 
-      async function ensureGoogleInitialized() {
-        if (googleGsiReady) return true;
-        if (!cachedGoogleClientId) {
-          try {
-            const cfgRes = await fetch(`${apiOrigin}/api/google-auth`);
-            const cfg = await cfgRes.json();
-            if (cfg && cfg.clientId) cachedGoogleClientId = cfg.clientId;
-          } catch (e) {}
-        }
-        if (!cachedGoogleClientId) {
-          showToast("⚙️ ยังไม่ได้ตั้งค่า GOOGLE_CLIENT_ID ใน Cloudflare Pages", "error");
-          return false;
-        }
-        if (window.google && window.google.accounts && window.google.accounts.id) {
-          window.google.accounts.id.initialize({
+      function initGoogleTokenClientIfReady() {
+        if (googleTokenClient) return true;
+        if (!cachedGoogleClientId) return false;
+        if (window.google && window.google.accounts && window.google.accounts.oauth2) {
+          googleTokenClient = window.google.accounts.oauth2.initTokenClient({
             client_id: cachedGoogleClientId,
-            callback: handleGoogleCredential
+            scope: "openid email profile",
+            callback: handleGoogleTokenResponse
           });
-          googleGsiReady = true;
           return true;
         }
-        showToast("⏳ กำลังโหลดระบบ Google กรุณากดอีกครั้ง", "info");
         return false;
       }
 
+      // โหลด GOOGLE_CLIENT_ID ล่วงหน้า เพื่อให้ตอนกดปุ่มสามารถเปิด popup เลือก Gmail ได้ทันที (ไม่โดนบล็อก popup)
+      fetch(`${apiOrigin}/api/google-auth`)
+        .then(r => r.json())
+        .then(cfg => {
+          if (cfg && cfg.clientId) {
+            cachedGoogleClientId = cfg.clientId;
+            initGoogleTokenClientIfReady();
+          }
+        })
+        .catch(() => {});
+
       if (googleLoginBtn) {
         googleLoginBtn.addEventListener("click", async () => {
-          const ok = await ensureGoogleInitialized();
-          if (!ok) return;
-          if (googleGsiButtonHost) {
-            googleGsiButtonHost.style.display = "flex";
-            googleGsiButtonHost.innerHTML = "";
-            window.google.accounts.id.renderButton(googleGsiButtonHost, {
-              theme: "outline",
-              size: "large",
-              width: 320,
-              text: "signin_with",
-              locale: "th"
-            });
+          // กรณีโหลดไว้แล้ว -> เปิดหน้าเลือกบัญชี Gmail ทันทีแบบ synchronous
+          if (initGoogleTokenClientIfReady()) {
+            googleTokenClient.requestAccessToken({ prompt: "select_account" });
+            return;
           }
-          window.google.accounts.id.prompt();
+
+          // Fallback กรณียังโหลด config ไม่เสร็จ
+          if (!cachedGoogleClientId) {
+            try {
+              const cfgRes = await fetch(`${apiOrigin}/api/google-auth`);
+              const cfg = await cfgRes.json();
+              if (cfg && cfg.clientId) cachedGoogleClientId = cfg.clientId;
+            } catch (e) {}
+          }
+          if (!cachedGoogleClientId) {
+            showToast("⚙️ ยังไม่ได้ตั้งค่า GOOGLE_CLIENT_ID ใน Cloudflare Pages", "error");
+            return;
+          }
+          if (initGoogleTokenClientIfReady()) {
+            googleTokenClient.requestAccessToken({ prompt: "select_account" });
+          } else {
+            showToast("⏳ กำลังโหลดระบบ Google กรุณากดอีกครั้ง", "info");
+          }
         });
       }
     }
