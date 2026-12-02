@@ -18,6 +18,19 @@ const ADMIN_LINE_USER_IDS = [
 const ADMIN_LINE_USER_ID = ADMIN_LINE_USER_IDS[0];
 const SCRIPT_WEBAPP_URL = "https://script.google.com/macros/s/AKfycbyKnLnnu7iJ3uPSV3tdpLO5HL6pZMGy5qzHSLu8Y4RoQq5MIYj1QVFXgZ3miynuNjPX/exec";
 const SECRET_KEY = "VIP_AUTH_MOVIE_LINE_APPROVAL_2026";
+// ตั้งเป็น true หากต้องการให้ผู้ที่เข้าสู่ระบบด้วย LINE / Google ใช้งานได้ทันทีโดยไม่ต้องรอแอดมินอนุมัติ
+// ตั้งเป็น false เพื่อให้ส่งการ์ดเข้า LINE OA แอดมินกดอนุมัติก่อน (เหมือนระบบเบอร์โทรเดิม)
+const AUTO_APPROVE_SOCIAL = false;
+
+function normalizeAccountKey(raw) {
+  var s = String(raw || "").trim();
+  if (s.indexOf("line:") === 0 || s.indexOf("google:") === 0) {
+    return s.toLowerCase();
+  }
+  var digits = s.replace(/\D/g, "");
+  if (digits.length === 9) digits = "0" + digits;
+  return digits;
+}
 
 /**
  * -------------------------------------------------------------
@@ -409,13 +422,10 @@ function doPost(e) {
     // 2.3 ซิงค์รายการโปรด (sync_watchlist)
     // -------------------------------------------------------------
     else if (action === "sync_watchlist") {
-      var phone = String(data.phone || "").replace(/\D/g, "");
-      if (phone.length === 9) phone = "0" + phone;
+      var targetKey = normalizeAccountKey(data.phone);
       var rows = sheet.getDataRange().getValues();
       for (var i = 1; i < rows.length; i++) {
-        var rPhone = String(rows[i][1] || "").replace(/\D/g, "");
-        if (rPhone.length === 9) rPhone = "0" + rPhone;
-        if (rPhone === phone) {
+        if (normalizeAccountKey(rows[i][1]) === targetKey) {
           sheet.getRange(i + 1, 7).setValue(data.watchlist || "[]"); // Col G
           break;
         }
@@ -427,13 +437,10 @@ function doPost(e) {
     // 2.4 ซิงค์ประวัติการรับชม (sync_history)
     // -------------------------------------------------------------
     else if (action === "sync_history") {
-      var phone = String(data.phone || "").replace(/\D/g, "");
-      if (phone.length === 9) phone = "0" + phone;
+      var targetKey = normalizeAccountKey(data.phone);
       var rows = sheet.getDataRange().getValues();
       for (var i = 1; i < rows.length; i++) {
-        var rPhone = String(rows[i][1] || "").replace(/\D/g, "");
-        if (rPhone.length === 9) rPhone = "0" + rPhone;
-        if (rPhone === phone) {
+        if (normalizeAccountKey(rows[i][1]) === targetKey) {
           sheet.getRange(i + 1, 8).setValue(data.history || "[]"); // Col H
           break;
         }
@@ -445,14 +452,11 @@ function doPost(e) {
     // 2.5 ดึงข้อมูลประวัติและรายการโปรดล่าสุดข้ามเครื่อง (get_user_data)
     // -------------------------------------------------------------
     else if (action === "get_user_data") {
-      var phone = String(data.phone || "").replace(/\D/g, "");
-      if (phone.length === 9) phone = "0" + phone;
+      var targetKey = normalizeAccountKey(data.phone);
       var rows = sheet.getDataRange().getValues();
       var foundData = null;
       for (var i = 1; i < rows.length; i++) {
-        var rPhone = String(rows[i][1] || "").replace(/\D/g, "");
-        if (rPhone.length === 9) rPhone = "0" + rPhone;
-        if (rPhone === phone) {
+        if (normalizeAccountKey(rows[i][1]) === targetKey) {
           foundData = {
             watchlist: rows[i][6] || "[]",
             history: rows[i][7] || "[]"
@@ -464,6 +468,143 @@ function doPost(e) {
         result = { success: true, watchlist: foundData.watchlist, history: foundData.history };
       } else {
         result = { success: false, message: "User not found" };
+      }
+    }
+
+    // -------------------------------------------------------------
+    // 2.6 เข้าสู่ระบบ / สมัครสมาชิกด้วย LINE หรือ Google (social_login)
+    // -------------------------------------------------------------
+    else if (action === "social_login") {
+      var provider = String(data.provider || "").toLowerCase();
+      var socialId = normalizeAccountKey(data.socialId || "");
+      var displayName = String(data.displayName || "").trim() || (provider === "line" ? "LINE User" : "Google User");
+      var email = String(data.email || "").trim().toLowerCase();
+      var picture = String(data.picture || "").trim();
+
+      if (!socialId) {
+        result = { success: false, message: "ไม่พบรหัสบัญชี Social Login" };
+      } else {
+        var rows = sheet.getDataRange().getValues();
+        var existingUser = null;
+
+        for (var i = 1; i < rows.length; i++) {
+          if (normalizeAccountKey(rows[i][1]) === socialId) {
+            existingUser = {
+              rowIndex: i + 1,
+              userId: String(rows[i][0] || ""),
+              phone: String(rows[i][1] || ""),
+              displayLabel: String(rows[i][2] || displayName),
+              status: String(rows[i][4] || "").trim(),
+              expireDate: String(rows[i][5] || "-"),
+              watchlist: rows[i][6] || "[]",
+              history: rows[i][7] || "[]"
+            };
+            break;
+          }
+        }
+
+        if (!existingUser) {
+          // สมาชิกใหม่จาก LINE / Google -> รันเลข UserId อัตโนมัติเหมือนระบบเบอร์โทร
+          var now = new Date();
+          var dateFormatted = Utilities.formatDate(now, "Asia/Bangkok", "yyyy-MM-dd HH:mm:ss");
+          var thaiYear = String(now.getFullYear() + 543).slice(-2);
+          var pad2 = function(n) { return (n < 10 ? "0" : "") + n; };
+          var todayPrefix = "VIP" + thaiYear + pad2(now.getMonth() + 1) + pad2(now.getDate()) + "-";
+
+          var maxSeq = 0;
+          for (var r = 1; r < rows.length; r++) {
+            var cellVal = String(rows[r][0] || "").trim();
+            if (cellVal.indexOf(todayPrefix) === 0) {
+              var parts = cellVal.split("-");
+              if (parts.length > 1) {
+                var num = parseInt(parts[1], 10);
+                if (!isNaN(num) && num > maxSeq) maxSeq = num;
+              }
+            }
+          }
+          var nextSeq = maxSeq + 1;
+          var pad3 = function(n) { return n < 10 ? "00" + n : (n < 100 ? "0" + n : String(n)); };
+          var genUserId = todayPrefix + pad3(nextSeq);
+
+          var initialStatus = AUTO_APPROVE_SOCIAL ? "อนุมัติ" : "รออนุมัติ";
+          var labelTag = (provider === "line" ? "[LINE] " : "[GOOGLE] ") + displayName;
+          var watchlist = data.watchlist || "[]";
+          var history = data.history || "[]";
+
+          sheet.appendRow([
+            genUserId,        // Col A: UserId
+            socialId,         // Col B: Phone / Social Identifier
+            labelTag,         // Col C: Display Name / Provider Tag
+            dateFormatted,    // Col D: RegisteredDate
+            initialStatus,    // Col E: Status
+            "-",              // Col F: ExpireDate
+            watchlist,        // Col G: Watchlist
+            history           // Col H: history
+          ]);
+
+          if (AUTO_APPROVE_SOCIAL) {
+            result = {
+              success: true,
+              user: {
+                userId: genUserId,
+                phone: socialId,
+                displayName: displayName,
+                email: email,
+                picture: picture,
+                provider: provider,
+                status: initialStatus,
+                expireDate: "-",
+                watchlist: watchlist,
+                history: history
+              }
+            };
+          } else {
+            try {
+              sendLineApprovalCard(genUserId, labelTag, dateFormatted, "register");
+            } catch (lineErr) {
+              console.error("ส่ง LINE แจ้งเตือนล้มเหลว: " + lineErr);
+            }
+            result = {
+              success: false,
+              pending: true,
+              userId: genUserId,
+              displayLabel: labelTag,
+              message: "⏳ สมัครสมาชิกสำเร็จ! กรุณารอแอดมินอนุมัติเปิดใช้งาน"
+            };
+          }
+        } else {
+          var st = existingUser.status.toLowerCase();
+          if (st.indexOf("รออนุมัติ") !== -1 || st.indexOf("pending") !== -1 || st === "") {
+            result = {
+              success: false,
+              pending: true,
+              userId: existingUser.userId,
+              displayLabel: existingUser.displayLabel,
+              message: "⏳ บัญชีของคุณอยู่ระหว่าง 'รออนุมัติ' จากแอดมิน กรุณารอสักครู่"
+            };
+          } else if (st.indexOf("ระงับ") !== -1 || st.indexOf("แบน") !== -1 || st.indexOf("block") !== -1) {
+            result = {
+              success: false,
+              message: "🚫 บัญชีนี้ถูกระงับการใช้งาน กรุณาติดต่อแอดมิน"
+            };
+          } else {
+            result = {
+              success: true,
+              user: {
+                userId: existingUser.userId,
+                phone: existingUser.phone,
+                displayName: displayName,
+                email: email,
+                picture: picture,
+                provider: provider,
+                status: existingUser.status,
+                expireDate: existingUser.expireDate,
+                watchlist: existingUser.watchlist,
+                history: existingUser.history
+              }
+            };
+          }
+        }
       }
     }
 

@@ -3781,6 +3781,11 @@ function initMovieStreamApp() {
 
     }
 
+    const socialAuthContainer = document.getElementById("socialAuthContainer");
+    const lineLoginBtn = document.getElementById("lineLoginBtn");
+    const googleLoginBtn = document.getElementById("googleLoginBtn");
+    const googleGsiButtonHost = document.getElementById("googleGsiButtonHost");
+
     if (pendingBackBtn) {
 
       pendingBackBtn.addEventListener("click", () => {
@@ -3788,6 +3793,8 @@ function initMovieStreamApp() {
         if (authModalHeader) authModalHeader.style.display = "block";
 
         if (authPendingView) authPendingView.style.display = "none";
+
+        if (socialAuthContainer) socialAuthContainer.style.display = "block";
 
         if (authForm) authForm.style.display = "block";
 
@@ -3807,15 +3814,18 @@ function initMovieStreamApp() {
 
           const user = JSON.parse(savedUser);
 
-          const shortPhone = user.phone ? user.phone.substring(0, 3) + '***' : 'VIP';
+          const isSocial = user.phone && (user.phone.startsWith("line:") || user.phone.startsWith("google:"));
+          const shortLabel = isSocial
+            ? (user.displayName ? user.displayName.substring(0, 10) : (user.provider === "line" ? "LINE" : "Google"))
+            : (user.phone ? user.phone.substring(0, 3) + '***' : 'VIP');
 
           const statusText = user.status || 'อนุมัติ';
 
           if (navAuthBtn) {
 
-            navAuthBtn.innerHTML = `👑 <span class="nav-auth-user-text">${shortPhone} (${statusText})</span>`;
+            navAuthBtn.innerHTML = `👑 <span class="nav-auth-user-text">${shortLabel} (${statusText})</span>`;
 
-            navAuthBtn.title = `ข้อมูลสมาชิก (${user.phone || 'VIP'})`;
+            navAuthBtn.title = `ข้อมูลสมาชิก (${user.displayName || user.phone || 'VIP'})`;
 
           }
 
@@ -3870,11 +3880,21 @@ function initMovieStreamApp() {
 
         const user = JSON.parse(savedUser);
 
+        if (socialAuthContainer) socialAuthContainer.style.display = "none";
+
         if (authForm) authForm.style.display = "none";
 
         if (authProfileView) authProfileView.style.display = "block";
 
-        if (profilePhone) profilePhone.textContent = `เบอร์: ${user.phone}`;
+        if (profilePhone) {
+          const isSocial = user.phone && (user.phone.startsWith("line:") || user.phone.startsWith("google:"));
+          if (isSocial) {
+            const pTag = user.phone.startsWith("line:") ? "LINE" : "Google";
+            profilePhone.textContent = `${pTag}: ${user.displayName || user.email || user.phone}`;
+          } else {
+            profilePhone.textContent = `เบอร์: ${user.phone}`;
+          }
+        }
 
         if (profileStatus) profileStatus.textContent = `${user.status || 'VIP Member'} 👑`;
 
@@ -3883,6 +3903,8 @@ function initMovieStreamApp() {
         if (authModalDesc) authModalDesc.textContent = "บัญชีเชื่อมต่อเรียบร้อยแล้ว";
 
       } else {
+
+        if (socialAuthContainer) socialAuthContainer.style.display = "block";
 
         if (authForm) authForm.style.display = "block";
 
@@ -3905,6 +3927,159 @@ function initMovieStreamApp() {
       }, 200);
 
     }
+
+    // =========================================================
+    // Social Login (LINE & Google OAuth 2.0 via Cloudflare Pages Functions)
+    // =========================================================
+    function applySocialAuthResult(result) {
+      if (!result) return;
+      if (result.success && result.user) {
+        localStorage.setItem("moviestream_user", JSON.stringify(result.user));
+        if (result.user.watchlist) {
+          try {
+            const cloudFavs = typeof result.user.watchlist === "string" ? JSON.parse(result.user.watchlist) : result.user.watchlist;
+            if (Array.isArray(cloudFavs)) {
+              watchlist = Array.from(new Set([...(watchlist || []), ...cloudFavs]));
+              localStorage.setItem("moviestream_watchlist", JSON.stringify(watchlist));
+              if (typeof updateWatchlistBadge === "function") updateWatchlistBadge();
+            }
+          } catch (e) {}
+        }
+        if (result.user.history) {
+          try {
+            const cloudHistory = typeof result.user.history === "string" ? JSON.parse(result.user.history) : result.user.history;
+            if (Array.isArray(cloudHistory) && cloudHistory.length > 0) {
+              const key = `moviestream_continue_watching_${result.user.phone}`;
+              const map = new Map();
+              cloudHistory.forEach(item => { if (item && item.movieId) map.set(item.movieId, item); });
+              (continueWatchingList || []).forEach(item => {
+                if (item && item.movieId) {
+                  const prev = map.get(item.movieId);
+                  if (!prev || (item.updatedAt || 0) > (prev.updatedAt || 0)) map.set(item.movieId, item);
+                }
+              });
+              continueWatchingList = Array.from(map.values()).sort((a, b) => (b.updatedAt || 0) - (a.updatedAt || 0)).slice(0, 20);
+              localStorage.setItem(key, JSON.stringify(continueWatchingList));
+            }
+          } catch (e) {}
+        }
+        updateAuthUI();
+        closeAuthModal();
+        showToast(`✅ เข้าสู่ระบบสำเร็จ ยินดีต้อนรับ ${result.user.displayName || "สมาชิก VIP"} 👑`, "success");
+      } else if (result.pending) {
+        if (authModal) authModal.classList.add("active");
+        if (socialAuthContainer) socialAuthContainer.style.display = "none";
+        showPendingApprovalView(
+          result.displayLabel || result.displayName || result.userId || "สมาชิกใหม่",
+          "รออนุมัติเปิดใช้งาน ⏳",
+          "สมัครสมาชิกเรียบร้อยแล้ว!",
+          "ระบบส่งคำขออนุมัติไปยังแอดมินแล้ว<br>กดปุ่มสีเขียวด้านล่างเพื่อทัก LINE แจ้งขอเปิดใช้งานทันที",
+          "💬 ทัก LINE แจ้งแอดมินขออนุมัติ (@720jlmgp)"
+        );
+      } else {
+        showToast(result.message || "❌ ไม่สามารถเข้าสู่ระบบได้ กรุณาลองใหม่อีกครั้ง", "error");
+      }
+    }
+
+    function initSocialAuth() {
+      const apiOrigin = (window.location.origin.includes("localhost") || window.location.origin.includes("127.0.0.1") || window.location.protocol === "file:")
+        ? "https://free-moviesnew.pages.dev"
+        : window.location.origin;
+
+      // 1. ตรวจสอบผลลัพธ์กลับมาจาก LINE OAuth (#social_auth=...)
+      if (window.location.hash && window.location.hash.startsWith("#social_auth=")) {
+        try {
+          let b64 = window.location.hash.replace("#social_auth=", "").replace(/-/g, "+").replace(/_/g, "/");
+          while (b64.length % 4) b64 += "=";
+          const binary = atob(b64);
+          const bytes = new Uint8Array(binary.length);
+          for (let i = 0; i < binary.length; i++) bytes[i] = binary.charCodeAt(i);
+          const jsonStr = new TextDecoder().decode(bytes);
+          const parsed = JSON.parse(jsonStr);
+          history.replaceState(null, "", window.location.pathname + window.location.search);
+          applySocialAuthResult(parsed);
+        } catch (e) {
+          console.warn("Failed to parse social_auth hash:", e);
+        }
+      }
+
+      // 2. ปุ่มเข้าสู่ระบบด้วย LINE
+      if (lineLoginBtn) {
+        lineLoginBtn.addEventListener("click", () => {
+          window.location.href = `${apiOrigin}/api/line-auth?mode=start`;
+        });
+      }
+
+      // 3. ปุ่มเข้าสู่ระบบด้วย Google (ดึง GOOGLE_CLIENT_ID จาก /api/google-auth อัตโนมัติ)
+      let cachedGoogleClientId = "";
+      let googleGsiReady = false;
+
+      async function handleGoogleCredential(response) {
+        if (!response || !response.credential) return;
+        showToast("⏳ กำลังยืนยันบัญชี Google...", "info");
+        try {
+          const res = await fetch(`${apiOrigin}/api/google-auth`, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+              credential: response.credential,
+              watchlist: JSON.stringify(watchlist || []),
+              history: JSON.stringify(continueWatchingList || [])
+            })
+          });
+          const data = await res.json();
+          applySocialAuthResult(data);
+        } catch (err) {
+          showToast("⚠️ ไม่สามารถเชื่อมต่อ Google Login ได้ในขณะนี้", "error");
+        }
+      }
+
+      async function ensureGoogleInitialized() {
+        if (googleGsiReady) return true;
+        if (!cachedGoogleClientId) {
+          try {
+            const cfgRes = await fetch(`${apiOrigin}/api/google-auth`);
+            const cfg = await cfgRes.json();
+            if (cfg && cfg.clientId) cachedGoogleClientId = cfg.clientId;
+          } catch (e) {}
+        }
+        if (!cachedGoogleClientId) {
+          showToast("⚙️ ยังไม่ได้ตั้งค่า GOOGLE_CLIENT_ID ใน Cloudflare Pages", "error");
+          return false;
+        }
+        if (window.google && window.google.accounts && window.google.accounts.id) {
+          window.google.accounts.id.initialize({
+            client_id: cachedGoogleClientId,
+            callback: handleGoogleCredential
+          });
+          googleGsiReady = true;
+          return true;
+        }
+        showToast("⏳ กำลังโหลดระบบ Google กรุณากดอีกครั้ง", "info");
+        return false;
+      }
+
+      if (googleLoginBtn) {
+        googleLoginBtn.addEventListener("click", async () => {
+          const ok = await ensureGoogleInitialized();
+          if (!ok) return;
+          if (googleGsiButtonHost) {
+            googleGsiButtonHost.style.display = "flex";
+            googleGsiButtonHost.innerHTML = "";
+            window.google.accounts.id.renderButton(googleGsiButtonHost, {
+              theme: "outline",
+              size: "large",
+              width: 320,
+              text: "signin_with",
+              locale: "th"
+            });
+          }
+          window.google.accounts.id.prompt();
+        });
+      }
+    }
+
+    initSocialAuth();
 
     function closeAuthModal() {
 
