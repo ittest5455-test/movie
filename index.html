@@ -67,6 +67,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Dancing+Script:wght@600&display=swap">
   <link rel="stylesheet" href="css/style.css?v=20261031_1320">
+  <link rel="stylesheet" href="css/seriesdays-theme.css?v=20261204_0830">
   
   <!-- PWA & Mobile Web App Metadata -->
   <link rel="manifest" href="manifest.json">
@@ -156,66 +157,28 @@
   <!-- Main Content Layout -->
   <main id="mainContent">
 
-    <!-- Featured Hero Spotlight Showcase (โรงภาพยนตร์ดิจิทัลระดับพรีเมียม) -->
-    <section class="hero-section" id="heroSection">
-      <div class="hero-backdrop-img" id="heroBackdrop"></div>
-      <div class="hero-gradient-overlay"></div>
-      
-      <div class="hero-content">
-        <div class="hero-badge-row">
-          <span class="hero-badge-hot" id="heroTag">🔥 แนะนำอันดับ 1 • ชนโรง 2026</span>
-          <span class="hero-badge-quality">4K ULTRA HD</span>
-          <span class="hero-badge-audio" id="heroSoundBadge">🔊 พากย์ไทย 5.1</span>
-        </div>
-        
-        <h1 class="hero-title" id="heroTitle">กำลังโหลดภาพยนตร์แนะนำ...</h1>
-        <div class="hero-title-sub" id="heroTitleSub">Featured Movie 2026</div>
-        
-        <div class="hero-meta">
-          <div class="hero-rating">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="#fbbf24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg>
-            <span id="heroRatingVal">8.5</span>
-          </div>
-          <span class="hero-meta-dot">•</span>
-          <span class="hero-badge" id="heroYear">2026</span>
-          <span class="hero-meta-dot">•</span>
-          <span class="hero-badge" id="heroDuration">ภาพยนตร์</span>
-          <span class="hero-meta-dot">•</span>
-          <span class="hero-genres-list" id="heroGenres">แอคชั่น / ชนโรง</span>
-        </div>
-        
-        <p class="hero-description" id="heroDesc">
-          สัมผัสประสบการณ์รับชมภาพยนตร์ออนไลน์คุณภาพสูงระดับ 4K คมชัดทั้งภาพและเสียง พากย์ไทย ซับไทย เต็มเรื่อง ไม่มีโฆษณากวนใจ
-        </p>
-        
-        <div class="hero-buttons">
-          <button class="btn btn-hero-play" id="heroPlayBtn" tabindex="0">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
-            <span>รับชมภาพยนตร์</span>
+    <!-- Top 10 Popularity Ranking Shelf (อันดับความนิยม 1 2 3 ... 10 - แสดงบนสุดแทน Hero) -->
+    <section class="top-ranking-section" id="topRankingSection" aria-label="10 อันดับยอดนิยม">
+      <div class="section-header">
+        <h2 class="section-title">
+          <span>🏆 10 อันดับยอดนิยม</span>
+          <span class="top-rank-pill">TOP 10</span>
+        </h2>
+        <div class="top-rank-nav-btns">
+          <button type="button" class="top-rank-arrow" id="topRankPrev" aria-label="เลื่อนอันดับไปทางซ้าย">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"></polyline></svg>
           </button>
-          <button class="btn btn-hero-info" id="heroInfoBtn" tabindex="0">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
-            <span>รายละเอียด</span>
-          </button>
-          <button class="btn btn-hero-fav" id="heroFavBtn" tabindex="0" title="เพิ่มลงในรายการโปรด">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          <button type="button" class="top-rank-arrow" id="topRankNext" aria-label="เลื่อนอันดับไปทางขวา">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
           </button>
         </div>
       </div>
-
-      <!-- Slide Navigation Controls -->
-      <div class="hero-slider-nav">
-        <button class="hero-arrow hero-arrow-prev" id="heroPrevBtn" aria-label="เรื่องก่อนหน้า">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"></polyline></svg>
-        </button>
-        <div class="hero-dots" id="heroDots"></div>
-        <button class="hero-arrow hero-arrow-next" id="heroNextBtn" aria-label="เรื่องถัดไป">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
-        </button>
+      <div class="top-ranking-track" id="topRankingList">
+        <!-- Populated by JS -->
       </div>
     </section>
 
-<!-- Continue Watching Shelf Section (ดูล่าสุด / รับชมต่อ - ปรับขึ้นเป็นอันดับแรกสุดบนหน้าจอ) -->
+<!-- Continue Watching Shelf Section (ดูล่าสุด / รับชมต่อ) -->
     <section class="continue-watching-section" id="continueWatchingSection" style="display: none;">
       <div class="section-header">
         <div class="cw-title-wrapper">
@@ -251,16 +214,46 @@
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"></polyline></svg>
         </button>
         <div class="genre-tags" id="genreFilterContainer">
-          <button class="genre-tag tag-red active" data-genre="today">⚡ อัปเดตล่าสุด</button>
-          <button class="genre-tag" data-genre="all">🎬 ทั้งหมด</button>
-          <button class="genre-tag tag-gold" data-genre="popular">⭐ หนังยอดนิยม</button>
-          <button class="genre-tag tag-blue" data-genre="popular-2026">🔥 ยอดนิยม 2026</button>
-          <button class="genre-tag tag-green" data-genre="พากย์ไทย">🔊 รวมพากย์ไทย</button>
-          <button class="genre-tag tag-orange" data-genre="action">💥 แอคชั่น</button>
-          <button class="genre-tag tag-cyan" data-genre="scifi">🚀 แฟนตาซี Sci-Fi</button>
-          <button class="genre-tag tag-pink" data-genre="ละครไทย">🎭 ดูละครไทย ย้อนหลัง</button>
-          <button class="genre-tag tag-indigo" data-genre="series-thai">🎬 ดูซีรี่ย์พากย์ไทย</button>
-          <button class="genre-tag tag-gold" data-genre="dramax">💖 ดราม่า</button>
+          <button class="genre-tag tag-red active" data-genre="today" style="--cat:#ff2d78">
+            <span class="cat-icon-box">⚡</span>
+            <span class="cat-label-group"><span class="cat-label-title">อัปเดตล่าสุด</span><span class="cat-label-sub">มาใหม่วันนี้ →</span></span>
+          </button>
+          <button class="genre-tag" data-genre="all" style="--cat:#6366f1">
+            <span class="cat-icon-box">🎬</span>
+            <span class="cat-label-group"><span class="cat-label-title">ทั้งหมด</span><span class="cat-label-sub">ดูทั้งหมด →</span></span>
+          </button>
+          <button class="genre-tag tag-gold" data-genre="popular" style="--cat:#ffb703">
+            <span class="cat-icon-box">⭐</span>
+            <span class="cat-label-group"><span class="cat-label-title">หนังยอดนิยม</span><span class="cat-label-sub">ฮิตติดอันดับ →</span></span>
+          </button>
+          <button class="genre-tag tag-blue" data-genre="popular-2026" style="--cat:#00f2fe">
+            <span class="cat-icon-box">🔥</span>
+            <span class="cat-label-group"><span class="cat-label-title">ยอดนิยม 2026</span><span class="cat-label-sub">ชนโรงล่าสุด →</span></span>
+          </button>
+          <button class="genre-tag tag-green" data-genre="พากย์ไทย" style="--cat:#10b981">
+            <span class="cat-icon-box">🔊</span>
+            <span class="cat-label-group"><span class="cat-label-title">รวมพากย์ไทย</span><span class="cat-label-sub">เสียงไทยชัด →</span></span>
+          </button>
+          <button class="genre-tag tag-orange" data-genre="action" style="--cat:#f97316">
+            <span class="cat-icon-box">💥</span>
+            <span class="cat-label-group"><span class="cat-label-title">แอคชั่น</span><span class="cat-label-sub">บู๊มันส์สะใจ →</span></span>
+          </button>
+          <button class="genre-tag tag-cyan" data-genre="scifi" style="--cat:#38bdf8">
+            <span class="cat-icon-box">🚀</span>
+            <span class="cat-label-group"><span class="cat-label-title">แฟนตาซี Sci-Fi</span><span class="cat-label-sub">ไซไฟผจญภัย →</span></span>
+          </button>
+          <button class="genre-tag tag-pink" data-genre="ละครไทย" style="--cat:#ec4899">
+            <span class="cat-icon-box">🎭</span>
+            <span class="cat-label-group"><span class="cat-label-title">ละครไทย ย้อนหลัง</span><span class="cat-label-sub">ครบทุกตอน →</span></span>
+          </button>
+          <button class="genre-tag tag-indigo" data-genre="series-thai" style="--cat:#a855f7">
+            <span class="cat-icon-box">📺</span>
+            <span class="cat-label-group"><span class="cat-label-title">ซีรี่ย์พากย์ไทย</span><span class="cat-label-sub">ดูทั้งหมด →</span></span>
+          </button>
+          <button class="genre-tag tag-gold" data-genre="dramax" style="--cat:#f43f5e">
+            <span class="cat-icon-box">💖</span>
+            <span class="cat-label-group"><span class="cat-label-title">ดราม่า</span><span class="cat-label-sub">เข้มข้นกินใจ →</span></span>
+          </button>
         </div>
         <button class="genre-scroll-nav-btn genre-scroll-next" id="genreScrollNext" aria-label="เลื่อนหมวดหมู่ไปทางขวา" title="เลื่อนไปทางขวา">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
@@ -689,8 +682,8 @@
   <!-- Toast Notification Container -->
   <div class="toast-container" id="toastContainer"></div>
 
-  <script src="js/movies.js?v=20261031_1320"></script>
-  <script src="js/app.js?v=20261202_1337"></script>
+  <script src="js/movies.js?v=20261204_0849"></script>
+  <script src="js/app.js?v=20261204_0846"></script>
   <script>
     // Bulletproof direct renderer & counter inline
     (function() {

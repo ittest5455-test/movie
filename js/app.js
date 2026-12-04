@@ -622,11 +622,27 @@ function initMovieStreamApp() {
       if (!movie) return;
 
       const bgImg = getProxyUrl(movie.backdrop || movie.poster) || "";
+      const posterImgUrl = getProxyUrl(movie.poster || movie.backdrop) || "";
 
       if (heroBackdrop) {
 
         heroBackdrop.style.backgroundImage = `url('${bgImg}')`;
 
+      }
+
+      const heroPosterImg = document.getElementById("heroPosterImg");
+      const heroPosterShowcase = document.getElementById("heroPosterShowcase");
+      if (heroPosterImg) {
+        heroPosterImg.onerror = () => {
+          if (movie.poster && heroPosterImg.src !== movie.poster) heroPosterImg.src = movie.poster;
+        };
+        heroPosterImg.src = posterImgUrl || movie.poster || "";
+        heroPosterImg.alt = movie.titleTh || "โปสเตอร์ภาพยนตร์แนะนำ";
+      }
+      if (heroPosterShowcase) {
+        heroPosterShowcase.onclick = () => {
+          if (typeof openDetailsModal === "function") openDetailsModal(movie);
+        };
       }
 
       if (heroTag) {
@@ -676,9 +692,10 @@ function initMovieStreamApp() {
       }
 
       if (heroDesc) {
-
-        heroDesc.textContent = movie.description || "สัมผัสประสบการณ์รับชมภาพยนตร์ออนไลน์คุณภาพสูงระดับ 4K คมชัดทั้งภาพและเสียง พากย์ไทย ซับไทย เต็มเรื่อง ไม่มีโฆษณากวนใจ";
-
+        const rawDesc = movie.description || "สัมผัสประสบการณ์รับชมภาพยนตร์ออนไลน์คุณภาพสูงระดับ 4K คมชัดทั้งภาพและเสียง พากย์ไทย ซับไทย เต็มเรื่อง ไม่มีโฆษณากวนใจ";
+        const decoder = document.createElement("textarea");
+        decoder.innerHTML = rawDesc;
+        heroDesc.textContent = decoder.value;
       }
 
       updateHeroFavBtn(movie.id);
@@ -1253,24 +1270,73 @@ function initMovieStreamApp() {
 
     }
 
+    const topRankingSection = document.getElementById("topRankingSection");
+    const activeTag = document.querySelector(".genre-tag.active");
+    const isTodayActive = activeTag ? activeTag.getAttribute("data-genre") === "today" : false;
+    const isHomeHighlightView = isTodayActive || title.includes("อัปเดต") || title.includes("today") || title.includes("มาใหม่");
+
     if (heroSection) {
+      heroSection.style.display = isHomeHighlightView ? "flex" : "none";
+    }
+    if (topRankingSection) {
+      topRankingSection.style.display = isHomeHighlightView ? "block" : "none";
+    }
 
-      // แนะนำหนังให้ขึ้นเฉพาะเมื่อเลือกหมวด "⚡ อัปเดตล่าสุด" เท่านั้น
+    // สร้างแถวอันดับความนิยม 1-10 อัตโนมัติ (รันครั้งแรกที่โหลดหนัง)
+    if (topRankingSection && !topRankingSection.dataset.rendered && Array.isArray(movieList) && movieList.length > 0) {
+      topRankingSection.dataset.rendered = "1";
+      const rankListEl = document.getElementById("topRankingList");
+      if (rankListEl) {
+        const ranked = [...movieList]
+          .filter(m => m && m.id && m.titleTh && m.poster)
+          .sort((a, b) => {
+            const popDiff = (b.isPopular ? 1 : 0) - (a.isPopular ? 1 : 0);
+            if (popDiff !== 0) return popDiff;
+            const yearDiff = (parseInt(b.year) || 0) - (parseInt(a.year) || 0);
+            if (yearDiff !== 0) return yearDiff;
+            return (parseFloat(b.rating) || 0) - (parseFloat(a.rating) || 0);
+          })
+          .slice(0, 10);
 
-      const activeTag = document.querySelector(".genre-tag.active");
+        rankListEl.innerHTML = ranked.map((movie, idx) => {
+          const rankNum = idx + 1;
+          const rankClass = rankNum === 1 ? "rank-1" : rankNum === 2 ? "rank-2" : rankNum === 3 ? "rank-3" : "rank-other";
+          const posterSrc = movie.poster || "";
+          const ratingVal = movie.rating || "8.0";
+          const langLabel = (movie.sound && movie.sound.includes("ซับ")) ? "ซับไทย" : "พากย์ไทย";
+          return `
+            <div class="top-rank-card ${rankClass}" data-id="${movie.id}" tabindex="0" role="button" aria-label="อันดับ ${rankNum} ${movie.titleTh}">
+              <div class="top-rank-number" aria-hidden="true">${rankNum}</div>
+              <div class="top-rank-poster-box">
+                <img src="${posterSrc}" alt="${movie.titleTh}" loading="lazy" referrerpolicy="no-referrer">
+                <span class="top-rank-rating">★ ${ratingVal}</span>
+                <span class="top-rank-lang">${langLabel}</span>
+                <div class="top-rank-play-overlay">
+                  <div class="card-hover-play-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg></div>
+                </div>
+                <div class="top-rank-caption">
+                  <div class="top-rank-title" title="${movie.titleTh}">${movie.titleTh}</div>
+                </div>
+              </div>
+            </div>
+          `;
+        }).join("");
 
-      const isTodayActive = activeTag ? activeTag.getAttribute("data-genre") === "today" : false;
+        rankListEl.addEventListener("click", (e) => {
+          const card = e.target.closest(".top-rank-card");
+          if (!card) return;
+          const movieId = card.getAttribute("data-id");
+          const movie = movieList.find(m => String(m.id) === String(movieId));
+          if (movie && typeof openDetailsModal === "function") {
+            openDetailsModal(movie);
+          }
+        });
 
-      if (isTodayActive || title.includes("อัปเดต") || title.includes("today") || title.includes("มาใหม่")) {
-
-        heroSection.style.display = "flex";
-
-      } else {
-
-        heroSection.style.display = "none";
-
+        const prevBtn = document.getElementById("topRankPrev");
+        const nextBtn = document.getElementById("topRankNext");
+        if (prevBtn) prevBtn.addEventListener("click", () => rankListEl.scrollBy({ left: -560, behavior: "smooth" }));
+        if (nextBtn) nextBtn.addEventListener("click", () => rankListEl.scrollBy({ left: 560, behavior: "smooth" }));
       }
-
     }
 
     gridView.style.display = "block";

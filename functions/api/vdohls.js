@@ -5,8 +5,35 @@ export async function onRequest(context) {
   const ts = url.searchParams.get("ts");
   const src = (url.searchParams.get("src") || "").toLowerCase();
 
+  // ป้องกันเว็บอื่น Hotlink / ดึงสตรีมจากโดเมนภายนอก
+  const reqOrigin = context.request.headers.get("Origin") || "";
+  const reqReferer = context.request.headers.get("Referer") || "";
+  const isAllowedDomain = (val) => {
+    if (!val) return true;
+    try {
+      const host = new URL(val).hostname.toLowerCase();
+      return (
+        host === "free-moviesnew.pages.dev" ||
+        host.endsWith(".free-moviesnew.pages.dev") ||
+        host === "localhost" ||
+        host === "127.0.0.1"
+      );
+    } catch {
+      return false;
+    }
+  };
+
+  if (!isAllowedDomain(reqOrigin) || !isAllowedDomain(reqReferer)) {
+    return new Response(
+      JSON.stringify({ error: "Unauthorized Domain (โดเมนนี้ไม่ได้รับอนุญาต)" }),
+      { status: 403, headers: { "Content-Type": "application/json; charset=utf-8" } }
+    );
+  }
+
+  const allowedOrigin = (reqOrigin && isAllowedDomain(reqOrigin)) ? reqOrigin : url.origin;
   const corsHeaders = {
-    "Access-Control-Allow-Origin": "*",
+    "Access-Control-Allow-Origin": allowedOrigin,
+    "Vary": "Origin",
     "Access-Control-Allow-Methods": "GET, HEAD, OPTIONS",
     "Access-Control-Allow-Headers": "*",
   };
