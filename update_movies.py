@@ -1012,25 +1012,49 @@ def update_wow_drama(max_pages=2):
 
                     from concurrent.futures import ThreadPoolExecutor
                     # ตรวจสอบแท็บ พากย์ไทย ในกรณีที่มีหลายแท็บ (เช่น ซับไทย และ พากย์ไทย)
-                    tabs = re.findall(r'<button class="miru-tab-btn[^"]*"[^>]*data-target="([^"]+)"[^>]*>(.*?)</button>', m_html)
+                    tabs = re.findall(r'<button[^>]*class=["\'][^"\']*miru-tab-btn[^"\']*["\'][^>]*data-target=["\']([^"\']+)["\'][^>]*>(.*?)</button>', m_html, re.DOTALL | re.IGNORECASE)
                     dub_target = None
+                    has_sub_tab = False
                     for target, name in tabs:
-                        if 'พากย์ไทย' in name:
+                        clean_tab_name = re.sub(r'<[^>]+>', '', name).strip()
+                        if 'พากย์ไทย' in clean_tab_name:
                             dub_target = target
                             break
-                    
+                        if 'ซับไทย' in clean_tab_name:
+                            has_sub_tab = True
+
+                    # ถ้ามีแท็บ ซับไทย แต่ไม่มีแท็บ พากย์ไทย เลย -> ข้ามเรื่องนี้ (ป้องกันซับไทยหลุด)
+                    if tabs and not dub_target and has_sub_tab:
+                        continue
+
+                    selected_ep_ids = []
                     if dub_target:
-                        group_m = re.search(r'<div[^>]+id=["\']' + re.escape(dub_target) + r'["\'][^>]*>(.*?)(?:<div class="miru-ep-grid|</div>\s*</div>)', m_html, re.DOTALL)
-                        if group_m:
-                            dub_ep_ids = re.findall(r'data-ep-id=["\'](\d+)["\']', group_m.group(1))
-                            if dub_ep_ids:
-                                tasks = [(i, eid, ep_json.get(eid, {})) for i, eid in enumerate(dub_ep_ids, 1)]
-                            else:
-                                tasks = [(i, eid, einfo) for i, (eid, einfo) in enumerate(ep_json.items(), 1)]
-                        else:
-                            tasks = [(i, eid, einfo) for i, (eid, einfo) in enumerate(ep_json.items(), 1)]
+                        # แยกบล็อกตาม miru-ep-grid เพื่อให้ได้ตอนครบทุกตอนในแท็บพากย์ไทย (ไม่ถูกตัดที่ </div></div>)
+                        grid_parts = re.split(r'(?=<div[^>]+class=["\'][^"\']*miru-ep-grid)', m_html, flags=re.IGNORECASE)
+                        for part in grid_parts:
+                            if f'id="{dub_target}"' in part or f"id='{dub_target}'" in part:
+                                # ตัดขอบเขตไม่ให้เลยไปนอก miru-ep-lists
+                                part_end = part.split('</div></div></div>')[0]
+                                selected_ep_ids = re.findall(r'data-ep-id=["\'](\d+)["\']', part_end)
+                                break
                     else:
+                        # ไม่มีแท็บแยก -> ดึงเฉพาะปุ่มที่ไม่มีคำว่า ซับไทย ใน title
+                        ep_btns = re.findall(r'<div[^>]*class=["\'][^"\']*miru-ep-btn[^"\']*["\'][^>]*>', m_html, re.IGNORECASE)
+                        for btn in ep_btns:
+                            eid_m = re.search(r'data-ep-id=["\'](\d+)["\']', btn)
+                            ttl_m = re.search(r'title=["\']([^"\']*)["\']', btn)
+                            if eid_m:
+                                ttl = ttl_m.group(1) if ttl_m else ""
+                                if 'ซับไทย' in ttl and 'พากย์ไทย' not in ttl:
+                                    continue
+                                selected_ep_ids.append(eid_m.group(1))
+
+                    if selected_ep_ids:
+                        tasks = [(i, eid, ep_json.get(eid, {})) for i, eid in enumerate(selected_ep_ids, 1)]
+                    elif not has_sub_tab:
                         tasks = [(i, eid, einfo) for i, (eid, einfo) in enumerate(ep_json.items(), 1)]
+                    else:
+                        continue
                     with ThreadPoolExecutor(max_workers=12) as executor:
                         ep_results = executor.map(fetch_single_ep, tasks)
                     
