@@ -1282,21 +1282,27 @@ function initMovieStreamApp() {
       topRankingSection.style.display = isHomeHighlightView ? "block" : "none";
     }
 
-    // สร้างแถวอันดับความนิยม 1-10 อัตโนมัติ (รันครั้งแรกที่โหลดหนัง)
+    // สร้างแถวอันดับความนิยม 1-10 อัตโนมัติ (ผสมความสดใหม่จาก update_movies.py + ปี 2026 + คะแนนสูง)
     if (topRankingSection && !topRankingSection.dataset.rendered && Array.isArray(movieList) && movieList.length > 0) {
       topRankingSection.dataset.rendered = "1";
       const rankListEl = document.getElementById("topRankingList");
       if (rankListEl) {
-        const ranked = [...movieList]
-          .filter(m => m && m.id && m.titleTh && m.poster)
-          .sort((a, b) => {
-            const popDiff = (b.isPopular ? 1 : 0) - (a.isPopular ? 1 : 0);
-            if (popDiff !== 0) return popDiff;
-            const yearDiff = (parseInt(b.year) || 0) - (parseInt(a.year) || 0);
-            if (yearDiff !== 0) return yearDiff;
-            return (parseFloat(b.rating) || 0) - (parseFloat(a.rating) || 0);
-          })
-          .slice(0, 10);
+        const scoreForTop10 = (m, idx) => {
+          const year = parseInt(m.year) || 0;
+          const rating = parseFloat(m.rating) || 7.5;
+          const recencyBonus = Math.max(0, 60 - idx) * 0.12; // เรื่องใหม่สุดที่เพิ่งอัปเดตได้คะแนนความสดใหม่สูงสุด
+          const yearBonus = year >= 2026 ? 4.0 : (year === 2025 ? 1.5 : 0);
+          const popBonus = (m.isPopular || (Array.isArray(m.genres) && m.genres.includes("ยอดนิยม 2026"))) ? 1.2 : 0;
+          const posterBonus = (m.poster && m.poster.includes("clean_posters")) ? 0.6 : 0;
+          return rating + recencyBonus + yearBonus + popBonus + posterBonus;
+        };
+
+        const ranked = movieList
+          .map((m, idx) => ({ movie: m, score: scoreForTop10(m, idx) }))
+          .filter(x => x.movie && x.movie.id && x.movie.titleTh && x.movie.poster)
+          .sort((a, b) => b.score - a.score)
+          .slice(0, 10)
+          .map(x => x.movie);
 
         rankListEl.innerHTML = ranked.map((movie, idx) => {
           const rankNum = idx + 1;
