@@ -67,7 +67,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Dancing+Script:wght@600&display=swap">
   <link rel="stylesheet" href="css/style.css?v=20261031_1320">
-  <link rel="stylesheet" href="css/seriesdays-theme.css?v=20261209_1326">
+  <link rel="stylesheet" href="css/seriesdays-theme.css?v=20261209_1332">
   
   <!-- PWA & Mobile Web App Metadata -->
   <link rel="manifest" href="manifest.json">
@@ -263,8 +263,23 @@
 
     <!-- Search Results / Watchlist View (Shared Grid Layout) -->
     <div id="gridView" class="grid-container">
-      <div class="section-header">
+      <div class="section-header grid-header-with-tools">
         <h2 class="section-title" id="gridTitle">รายการภาพยนตร์</h2>
+        <div class="grid-sub-toolbar" id="gridSubToolbar">
+          <div class="grid-type-pills" role="group" aria-label="กรองประเภท">
+            <button type="button" class="grid-type-pill active" data-type="all">ทั้งหมด</button>
+            <button type="button" class="grid-type-pill" data-type="movie">🎬 หนังโรง</button>
+            <button type="button" class="grid-type-pill" data-type="series">📺 ซีรีส์</button>
+          </div>
+          <select id="gridSortSelect" class="grid-sort-select" aria-label="เรียงลำดับ">
+            <option value="default">เรียง: อัปเดตล่าสุด</option>
+            <option value="rating">เรียง: คะแนนสูงสุด ★</option>
+            <option value="year">เรียง: ปีใหม่ล่าสุด</option>
+          </select>
+          <a href="https://line.me/R/oaMessage/@720jlmgp/?%F0%9F%99%8F%20%E0%B8%82%E0%B8%AD%E0%B9%80%E0%B8%9E%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B8%AB%E0%B8%99%E0%B8%B1%E0%B8%87%2F%E0%B8%8B%E0%B8%B5%E0%B8%A3%E0%B8%B5%E0%B8%AA%E0%B9%8C%3A%20" target="_blank" rel="noopener noreferrer" class="grid-request-btn" title="ขอเพิ่มหนังหรือซีรีส์ทาง LINE OA">
+            🙏 ขอหนังเพิ่ม
+          </a>
+        </div>
       </div>
       <div class="movies-grid" id="gridMoviesList">
         <!-- Will be dynamically populated by JS -->
@@ -330,6 +345,9 @@
             </button>
             <button class="btn btn-icon" id="modalBookmarkBtn" aria-label="เพิ่มลงในรายการโปรด">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>
+            </button>
+            <button class="btn btn-report" id="modalReportBtn" title="แจ้งลิงก์เสียให้แอดมินแก้ไขทาง LINE OA">
+              🚨 แจ้งลิงก์เสีย
             </button>
           </div>
         </div>
@@ -683,7 +701,7 @@
   <div class="toast-container" id="toastContainer"></div>
 
   <script src="js/movies.js?v=20261207_1122"></script>
-  <script src="js/app.js?v=20261207_0838"></script>
+  <script src="js/app.js?v=20261209_1332"></script>
   <script>
     // Bulletproof direct renderer & counter inline
     (function() {

@@ -846,6 +846,133 @@ body {
   border-radius: 6px !important;
 }
 
+/* ป้ายจำนวนตอนซีรีส์ / เต็มเรื่อง มุมล่างซ้ายของโปสเตอร์ */
+.card-badge-ep {
+  position: absolute;
+  left: 8px;
+  bottom: 8px;
+  z-index: 3;
+  background: rgba(10, 10, 20, 0.86);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(139, 92, 246, 0.55);
+  color: #e9d5ff;
+  font-size: 0.68rem;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 6px;
+  pointer-events: none;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.card-badge-ep.is-movie {
+  border-color: rgba(16, 185, 129, 0.45);
+  color: #a7f3d0;
+}
+
+/* แถบกรองย่อย หนังโรง / ซีรีส์ + เรียงลำดับ + ปุ่มขอหนังเพิ่ม */
+.grid-header-with-tools {
+  flex-wrap: wrap !important;
+  gap: 12px !important;
+}
+
+.grid-sub-toolbar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.grid-type-pills {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: var(--sd-bg-2);
+  border: 1px solid var(--sd-line);
+  padding: 3px;
+  border-radius: 999px;
+}
+
+.grid-type-pill {
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--sd-muted);
+  transition: background 0.18s, color 0.18s;
+  white-space: nowrap;
+}
+
+.grid-type-pill:hover {
+  color: #fff;
+}
+
+.grid-type-pill.active {
+  background: var(--sd-grad);
+  color: #fff;
+  font-weight: 600;
+  box-shadow: 0 2px 10px rgba(139, 92, 246, 0.35);
+}
+
+.grid-sort-select {
+  background: var(--sd-bg-2);
+  border: 1px solid var(--sd-line);
+  color: var(--sd-text);
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-family: inherit;
+  font-size: 0.8rem;
+  font-weight: 500;
+  cursor: pointer;
+  outline: none;
+}
+
+.grid-sort-select:focus {
+  border-color: var(--sd-accent);
+}
+
+.grid-request-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 13px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  background: rgba(34, 197, 94, 0.14);
+  border: 1px solid rgba(34, 197, 94, 0.4);
+  color: #86efac;
+  white-space: nowrap;
+  transition: background 0.18s, transform 0.15s;
+}
+
+.grid-request-btn:hover {
+  background: rgba(34, 197, 94, 0.24);
+  color: #fff;
+  transform: translateY(-1px);
+}
+
+/* ปุ่มแจ้งลิงก์เสียในหน้าต่างรายละเอียดหนัง */
+.btn-report {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0.62rem 1.05rem;
+  border-radius: 10px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  background: rgba(239, 68, 68, 0.14);
+  border: 1px solid rgba(239, 68, 68, 0.42);
+  color: #fca5a5;
+  cursor: pointer;
+  transition: background 0.18s, transform 0.15s;
+}
+
+.btn-report:hover {
+  background: rgba(239, 68, 68, 0.25);
+  color: #fff;
+  transform: translateY(-1px);
+}
+
 .card-hover-play-btn {
   background: var(--sd-grad) !important;
   box-shadow: 0 8px 24px rgba(139, 92, 246, 0.55) !important;

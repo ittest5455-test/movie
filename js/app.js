@@ -842,6 +842,12 @@ function initMovieStreamApp() {
 
     const qualityTag = (movie.genres && movie.genres.includes("ละครไทย")) ? "HD ละคร" : "4K ULTRA";
 
+    const epCount = Array.isArray(movie.episodes) ? movie.episodes.length : 0;
+    const isEndedSeries = (movie.duration && movie.duration.includes("จบ")) || (movie.titleTh && movie.titleTh.includes("จบ"));
+    const epBadgeHtml = epCount > 1
+      ? `<div class="card-badge-ep">📺 ${epCount} ตอน${isEndedSeries ? "จบ" : ""}</div>`
+      : `<div class="card-badge-ep is-movie">🎬 เต็มเรื่อง</div>`;
+
     let langText = "พากย์ไทย";
 
     if (movie.languages && movie.languages.length > 0) {
@@ -873,6 +879,8 @@ function initMovieStreamApp() {
             ${ratingVal}
 
           </div>
+
+          ${epBadgeHtml}
 
           <button class="movie-fav-btn" aria-label="เพิ่มในรายการโปรด" title="บันทึกรายการโปรด">
 
@@ -1349,7 +1357,66 @@ function initMovieStreamApp() {
 
     gridTitle.textContent = title;
 
-    
+    // เก็บรายการดิบเพื่อให้ตัวกรองย่อย (หนังโรง/ซีรีส์) และตัวเรียงลำดับทำงานได้ทันที
+    if (!window._isApplyingGridSubFilter) {
+      window._rawGridTitle = title;
+      window._rawGridMovies = Array.isArray(filteredMovies) ? filteredMovies : [];
+    }
+
+    // ผูก event ให้แถบกรองย่อยครั้งเดียว
+    if (!window._gridSubToolbarBound) {
+      window._gridSubToolbarBound = true;
+      window._gridSubType = "all";
+      window._gridSortMode = "default";
+
+      window._applyGridSubFilters = () => {
+        const base = window._rawGridMovies || [];
+        const typeMode = window._gridSubType || "all";
+        const sortMode = window._gridSortMode || "default";
+
+        let list = base.filter(m => {
+          const eps = Array.isArray(m.episodes) ? m.episodes.length : 0;
+          if (typeMode === "series") return eps > 1;
+          if (typeMode === "movie") return eps <= 1;
+          return true;
+        });
+
+        if (sortMode === "rating") {
+          list = [...list].sort((a, b) => (parseFloat(b.rating) || 0) - (parseFloat(a.rating) || 0));
+        } else if (sortMode === "year") {
+          list = [...list].sort((a, b) => (parseInt(b.year) || 0) - (parseInt(a.year) || 0));
+        }
+
+        window._isApplyingGridSubFilter = true;
+        renderGridView(window._rawGridTitle || gridTitle.textContent, list);
+        window._isApplyingGridSubFilter = false;
+      };
+
+      const toolbarEl = document.getElementById("gridSubToolbar");
+      if (toolbarEl) {
+        toolbarEl.addEventListener("click", (e) => {
+          const pill = e.target.closest(".grid-type-pill");
+          if (!pill) return;
+          toolbarEl.querySelectorAll(".grid-type-pill").forEach(p => p.classList.remove("active"));
+          pill.classList.add("active");
+          window._gridSubType = pill.getAttribute("data-type") || "all";
+          window._applyGridSubFilters();
+        });
+      }
+      const sortEl = document.getElementById("gridSortSelect");
+      if (sortEl) {
+        sortEl.addEventListener("change", () => {
+          window._gridSortMode = sortEl.value || "default";
+          window._applyGridSubFilters();
+        });
+      }
+    }
+
+    // ถ้ามีการตั้งตัวกรองย่อย/เรียงลำดับค้างไว้ ให้กรองรายการใหม่ที่เข้ามาทันที
+    if (!window._isApplyingGridSubFilter && (window._gridSubType !== "all" || window._gridSortMode !== "default")) {
+      window._applyGridSubFilters();
+      return;
+    }
 
     gridMoviesList.innerHTML = "";
 
@@ -1831,6 +1898,16 @@ function initMovieStreamApp() {
 
       };
 
+    }
+
+    const modalReportBtn = document.getElementById("modalReportBtn");
+    if (modalReportBtn) {
+      modalReportBtn.onclick = () => {
+        const msg = `🚨 แจ้งลิงก์เสีย: ${movie.titleTh || movie.titleEn || "ไม่ระบุชื่อ"} (ID: ${movie.id || "-"})`;
+        const oaUrl = `https://line.me/R/oaMessage/@720jlmgp/?${encodeURIComponent(msg)}`;
+        showToast("🚨 กำลังเปิด LINE OA เพื่อแจ้งแอดมิน...", "info");
+        window.open(oaUrl, "_blank", "noopener,noreferrer");
+      };
     }
 
     
