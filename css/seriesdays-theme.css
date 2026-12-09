@@ -934,11 +934,60 @@ body {
 
 @media (max-width: 768px) {
   #mainContent {
-    padding: 118px 14px 86px !important;
+    padding: 78px 14px 86px !important;
   }
-  .header-nav {
-    height: auto !important;
-    padding: 10px 14px !important;
+  .header-nav,
+  .header-nav.scrolled {
+    height: 60px !important;
+    padding: 0 12px !important;
+    gap: 8px !important;
+    flex-wrap: nowrap !important;
+  }
+  .header-left {
+    flex: 0 0 auto !important;
+    gap: 0 !important;
+  }
+  .logo {
+    font-size: 1.2rem !important;
+    gap: 0.2rem !important;
+  }
+  .logo-badge {
+    display: none !important;
+  }
+  .nav-actions {
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+    justify-content: flex-end !important;
+    gap: 6px !important;
+  }
+  .search-container {
+    flex: 1 1 0 !important;
+    min-width: 0 !important;
+    width: auto !important;
+    max-width: 185px !important;
+    padding: 0.32rem 0.65rem !important;
+    gap: 5px !important;
+  }
+  .search-container .search-input {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    font-size: 0.8rem !important;
+  }
+  .nav-vip-btn {
+    padding: 0.36rem 0.6rem !important;
+    font-size: 0.78rem !important;
+    flex-shrink: 0 !important;
+  }
+  .nav-logout-btn {
+    padding: 0.36rem 0.5rem !important;
+    flex-shrink: 0 !important;
+  }
+  .top-ranking-track {
+    padding-left: 16px !important;
+  }
+  .top-rank-card {
+    padding-left: 34px !important;
   }
   .hero-section {
     min-height: 290px !important;
