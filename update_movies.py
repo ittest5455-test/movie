@@ -1608,13 +1608,13 @@ def score_movie_quality(m):
     video = m.get("videoUrl", "")
     eps = len(m.get("episodes", []))
     
-    # 1. แหล่งที่มา
-    if source == "WOW-DRAMA":
-        score += 60
+    # 1. แหล่งที่มา (เน้น GOSERIES4K เป็นหลัก)
+    if source == "GOSERIES4K":
+        score += 75
+    elif source == "WOW-DRAMA":
+        score += 45
     elif source == "MYSERIESHD":
         score += 40
-    elif source == "GOSERIES4K":
-        score += 20
     elif "24HD" in source:
         score += 5
         
@@ -1632,12 +1632,12 @@ def score_movie_quality(m):
     score += min(eps * 2, 60)
     
     # 4. สตรีมเซิร์ฟเวอร์
-    if "getplay-cdn" in video:
-        score += 35
+    if "torbo007" in video:
+        score += 45
     elif "ok-hd" in video:
         score += 30
-    elif "torbo007" in video:
-        score += 20
+    elif "getplay-cdn" in video:
+        score += 25
     elif "player77" in video:
         score -= 30
         

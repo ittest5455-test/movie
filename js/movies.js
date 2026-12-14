@@ -6,7 +6,7 @@ window.movies = [
     "year": 2026,
     "poster": "images/clean_posters/wow-114004.jpg",
     "backdrop": "images/clean_posters/wow-114004.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/b78f1095b9768b6d731316e71b9e1661",
+    "videoUrl": "https://torbo007.com/embed/f890d4e1517663e2e76bca5573d7ebb1",
     "sourceType": "embed",
     "description": "เรื่องย่อ : ซีรี่ส์เกาหลีเรื่อง ศึกชิงมณีศักดิ์สิทธิ์ พ [&hellip;]",
     "rating": 8.7,
@@ -19,14 +19,14 @@ window.movies = [
     "duration": "ซีรีส์ 2 ตอนจบ",
     "trailerUrl": "",
     "cast": [],
-    "source": "WOW-DRAMA",
+    "source": "GOSERIES4K",
     "episodes": [
       "ตอนที่ 1",
       "ตอนที่ 2"
     ],
     "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/b78f1095b9768b6d731316e71b9e1661",
-      "2": "https://getplay-cdn.com/embed/7c53690f810956a886851c34408d3f2d"
+      "1": "https://torbo007.com/embed/f890d4e1517663e2e76bca5573d7ebb1",
+      "2": "https://torbo007.com/embed/c2567683b29fbad02f7d10e2d5f93383"
     },
     "languages": [
       "Thai (พากย์ไทย)"

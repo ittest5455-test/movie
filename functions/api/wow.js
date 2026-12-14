@@ -94,32 +94,47 @@ export async function onRequest(context) {
     const masterText = await masterRes.text();
     let finalPlaylist = masterText;
 
-    // 3. If master playlist contains multiple streams, resolve the highest resolution variant (1080p)
+    // 3. If master playlist contains multiple streams, proxy all variants for ABR or resolve requested quality
     if (masterText.includes("#EXT-X-STREAM-INF:")) {
       const lines = masterText.trim().split("\n");
       const streams = [];
       for (let i = 0; i < lines.length; i++) {
         if (lines[i].includes("#EXT-X-STREAM-INF:")) {
-          const inf = lines[i];
-          const nextUrl = (lines[i + 1] || "").trim();
-          if (nextUrl.startsWith("http://") || nextUrl.startsWith("https://")) {
-            streams.push({ inf, url: nextUrl });
+          const inf = lines[i].trim();
+          const rawNext = (lines[i + 1] || "").trim();
+          if (rawNext && !rawNext.startsWith("#")) {
+            let resolvedUrl = rawNext;
+            try {
+              resolvedUrl = new URL(rawNext, masterM3u8Url).toString();
+            } catch (e) {}
+            streams.push({ inf, url: resolvedUrl });
           }
         }
       }
 
-      let chosenUrl = "";
       const requestedQuality = url.searchParams.get("quality");
-      if (requestedQuality) {
-        const match = streams.find(s => s.inf.includes(requestedQuality) || s.url.includes(requestedQuality));
-        if (match) chosenUrl = match.url;
-      }
-      if (!chosenUrl && streams.length > 0) {
-        // Pick top stream (1080p in getplay-cdn)
-        chosenUrl = streams[0].url;
-      }
+      if (requestedQuality === null && streams.length > 1) {
+        const masterLines = ["#EXTM3U", "#EXT-X-VERSION:3"];
+        for (let idx = 0; idx < streams.length; idx++) {
+          masterLines.push(streams[idx].inf);
+          const qParam = `${url.origin}${url.pathname}?id=${encodeURIComponent(id)}${src ? "&src=" + encodeURIComponent(src) : ""}&quality=${idx}`;
+          masterLines.push(qParam);
+        }
+        finalPlaylist = masterLines.join("\n");
+      } else if (streams.length > 0) {
+        let chosenUrl = "";
+        if (requestedQuality !== null) {
+          if (/^\d+$/.test(requestedQuality) && streams[Number(requestedQuality)]) {
+            chosenUrl = streams[Number(requestedQuality)].url;
+          } else {
+            const match = streams.find(s => s.inf.includes(requestedQuality) || s.url.includes(requestedQuality));
+            if (match) chosenUrl = match.url;
+          }
+        }
+        if (!chosenUrl) {
+          chosenUrl = streams[0].url;
+        }
 
-      if (chosenUrl) {
         const variantRes = await fetch(chosenUrl, {
           headers: {
             "User-Agent": userAgent,
