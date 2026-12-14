@@ -230,11 +230,11 @@
 
         const hls = new window.Hls({
           fLoader: PngStripLoader,
-          maxBufferLength: 30,
-          maxMaxBufferLength: 60,
-          backBufferLength: 20,
-          maxBufferSize: 60 * 1024 * 1024,
-          enableWorker: false,
+          maxBufferLength: 20,
+          maxMaxBufferLength: 40,
+          backBufferLength: 10,
+          maxBufferSize: 45 * 1024 * 1024,
+          enableWorker: true,
           lowLatencyMode: false,
           fragLoadingTimeOut: 30000,
           fragLoadingMaxRetry: 8,
