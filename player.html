@@ -105,8 +105,9 @@
         v.setAttribute('playsinline', '');
         v.setAttribute('webkit-playsinline', '');
 
-        // บน iOS Safari / iPhone ใช้ Hardware AVPlayer ของ Apple โดยตรง
-        if (isIOS) return;
+        // บน iOS และ Android (เช่น Redmi Pad) ไม่ต้องใช้ Anti-Freeze Watcher
+        // เพื่อป้องกัน totalVideoFrames รายงานคลาดเคลื่อนแล้วดีดข้าม Keyframe (ทีละ 3-4 วินาที)
+        if (isIOS || isAndroid) return;
 
         let lastDecodedFrames = 0;
         let lastCurrentTime = 0;
@@ -228,9 +229,9 @@
               maxMaxBufferLength: isAndroid ? 45 : 60,
               backBufferLength: isAndroid ? 15 : 30,
               maxBufferSize: isAndroid ? (45 * 1024 * 1024) : (60 * 1024 * 1024),
-              maxBufferHole: 1.0,
+              maxBufferHole: isAndroid ? 2.0 : 1.0,
               nudgeOffset: 0.1,
-              nudgeMaxRetry: 10,
+              nudgeMaxRetry: isAndroid ? 3 : 10,
               stretchShortVideoTrack: true,
               forceKeyFrameOnDiscontinuity: true,
               manifestLoadingTimeOut: 20000,
