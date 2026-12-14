@@ -63,15 +63,14 @@
       text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000, 0px 2px 4px rgba(0,0,0,0.7) !important;
     }
     video {
-      transform: translateZ(0);
-      -webkit-transform: translateZ(0);
-      will-change: transform;
+      background: #000;
     }
     video::-webkit-media-text-track-display {
       transform: translateY(-8%) !important;
     }
   </style>
   <script src="https://ssl.p.jwpcdn.com/player/v/8.38.2/jwplayer.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.18/dist/hls.min.js"></script>
 </head>
 <body>
   <div id="player"></div>
@@ -180,7 +179,97 @@
         v.addEventListener('timeupdate', function() { if (vTimer) clearTimeout(vTimer); });
       }
 
+      // =========================================================
+      // ตัวเล่นเฉพาะสำหรับ Android / Tablet (เช่น Redmi Pad 2)
+      // ใช้ Hls.js 1.5.18 + Native <video> โดยตรง ไม่ผ่าน JWPlayer และตัดหัว PNG ของสตรีมทิ้ง
+      // เพื่อความลื่นไหล 60/90Hz และไม่เกิดอาการกระตุกหรือเด้งข้าม Keyframe
+      // =========================================================
+      function initAndroidHlsPlayer() {
+        const p = document.getElementById("player");
+        if (!p || !window.Hls || !window.Hls.isSupported()) return false;
+
+        p.innerHTML = "";
+        const v = document.createElement("video");
+        v.controls = true;
+        v.playsInline = true;
+        v.setAttribute("playsinline", "");
+        v.setAttribute("webkit-playsinline", "");
+        v.autoplay = true;
+        v.style.width = "100%";
+        v.style.height = "100%";
+        p.appendChild(v);
+
+        const BaseLoader = window.Hls.DefaultConfig.loader;
+        class PngStripLoader extends BaseLoader {
+          load(context, config, callbacks) {
+            const origSuccess = callbacks.onSuccess;
+            callbacks.onSuccess = function(response, stats, ctx, networkDetails) {
+              if (response && response.data instanceof ArrayBuffer && response.data.byteLength > 70) {
+                const bytes = new Uint8Array(response.data, 0, Math.min(256, response.data.byteLength));
+                // ตรวจจับไฟล์ .ts ที่ปลอมหัวเป็น PNG (89 50 4E 47) แล้วตัดหัวทิ้งให้เริ่มที่ 0x47
+                if (bytes[0] === 0x89 && bytes[1] === 0x50 && bytes[2] === 0x4E && bytes[3] === 0x47) {
+                  let offset = -1;
+                  for (let i = 8; i < bytes.length - 8; i++) {
+                    if (bytes[i] === 0x49 && bytes[i + 1] === 0x45 && bytes[i + 2] === 0x4E && bytes[i + 3] === 0x44) {
+                      offset = i + 8;
+                      break;
+                    }
+                  }
+                  if (offset > 0) {
+                    while (offset < bytes.length && bytes[offset] !== 0x47) offset++;
+                    if (offset < response.data.byteLength) {
+                      response.data = response.data.slice(offset);
+                    }
+                  }
+                }
+              }
+              return origSuccess(response, stats, ctx, networkDetails);
+            };
+            return super.load(context, config, callbacks);
+          }
+        }
+
+        const hls = new window.Hls({
+          fLoader: PngStripLoader,
+          maxBufferLength: 30,
+          maxMaxBufferLength: 60,
+          backBufferLength: 20,
+          maxBufferSize: 60 * 1024 * 1024,
+          enableWorker: false,
+          lowLatencyMode: false,
+          fragLoadingTimeOut: 30000,
+          fragLoadingMaxRetry: 8,
+          manifestLoadingTimeOut: 20000,
+          manifestLoadingMaxRetry: 6,
+          levelLoadingTimeOut: 20000,
+          levelLoadingMaxRetry: 6
+        });
+
+        let mediaRecoveryAttempts = 0;
+        hls.on(window.Hls.Events.ERROR, function(event, data) {
+          if (!data || !data.fatal) return;
+          if (data.type === window.Hls.ErrorTypes.NETWORK_ERROR) {
+            hls.startLoad();
+          } else if (data.type === window.Hls.ErrorTypes.MEDIA_ERROR && mediaRecoveryAttempts < 3) {
+            mediaRecoveryAttempts++;
+            hls.recoverMediaError();
+          } else {
+            p.innerHTML = '<div style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;background:#0a0a14;color:#f8fafc;text-align:center;padding:24px;gap:12px;"><p style="color:#e2e8f0;font-size:15px;">การเชื่อมต่อสตรีมสะดุดชั่วคราว</p><button onclick="window.location.reload()" style="background:#e50914;color:#fff;border:none;padding:10px 22px;border-radius:8px;font-size:14px;font-weight:600;cursor:pointer;">แตะเพื่อโหลดใหม่</button></div>';
+          }
+        });
+
+        hls.loadSource(streamUrl);
+        hls.attachMedia(v);
+        hls.on(window.Hls.Events.MANIFEST_PARSED, function() {
+          v.play().catch(function() {});
+        });
+        return true;
+      }
+
       function initJW() {
+        if (isAndroid && initAndroidHlsPlayer()) {
+          return;
+        }
         if (!window.jwplayer) {
           const v = document.createElement("video");
           v.controls = true;
