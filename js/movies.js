@@ -1,287 +1,57 @@
 // ฐานข้อมูลภาพยนตร์รวม 24-HD และ GOSERIES4K ปี 2026 พากย์ไทย
 window.movies = [
   {
-    "titleTh": "The Mosquito Bowl (2026) เกมเดิมพันชีวิต",
-    "titleEn": "The Mosquito Bowl (2026) เกมเดิมพันชีวิต",
+    "titleTh": "Sacred Jewel (2026) ศึกชิงมณีศักดิ์สิทธิ์",
+    "titleEn": "Sacred Jewel (2026) ศึกชิงมณีศักดิ์สิทธิ์ พากย์ไทย",
     "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/11/The-Mosquito-Bowl-2026-%E0%B9%80%E0%B8%81%E0%B8%A1%E0%B9%80%E0%B8%94%E0%B8%B4%E0%B8%A1%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%8A%E0%B8%B5%E0%B8%A7%E0%B8%B4%E0%B8%95-e1795758611544.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/11/The-Mosquito-Bowl-2026-%E0%B9%80%E0%B8%81%E0%B8%A1%E0%B9%80%E0%B8%94%E0%B8%B4%E0%B8%A1%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%8A%E0%B8%B5%E0%B8%A7%E0%B8%B4%E0%B8%95-e1795758611544.png",
-    "videoUrl": "https://weplayhls.xyz/embed/XtzUd-E_ctRGl",
+    "poster": "images/clean_posters/wow-114004.jpg",
+    "backdrop": "images/clean_posters/wow-114004.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/b78f1095b9768b6d731316e71b9e1661",
     "sourceType": "embed",
-    "description": "เรื่องย่อ The Mosquito Bowl (2026) เกมเดิมพันชีวิต หลังเหตุการณ์เพิร์ลฮาร์เบอร์ นักฟุตบอลดาวเด่นจากวิทยาลัย 4 คนเข้าร่วมกองทัพนาวิกโยธิน",
-    "rating": 7.0,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "7.0⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/CPFkLjHfKoc",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/XtzUd-E_ctRGl"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103692",
-    "postId": "103692",
-    "originalUrl": "https://24-hdx.net/the-mosquito-bowl-2026/"
-  },
-  {
-    "titleTh": "Her in Frame (2026) เธอในภาพนั้น",
-    "titleEn": "Her in Frame (2026) เธอในภาพนั้น",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/11/Her-in-Frame-2026-%E0%B9%80%E0%B8%98%E0%B8%AD%E0%B9%83%E0%B8%99%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%99%E0%B8%B1%E0%B9%89%E0%B8%99-e1794369652465.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/11/Her-in-Frame-2026-%E0%B9%80%E0%B8%98%E0%B8%AD%E0%B9%83%E0%B8%99%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%99%E0%B8%B1%E0%B9%89%E0%B8%99-e1794369652465.png",
-    "videoUrl": "https://weplayhls.xyz/embed/h_2C5wJW-BhKK",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Her in Frame (2026) เธอในภาพนั้น ภาพถ่ายเก่าแก่ภาพหนึ่งเชื่อมโยงชีวิตในอดีตและความเป็นจริง",
-    "rating": 7.7,
-    "genres": [
-      "ยอดนิยม 2026",
-      "24HDX",
-      "พากย์ไทย",
-      "7.7⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/fp3DWGXeTjQ",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/h_2C5wJW-BhKK"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103606",
-    "postId": "103606",
-    "originalUrl": "https://24-hdx.net/her-in-frame-2026/"
-  },
-  {
-    "titleTh": "รามายานา Ramayana Rise of a Legend (2026)",
-    "titleEn": "รามายานา Ramayana Rise of a Legend (2026)",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/11/%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B8%B2-Ramayana-Rise-of-a-Legend-2026-e1795758635202.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/11/%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B8%B2-Ramayana-Rise-of-a-Legend-2026-e1795758635202.png",
-    "videoUrl": "https://weplayhls.xyz/embed/8-7dWLsC_bseg",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ รามายานา Ramayana Rise of a Legend",
-    "rating": 8.4,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "8.4⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/1mcWaOQAc1s",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/8-7dWLsC_bseg"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103690",
-    "postId": "103690",
-    "originalUrl": "https://24-hdx.net/ramayana-rise-of-a-legend-2026/"
-  },
-  {
-    "titleTh": "High End The Watch Theft Ring (2026) เจาะขบวนการโจรกรรมนาฬิกาหรู",
-    "titleEn": "High End The Watch Theft Ring (2026) เจาะขบวนการโจรกรรมนาฬิกาหรู",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/11/High-End-The-Watch-Theft-Ring-2026-%E0%B9%80%E0%B8%88%E0%B8%B2%E0%B8%B0%E0%B8%82%E0%B8%9A%E0%B8%A7%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%82%E0%B8%88%E0%B8%A3%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%99%E0%B8%B2%E0%B8%AC%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%AB%E0%B8%A3%E0%B8%B9-e1794369624581.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/11/High-End-The-Watch-Theft-Ring-2026-%E0%B9%80%E0%B8%88%E0%B8%B2%E0%B8%B0%E0%B8%82%E0%B8%9A%E0%B8%A7%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%82%E0%B8%88%E0%B8%A3%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%99%E0%B8%B2%E0%B8%AC%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%AB%E0%B8%A3%E0%B8%B9-e1794369624581.png",
-    "videoUrl": "https://weplayhls.xyz/embed/2QS_ylwf06-e1",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ High End The Watch Theft Ring (2026) เจาะขบวนการโจรกรรมนาฬิกาหรู ตรวจสอบคดีอื้อฉาว &quot;Caso Relojes&quot; (&quot;กระเป๋าใส่นาฬิกา&quot;) ที่โด่งดังในชิลี",
-    "rating": 4.4,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "4.4⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/2InihTUI880",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/2QS_ylwf06-e1"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103630",
-    "postId": "103630",
-    "originalUrl": "https://24-hdx.net/high-end-the-watch-theft-ring-2026/"
-  },
-  {
-    "titleTh": "Drive The Pretenders (2026) แกล้งรัก หักพวงมาลัย",
-    "titleEn": "Drive The Pretenders (2026) แกล้งรัก หักพวงมาลัย",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/11/Drive-The-Pretenders-2026-%E0%B9%81%E0%B8%81%E0%B8%A5%E0%B9%89%E0%B8%87%E0%B8%A3%E0%B8%B1%E0%B8%81-%E0%B8%AB%E0%B8%B1%E0%B8%81%E0%B8%9E%E0%B8%A7%E0%B8%87%E0%B8%A1%E0%B8%B2%E0%B8%A5%E0%B8%B1%E0%B8%A2-e1794369585192.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/11/Drive-The-Pretenders-2026-%E0%B9%81%E0%B8%81%E0%B8%A5%E0%B9%89%E0%B8%87%E0%B8%A3%E0%B8%B1%E0%B8%81-%E0%B8%AB%E0%B8%B1%E0%B8%81%E0%B8%9E%E0%B8%A7%E0%B8%87%E0%B8%A1%E0%B8%B2%E0%B8%A5%E0%B8%B1%E0%B8%A2-e1794369585192.png",
-    "videoUrl": "https://weplayhls.xyz/embed/EE_Dy3IF3O-eB",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Drive The Pretenders (2026) แกล้งรัก หักพวงมาลัย ช่างซ่อมรถแข่งสาวคนหนึ่งแสร้งทำเป็นว่าหมั้นหมายกับนักแข่งรถชื่อดังที่ฉาวโฉ่ที่สุดในวงการ",
-    "rating": 5.6,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "5.6⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/sV69CJwUwU",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/EE_Dy3IF3O-eB"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103628",
-    "postId": "103628",
-    "originalUrl": "https://24-hdx.net/drive-the-pretenders-2026/"
-  },
-  {
-    "titleTh": "ไร้ผู้ปกป้อง ฆาตกรรมในกาลิเซีย Unprotected Murder in Galicia (2026)",
-    "titleEn": "ไร้ผู้ปกป้อง ฆาตกรรมในกาลิเซีย Unprotected Murder in Galicia (2026)",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/11/Unprotected-Murder-in-Galicia-2026-%E0%B9%84%E0%B8%A3%E0%B9%89%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%9B%E0%B8%81%E0%B8%9B%E0%B9%89%E0%B8%AD%E0%B8%87-%E0%B8%86%E0%B8%B2%E0%B8%95%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B9%83%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A5%E0%B8%B4%E0%B9%80%E0%B8%8B%E0%B8%B5%E0%B8%A2-e1794369540794.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/11/Unprotected-Murder-in-Galicia-2026-%E0%B9%84%E0%B8%A3%E0%B9%89%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%9B%E0%B8%81%E0%B8%9B%E0%B9%89%E0%B8%AD%E0%B8%87-%E0%B8%86%E0%B8%B2%E0%B8%95%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B9%83%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A5%E0%B8%B4%E0%B9%80%E0%B8%8B%E0%B8%B5%E0%B8%A2-e1794369540794.png",
-    "videoUrl": "https://weplayhls.xyz/embed/fou-SBl_ZnJCV",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ ไร้ผู้ปกป้อง ฆาตกรรมในกาลิเซีย Unprotected Murder in Galicia  ในปี 2015 กลุ่มโจรได้ทำร้ายอิซาเบล ฟูเอนเตสจนเกือบเสียชีวิตในบ้านของเธอเอง",
-    "rating": 6.2,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "6.2⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/V7qdKH-USL8",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/fou-SBl_ZnJCV"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103611",
-    "postId": "103611",
-    "originalUrl": "https://24-hdx.net/unprotected-murder-in-galicia-2026/"
-  },
-  {
-    "titleTh": "One Year to Live Buy a Man (2026) ซื้อผู้ชาย เพราะอยู่ได้อีกปี",
-    "titleEn": "One Year to Live Buy a Man (2026) ซื้อผู้ชาย เพราะอยู่ได้อีกปี",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/11/One-Year-to-Live-Buy-a-Man-2026-%E0%B8%8B%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%8A%E0%B8%B2%E0%B8%A2-%E0%B9%80%E0%B8%9E%E0%B8%A3%E0%B8%B2%E0%B8%B0%E0%B8%AD%E0%B8%A2%E0%B8%B9%E0%B9%88%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%AD%E0%B8%B5%E0%B8%81%E0%B8%9B%E0%B8%B5-e1793945636759.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/11/One-Year-to-Live-Buy-a-Man-2026-%E0%B8%8B%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%8A%E0%B8%B2%E0%B8%A2-%E0%B9%80%E0%B8%9E%E0%B8%A3%E0%B8%B2%E0%B8%B0%E0%B8%AD%E0%B8%A2%E0%B8%B9%E0%B9%88%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%AD%E0%B8%B5%E0%B8%81%E0%B8%9B%E0%B8%B5-e1793945636759.png",
-    "videoUrl": "https://weplayhls.xyz/embed/pOlW_mc-AD6ut",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ One Year to Live Buy a Man (2026) ซื้อผู้ชาย เพราะอยู่ได้อีกปี ยูอิ คาตาคุระ หญิงสาววัย 40 ปีผู้ระมัดระวังตัว",
-    "rating": 6.7,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "6.7⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/WH-RRKQGdJ8",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/pOlW_mc-AD6ut"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103570",
-    "postId": "103570",
-    "originalUrl": "https://24-hdx.net/one-year-to-live-buy-a-man-2026/"
-  },
-  {
-    "titleTh": "Possessed (2026) ผีเข้า",
-    "titleEn": "Possessed (2026) ผีเข้า",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/11/%E0%B8%9C%E0%B8%B5%E0%B9%80%E0%B8%82%E0%B9%89%E0%B8%B2-e1793768423200.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/11/%E0%B8%9C%E0%B8%B5%E0%B9%80%E0%B8%82%E0%B9%89%E0%B8%B2-e1793768423200.png",
-    "videoUrl": "https://weplayhls.xyz/embed/J-qCfm_UDn4ZE",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Possessed (2026) ผีเข้า นัท พยาบาลสาว กลับไปยังบ้านเกิดเพื่อดูแลแม่ที่กำลังพักฟื้น แต่เธอกลับต้องเผชิญกับคดีสุดสยองที่เกี่ยวข้องกับแม็ค",
-    "rating": 6.5,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "6.5⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/f24b_1Jrgm8",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/J-qCfm_UDn4ZE"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103495",
-    "postId": "103495",
-    "originalUrl": "https://24-hdx.net/possessed-2026/"
-  },
-  {
-    "titleTh": "The Rules (2026) กฎหลังเที่ยงคืน",
-    "titleEn": "The Rules (2026) กฎหลังเที่ยงคืน",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-110779.jpg",
-    "backdrop": "images/clean_posters/wow-110779.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/9d1c37ffda3e911cb17738fdfd606e5f",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ไทย The Rules (2026) กฎหลังเที่ยงคืน นางเอกในตอนนี้นั้นพยายามทำทุกอย่างเพื่อออกตามหาพี่ชายตัวเองที่ตอนนี้นั้นหายตัวไปอย่างไร้ร่องรอย",
+    "description": "เรื่องย่อ : ซีรี่ส์เกาหลีเรื่อง ศึกชิงมณีศักดิ์สิทธิ์ พ [&hellip;]",
     "rating": 8.7,
     "genres": [
       "พากย์ไทย",
-      "ละครไทย",
-      "ละครไทย ย้อนหลัง",
+      "ซีรีส์เกาหลี",
+      "ซีรีส์เกาหลี พากย์ไทย",
       "ซีรีส์ใหม่ 2026"
     ],
-    "duration": "ซีรีส์ 7 ตอนจบ",
+    "duration": "ซีรีส์ 2 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/b78f1095b9768b6d731316e71b9e1661",
+      "2": "https://getplay-cdn.com/embed/7c53690f810956a886851c34408d3f2d"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-114004",
+    "postId": "114004",
+    "originalUrl": "https://wow-drama.com/sacred-jewel-2026/"
+  },
+  {
+    "titleTh": "Gift (2026) ของขวัญ",
+    "titleEn": "Gift (2026) ของขวัญพากย์ไทย",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-114079.jpg",
+    "backdrop": "images/clean_posters/wow-114079.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/48d1c5feeedcb43b800b2222212e0277",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ Gift (2026) ของขวัญพากย์ไทยพระเอกพยายามเข้ามาเปลี่ยนแปลงชีวิตของนักกีฬาเบสบอลที่โรงเรียนแห่งหนึ่งที่ตอนนี้อยู่ในอันดับที่",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ซีรีส์เกาหลี",
+      "ซีรีส์เกาหลี พากย์ไทย",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 4 ตอนจบ",
     "trailerUrl": "",
     "cast": [],
     "source": "WOW-DRAMA",
@@ -289,475 +59,38 @@ window.movies = [
       "ตอนที่ 1",
       "ตอนที่ 2",
       "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7"
+      "ตอนที่ 4"
     ],
     "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/9d1c37ffda3e911cb17738fdfd606e5f",
-      "2": "https://getplay-cdn.com/embed/14af26373ef376d9964a8295cf726926",
-      "3": "https://getplay-cdn.com/embed/02fd7111ceaf96618152af0d00f44df1",
-      "4": "https://getplay-cdn.com/embed/6d7eb59b3174d3d1caa88ef54fe5cd4d",
-      "5": "https://getplay-cdn.com/embed/9c7f12e87359cfa1b9928d69a0ddbb7c",
-      "6": "https://getplay-cdn.com/embed/1fd1eb5e5983e128df520613241e017a",
-      "7": "https://getplay-cdn.com/embed/0503351217efa1311c06fe3e14d2061b"
+      "1": "https://getplay-cdn.com/embed/48d1c5feeedcb43b800b2222212e0277",
+      "2": "https://getplay-cdn.com/embed/5442aed52b6f36b1d508db7affce1691",
+      "3": "https://getplay-cdn.com/embed/2f3956cb320be4abf064387656615cc5",
+      "4": "https://getplay-cdn.com/embed/6c78fadec24acac34b721589f56af48d"
     },
     "languages": [
       "Thai (พากย์ไทย)"
     ],
-    "id": "wow-110779",
-    "postId": "110779",
-    "originalUrl": "https://wow-drama.com/the-rules-2026/"
+    "id": "wow-114079",
+    "postId": "114079",
+    "originalUrl": "https://wow-drama.com/gift-2026/"
   },
   {
-    "titleTh": "Apocalypse Z New World อะโพคาลิปซิส เซต้า โลกใหม่ (2026)",
-    "titleEn": "ฝรั่ง Apocalypse Z: New World อะโพคาลิปซิส เซต้า: โลกใหม่ (2026)",
+    "titleTh": "The Forgotten Concubine's Revenge แค้นเลือดล้างบัลลังก์",
+    "titleEn": "The Forgotten Concubine's Revenge แค้นเลือดล้างบัลลังก์",
     "year": 2026,
-    "poster": "https://myserieshd.com/wp-content/uploads/2026/11/%E0%B8%AD%E0%B8%B0%E0%B9%82%E0%B8%9E%E0%B8%84%E0%B8%B2%E0%B8%A5%E0%B8%B4%E0%B8%9B%E0%B8%8B%E0%B8%B4%E0%B8%AA-%E0%B9%80%E0%B8%8B%E0%B8%95%E0%B9%89%E0%B8%B2-%E0%B9%82%E0%B8%A5%E0%B8%81%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88-11.jpg",
-    "backdrop": "https://myserieshd.com/wp-content/uploads/2026/11/%E0%B8%AD%E0%B8%B0%E0%B9%82%E0%B8%9E%E0%B8%84%E0%B8%B2%E0%B8%A5%E0%B8%B4%E0%B8%9B%E0%B8%8B%E0%B8%B4%E0%B8%AA-%E0%B9%80%E0%B8%8B%E0%B8%95%E0%B9%89%E0%B8%B2-%E0%B9%82%E0%B8%A5%E0%B8%81%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88-11.jpg",
-    "videoUrl": "https://ok-hd.com/play/041f964752bdb5cb8dbbb65ce58937a4",
+    "poster": "images/clean_posters/wow-111119.jpg",
+    "backdrop": "images/clean_posters/wow-111119.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/be49950d603199fee022237e35c3fbae",
     "sourceType": "embed",
-    "description": "ดูหนังฝรั่ง Apocalypse Z: New World อะโพคาลิปซิส เซต้า: โลกใหม่ (2026) พากย์ไทย เมื่อโลกถูกฝูงซอมบี้เข้ายึดครอง พระเอกและกลุ่มเพื่อนต้องร่วมกันปกป้องผู้รอดชีวิต แต่เมื่อเสบียงอาหารเริ่มขาดแคลน พวกเขาจ...",
-    "rating": 8.8,
-    "genres": [
-      "ดูซีรี่ย์พากย์ไทย",
-      "ซีรีส์ใหม่ 2026",
-      "พากย์ไทย",
-      "ซีรีส์จีน",
-      "ซีรีส์จีน พากย์ไทย"
-    ],
-    "duration": "ภาพยนตร์เต็มเรื่อง",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "MYSERIESHD",
-    "episodes": [
-      "ตอนที่ 1"
-    ],
-    "episodeUrls": {
-      "1": "https://ok-hd.com/play/041f964752bdb5cb8dbbb65ce58937a4"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "mshd-19880",
-    "postId": "19880",
-    "originalUrl": "https://myserieshd.com/apocalypse-z-new-world-2026/"
-  },
-  {
-    "titleTh": "Collision Course (2026) ดับเครื่องชน เกมปล้นลวง",
-    "titleEn": "Collision Course (2026) ดับเครื่องชน เกมปล้นลวง",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/11/Collision-Course-2026-%E0%B8%94%E0%B8%B1%E0%B8%9A%E0%B9%80%E0%B8%84%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%8A%E0%B8%99-%E0%B9%80%E0%B8%81%E0%B8%A1%E0%B8%9B%E0%B8%A5%E0%B9%89%E0%B8%99%E0%B8%A5%E0%B8%A7%E0%B8%87-e1793671928794.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/11/Collision-Course-2026-%E0%B8%94%E0%B8%B1%E0%B8%9A%E0%B9%80%E0%B8%84%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%8A%E0%B8%99-%E0%B9%80%E0%B8%81%E0%B8%A1%E0%B8%9B%E0%B8%A5%E0%B9%89%E0%B8%99%E0%B8%A5%E0%B8%A7%E0%B8%87-e1793671928794.png",
-    "videoUrl": "https://weplayhls.xyz/embed/PdB7uV-b_iV4C",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Collision Course (2026) ดับเครื่องชน เกมปล้นลวง ในช่วงวิกฤตเศรษฐกิจ โจรกลุ่มหนึ่งบุกโจมตีธนาคารในกรุงมาดริด",
-    "rating": 5.8,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "5.8⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/8hVLhaK619k",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/PdB7uV-b_iV4C"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103448",
-    "postId": "103448",
-    "originalUrl": "https://24-hdx.net/collision-course-2026/"
-  },
-  {
-    "titleTh": "โทนี่ Tony (2026)",
-    "titleEn": "โทนี่ Tony (2026)",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/11/%E0%B9%82%E0%B8%97%E0%B8%99%E0%B8%B5%E0%B9%88-Tony-2026-e1793671894289.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/11/%E0%B9%82%E0%B8%97%E0%B8%99%E0%B8%B5%E0%B9%88-Tony-2026-e1793671894289.png",
-    "videoUrl": "https://weplayhls.xyz/embed/uoow_xC-ApPMm",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Tony (2026) แอนโทนี บอร์เดน วัย 19 ปี เดินทางไปยังเมืองโพรวินซ์ทาวน์ และบังเอิญเข้าไปพัวพันกับโลกที่วุ่นวายของห้องครัวร้านอาหาร",
-    "rating": 7.5,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "7.5⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/k1MVnzd2aVc",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/uoow_xC-ApPMm"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103442",
-    "postId": "103442",
-    "originalUrl": "https://24-hdx.net/tony-2026/"
-  },
-  {
-    "titleTh": "Chiikawa the Movie The Secret of Mermaid Island (2026) จิคาวะ เดอะมูฟวี่ ความลับของเกาะนางเงือก",
-    "titleEn": "Chiikawa the Movie The Secret of Mermaid Island (2026) จิคาวะ เดอะมูฟวี่ ความลับของเกาะนางเงือก",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/11/Chiikawa-the-Movie-The-Secret-of-Mermaid-Island-2026-%E0%B8%88%E0%B8%B4%E0%B8%84%E0%B8%B2%E0%B8%A7%E0%B8%B0-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88-%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%A5%E0%B8%B1%E0%B8%9A%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%81%E0%B8%B2%E0%B8%B0%E0%B8%99%E0%B8%B2%E0%B8%87%E0%B9%80%E0%B8%87%E0%B8%B7%E0%B8%AD%E0%B8%81-e1793671820394.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/11/Chiikawa-the-Movie-The-Secret-of-Mermaid-Island-2026-%E0%B8%88%E0%B8%B4%E0%B8%84%E0%B8%B2%E0%B8%A7%E0%B8%B0-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88-%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%A5%E0%B8%B1%E0%B8%9A%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%81%E0%B8%B2%E0%B8%B0%E0%B8%99%E0%B8%B2%E0%B8%87%E0%B9%80%E0%B8%87%E0%B8%B7%E0%B8%AD%E0%B8%81-e1793671820394.png",
-    "videoUrl": "https://weplayhls.xyz/embed/74-DqNvEkr_Nd",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Chiikawa the Movie The Secret of Mermaid Island (2026) จิคาวะ เดอะมูฟวี่ ความลับของเกาะนางเงือก ชิอิคาวะและผองเพื่อนพบคำเชิญไปยัง &quot;เกาะพิเศษ&quot;",
-    "rating": 7.6,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "7.6⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/bqN9wLOsKdM",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/74-DqNvEkr_Nd"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103447",
-    "postId": "103447",
-    "originalUrl": "https://24-hdx.net/chiikawa-the-movie-the-secret-of-mermaid-island-2026/"
-  },
-  {
-    "titleTh": "The Birthday Gift (2026) สุขสันต์วันป่วน",
-    "titleEn": "The Birthday Gift (2026) สุขสันต์วันป่วน",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/11/The-Birthday-Gift-2026-%E0%B8%AA%E0%B8%B8%E0%B8%82%E0%B8%AA%E0%B8%B1%E0%B8%99%E0%B8%95%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%9B%E0%B9%88%E0%B8%A7%E0%B8%99-e1793671725819.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/11/The-Birthday-Gift-2026-%E0%B8%AA%E0%B8%B8%E0%B8%82%E0%B8%AA%E0%B8%B1%E0%B8%99%E0%B8%95%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%9B%E0%B9%88%E0%B8%A7%E0%B8%99-e1793671725819.png",
-    "videoUrl": "https://weplayhls.xyz/embed/1ThPv-A35t_48",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ The Birthday Gift (2026) สุขสันต์วันป่วน งานเลี้ยงวันเกิดเด็กที่จัดเตรียมไว้อย่างดีกลับกลายเป็นเรื่องวุ่นวาย",
-    "rating": 5.4,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "5.4⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/1Gl0_XDd78M",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/1ThPv-A35t_48"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103446",
-    "postId": "103446",
-    "originalUrl": "https://24-hdx.net/the-birthday-gift-2026/"
-  },
-  {
-    "titleTh": "มืดค่ำ อย่า! ย่างกราย Never After Dark (2026)",
-    "titleEn": "มืดค่ำ อย่า! ย่างกราย Never After Dark (2026)",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/11/%E0%B8%A1%E0%B8%B7%E0%B8%94%E0%B8%84%E0%B9%88%E0%B8%B3-%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2-%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%A3%E0%B8%B2%E0%B8%A2-Never-After-Dark-2026-e1793671649944.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/11/%E0%B8%A1%E0%B8%B7%E0%B8%94%E0%B8%84%E0%B9%88%E0%B8%B3-%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2-%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%A3%E0%B8%B2%E0%B8%A2-Never-After-Dark-2026-e1793671649944.png",
-    "videoUrl": "https://weplayhls.xyz/embed/ipnp0_zLS-HeC",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Never After Dark (2026) มืดค่ำ อย่า! ย่างกราย หมอดูเร่ร่อนที่ช่วยเหลือวิญญาณที่หลงทางให้ข้ามภพภูมิอื่น",
-    "rating": 6.8,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "6.8⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/fu33xTw654A",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/ipnp0_zLS-HeC"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103444",
-    "postId": "103444",
-    "originalUrl": "https://24-hdx.net/never-after-dark-2026/"
-  },
-  {
-    "titleTh": "ClayFace (2026) เคลย์เฟซ",
-    "titleEn": "ClayFace (2026) เคลย์เฟซ",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/ClayFace-2026-%E0%B9%80%E0%B8%84%E0%B8%A5%E0%B8%A2%E0%B9%8C%E0%B9%80%E0%B8%9F%E0%B8%8B-e1793412473731.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/ClayFace-2026-%E0%B9%80%E0%B8%84%E0%B8%A5%E0%B8%A2%E0%B9%8C%E0%B9%80%E0%B8%9F%E0%B8%8B-e1793412473731.png",
-    "videoUrl": "https://weplayhls.xyz/embed/LeTCP_wvG-v4B",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ ClayFace (2026) เคลย์เฟซ แมตต์ ฮาเกน ดาวรุ่งแห่งฮอลลีวูด กลายร่างเป็นปีศาจร้ายที่เต็มไปด้วยความแค้น",
-    "rating": 7.8,
-    "genres": [
-      "ยอดนิยม 2026",
-      "24HDX",
-      "พากย์ไทย",
-      "7.8⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/XbARXxtAXds",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/LeTCP_wvG-v4B"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103431",
-    "postId": "103431",
-    "originalUrl": "https://24-hdx.net/clayface-2026/"
-  },
-  {
-    "titleTh": "Ali G Who Iz I. (2026) อาลี จี นี่ใครอะ",
-    "titleEn": "Ali G Who Iz I. (2026) อาลี จี นี่ใครอะ",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Ali-G-Who-Iz-I.-2026-%E0%B8%AD%E0%B8%B2%E0%B8%A5%E0%B8%B5-%E0%B8%88%E0%B8%B5-%E0%B8%99%E0%B8%B5%E0%B9%88%E0%B9%83%E0%B8%84%E0%B8%A3%E0%B8%AD%E0%B8%B0-e1793412301525.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Ali-G-Who-Iz-I.-2026-%E0%B8%AD%E0%B8%B2%E0%B8%A5%E0%B8%B5-%E0%B8%88%E0%B8%B5-%E0%B8%99%E0%B8%B5%E0%B9%88%E0%B9%83%E0%B8%84%E0%B8%A3%E0%B8%AD%E0%B8%B0-e1793412301525.png",
-    "videoUrl": "https://weplayhls.xyz/embed/b-Bvo7_DIhVdv",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Ali G Who Iz I. (2026) อาลี จี นี่ใครอะ เมื่ออาลี จี รู้ว่าแฟนสาวที่คบกันมานานตั้งครรภ์ได้ 8 เดือน เขาจึงตัดสินใจยุติการพักผ่อน 20 ปี",
-    "rating": 5.5,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "5.5⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/6t7C4qaHihE",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/b-Bvo7_DIhVdv"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103432",
-    "postId": "103432",
-    "originalUrl": "https://24-hdx.net/ali-g-who-iz-i-2026/"
-  },
-  {
-    "titleTh": "สุกดุแลน Sukdulan (2026)",
-    "titleEn": "สุกดุแลน Sukdulan (2026)",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%AA%E0%B8%B8%E0%B8%81%E0%B8%94%E0%B8%B8%E0%B9%81%E0%B8%A5%E0%B8%99-Sukdulan-2026-e1793158464412.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%AA%E0%B8%B8%E0%B8%81%E0%B8%94%E0%B8%B8%E0%B9%81%E0%B8%A5%E0%B8%99-Sukdulan-2026-e1793158464412.png",
-    "videoUrl": "https://weplayhls.xyz/embed/M0Uc_hwFB-dvL",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ สุกดุแลน Sukdulan  เอเลนซึ่งติดอยู่ในชีวิตทางเพศที่ไม่ราบรื่นกับออร์ลี ค้นพบความตื่นเต้นในความสัมพันธ์ลับๆ กับมิเกลหนุ่มเจ้าชู้",
-    "rating": 6.6,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "6.6⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/B-yGDMsYsRo",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/M0Uc_hwFB-dvL"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103394",
-    "postId": "103394",
-    "originalUrl": "https://24-hdx.net/sukdulan-2026/"
-  },
-  {
-    "titleTh": "เดอะ ด็อก สตาร์ The Dog Stars (2026)",
-    "titleEn": "เดอะ ด็อก สตาร์ The Dog Stars (2026)",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%94%E0%B9%87%E0%B8%AD%E0%B8%81-%E0%B8%AA%E0%B8%95%E0%B8%B2%E0%B8%A3%E0%B9%8C-The-Dog-Stars-2026-e1793158424448.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%94%E0%B9%87%E0%B8%AD%E0%B8%81-%E0%B8%AA%E0%B8%95%E0%B8%B2%E0%B8%A3%E0%B9%8C-The-Dog-Stars-2026-e1793158424448.png",
-    "videoUrl": "https://weplayhls.xyz/embed/n9-Jjal_xY2vo",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ เดอะ ด็อก สตาร์ The Dog Stars ในโลกหลังวันสิ้นโลก ไวรัสได้เขียนชีวิตในสมัยโบราณไปจนหมดสิ้นผู้มีอำนาจต้องอาศัยความนักล่าซากดึกดำบรรพ์และรีเปอร์",
-    "rating": 6.5,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "6.5⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/-xSxaE1ClEE",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/n9-Jjal_xY2vo"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103393",
-    "postId": "103393",
-    "originalUrl": "https://24-hdx.net/the-dog-stars-2026/"
-  },
-  {
-    "titleTh": "เดอะ พาราไดซ์ The Paradise (2026)",
-    "titleEn": "เดอะ พาราไดซ์ The Paradise (2026)",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%9E%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B9%84%E0%B8%94%E0%B8%8B%E0%B9%8C-The-Paradise-2026-e1793158395936.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%9E%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B9%84%E0%B8%94%E0%B8%8B%E0%B9%8C-The-Paradise-2026-e1793158395936.png",
-    "videoUrl": "https://weplayhls.xyz/embed/t-dkCiLyq_Gfn",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ เดอะ พาราไดซ์ The Paradise  ในเซคันเดอราบาดช่วงทศวรรษ 1980",
-    "rating": 6.0,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "6.0⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/YyUOobkX4QU",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/t-dkCiLyq_Gfn"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103392",
-    "postId": "103392",
-    "originalUrl": "https://24-hdx.net/the-paradise-2026/"
-  },
-  {
-    "titleTh": "Schumacher 94 The Birth of a Legend ชูมัคเกอร์ 1994 กำเนิดตำนาน (2026)",
-    "titleEn": "Schumacher 94 The Birth of a Legend ชูมัคเกอร์ 1994 กำเนิดตำนาน (2026)",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Schumacher-94-The-Birth-of-a-Legend-2026-%E0%B8%8A%E0%B8%B9%E0%B8%A1%E0%B8%B1%E0%B8%84%E0%B9%80%E0%B8%81%E0%B8%AD%E0%B8%A3%E0%B9%8C-1994-%E0%B8%81%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B8%B3%E0%B8%99%E0%B8%B2%E0%B8%99-e1793158363205.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Schumacher-94-The-Birth-of-a-Legend-2026-%E0%B8%8A%E0%B8%B9%E0%B8%A1%E0%B8%B1%E0%B8%84%E0%B9%80%E0%B8%81%E0%B8%AD%E0%B8%A3%E0%B9%8C-1994-%E0%B8%81%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B8%B3%E0%B8%99%E0%B8%B2%E0%B8%99-e1793158363205.png",
-    "videoUrl": "https://weplayhls.xyz/embed/1rx3SI-k_9fud",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Schumacher 94 The Birth of a Legend ชูมัคเกอร์ 1994 กำเนิดตำนาน เรื่องราวติดตามฤดูกาลแจ้งเกิดของไมเคิล ชูมาเคอร์ในวัย 25 ปีในปี 1994",
-    "rating": 7.5,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "7.5⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/7fDrlNje1iU",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/1rx3SI-k_9fud"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103391",
-    "postId": "103391",
-    "originalUrl": "https://24-hdx.net/schumacher-94-the-birth-of-a-legend-2026/"
-  },
-  {
-    "titleTh": "Detective Conan The Counterfeit Case of Ultra 30 (2026) ยอดนักสืบจิ๋วโคนัน คดีฆาตกรรมหมายเลข 30",
-    "titleEn": "Detective Conan The Counterfeit Case of Ultra 30 (2026) ยอดนักสืบจิ๋วโคนัน คดีฆาตกรรมหมายเลข 30",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Detective-Conan-The-Counterfeit-Case-of-Ultra-30-2026-%E0%B8%A2%E0%B8%AD%E0%B8%94%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%AA%E0%B8%B7%E0%B8%9A%E0%B8%88%E0%B8%B4%E0%B9%8B%E0%B8%A7%E0%B9%82%E0%B8%84%E0%B8%99%E0%B8%B1%E0%B8%99-%E0%B8%84%E0%B8%94%E0%B8%B5%E0%B8%86%E0%B8%B2%E0%B8%95%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%A5%E0%B8%82-30-e1793158333111.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Detective-Conan-The-Counterfeit-Case-of-Ultra-30-2026-%E0%B8%A2%E0%B8%AD%E0%B8%94%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%AA%E0%B8%B7%E0%B8%9A%E0%B8%88%E0%B8%B4%E0%B9%8B%E0%B8%A7%E0%B9%82%E0%B8%84%E0%B8%99%E0%B8%B1%E0%B8%99-%E0%B8%84%E0%B8%94%E0%B8%B5%E0%B8%86%E0%B8%B2%E0%B8%95%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%A5%E0%B8%82-30-e1793158333111.png",
-    "videoUrl": "https://weplayhls.xyz/embed/v-A8y_dbNKQRj",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ ยอดนักสืบจิ๋วโคนัน คดีฆาตกรรมหมายเลข 30 โคนัน กลุ่มเด็กนักสืบ และผองเพื่อน เดินทางไปเยี่ยมชมโรงงานผลิตธนบัตรที่นากาโนะ ในช่วงที่มีการเปิดตัวธนบัตร",
-    "rating": 7.8,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "7.8⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/WWNZGCffhj4",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/v-A8y_dbNKQRj"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103390",
-    "postId": "103390",
-    "originalUrl": "https://24-hdx.net/detective-conan-the-counterfeit-case-of-ultra-30-2026/"
-  },
-  {
-    "titleTh": "The Hidden Shadows (2026) แรงเงา",
-    "titleEn": "The Hidden Shadows (2026) แรงเงา",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-110311.jpg",
-    "backdrop": "images/clean_posters/wow-110311.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/c9f6f48897638df3da1f14755fa39371",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ไทย The Hidden Shadows (2026) แรงเงา นางเอกในตอนนี้นั้นตัดสินใจสวมบทบาทมาเป็นน้องสาวฝาแฝดของตัวเองเพื่อทวงคืนความยุติธรรมให้ได้",
+    "description": "ซีรี่ส์ The Forgotten Concubine&#039;s Revenge (2026) แค้นเลือดล้างบัลลังก์ นางเอกนางกำนัลที่ต้องเผชิญกับความสูญเสียครั้งใหญ่หลังลูกสาวผู้",
     "rating": 8.7,
     "genres": [
       "พากย์ไทย",
-      "ละครไทย",
-      "ละครไทย ย้อนหลัง",
+      "ซีรีส์จีน",
+      "ซีรีส์จีน พากย์ไทย",
       "ซีรีส์ใหม่ 2026"
     ],
-    "duration": "ซีรีส์ 14 ตอนจบ",
+    "duration": "ซีรีส์ 15 ตอนจบ",
     "trailerUrl": "",
     "cast": [],
     "source": "WOW-DRAMA",
@@ -775,205 +108,265 @@ window.movies = [
       "ตอนที่ 11",
       "ตอนที่ 12",
       "ตอนที่ 13",
-      "ตอนที่ 14"
+      "ตอนที่ 14",
+      "ตอนที่ 15"
     ],
     "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/c9f6f48897638df3da1f14755fa39371",
-      "2": "https://getplay-cdn.com/embed/62cf31a761c80293aa7360beb06903a4",
-      "3": "https://getplay-cdn.com/embed/c6190887de211571dc14c622bdc9cc5c",
-      "4": "https://getplay-cdn.com/embed/08b7c089be5b048613576fa088cdd252",
-      "5": "https://getplay-cdn.com/embed/18194212304cac3004083307c715111a",
-      "6": "https://getplay-cdn.com/embed/88e8c75455e94a0797ac331da21cca5e",
-      "7": "https://getplay-cdn.com/embed/79cde8dcf9515127fe6b69e07a70a182",
-      "8": "https://getplay-cdn.com/embed/9721c807595fbeb17978089c9c91e49b",
-      "9": "https://getplay-cdn.com/embed/779c7fe1a14a8326d3e1ae9b6d825d94",
-      "10": "https://getplay-cdn.com/embed/d1357c4cf1e422bcf5898346809f0c59",
-      "11": "https://getplay-cdn.com/embed/529321c6da116ef54a7d6008e6a22bfc",
-      "12": "https://getplay-cdn.com/embed/ddad48f89d32de746850313e1daa2627",
-      "13": "https://getplay-cdn.com/embed/f9ffe39f99b60f66450356bed99a984e",
-      "14": "https://getplay-cdn.com/embed/023fa5a23d56529635a013a89b0684b7"
+      "1": "https://getplay-cdn.com/embed/be49950d603199fee022237e35c3fbae",
+      "2": "https://getplay-cdn.com/embed/3e3b3d6ace91720e1721b74a2a8418dd",
+      "3": "https://getplay-cdn.com/embed/3d8c116e4cb1f3078ed3ada806a10b5d",
+      "4": "https://getplay-cdn.com/embed/8d37982e816295afc1f773c80707901d",
+      "5": "https://getplay-cdn.com/embed/3ef5ddd058ab81d3d473d3eb7f39bc0d",
+      "6": "https://getplay-cdn.com/embed/308b4a80140506a06cb9f676c627aabb",
+      "7": "https://getplay-cdn.com/embed/c0c3798589213e25d38834f9f30895dd",
+      "8": "https://getplay-cdn.com/embed/bac31b67b676efc15eb26623e9109b5d",
+      "9": "https://getplay-cdn.com/embed/1a502b5f4e762f54fd3d4df636358420",
+      "10": "https://getplay-cdn.com/embed/7aecd8b39c3b8555334022e77ce3ef7d",
+      "11": "https://getplay-cdn.com/embed/6e2325cd5a45cca20371319b1fafbd64",
+      "12": "https://getplay-cdn.com/embed/3a1ae1e3fb5b2fdc36538b7dfd7ac28d",
+      "13": "https://getplay-cdn.com/embed/12b3d7e1bd8b13b018a0280bf0cf8003",
+      "14": "https://getplay-cdn.com/embed/3c00abef650e2a689d21fba82a1fd58d",
+      "15": "https://getplay-cdn.com/embed/beefeb73062374267e4ca299b430ec56"
     },
     "languages": [
       "Thai (พากย์ไทย)"
     ],
-    "id": "wow-110311",
-    "postId": "110311",
-    "originalUrl": "https://wow-drama.com/the-hidden-shadows-2026/"
+    "id": "wow-111119",
+    "postId": "111119",
+    "originalUrl": "https://wow-drama.com/the-forgotten-concubines-revenge-2026/"
   },
   {
-    "titleTh": "Night Patrol (2026) ไนท์เพอโทรว",
-    "titleEn": "Night Patrol (2026) ไนท์เพอโทรว",
+    "titleTh": "The Melody of Love ลำนำหัวใจใต้จันทรา",
+    "titleEn": "The Melody of Love ลำนำหัวใจใต้จันทรา",
     "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Night-Patrol-2026-%E0%B9%84%E0%B8%99%E0%B8%97%E0%B9%8C%E0%B9%80%E0%B8%9E%E0%B8%AD%E0%B9%82%E0%B8%97%E0%B8%A3%E0%B8%A7-e1792967854426.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Night-Patrol-2026-%E0%B9%84%E0%B8%99%E0%B8%97%E0%B9%8C%E0%B9%80%E0%B8%9E%E0%B8%AD%E0%B9%82%E0%B8%97%E0%B8%A3%E0%B8%A7-e1792967854426.png",
-    "videoUrl": "https://weplayhls.xyz/embed/sU-iPzLO_b4xH",
+    "poster": "images/clean_posters/wow-113626.jpg",
+    "backdrop": "images/clean_posters/wow-113626.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/f8662a17791cb203316ea1437df49df3",
     "sourceType": "embed",
-    "description": "เรื่องย่อ Night Patrol (2026) ไนท์เพอโทรว",
-    "rating": 4.5,
+    "description": "ซีรี่ส์จีน The Melody of Love (2026) ลำนำหัวใจใต้จันทรา โลกที่มนุษย์และวิญญาณแห่งดนตรีมีความเกี่ยวข้องกันนางเอกจึงตัดสินใจสละพลัง",
+    "rating": 8.7,
     "genres": [
-      "24HDX",
       "พากย์ไทย",
-      "4.5⭐",
-      "หนังปี 2026"
+      "ซีรีส์จีน",
+      "ซีรีส์จีน พากย์ไทย",
+      "ซีรีส์ใหม่ 2026"
     ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/8J_pMGZScB8",
+    "duration": "ซีรีส์ 28 ตอนจบ",
+    "trailerUrl": "",
     "cast": [],
-    "source": "24HDX",
+    "source": "WOW-DRAMA",
     "episodes": [
-      "เต็มเรื่อง"
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8",
+      "ตอนที่ 9",
+      "ตอนที่ 10",
+      "ตอนที่ 11",
+      "ตอนที่ 12",
+      "ตอนที่ 13",
+      "ตอนที่ 14",
+      "ตอนที่ 15",
+      "ตอนที่ 16",
+      "ตอนที่ 17",
+      "ตอนที่ 18",
+      "ตอนที่ 19",
+      "ตอนที่ 20",
+      "ตอนที่ 21",
+      "ตอนที่ 22",
+      "ตอนที่ 23",
+      "ตอนที่ 24",
+      "ตอนที่ 25",
+      "ตอนที่ 26",
+      "ตอนที่ 27",
+      "ตอนที่ 28"
     ],
     "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/sU-iPzLO_b4xH"
+      "1": "https://getplay-cdn.com/embed/f8662a17791cb203316ea1437df49df3",
+      "2": "https://getplay-cdn.com/embed/ebd2758d493048fc19907644f241afcc",
+      "3": "https://getplay-cdn.com/embed/a543a34ca04c9e87c5dc3642f58ca559",
+      "4": "https://getplay-cdn.com/embed/65fe18ec847aad3362be2f8c203ec59c",
+      "5": "https://getplay-cdn.com/embed/e840169c4ff27402eb7e17f5fc032002",
+      "6": "https://getplay-cdn.com/embed/3f22b916bd6878e852ce513927a0f9ef",
+      "7": "https://getplay-cdn.com/embed/8b089bca063a246b094ebf97314e6049",
+      "8": "https://getplay-cdn.com/embed/6a17908e600e1a0004d176492ce33c9b",
+      "9": "https://getplay-cdn.com/embed/0aef44a6efd47a41f81bb3896fab1c05",
+      "10": "https://getplay-cdn.com/embed/3bd57f45067c78cf44b0319dd209636f",
+      "11": "https://getplay-cdn.com/embed/acff21170229f76866afc079f36d50ec",
+      "12": "https://getplay-cdn.com/embed/a6e25d7d619b40eee182f8b4a1422e59",
+      "13": "https://getplay-cdn.com/embed/d5bc630a3b282ab052aa9074d286906f",
+      "14": "https://getplay-cdn.com/embed/f7cae39be7eb39597dc2946c65c54213",
+      "15": "https://getplay-cdn.com/embed/ad9b8a72e0e944774c56e20d3f447696",
+      "16": "https://getplay-cdn.com/embed/bc9df9fb1af3cc57ed1fb4b5fd7a87f2",
+      "17": "https://getplay-cdn.com/embed/f1ab9d1f92e9e5028794a7bf187334ae",
+      "18": "https://getplay-cdn.com/embed/ce8942a88608fbd9c8c8643bb757cbef",
+      "19": "https://getplay-cdn.com/embed/0aed0962f47307bec0f24863f29e5336",
+      "20": "https://getplay-cdn.com/embed/30635f42126f5bcacb73ff3cfd41e8f6",
+      "21": "https://getplay-cdn.com/embed/db09bb5c5f021454799ede4b76b94c8f",
+      "22": "https://getplay-cdn.com/embed/cdda3d5f7f4b4b03164694375dbcda7c",
+      "23": "https://getplay-cdn.com/embed/e8ff458a8ae10dc91851314dc1e0d3e6",
+      "24": "https://getplay-cdn.com/embed/d2e2029efe7fa124f142e541efbd8688",
+      "25": "https://getplay-cdn.com/embed/03f5d8ed172649cd536e3def34022c64",
+      "26": "https://getplay-cdn.com/embed/4b9dcf2637f23bbe1ed1afbab8928be7",
+      "27": "https://getplay-cdn.com/embed/b18a430cd5dbed5fd2f503653c27e134",
+      "28": "https://getplay-cdn.com/embed/925e370a42d62c281323bb600d359f0b"
     },
     "languages": [
       "Thai (พากย์ไทย)"
     ],
-    "id": "24hdx-103327",
-    "postId": "103327",
-    "originalUrl": "https://24-hdx.net/night-patrol-2026/"
+    "id": "wow-113626",
+    "postId": "113626",
+    "originalUrl": "https://wow-drama.com/the-melody-of-love-2026/"
   },
   {
-    "titleTh": "Gajab Raat (2026) คืนพลิกชะตา",
-    "titleEn": "Gajab Raat (2026) คืนพลิกชะตา",
+    "titleTh": "Yunchu's Vengeance (2026) เมฆาบัญชารัก",
+    "titleEn": "Yunchu's Vengeance (2026) เมฆาบัญชารัก",
     "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Gajab-Raat-2026-%E0%B8%84%E0%B8%B7%E0%B8%99%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%81%E0%B8%8A%E0%B8%B0%E0%B8%95%E0%B8%B2-e1792967827384.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Gajab-Raat-2026-%E0%B8%84%E0%B8%B7%E0%B8%99%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%81%E0%B8%8A%E0%B8%B0%E0%B8%95%E0%B8%B2-e1792967827384.png",
-    "videoUrl": "https://weplayhls.xyz/embed/k-KM9jO_jd1Uv",
+    "poster": "images/clean_posters/wow-114118.jpg",
+    "backdrop": "images/clean_posters/wow-114118.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/b839117cb21899a373423c8bafbde6d4",
     "sourceType": "embed",
-    "description": "เรื่องย่อ Gajab Raat (2026) คืนพลิกชะตา แผนการหาเงินในคืนนั้นของตำรวจฉ้อฉลคนหนึ่งต้องหยุดชะงักลง",
-    "rating": 6.5,
+    "description": "ซีรี่ส์ Yunchu&#039;s Vengeance (2026) เมฆาบัญชารักพากย์ไทยนางเอกในตอนนี้นั้นตัดสินใจที่จะเดินเส้นใหม่ในการแก้แค้นอดีตสามีของตัวเองและ",
+    "rating": 8.7,
     "genres": [
-      "24HDX",
       "พากย์ไทย",
-      "6.5⭐",
-      "หนังปี 2026"
+      "ซีรีส์จีน",
+      "ซีรีส์จีน พากย์ไทย",
+      "ซีรีส์ใหม่ 2026"
     ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/BwFuJbHNE4o",
+    "duration": "ซีรีส์ 13 ตอนจบ",
+    "trailerUrl": "",
     "cast": [],
-    "source": "24HDX",
+    "source": "WOW-DRAMA",
     "episodes": [
-      "เต็มเรื่อง"
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8",
+      "ตอนที่ 9",
+      "ตอนที่ 10",
+      "ตอนที่ 11",
+      "ตอนที่ 12",
+      "ตอนที่ 13"
     ],
     "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/k-KM9jO_jd1Uv"
+      "1": "https://getplay-cdn.com/embed/b839117cb21899a373423c8bafbde6d4",
+      "2": "https://getplay-cdn.com/embed/d6a16c621d7f81bae905de5e3758fc18",
+      "3": "https://getplay-cdn.com/embed/e524e661700ab900975f09b7e20f9b7d",
+      "4": "https://getplay-cdn.com/embed/fdc97c3687743b8f5cd4728663186441",
+      "5": "https://getplay-cdn.com/embed/02092f51a7b4f7c217b5a9b831cf1f5e",
+      "6": "https://getplay-cdn.com/embed/e2d7094088b08702e1693c772f0fab2d",
+      "7": "https://getplay-cdn.com/embed/7ec25767ed6e0cf329b7555253dcd7c6",
+      "8": "https://getplay-cdn.com/embed/d130d1bf2e1225c3d50ccc0c2f1268ae",
+      "9": "https://getplay-cdn.com/embed/7a5fb32e94b6d2bb0bf1b61c516ff584",
+      "10": "https://getplay-cdn.com/embed/c3b5b6d815c00506cf89f11c528c4a5e",
+      "11": "https://getplay-cdn.com/embed/878129e2eccfa919a3f6d139a9aa3b60",
+      "12": "https://getplay-cdn.com/embed/66196fe8d257c08bf4da9aac3f353c01",
+      "13": "https://getplay-cdn.com/embed/6ecc0da2f697cf46427236154b8a1111"
     },
     "languages": [
       "Thai (พากย์ไทย)"
     ],
-    "id": "24hdx-103325",
-    "postId": "103325",
-    "originalUrl": "https://24-hdx.net/gajab-raat-2026/"
+    "id": "wow-114118",
+    "postId": "114118",
+    "originalUrl": "https://wow-drama.com/yunchus-vengeance-2026/"
   },
   {
-    "titleTh": "ผู้หลบหนีตัวจิ๋ว Tiny Fugitives (2026)",
-    "titleEn": "ผู้หลบหนีตัวจิ๋ว Tiny Fugitives (2026)",
+    "titleTh": "You Are My Fateful Love เธอคือรักแท้ที่รอคอย",
+    "titleEn": "You Are My Fateful Love เธอคือรักแท้ที่รอคอย",
     "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%AB%E0%B8%A5%E0%B8%9A%E0%B8%AB%E0%B8%99%E0%B8%B5%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B8%88%E0%B8%B4%E0%B9%8B%E0%B8%A7-Tiny-Fugitives-2026-e1792967798442.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%AB%E0%B8%A5%E0%B8%9A%E0%B8%AB%E0%B8%99%E0%B8%B5%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B8%88%E0%B8%B4%E0%B9%8B%E0%B8%A7-Tiny-Fugitives-2026-e1792967798442.png",
-    "videoUrl": "https://weplayhls.xyz/embed/B_MMQTyp-ILwg",
+    "poster": "images/clean_posters/wow-93507.jpg",
+    "backdrop": "images/clean_posters/wow-93507.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/12ffd0e53009fa20ae4c108196f43f35",
     "sourceType": "embed",
-    "description": "เรื่องย่อ ผู้หลบหนีตัวจิ๋ว Tiny Fugitives กลุ่มเด็กอายุสิบสองขวบสุดบ้าบิ่นออกเดินทางไปเข้าค่ายพักแรมเพื่อใช้ชีวิตที่เหลืออยู่ พวกเขาจะต้องเอาชนะบ็อบ",
-    "rating": 5.4,
+    "description": "ซีรี่ส์ You Are My Fateful Love เธอคือรักแท้ที่รอคอย พระเอกตอนนี้ได้เข้ามาในชีวิตของนางเอกช่วงเวลาที่นางเอกนั้นเจอกับความลำบากพอดี",
+    "rating": 8.7,
     "genres": [
-      "24HDX",
       "พากย์ไทย",
-      "5.4⭐",
-      "หนังปี 2026"
+      "ซีรีส์จีน",
+      "ซีรีส์จีน พากย์ไทย",
+      "ซีรีส์ใหม่ 2026"
     ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/QICrtSs26c0",
+    "duration": "ซีรีส์ 24 ตอนจบ",
+    "trailerUrl": "",
     "cast": [],
-    "source": "24HDX",
+    "source": "WOW-DRAMA",
     "episodes": [
-      "เต็มเรื่อง"
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8",
+      "ตอนที่ 9",
+      "ตอนที่ 10",
+      "ตอนที่ 11",
+      "ตอนที่ 12",
+      "ตอนที่ 13",
+      "ตอนที่ 14",
+      "ตอนที่ 15",
+      "ตอนที่ 16",
+      "ตอนที่ 17",
+      "ตอนที่ 18",
+      "ตอนที่ 19",
+      "ตอนที่ 20",
+      "ตอนที่ 21",
+      "ตอนที่ 22",
+      "ตอนที่ 23",
+      "ตอนที่ 24"
     ],
     "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/B_MMQTyp-ILwg"
+      "1": "https://getplay-cdn.com/embed/12ffd0e53009fa20ae4c108196f43f35",
+      "2": "https://getplay-cdn.com/embed/75a2ccc0494322acf192e58e7409fa35",
+      "3": "https://getplay-cdn.com/embed/25a423a61849cdc6c861901bb9a5c4b8",
+      "4": "https://getplay-cdn.com/embed/a3a49848400c4622aaaafb506068cd4d",
+      "5": "https://getplay-cdn.com/embed/5615ee1212b1ae6c95c32c03e368f580",
+      "6": "https://getplay-cdn.com/embed/bd8d0bff70f20ea0e066e49222cfc368",
+      "7": "https://getplay-cdn.com/embed/96ad383bc71a4de8a4cdfd8c7f863427",
+      "8": "https://getplay-cdn.com/embed/36da8cc6bb90ee09c96f5b593713a5f2",
+      "9": "https://getplay-cdn.com/embed/3c6c28890452844dc908c5a665276aa9",
+      "10": "https://getplay-cdn.com/embed/c8bed17c321510c23574e2aa1aa47f72",
+      "11": "https://getplay-cdn.com/embed/38081567eec1c232c305a859d2661663",
+      "12": "https://getplay-cdn.com/embed/e0e838ba687dea591afc4d32d4ea8c89",
+      "13": "https://getplay-cdn.com/embed/23ca61040fcd3a27da08cd8b4b55a093",
+      "14": "https://getplay-cdn.com/embed/51977ebdcef97a21ddd26bb04090c7bc",
+      "15": "https://getplay-cdn.com/embed/096f13fccd6f511eebe6e0579ff3bf14",
+      "16": "https://getplay-cdn.com/embed/a9946a7a8c99a60de181c992bea29a0d",
+      "17": "https://getplay-cdn.com/embed/29d937d678435edeba3eeb7e3203c51b",
+      "18": "https://getplay-cdn.com/embed/932619ca2fe39b02d2b62ed259ba6c47",
+      "19": "https://getplay-cdn.com/embed/1cc1ab74dea02b00f5aae9b0c22e6438",
+      "20": "https://getplay-cdn.com/embed/6e53ef3ace0b08841835c6f086f641d2",
+      "21": "https://getplay-cdn.com/embed/322fa178773558ba6e11ef42f4414aee",
+      "22": "https://getplay-cdn.com/embed/8210dce43db37821f0d1d45924d075e6",
+      "23": "https://getplay-cdn.com/embed/128c187a65d9f7b01b198f60bfb4fb84",
+      "24": "https://getplay-cdn.com/embed/32121a2dd6762f1016352c23c33e85e0"
     },
     "languages": [
       "Thai (พากย์ไทย)"
     ],
-    "id": "24hdx-103323",
-    "postId": "103323",
-    "originalUrl": "https://24-hdx.net/tiny-fugitives-2026/"
+    "id": "wow-93507",
+    "postId": "93507",
+    "originalUrl": "https://wow-drama.com/you-are-my-fateful-love-2026/"
   },
   {
-    "titleTh": "ไฟล์พลังจิต The Psychic Files (2026)",
-    "titleEn": "ไฟล์พลังจิต The Psychic Files (2026)",
+    "titleTh": "Percy Jackson and the Olympians 3 (2026)",
+    "titleEn": "Percy Jackson and the Olympians 3 (2026) พากย์ไทย EP.1-8",
     "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%84%E0%B8%9F%E0%B8%A5%E0%B9%8C%E0%B8%9E%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%88%E0%B8%B4%E0%B8%95-The-Psychic-Files-2026-e1792967689266.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%84%E0%B8%9F%E0%B8%A5%E0%B9%8C%E0%B8%9E%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%88%E0%B8%B4%E0%B8%95-The-Psychic-Files-2026-e1792967689266.png",
-    "videoUrl": "https://weplayhls.xyz/embed/QD-jziUWg_i4X",
+    "poster": "images/clean_posters/gs-136011.jpg",
+    "backdrop": "images/clean_posters/gs-136011.jpg",
+    "videoUrl": "https://torbo007.com/embed/7eebf32361bfa53b0208bac9154e736f",
     "sourceType": "embed",
-    "description": "เรื่องย่อ ไฟล์พลังจิต The Psychic Files  สตรีมเมอร์สองคนที่ชอบความตื่นเต้นบุกเข้าไปในบ้านของหมอดูระดับตำนานเพื่อสร้างชื่อเสียง",
-    "rating": 3.0,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "3.0⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/FbRgWT1jJnk",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/QD-jziUWg_i4X"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103309",
-    "postId": "103309",
-    "originalUrl": "https://24-hdx.net/the-psychic-files-2026/"
-  },
-  {
-    "titleTh": "เรื่องราวลิลา Cerita Lila (2026)",
-    "titleEn": "เรื่องราวลิลา Cerita Lila (2026)",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%A3%E0%B8%B2%E0%B8%A7%E0%B8%A5%E0%B8%B4%E0%B8%A5%E0%B8%B2-Cerita-Lila-2026-e1792967761998.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%A3%E0%B8%B2%E0%B8%A7%E0%B8%A5%E0%B8%B4%E0%B8%A5%E0%B8%B2-Cerita-Lila-2026-e1792967761998.png",
-    "videoUrl": "https://weplayhls.xyz/embed/zV_lrt41vM-xO",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ เรื่องราวลิลา Cerita Lila เมื่อเนียและแม่ย้ายเข้าไปอยู่ในบ้านหลังใหม่ เนียได้ผูกมิตรกับไลลา วิญญาณที่กำลังตามหาฝาแฝดที่หายไป",
-    "rating": 7.1,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "7.1⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/kY2XUULjXPo",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/zV_lrt41vM-xO"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103315",
-    "postId": "103315",
-    "originalUrl": "https://24-hdx.net/cerita-lila-2026/"
-  },
-  {
-    "titleTh": "The Terminal List 2 เดอะ เทอร์มินอล ลิสต์ ดับมือสังหาร 2 (2026)",
-    "titleEn": "The Terminal List 2 เดอะ เทอร์มินอล ลิสต์: ดับมือสังหาร 2 (2026) พากย์ไทย",
-    "year": 2026,
-    "poster": "images/clean_posters/gs-134403.jpg",
-    "backdrop": "images/clean_posters/gs-134403.jpg",
-    "videoUrl": "https://torbo007.com/embed/baa4888648827ab79080526df1bb247e",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ-เดอะ เทอร์มินอล ลิสต์: ดับมือสังหาร 2💥\r\n บอกเล่าเรื่องราวของ เจมส์ รีช ผู้บังคับบัญชาหน่วย ที่ต้องพยายามเอาตัวรอดจากการตายในครั้งก่อน จากแผนการปฏิบัติการลับในครั้งก่อน แต่แล้วเขาต้องจับลูกทีมขึ้นมาอีกครั้ง เมื่อการเดินทางกลับย้านเกิด รีช ต้องเริ่มเจาะตัวเองขึ้นมาแบบลึกลับ จนกระทั่งทุกอย่างเริ่มเผยหลักฐานมากขึ้นเรื่อยและเบื้องหลังแผนสมคบคิดระดับชาติ ที่พร้อมเชื่อมโยงถึงแก๊งอาชญากรรมข้ามชาติ และทหารช้นสูงในกระทรวง ต่างกันนั้นกลับมีศัตรูในเงามืดได้ออกมาตามฆ่าล้างครอบครัว พร้อมเอาตัวเขาเองเป็นประกันครั้งใหญ่อีกครั้ง เมื่อการตัดสินใจที่เขาจึงเขียนรายชื่อคนที่มีส่วนเกี่ยวข้องทั้งหมดลงในหลังรูปภาพของลูกสาว จนกระทั่งเรื่องราวทุกอย่างคือการออกตามล่าฆ่าล้างแค้นทุกคน พร้อมการจดร้ายชื่อออกมาอย่างโหดเหี้ยม และนี่เองจึงเป็นความสนุกของซีซั่นสองที่จะมาถึง\r\n",
+    "description": "เรื่องย่อ-Percy Jackson and the Olympians 3\r\n เรื่องราวและการเริ่มต้นของสองพี่น้องมนุษย์กึ่งเทพของ เพอร์ซีย์ แอนนาเบ็ธ และ ธาเลีย ที่กำลังเดินทางไปโรงเรียนประจำเวสต์โอเวอร์เพื่อการปรับตัวรับกับ เบียงกา และเพื่อนสนิทอย่างนิโค ดิ แองเจโล สองพี่น้องสายเดือดใหม่ที่ถูกค้นพบ ทว่าเมื่อการลักพาตัว แอนนาเบ็ธ กับระหว่าการต่อสู้กับอสูรร้ายจนทำให้ทุกคนต่างเสียสละพุ่งเข้าขวาง จนทำให้ทุกคนตกหน้าผไปพร้อมกับตัวร้ายทั้งหมด จนทำให้เธอหายตัวไปอย่างปริศนา จนทำให้เรื่องราวและจุดจบของซีรี่ย์เรื่องนี้จะจบลงอย่างไรเราไปรับชมกันต่อได้ที่ ดูซีรี่ย์G4 สามารถรับชมพร้อมกันได้บนช่องทาง 23 พฤศจิกายน 2026 เพียยง 8 ตอนเท่านั้น พร้อมพากย์ไทยให้แฟนๆได้รับชมกันแล้วพร้อมยังได้นักแสดงนำเรื่องอย่าง วอล์กเกอร์ สโคเบลล์, ลีอาห์ ซาวา เจฟฟรีส์, อาเรียน ซิมฮาดรี, ชาร์ลี บุชเนลล์, ทามารา สมาร์ท, ลีวาย คริสโซพูลอส พร้อมนักแสดงคนอื่นๆอีกมากมาย ที่ได้เข้ามาร่างรับบทบาทความสนุกให้กับซีรี่ย์เรื่องนี้แล้ว>>  \r\n",
     "rating": 8.8,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
@@ -995,494 +388,451 @@ window.movies = [
       "ตอนที่ 8"
     ],
     "episodeUrls": {
-      "1": "https://torbo007.com/embed/baa4888648827ab79080526df1bb247e",
-      "2": "https://torbo007.com/embed/5764d7b485c8260ac27719d43672ac35",
-      "3": "https://torbo007.com/embed/9b407e0873ae642a84d00aabb9cbe89b",
-      "4": "https://torbo007.com/embed/1111418e0dc1a2a3393e8e98e37d00ff",
-      "5": "https://torbo007.com/embed/6665aa49b5ad50cd2115586ccb228e50",
-      "6": "https://torbo007.com/embed/28813be57f520253c07e3984b692daf3",
-      "7": "https://torbo007.com/embed/84b06e4a232950585be381fbc25e3054",
-      "8": "https://torbo007.com/embed/4d456608cc0d9fd4a1e951e9a387c55c"
+      "1": "https://torbo007.com/embed/7eebf32361bfa53b0208bac9154e736f",
+      "2": "https://torbo007.com/embed/be3b68e280a76529fb62c35dd069abec",
+      "3": "https://torbo007.com/embed/a9ccdab94bf6c7103533a9c878b303e2",
+      "4": "https://torbo007.com/embed/b7d3f1ead24826db636866e622eddeaf",
+      "5": "https://torbo007.com/embed/7c07257e0f3c6d005afc6c155c7d26ae",
+      "6": "https://torbo007.com/embed/615d70201df9c472f5a997facab0b0bf",
+      "7": "https://torbo007.com/embed/a6baf0e2e9858e7d3e5983a1a80df800",
+      "8": "https://torbo007.com/embed/3ac835e2dfdd2c1fbef3abb09a8a7ad1"
     },
     "languages": [
       "Thai (พากย์ไทย)"
     ],
-    "id": "gs-134403",
-    "postId": "134403",
-    "originalUrl": "https://goseries4k.com/the-terminal-list/"
+    "id": "gs-136011",
+    "postId": "136011",
+    "originalUrl": "https://goseries4k.com/percy-jackson-and-the-olympians-3/"
   },
   {
-    "titleTh": "Surviving Hurricane Otis (2026) ฝ่าเฮอร์ริเคนคลั่ง กลางทะเล",
-    "titleEn": "Surviving Hurricane Otis (2026) ฝ่าเฮอร์ริเคนคลั่ง กลางทะเล",
+    "titleTh": "Vow of Autumn ฝากรักปลายฤดูใบไม้ร่วง",
+    "titleEn": "Vow of Autumn ฝากรักปลายฤดูใบไม้ร่วง",
     "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Surviving-Hurricane-Otis-2026-%E0%B8%9D%E0%B9%88%E0%B8%B2%E0%B9%80%E0%B8%AE%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A3%E0%B8%B4%E0%B9%80%E0%B8%84%E0%B8%99%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B9%88%E0%B8%87-%E0%B8%81%E0%B8%A5%E0%B8%B2%E0%B8%87%E0%B8%97%E0%B8%B0%E0%B9%80%E0%B8%A5-e1792766060435.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Surviving-Hurricane-Otis-2026-%E0%B8%9D%E0%B9%88%E0%B8%B2%E0%B9%80%E0%B8%AE%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A3%E0%B8%B4%E0%B9%80%E0%B8%84%E0%B8%99%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B9%88%E0%B8%87-%E0%B8%81%E0%B8%A5%E0%B8%B2%E0%B8%87%E0%B8%97%E0%B8%B0%E0%B9%80%E0%B8%A5-e1792766060435.png",
-    "videoUrl": "https://weplayhls.xyz/embed/Q_cxHf-PCJEzn",
+    "poster": "images/clean_posters/wow-112245.jpg",
+    "backdrop": "images/clean_posters/wow-112245.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/702218cfd5e4bf176b62e6d1c78d2da0",
     "sourceType": "embed",
-    "description": "เรื่องย่อ Surviving Hurricane Otis (2026) ฝ่าเฮอร์ริเคนคลั่ง กลางทะเล กลางทะเล วอร์ลพูลและแคนดี้ น้องชายต่างแม่ของเขา ต้องดิ้นรนเพื่อเอาชีวิตรอด",
-    "rating": 7.2,
+    "description": "ซีรี่ส์ Vow of Autumn ฝากรักปลายฤดูใบไม้ร่วง นางเอกตัดสินใจที่จะเปิดใจอีกครั้งหลังได้มีโอกาสมารู้จักกับพระเอกในฐานะน้องชายเพื่อนสนิท",
+    "rating": 8.7,
     "genres": [
-      "ยอดนิยม 2026",
-      "24HDX",
       "พากย์ไทย",
-      "7.2⭐",
-      "หนังปี 2026"
+      "ซีรีส์จีน",
+      "ซีรีส์จีน พากย์ไทย",
+      "ซีรีส์ใหม่ 2026"
     ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/l8_2puoMa-Q",
+    "duration": "ซีรีส์ 22 ตอนจบ",
+    "trailerUrl": "",
     "cast": [],
-    "source": "24HDX",
+    "source": "WOW-DRAMA",
     "episodes": [
-      "เต็มเรื่อง"
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8",
+      "ตอนที่ 9",
+      "ตอนที่ 10",
+      "ตอนที่ 11",
+      "ตอนที่ 12",
+      "ตอนที่ 13",
+      "ตอนที่ 14",
+      "ตอนที่ 15",
+      "ตอนที่ 16",
+      "ตอนที่ 17",
+      "ตอนที่ 18",
+      "ตอนที่ 19",
+      "ตอนที่ 20",
+      "ตอนที่ 21",
+      "ตอนที่ 22"
     ],
     "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/Q_cxHf-PCJEzn"
+      "1": "https://getplay-cdn.com/embed/702218cfd5e4bf176b62e6d1c78d2da0",
+      "2": "https://getplay-cdn.com/embed/a5cff880fc38dac87eb4a72ebd0ecacc",
+      "3": "https://getplay-cdn.com/embed/d7e719f29b807772e8562f296ee1e116",
+      "4": "https://getplay-cdn.com/embed/128b536d27309fd23dcb999a30ffc622",
+      "5": "https://getplay-cdn.com/embed/ed6867a43fe986d097098b0e08aca928",
+      "6": "https://getplay-cdn.com/embed/022f27e8f8b9bc7c79d748a3d5a31142",
+      "7": "https://getplay-cdn.com/embed/ceba789812ed9d1bbdd870f7f5cbccb6",
+      "8": "https://getplay-cdn.com/embed/87cd225aef25d271835572cb76b56a6d",
+      "9": "https://getplay-cdn.com/embed/95ba6aaf163e48992507c28526f459f1",
+      "10": "https://getplay-cdn.com/embed/83906b88adf2c5c9d2f7766bb680e855",
+      "11": "https://getplay-cdn.com/embed/c0acd3aa884356e4b5e06ba7b660456d",
+      "12": "https://getplay-cdn.com/embed/ffa3831d71878526ed4c9ef710c69441",
+      "13": "https://getplay-cdn.com/embed/a2ed7435978876db910e816b4144a829",
+      "14": "https://getplay-cdn.com/embed/433843ae7f4bef2fb8f5a133847478a4",
+      "15": "https://getplay-cdn.com/embed/a8b07b2f36bad49320b29a6d8fa9c4dd",
+      "16": "https://getplay-cdn.com/embed/9769cfe38ea86eb1b86c092620974b2a",
+      "17": "https://getplay-cdn.com/embed/8c13d9bace00dd3a216f7ee2633a00e2",
+      "18": "https://getplay-cdn.com/embed/77229d71a399a96576b03d551774f202",
+      "19": "https://getplay-cdn.com/embed/3d8a44e14716c381c0ededbf518060ad",
+      "20": "https://getplay-cdn.com/embed/b5b1327e1edee75d4e9f5f0d29077bb7",
+      "21": "https://getplay-cdn.com/embed/e97653e338365afbd78426a6af6d9e6d",
+      "22": "https://getplay-cdn.com/embed/88d02d86a4d6bab15cd4a294228a379b"
     },
     "languages": [
       "Thai (พากย์ไทย)"
     ],
-    "id": "24hdx-103271",
-    "postId": "103271",
-    "originalUrl": "https://24-hdx.net/surviving-hurricane-otis-2026/"
+    "id": "wow-112245",
+    "postId": "112245",
+    "originalUrl": "https://wow-drama.com/vow-of-autumn-2026/"
   },
   {
-    "titleTh": "เดอะ ฟลอลิส The Florist (2026)",
-    "titleEn": "เดอะ ฟลอลิส The Florist (2026)",
+    "titleTh": "Kidnap Game (2026) เกมลักพาตัว",
+    "titleEn": "Kidnap Game (2026) เกมลักพาตัว",
     "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%9F%E0%B8%A5%E0%B8%AD%E0%B8%A5%E0%B8%B4%E0%B8%AA-The-Florist-2026-e1792698890402.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%9F%E0%B8%A5%E0%B8%AD%E0%B8%A5%E0%B8%B4%E0%B8%AA-The-Florist-2026-e1792698890402.png",
-    "videoUrl": "https://weplayhls.xyz/embed/WwuNo_HV-yxIv",
+    "poster": "images/clean_posters/wow-108505.jpg",
+    "backdrop": "images/clean_posters/wow-108505.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/015b662d5ae8efdc674d81357be1384e",
     "sourceType": "embed",
-    "description": "เรื่องย่อ เดอะ ฟลอลิส The Florist นักจัดสวนผู้เงียบขรึมซึ่งซ่อนชีวิตลับในฐานะมือที่อาจเป็นอันตรายสุด",
-    "rating": 4.8,
+    "description": "ซีรี่ส์ญี่ปุ่น Kidnap Game (2026) เกมลักพาตัว คน 7 คนจาก 7 เมืองทั่วเอเชียต้องตกเป็นผู้เล่นในเกมลักพาตัวที่ไม่มีใครรู้จุดประสงค์พวกเขา",
+    "rating": 8.7,
     "genres": [
-      "24HDX",
       "พากย์ไทย",
-      "4.8⭐",
-      "หนังปี 2026"
+      "ซีรีส์ญี่ปุ่น",
+      "ซีรีส์ญี่ปุ่น พากย์ไทย",
+      "ซีรีส์ใหม่ 2026"
     ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/yCVm-eftbos",
+    "duration": "ซีรีส์ 6 ตอนจบ",
+    "trailerUrl": "",
     "cast": [],
-    "source": "24HDX",
+    "source": "WOW-DRAMA",
     "episodes": [
-      "เต็มเรื่อง"
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6"
     ],
     "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/WwuNo_HV-yxIv"
+      "1": "https://getplay-cdn.com/embed/015b662d5ae8efdc674d81357be1384e",
+      "2": "https://getplay-cdn.com/embed/9c5c99e3d04ef46cd422ea470615a803",
+      "3": "https://getplay-cdn.com/embed/d2cd70823742a283e775641229fc905c",
+      "4": "https://getplay-cdn.com/embed/203d276cff9e40a91a14fca858a2a24d",
+      "5": "https://getplay-cdn.com/embed/665de9cdf3f8ec63e2d3c17b79fd69e5",
+      "6": "https://getplay-cdn.com/embed/d69dd4ccd540c25b28414b030ff20e10"
     },
     "languages": [
       "Thai (พากย์ไทย)"
     ],
-    "id": "24hdx-103237",
-    "postId": "103237",
-    "originalUrl": "https://24-hdx.net/the-florist-2026/"
+    "id": "wow-108505",
+    "postId": "108505",
+    "originalUrl": "https://wow-drama.com/kidnap-game-2026/"
   },
   {
-    "titleTh": "Thai Fighters (2026) สิงห์เหนือ เสือใต้",
-    "titleEn": "Thai Fighters (2026) สิงห์เหนือ เสือใต้",
+    "titleTh": "Merry Berry Love (2026)",
+    "titleEn": "Merry Berry Love (2026)พากย์ไทยEP.1-10",
     "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Thai-Fighters-2026-%E0%B8%AA%E0%B8%B4%E0%B8%87%E0%B8%AB%E0%B9%8C%E0%B9%80%E0%B8%AB%E0%B8%99%E0%B8%B7%E0%B8%AD-%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B8%AD%E0%B9%83%E0%B8%95%E0%B9%89-e1792698752425.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Thai-Fighters-2026-%E0%B8%AA%E0%B8%B4%E0%B8%87%E0%B8%AB%E0%B9%8C%E0%B9%80%E0%B8%AB%E0%B8%99%E0%B8%B7%E0%B8%AD-%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B8%AD%E0%B9%83%E0%B8%95%E0%B9%89-e1792698752425.png",
-    "videoUrl": "https://weplayhls.xyz/embed/mhHEjdy_K-meL",
+    "poster": "images/clean_posters/gs-133399.jpg",
+    "backdrop": "images/clean_posters/gs-133399.jpg",
+    "videoUrl": "https://torbo007.com/embed/8d5002ae882a379006e8082423be9277",
     "sourceType": "embed",
-    "description": "เรื่องย่อ Thai Fighters (2026) สิงห์เหนือ เสือใต้ ภาพยนตร์แอ็คชั่นสุดมันส์เรื่องนี้มีฉากหลังอยู่ในภาคกลางของประเทศไทย",
-    "rating": 4.5,
+    "description": "เรื่องย่อ- Merry Berry Love เมื่อชีวิตที่เคยรุ่งโรจน์ต้องพังทลายลงในชั่วข้ามคืน อี ยูบิน นักออกแบบพื้นที่ชาวเกาหลีใต้ผู้ประสบความสำเร็จ จึงตัดสินใจเดินทางมายังเกาะเล็ก ๆ อันเงียบสงบในประเทศญี่ปุ่น เพื่อเริ่มต้นชีวิตใหม่อีกครั้ง ที่นั่นเขาได้พบกับ ชิราฮามะ คาริน หญิงสาวชาวสวนผู้มุ่งมั่นทุ่มเทให้กับการปลูกสตรอว์เบอร์รี แม้ต้องเผชิญกับโรคลึกลับที่คอยบั่นทอนร่างกายของเธอ แต่แล้วเมื่อทั้งสองได้มาพบกันอีกครั้ง ต่างได้เติบโตมาจากวัฒนธรรมกลับเริ่มต้นมาด้วยความเข้าใจผิด จนนำไปสู่เรื่องราวความวุ่นวาย ที่ค่อยๆเปลี่ยนเป็นความสัมพันธ์ของทั้งคู่ จากคนแปลกหน้าที่เจอหน้ากับทีไรต้องมีเรื่องทุกครั้ง ทุกอย่างจึงเริ่มกลายเป็นคนที่เริ่มเข้ามาเติมเต็มความรู้สึกของกันและในท่ามกลางบรรยากาศอันแสนงดงาม พร้อมการปลูกไร่สตรอว์เบอร์รีที่เต็มไปด้วยความหวัง แต่ในขณะเดียวกันนั้น ปาร์ค คูนัม ชายหนุ่มที่เดินทางเข้ามาอยู่ในเกาะแห่งนี้ ต่างได้ตัดสินใจเข้ามาปักหลักอยู่ต่อพร้อมตกหลุมรัก มิซึโนะ มาริ สามผู้รักในการอ่านไพ่ทาโรต์ที่สามารถ เข้ามาทำนายเรื่องราวความรักแก่ผู้อื่นได้ แต่กลับไม่สามารถคาดเดาเส้นทางชีวิตของจนเองได้อย่างเช่นเดี่ยวกัน แต่สุดท้ายแล้วชีวิตของคนทั้งสองจะลงเองกันอย่างไปเราไปรับชมกันต่อได้ที่ ดูซีรี่ย์G4",
+    "rating": 8.8,
     "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "4.5⭐",
-      "หนังปี 2026"
+      "ดูซีรี่ย์พากย์ไทย",
+      "ซีรีส์แนะนำใหม่ 2026",
+      "พากย์ไทย"
     ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/gnJPdwvNY3U",
+    "duration": "ซีรีส์ 10 ตอนจบ",
+    "trailerUrl": "",
     "cast": [],
-    "source": "24HDX",
+    "source": "GOSERIES4K",
     "episodes": [
-      "เต็มเรื่อง"
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8",
+      "ตอนที่ 9",
+      "ตอนที่ 10"
     ],
     "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/mhHEjdy_K-meL"
+      "1": "https://torbo007.com/embed/8837bb6ead41eab1173aa817057f189a",
+      "2": "https://torbo007.com/embed/d5b3ef7bdec36faaf5cb4bda3db22bb7",
+      "3": "https://torbo007.com/embed/6673ee9ddcc467527c30fc8cd9b1cbe3",
+      "4": "https://torbo007.com/embed/eb3a3bc07c3cbfb97f4286e88c115c56",
+      "5": "https://torbo007.com/embed/5b752d735d49b79eff1096f705266033",
+      "6": "https://torbo007.com/embed/f2238ab3a14f286678311cb49ff737b7",
+      "7": "https://torbo007.com/embed/6fa6678e05b3c071405a2ba07380e185",
+      "8": "https://torbo007.com/embed/d8842a6ce7c0bcff4932ae89755e6652",
+      "9": "https://torbo007.com/embed/bccccda236567d7e4488dab6cdaa14b4",
+      "10": "https://torbo007.com/embed/5df42652de7b9091e4686415cb476de1"
     },
     "languages": [
       "Thai (พากย์ไทย)"
     ],
-    "id": "24hdx-103233",
-    "postId": "103233",
-    "originalUrl": "https://24-hdx.net/thai-fighters-2026/"
+    "id": "gs-133399",
+    "postId": "133399",
+    "originalUrl": "https://goseries4k.com/merry-berry-love/"
   },
   {
-    "titleTh": "Bad Apples (2025) แอปเปิ้ลเน่า",
-    "titleEn": "Bad Apples (2025) แอปเปิ้ลเน่า",
-    "year": 2025,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Bad-Apples-2025-%E0%B9%81%E0%B8%AD%E0%B8%9B%E0%B9%80%E0%B8%9B%E0%B8%B4%E0%B9%89%E0%B8%A5%E0%B9%80%E0%B8%99%E0%B9%88%E0%B8%B2-e1792698788746.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Bad-Apples-2025-%E0%B9%81%E0%B8%AD%E0%B8%9B%E0%B9%80%E0%B8%9B%E0%B8%B4%E0%B9%89%E0%B8%A5%E0%B9%80%E0%B8%99%E0%B9%88%E0%B8%B2-e1792698788746.png",
-    "videoUrl": "https://weplayhls.xyz/embed/5V-KHqCmb_BDa",
+    "titleTh": "The Second Signal สัญญาณลับจากอดีต (2026)",
+    "titleEn": "The Second Signal สัญญาณลับจากอดีต (2026)",
+    "year": 2026,
+    "poster": "images/clean_posters/gs-136661.jpg",
+    "backdrop": "images/clean_posters/gs-136661.jpg",
+    "videoUrl": "https://torbo007.com/embed/a960e1dd4f62861b9e358bc9f49b77b7",
     "sourceType": "embed",
-    "description": "เรื่องย่อ ภาพยนตร์เรื่อง Bad Apples (2025) เล่าเรื่องราวของมาเรีย สเปนเซอร์ (รับบทโดย เซอร์ชา โรแนน) ครูประถมที่เหนื่อยล้า ซึ่งบังเอิญลักพาตัวและขังแดนนี่",
-    "rating": 5.5,
+    "description": "เรื่องย่อ-สัญญาณลับจากอดีต The Second Signal\r\n  เมื่อนักวิเคราะห์หนุ่งอย่าง พัคแฮยอง และ ชาซูฮยอน ตำรวจหญิงผู้มีประสบการณ์ ทั้งสองจึงต้องกลับมาสานต่อเรื่องราว ที่เกี่ยวข้องกับพันกับอดีตอีกครั้ง จากวิทยุสื่อสารปริศนาที่เคยเชื่อมโยงคนต่างช่วงเวลากลับมาส่งสัญญาณอีกครั้ง เพียงเพราะเรื่องราวการติดต่อข้ามเวลาที่เคยช่วยให้พวกเขาเขาคลี่คลายคดีเลือดเย็น และพร้อมที่จะเปลี่ยนแปลงชะตากรรมของผู้คน ที่กำลังนำทางไปสู่เหตุการณ์ครั้งใหม่ แต่การกลับมาของพวกเขากลับเป็นสัญญาณและจุดเริ่มต้น ที่ได้มอบจุดจบอย่างที่พวกเขาไม่เคนคาดคิดกันมาก่อน ต่างกันนั้น เบกึมจู ชายหนุ่มจากอดีตที่เข้ามามีส่วนเกี่ยวข้อง กับเหตุการณ์ครั้งนี้ ที่กลับกลายเป็นกุญแจครั้งสำคัญกับเรื่องราวอันซับซ้อนมากขึ้นเรื่อยๆ จากเรื่องราวในอดีตที่สื่อถึงเรื่องราวในปัญจุบันที่เริ่มถูกเชื่อมโยงหากันอีกครั้ง สุดท้ายแล้วซีรี่ย์เรื่องนี้จะจบลงอย่างไรเราไปรับชมกันต่อได้ที่ ดูซีรี่ย์G4\r\n",
+    "rating": 8.8,
     "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "5.5⭐",
-      "หนังปี 2025"
+      "ดูซีรี่ย์พากย์ไทย",
+      "ซีรีส์แนะนำใหม่ 2026",
+      "พากย์ไทย"
     ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/4nhu80EmVQE",
+    "duration": "ซีรีส์ 2 ตอนจบ",
+    "trailerUrl": "",
     "cast": [],
-    "source": "24HDX",
+    "source": "GOSERIES4K",
     "episodes": [
-      "เต็มเรื่อง"
+      "ตอนที่ 1",
+      "ตอนที่ 2"
     ],
     "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/5V-KHqCmb_BDa"
+      "1": "https://torbo007.com/embed/a960e1dd4f62861b9e358bc9f49b77b7",
+      "2": "https://torbo007.com/embed/561ea9d0293e7e811f2dedb1dea3e9de"
     },
     "languages": [
       "Thai (พากย์ไทย)"
     ],
-    "id": "24hdx-103234",
-    "postId": "103234",
-    "originalUrl": "https://24-hdx.net/bad-apples-2025/"
+    "id": "gs-136661",
+    "postId": "136661",
+    "originalUrl": "https://goseries4k.com/the-second-signal/"
   },
   {
-    "titleTh": "The Don’s Hired Muscle Stepmom (2026) แม่เลี้ยงจอมพลังมัดใจเจ้าพ่อ",
-    "titleEn": "The Don’s Hired Muscle Stepmom (2026) แม่เลี้ยงจอมพลังมัดใจเจ้าพ่อ",
+    "titleTh": "One of a Kind Romance พี่ดาราเขาเป็นติ่งหนู",
+    "titleEn": "One of a Kind Romance พี่ดาราเขาเป็นติ่งหนู",
     "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/The-Dons-Hired-Muscle-Stepmom-2026-%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B9%80%E0%B8%A5%E0%B8%B5%E0%B9%89%E0%B8%A2%E0%B8%87%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%9E%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%A1%E0%B8%B1%E0%B8%94%E0%B9%83%E0%B8%88%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%9E%E0%B9%88%E0%B8%AD-e1792698857742.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/The-Dons-Hired-Muscle-Stepmom-2026-%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B9%80%E0%B8%A5%E0%B8%B5%E0%B9%89%E0%B8%A2%E0%B8%87%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%9E%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%A1%E0%B8%B1%E0%B8%94%E0%B9%83%E0%B8%88%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%9E%E0%B9%88%E0%B8%AD-e1792698857742.png",
-    "videoUrl": "https://weplayhls.xyz/embed/mjCJ_rIs-3RUK",
+    "poster": "images/clean_posters/wow-111910.jpg",
+    "backdrop": "images/clean_posters/wow-111910.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/1168ff9c603b5832eac63dbc2813f6ee",
     "sourceType": "embed",
-    "description": "เรื่องย่อ The Don’s Hired Muscle Stepmom (2026) แม่เลี้ยงจอมพลังมัดใจเจ้าพ่อ ข้อตกลง: มีอาเซ็นสัญญาหนึ่งปีกับซามูเอล หัวหน้าแก๊งอาชญากรผู้ทรงอิทธิพล",
-    "rating": 7.1,
+    "description": "ซีรี่ส์ One of a Kind Romance พี่ดาราเขาเป็นติ่งหนู นางเอกล้มเลิกความฝันเดิมในการเป็นนักเขียนเพื่อเป็นผู้จัดให้กับดาราอย่างพระเอก",
+    "rating": 8.7,
     "genres": [
-      "24HDX",
       "พากย์ไทย",
-      "7.1⭐",
-      "หนังปี 2026"
+      "ซีรีส์เกาหลี",
+      "ซีรีส์เกาหลี พากย์ไทย",
+      "ซีรีส์ใหม่ 2026"
     ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/zFuEFj-EzQ8",
+    "duration": "ซีรีส์ 3 ตอนจบ",
+    "trailerUrl": "",
     "cast": [],
-    "source": "24HDX",
+    "source": "WOW-DRAMA",
     "episodes": [
-      "เต็มเรื่อง"
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3"
     ],
     "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/mjCJ_rIs-3RUK"
+      "1": "https://getplay-cdn.com/embed/1168ff9c603b5832eac63dbc2813f6ee",
+      "2": "https://getplay-cdn.com/embed/15ef6e4887899232c5bdce009691f7c8",
+      "3": "https://getplay-cdn.com/embed/2a71fe085ddb62d9d5127a550acec3b1"
     },
     "languages": [
       "Thai (พากย์ไทย)"
     ],
-    "id": "24hdx-103236",
-    "postId": "103236",
-    "originalUrl": "https://24-hdx.net/the-dons-hired-muscle-stepmom-2026/"
+    "id": "wow-111910",
+    "postId": "111910",
+    "originalUrl": "https://wow-drama.com/one-of-a-kind-romance-2026/"
   },
   {
-    "titleTh": "Household Waste Disposal Expert (2026) นักกำจัดขยะครัวเรือน",
-    "titleEn": "Household Waste Disposal Expert (2026) นักกำจัดขยะครัวเรือน",
+    "titleTh": "Oh! My Guard นี่ฉันอยากมีบอดี้การ์ดหรือนี่",
+    "titleEn": "Oh! My Guard นี่ฉันอยากมีบอดี้การ์ดหรือนี่",
     "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Household-Waste-Disposal-Expert-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%81%E0%B8%B3%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%82%E0%B8%A2%E0%B8%B0%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B8%A7%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B8%99-e1792698830391.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Household-Waste-Disposal-Expert-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%81%E0%B8%B3%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%82%E0%B8%A2%E0%B8%B0%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B8%A7%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B8%99-e1792698830391.png",
-    "videoUrl": "https://weplayhls.xyz/embed/n_ufdbosr-j7t",
+    "poster": "images/clean_posters/wow-110251.jpg",
+    "backdrop": "images/clean_posters/wow-110251.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/232a57920de6c50936d40944cf8e29f5",
     "sourceType": "embed",
-    "description": "เรื่องย่อ Household Waste Disposal Expert (2026) นักกำจัดขยะครัวเรือน เรื่องย่อ: ภายนอกแล้ว เอเลน่าดูเหมือนจะเป็นแม่บ้านธรรมดาๆ ที่เรียบร้อย แต่เบื้องหลัง",
-    "rating": 6.2,
+    "description": "ซีรี่ส์ Oh! My Guard นี่ฉันอยากมีบอดี้การ์ดหรือนี่ นางเอกเข้าไปอยู่ในนิยายเรื่องโปรดของตัวเองและพยายามที่จะปกป้องพระเอกจากปัญหาต่างๆ",
+    "rating": 8.7,
     "genres": [
-      "24HDX",
       "พากย์ไทย",
-      "6.2⭐",
-      "หนังปี 2026"
+      "ซีรีส์เกาหลี",
+      "ซีรีส์เกาหลี พากย์ไทย",
+      "ซีรีส์ใหม่ 2026"
     ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/",
+    "duration": "ซีรีส์ 8 ตอนจบ",
+    "trailerUrl": "",
     "cast": [],
-    "source": "24HDX",
+    "source": "WOW-DRAMA",
     "episodes": [
-      "เต็มเรื่อง"
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8"
     ],
     "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/n_ufdbosr-j7t"
+      "1": "https://getplay-cdn.com/embed/232a57920de6c50936d40944cf8e29f5",
+      "2": "https://getplay-cdn.com/embed/a38301ea84bfc37d2a433fb49c9895db",
+      "3": "https://getplay-cdn.com/embed/4903beb5ab4ce2bd5f9798ac2d2c28f8",
+      "4": "https://getplay-cdn.com/embed/122798c2c3fa708290631395af076269",
+      "5": "https://getplay-cdn.com/embed/4b6b6b5759c9593f4fc67ea314a70a4a",
+      "6": "https://getplay-cdn.com/embed/b7eb69ceb5eb699ad6d33c11d58791d6",
+      "7": "https://getplay-cdn.com/embed/ff858e39e2ba169291cfc196332fdd5f",
+      "8": "https://getplay-cdn.com/embed/6d66301a09260d60d21997056db39c02"
     },
     "languages": [
       "Thai (พากย์ไทย)"
     ],
-    "id": "24hdx-103235",
-    "postId": "103235",
-    "originalUrl": "https://24-hdx.net/household-waste-disposal-expert-2026/"
+    "id": "wow-110251",
+    "postId": "110251",
+    "originalUrl": "https://wow-drama.com/oh-my-guard-2026/"
   },
   {
-    "titleTh": "Time Traveling Stylist (2026) ดีไซเนอร์ย้อนเวลา",
-    "titleEn": "Time Traveling Stylist (2026) ดีไซเนอร์ย้อนเวลา",
+    "titleTh": "Extraordinary Attorney Minami มินามิ ทนายอัจฉริยะ",
+    "titleEn": "Extraordinary Attorney Minami มินามิ ทนายอัจฉริยะ",
     "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Time-Traveling-Stylist-2026-%E0%B8%94%E0%B8%B5%E0%B9%84%E0%B8%8B%E0%B9%80%E0%B8%99%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A2%E0%B9%89%E0%B8%AD%E0%B8%99%E0%B9%80%E0%B8%A7%E0%B8%A5%E0%B8%B2-e1792698928971.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Time-Traveling-Stylist-2026-%E0%B8%94%E0%B8%B5%E0%B9%84%E0%B8%8B%E0%B9%80%E0%B8%99%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A2%E0%B9%89%E0%B8%AD%E0%B8%99%E0%B9%80%E0%B8%A7%E0%B8%A5%E0%B8%B2-e1792698928971.png",
-    "videoUrl": "https://weplayhls.xyz/embed/9Dte-vCWR_Ywy",
+    "poster": "images/clean_posters/wow-110522.jpg",
+    "backdrop": "images/clean_posters/wow-110522.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/b44c87d5357c3ee781ebad8b485d936e",
     "sourceType": "embed",
-    "description": "เรื่องย่อ Time Traveling Stylist (2026) ดีไซเนอร์ย้อนเวลา เป็นหนังสั้นแนวโรแมนติกเกี่ยวกับการเดินทางข้ามเวลา",
-    "rating": 3.8,
+    "description": "ซีรี่ส์ Extraordinary Attorney Minami มินามิ ทนายอัจฉริยะ นางเอกตอนนี้นั้นได้รับอคติจากผู้คนรอบข้างเพียงเพราะเธอนั้นเป็นภาวะออทิสติกสเปกตรัม",
+    "rating": 8.7,
     "genres": [
-      "24HDX",
       "พากย์ไทย",
-      "3.8⭐",
-      "หนังปี 2026"
+      "ซีรีส์ญี่ปุ่น",
+      "ซีรีส์ญี่ปุ่น พากย์ไทย",
+      "ซีรีส์ใหม่ 2026"
     ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/Rj8gs8qu2Dg",
+    "duration": "ซีรีส์ 8 ตอนจบ",
+    "trailerUrl": "",
     "cast": [],
-    "source": "24HDX",
+    "source": "WOW-DRAMA",
     "episodes": [
-      "เต็มเรื่อง"
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8"
     ],
     "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/9Dte-vCWR_Ywy"
+      "1": "https://torbo007.com/embed/dfba20fd430f6fb33a3b3a84d610eae3",
+      "2": "https://torbo007.com/embed/f668597ff8a976bc9071aa3529e1d0e3",
+      "3": "https://torbo007.com/embed/09e2fbc0ae28be0806409782b460d671",
+      "4": "https://torbo007.com/embed/319642131ef8811a4157f8d3861f98c7",
+      "5": "https://torbo007.com/embed/d5f4a6886c1f0cca552da2304bbe636d",
+      "6": "https://torbo007.com/embed/f6e4d3855a6f2fb170d1647cd8151f5b",
+      "7": "https://torbo007.com/embed/157e33ade2b80d8345ddf1d929b928a8",
+      "8": "https://torbo007.com/embed/d17accdf306ff815fcc6874f1e3841ea"
     },
     "languages": [
       "Thai (พากย์ไทย)"
     ],
-    "id": "24hdx-103238",
-    "postId": "103238",
-    "originalUrl": "https://24-hdx.net/time-traveling-stylist-2026/"
+    "id": "wow-110522",
+    "postId": "110522",
+    "originalUrl": "https://wow-drama.com/extraordinary-attorney-minami-2026/"
   },
   {
-    "titleTh": "Therapy Done Right (2026) นักบำบัดนอกตำรา",
-    "titleEn": "Therapy Done Right (2026) นักบำบัดนอกตำรา",
+    "titleTh": "Blade Runner 2099 (2026)",
+    "titleEn": "Blade Runner 2099 (2026) พากย์ไทย EP.1-8",
     "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Therapy-Done-Right-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%9A%E0%B8%B3%E0%B8%9A%E0%B8%B1%E0%B8%94%E0%B8%99%E0%B8%AD%E0%B8%81%E0%B8%95%E0%B8%B3%E0%B8%A3%E0%B8%B2-e1792595590271.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Therapy-Done-Right-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%9A%E0%B8%B3%E0%B8%9A%E0%B8%B1%E0%B8%94%E0%B8%99%E0%B8%AD%E0%B8%81%E0%B8%95%E0%B8%B3%E0%B8%A3%E0%B8%B2-e1792595590271.png",
-    "videoUrl": "https://weplayhls.xyz/embed/QCxU-NWJ8k_w1",
+    "poster": "images/clean_posters/gs-136599.jpg",
+    "backdrop": "images/clean_posters/gs-136599.jpg",
+    "videoUrl": "https://torbo007.com/embed/4c69f50f80b14c82480faeb46ad8b245",
     "sourceType": "embed",
-    "description": "เรื่องย่อ Therapy Done Right (2026) นักบำบัดนอกตำรา นักจิตวิเคราะห์ชื่อดังผู้ผิดหวังกับการบำบัดแบบดั้งเดิม เริ่มเข้าไปแทรกแซงชีวิตของคนไข้โดยไม่ให้ใครรู้",
-    "rating": 6.2,
+    "description": "เรื่องย่อ-Blade Runner 2099 (2026)\r\n เรื่องราวเริ่มต้นขึ้นกับ “โครา” หญิงสาวที่พยายามหลบหนีจากอดีตอันเลวร้ายและมองหาหนทางเริ่มต้นชีวิตใหม่อีกครั้ง เธอตัดสินใจรับตัวตนใหม่ในฐานะ “เบลดรันเนอร์” เจ้าหน้าที่ผู้มีหน้าที่ไล่ล่าเหล่า “เรพลิแคนต์” สิ่งมีชีวิตสังเคราะห์ที่หลบหนีออกจากระบบ ทว่าระหว่างปฏิบัติภารกิจ เธอกลับได้พบกับ “โอลเวน” เรพลิแคนต์ที่กำลังเผชิญหน้ากับช่วงเวลาสุดท้ายของชีวิต ทั้งสองต้องร่วมมือกันออกตามล่าเหล่าเรพลิแคนต์ที่หายตัวไปอย่างเป็นปริศนา แต่ยิ่งสืบค้นมากเท่าไหร่ ภารกิจที่ดูเหมือนเป็นเพียงการตามจับผู้หลบหนีกลับกลายเป็นจุดเริ่มต้นของการเปิดโปงความลับครั้งใหญ่ พวกเธอค่อย ๆ ค้นพบเบื้องหลังอันดำมืดของโลกที่เต็มไปด้วยการควบคุม การหลอกลวง และความทะเยอทะยานของผู้มีอำนาจ ซึ่งอาจส่งผลกระทบต่ออนาคตของผู้คนทั้งเมือง ท่ามกลางอันตรายที่รายล้อม ความจริงเกี่ยวกับอดีตและตัวตนของแต่ละคนเริ่มถูกเปิดเผย ขณะที่เส้นแบ่งระหว่างมนุษย์กับสิ่งประดิษฐ์ก็ค่อย ๆ เลือนหายไป เมื่อความไว้วางใจกลายเป็นสิ่งที่หาได้ยาก โคราและโอลเวนจะสามารถค้นพบความจริงที่ถูกปกปิดไว้ และเอาชีวิตรอดจากโลกที่เต็มไปด้วยความลับและอันตรายครั้งนี้ได้หรือไม่? \r\n",
+    "rating": 8.8,
     "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "6.2⭐",
-      "หนังปี 2026"
+      "ดูซีรี่ย์พากย์ไทย",
+      "ซีรีส์แนะนำใหม่ 2026",
+      "พากย์ไทย"
     ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/vZN90Dx2Ctk",
+    "duration": "ซีรีส์ 1 ตอนจบ",
+    "trailerUrl": "",
     "cast": [],
-    "source": "24HDX",
+    "source": "GOSERIES4K",
     "episodes": [
-      "เต็มเรื่อง"
+      "ตอนที่ 1"
     ],
     "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/QCxU-NWJ8k_w1"
+      "1": "https://torbo007.com/embed/4c69f50f80b14c82480faeb46ad8b245"
     },
     "languages": [
       "Thai (พากย์ไทย)"
     ],
-    "id": "24hdx-103116",
-    "postId": "103116",
-    "originalUrl": "https://24-hdx.net/therapy-done-right-2026/"
+    "id": "gs-136599",
+    "postId": "136599",
+    "originalUrl": "https://goseries4k.com/blade-runner-2099/"
   },
   {
-    "titleTh": "Seriously Single Too (2026) สาวโสดสนิทเหมือนกัน",
-    "titleEn": "Seriously Single Too (2026) สาวโสดสนิทเหมือนกัน",
+    "titleTh": "The Perfect Lie (2026) รักซ่อนลวง",
+    "titleEn": "The Perfect Lie (2026) รักซ่อนลวงพากย์ไทย",
     "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Seriously-Single-Too-2026-%E0%B8%AA%E0%B8%B2%E0%B8%A7%E0%B9%82%E0%B8%AA%E0%B8%94%E0%B8%AA%E0%B8%99%E0%B8%B4%E0%B8%97%E0%B9%80%E0%B8%AB%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%99%E0%B8%81%E0%B8%B1%E0%B8%99-e1792595636362.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Seriously-Single-Too-2026-%E0%B8%AA%E0%B8%B2%E0%B8%A7%E0%B9%82%E0%B8%AA%E0%B8%94%E0%B8%AA%E0%B8%99%E0%B8%B4%E0%B8%97%E0%B9%80%E0%B8%AB%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%99%E0%B8%81%E0%B8%B1%E0%B8%99-e1792595636362.png",
-    "videoUrl": "https://weplayhls.xyz/embed/hqhaHP-7_uu8Z",
+    "poster": "images/clean_posters/wow-110770.jpg",
+    "backdrop": "images/clean_posters/wow-110770.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/82799988f1be213ff49da2e0a86dcd49",
     "sourceType": "embed",
-    "description": "เรื่องย่อ Seriously Single Too (2026) สาวโสดสนิทเหมือนกัน ดีเนโอและโนนี เพื่อนสนิทวางแผนที่จะไปปาร์ตี้ด้วยกัน",
-    "rating": 3.4,
+    "description": "ซีรี่ส์ The Perfect Lie รักซ่อนลวงพากย์ไทยพระเอกตอนนี้ระแวงนางเอกไม่เหมือนแรกเจอเพราะว่าทั้งคู่นั้นดันมีความทรงจำที่ไม่เหมือนกัน",
+    "rating": 8.7,
     "genres": [
-      "24HDX",
       "พากย์ไทย",
-      "3.4⭐",
-      "หนังปี 2026"
+      "ซีรีส์เกาหลี",
+      "ซีรีส์เกาหลี พากย์ไทย",
+      "ซีรีส์ใหม่ 2026"
     ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/YnsY_9q7m6U",
+    "duration": "ซีรีส์ 12 ตอนจบ",
+    "trailerUrl": "",
     "cast": [],
-    "source": "24HDX",
+    "source": "WOW-DRAMA",
     "episodes": [
-      "เต็มเรื่อง"
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8",
+      "ตอนที่ 9",
+      "ตอนที่ 10",
+      "ตอนที่ 11",
+      "ตอนที่ 12"
     ],
     "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/hqhaHP-7_uu8Z"
+      "1": "https://getplay-cdn.com/embed/82799988f1be213ff49da2e0a86dcd49",
+      "2": "https://getplay-cdn.com/embed/a23235a4149abb941d63ba0e3b156cca",
+      "3": "https://getplay-cdn.com/embed/dd09c50792a4515503f3634e8fa11ed9",
+      "4": "https://getplay-cdn.com/embed/194cf6c40db9fa44c575fa0905e6eaa8",
+      "5": "https://getplay-cdn.com/embed/ff907bc35c46f11cd814b719fc198d0b",
+      "6": "https://getplay-cdn.com/embed/43f5652657472185c5f3706107edba2e",
+      "7": "https://getplay-cdn.com/embed/33f28e0d263c6db055e2eb45201b804b",
+      "8": "https://getplay-cdn.com/embed/49d2c148ec7f242a2f582724c5a8ee80",
+      "9": "https://getplay-cdn.com/embed/29cdabe8fc77d3e88ded7c049fd98aa0",
+      "10": "https://getplay-cdn.com/embed/11f4dd665a74040b750d31e0cb37fa96",
+      "11": "https://getplay-cdn.com/embed/3e0bd74d65c4e053111cfb2b08fa9978",
+      "12": "https://getplay-cdn.com/embed/2b0452e5489568a0a34efb12ab05757a"
     },
     "languages": [
       "Thai (พากย์ไทย)"
     ],
-    "id": "24hdx-103114",
-    "postId": "103114",
-    "originalUrl": "https://24-hdx.net/seriously-single-too-2026/"
+    "id": "wow-110770",
+    "postId": "110770",
+    "originalUrl": "https://wow-drama.com/the-perfect-lie-2026/"
   },
   {
-    "titleTh": "The Silent Shock (2026) ขอโง่ต่อไม่ได้หรือไง",
-    "titleEn": "The Silent Shock (2026) ขอโง่ต่อไม่ได้หรือไง",
+    "titleTh": "Blossom in Darkness (2026) บุปผาในห้วงฝัน",
+    "titleEn": "Blossom in Darkness (2026) บุปผาในห้วงฝัน",
     "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/The-Silent-Shock-2026-%E0%B8%82%E0%B8%AD%E0%B9%82%E0%B8%87%E0%B9%88%E0%B8%95%E0%B9%88%E0%B8%AD%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%AB%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B9%84%E0%B8%87-e1792595567596.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/The-Silent-Shock-2026-%E0%B8%82%E0%B8%AD%E0%B9%82%E0%B8%87%E0%B9%88%E0%B8%95%E0%B9%88%E0%B8%AD%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%AB%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B9%84%E0%B8%87-e1792595567596.png",
-    "videoUrl": "https://weplayhls.xyz/embed/4-sjpQI1UA_8y",
+    "poster": "images/clean_posters/wow-112461.jpg",
+    "backdrop": "images/clean_posters/wow-112461.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/9b925c7f2cb59f156eed86d142b71d7a",
     "sourceType": "embed",
-    "description": "เรื่องย่อ The Silent Shock (2026) ขอโง่ต่อไม่ได้หรือไง นักจิตวิเคราะห์ชื่อดังผู้ผิดหวังกับการบำบัดแบบดั้งเดิม เริ่มเข้าไปแทรกแซงชีวิตของคนไข้โดยไม่ให้ใครรู้",
-    "rating": 7.2,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "7.2⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/wV62CYRfPCA",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/4-sjpQI1UA_8y"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103117",
-    "postId": "103117",
-    "originalUrl": "https://24-hdx.net/the-silent-shock-2026/"
-  },
-  {
-    "titleTh": "เดอะ เวท The Weight (2026)",
-    "titleEn": "เดอะ เวท The Weight (2026)",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B9%80%E0%B8%A7%E0%B8%97-The-Weight-2026-e1792595613493.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B9%80%E0%B8%A7%E0%B8%97-The-Weight-2026-e1792595613493.png",
-    "videoUrl": "https://weplayhls.xyz/embed/yhoT1-9i2_qTX",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ เดอะ เวท The Weight",
-    "rating": 6.9,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "6.9⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/7YpuMymmiJ8",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/yhoT1-9i2_qTX"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103115",
-    "postId": "103115",
-    "originalUrl": "https://24-hdx.net/the-weight-2026/"
-  },
-  {
-    "titleTh": "Love of Your Life (2026) ให้หัวใจได้รักอีกครั้ง",
-    "titleEn": "Love of Your Life (2026) ให้หัวใจได้รักอีกครั้ง",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Love-of-Your-Life-2026-%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B9%83%E0%B8%88%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%AD%E0%B8%B5%E0%B8%81%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B9%89%E0%B8%87-e1792595657542.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Love-of-Your-Life-2026-%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B9%83%E0%B8%88%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%AD%E0%B8%B5%E0%B8%81%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B9%89%E0%B8%87-e1792595657542.png",
-    "videoUrl": "https://weplayhls.xyz/embed/KlUyFI-nRF_Sf",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Love of Your Life (2026) ให้หัวใจได้รักอีกครั้ง มายา พยาบาลสาวฉลาดและมีอารมณ์ขัน ถูกดึงดูดเข้าสู่ความรักที่ลึกซึ้ง",
-    "rating": 6.9,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "6.9⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/3CfrxV2GyZ0",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/KlUyFI-nRF_Sf"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103113",
-    "postId": "103113",
-    "originalUrl": "https://24-hdx.net/love-of-your-life-2026/"
-  },
-  {
-    "titleTh": "ล้างมือให้สะอาด Clean Hands (2026)",
-    "titleEn": "ล้างมือให้สะอาด Clean Hands (2026)",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%A5%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%AA%E0%B8%B0%E0%B8%AD%E0%B8%B2%E0%B8%94-Clean-Hands-2026-e1792595677600.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%A5%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%AA%E0%B8%B0%E0%B8%AD%E0%B8%B2%E0%B8%94-Clean-Hands-2026-e1792595677600.png",
-    "videoUrl": "https://weplayhls.xyz/embed/J5_y-fMBbx18t",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ ล้างมือให้สะอาด Clean Hands เรื่องนี้บอกเล่าเรื่องราวที่เกิดขึ้นในชีวิตจริงของเควิน",
-    "rating": 6.0,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "6.0⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/ym6pyc4r3xc",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/J5_y-fMBbx18t"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103112",
-    "postId": "103112",
-    "originalUrl": "https://24-hdx.net/clean-hands-2026/"
-  },
-  {
-    "titleTh": "Hot Wheels Let’s Race Attack of the T Rex (2026) ซิ่งสุดใจให้ถึงฝัน!",
-    "titleEn": "Hot Wheels Let’s Race Attack of the T-Rex (2026) ซิ่งสุดใจให้ถึงฝัน!",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Hot-Wheels-Lets-Race-Attack-of-the-T-Rex-2026-%E0%B8%8B%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B9%83%E0%B8%88%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%96%E0%B8%B6%E0%B8%87%E0%B8%9D%E0%B8%B1%E0%B8%99-e1792595699364.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Hot-Wheels-Lets-Race-Attack-of-the-T-Rex-2026-%E0%B8%8B%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B9%83%E0%B8%88%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%96%E0%B8%B6%E0%B8%87%E0%B8%9D%E0%B8%B1%E0%B8%99-e1792595699364.png",
-    "videoUrl": "https://weplayhls.xyz/embed/2Tl-oIJ7_sQkp",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Hot Wheels Let’s Race Attack of the T-Rex (2026) ซิ่งสุดใจให้ถึงฝัน! ทีเร็กซ์ยักษ์เริ่มตื่นขึ้นมาใต้โรงจอดรถ Ultimate Garage และคุกคามเมือง Hot",
-    "rating": 7.5,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "7.5⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/EnDez_YpcHY",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/2Tl-oIJ7_sQkp"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103111",
-    "postId": "103111",
-    "originalUrl": "https://24-hdx.net/hot-wheels-lets-race-attack-of-the-t-rex-2026/"
-  },
-  {
-    "titleTh": "Where the Mask Ends (2026) ปลดหน้ากาก",
-    "titleEn": "Where the Mask Ends (2026) ปลดหน้ากาก",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-109607.jpg",
-    "backdrop": "images/clean_posters/wow-109607.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/e5a1232e0273d7039c4fe2b00ccc4a3a",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ Where the Mask Ends (2026) ปลดหน้ากาก นางเอกในตอนนี้นั้นพยายามเอาตัวเองให้รอดจากจวนตระกูลพระเอกเพราะทุกอย่างเต็มไปด้วยการแข่งขัน",
+    "description": "ซีรี่ส์ Blossom in Darkness (2026) บุปผาในห้วงฝัน พระเอกในตอนนี้นั้นถูกผู้คนเข้าใจผิดว่าเป็นจอมมารที่ชั่วร้ายและถูกปิดผนึกเอาไว้ต้องติดตาม",
     "rating": 8.7,
     "genres": [
       "พากย์ไทย",
@@ -1527,692 +877,154 @@ window.movies = [
       "ตอนที่ 30"
     ],
     "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/e5a1232e0273d7039c4fe2b00ccc4a3a",
-      "2": "https://getplay-cdn.com/embed/3185bfbd2130c2092857bc03a2782a4f",
-      "3": "https://getplay-cdn.com/embed/bd754969b8604447ef257fa17723034e",
-      "4": "https://getplay-cdn.com/embed/80d242ffaad76b891d4f3863741356b6",
-      "5": "https://getplay-cdn.com/embed/93fa0c6100bdc6595a402b2f5f61c76f",
-      "6": "https://getplay-cdn.com/embed/b9ae3e0471a5abbbcebfaefbc076571b",
-      "7": "https://getplay-cdn.com/embed/e75de7ca2550c3fa4c7319fef5ef2b8d",
-      "8": "https://getplay-cdn.com/embed/b196a658858ef66198dc0058a66214e4",
-      "9": "https://getplay-cdn.com/embed/c1822c7f7d8ee9a81136902084a6593d",
-      "10": "https://getplay-cdn.com/embed/8ffffa0d5e259904170dbc820fb6cf1a",
-      "11": "https://getplay-cdn.com/embed/34353c4efaae3ff67411e6dbfde5516a",
-      "12": "https://getplay-cdn.com/embed/9b7d975010392e73dcfa804adb810a61",
-      "13": "https://getplay-cdn.com/embed/424ff0db3c30a4bdd315069645f86994",
-      "14": "https://getplay-cdn.com/embed/0d8c0fc05e14c84c6596679be959ba30",
-      "15": "https://getplay-cdn.com/embed/f2688aa5f24254ca0f60753a70d8d3f5",
-      "16": "https://getplay-cdn.com/embed/32d80277735c89cf37cb81c769051a10",
-      "17": "https://getplay-cdn.com/embed/c6a16413993c76531baa854320c5ba1a",
-      "18": "https://getplay-cdn.com/embed/1d0928d3927a44d5e1915a618e720b61",
-      "19": "https://getplay-cdn.com/embed/555e98da02c7a66f0b125452f8bf07d4",
-      "20": "https://getplay-cdn.com/embed/80182ed680bd91c9814284925fe04f5b",
-      "21": "https://getplay-cdn.com/embed/bfb68fc6b05ecd2b8808568937991d02",
-      "22": "https://getplay-cdn.com/embed/7eaf90eb6c6d8f7d159bde9e0ac759d1",
-      "23": "https://getplay-cdn.com/embed/b1eb9642e555d2805796a2191cc95752",
-      "24": "https://getplay-cdn.com/embed/b4082816b8765bdd98fba708af02e6f6",
-      "25": "https://getplay-cdn.com/embed/630e4ae4b58ddfb2366cc56e577aa404",
-      "26": "https://getplay-cdn.com/embed/29a44355227fe4b308270bc788ea0e3d",
-      "27": "https://getplay-cdn.com/embed/0e6c4b0d27581bebcf19277f344be9ba",
-      "28": "https://getplay-cdn.com/embed/26e7a399d7ecabc7b66622ac21ffb5b0",
-      "29": "https://getplay-cdn.com/embed/37b43a228417f9b8132ad0bca76d6aa5",
-      "30": "https://getplay-cdn.com/embed/7d4f854735cce7c66429053132b95358"
+      "1": "https://getplay-cdn.com/embed/9b925c7f2cb59f156eed86d142b71d7a",
+      "2": "https://getplay-cdn.com/embed/8eb7fb4057f30189602850db3318f097",
+      "3": "https://getplay-cdn.com/embed/8d78246b4c5ce5c71c023a1f82bbb432",
+      "4": "https://getplay-cdn.com/embed/87331c711381865a500706a2c7d7a9a7",
+      "5": "https://getplay-cdn.com/embed/69a839053cc07d9842048e58170b34b4",
+      "6": "https://getplay-cdn.com/embed/ed880e016b40eed2b5b7f1cfb2d08c6c",
+      "7": "https://getplay-cdn.com/embed/f65d89d5a19b4ce592d50c5ce05343bd",
+      "8": "https://getplay-cdn.com/embed/162ef2da616ceeb76c1b2d5fe51276c4",
+      "9": "https://getplay-cdn.com/embed/30951578bb6128ffa29c4c209ef48849",
+      "10": "https://getplay-cdn.com/embed/53f82427e0c76e83bbd257dc0a9959a3",
+      "11": "https://getplay-cdn.com/embed/0336347771fbb5c60f6b96b1330f5952",
+      "12": "https://getplay-cdn.com/embed/01e292240580f503c297e071d2acbba0",
+      "13": "https://getplay-cdn.com/embed/c80e249939e7dac2f2c80607429092b6",
+      "14": "https://getplay-cdn.com/embed/f7cfa67bf3cdeb8036d24c7f0013e1d4",
+      "15": "https://getplay-cdn.com/embed/c96957643b0e5cf8f28d5d9c3d80c6f4",
+      "16": "https://getplay-cdn.com/embed/841dfde28005d616f2007dd0af5c9860",
+      "17": "https://getplay-cdn.com/embed/a4ff5d6b37ea0039f6ec924cf9cc94a7",
+      "18": "https://getplay-cdn.com/embed/d07993f6c5998f819a5448405f048346",
+      "19": "https://getplay-cdn.com/embed/c9f14e3531f68955af2c72c4491ce324",
+      "20": "https://getplay-cdn.com/embed/d49339a86ca545ced6eda7cb056162fe",
+      "21": "https://getplay-cdn.com/media/files/9b4df2aed060",
+      "22": "https://getplay-cdn.com/embed/1924fb95e6685cbfc369ce2751af31f2",
+      "23": "https://getplay-cdn.com/embed/619efa544938f19024ad0d5465e61698",
+      "24": "https://getplay-cdn.com/embed/8423a7b32660f151d21d7a6da5ff9607",
+      "25": "https://getplay-cdn.com/embed/c45fba7321b8a192484a5a9b910623a8",
+      "26": "https://getplay-cdn.com/embed/d1ace5cd58b707a8ab9ac183d65bca54",
+      "27": "https://getplay-cdn.com/embed/af711f0bbe1271a660dac74b0ed45823",
+      "28": "https://getplay-cdn.com/embed/c60ee710d188234674ca11dc58fe1f08",
+      "29": "https://getplay-cdn.com/embed/de5d0ff22f3a2c01f9c9e5413ecbd9df",
+      "30": "https://getplay-cdn.com/embed/9daac9cb2d8420f92ce345c767662954"
     },
     "languages": [
       "Thai (พากย์ไทย)"
     ],
-    "id": "wow-109607",
-    "postId": "109607",
-    "originalUrl": "https://wow-drama.com/where-the-mask-ends-2026/"
+    "id": "wow-112461",
+    "postId": "112461",
+    "originalUrl": "https://wow-drama.com/blossom-in-darkness-2026/"
   },
   {
-    "titleTh": "Lego Friends Heartlake the Musical (2026) เลโก้ เฟรนส์ ฮาร์ทเลค เดอะมิวสิคัล",
-    "titleEn": "Lego Friends Heartlake the Musical (2026) เลโก้ เฟรนส์ ฮาร์ทเลค เดอะมิวสิคัล",
+    "titleTh": "MobLand ม็อบแลนด์ (2026)",
+    "titleEn": "MobLand ม็อบแลนด์ (2026)",
     "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Lego-Friends-Heartlake-the-Musical-2026-%E0%B9%80%E0%B8%A5%E0%B9%82%E0%B8%81%E0%B9%89-%E0%B9%80%E0%B8%9F%E0%B8%A3%E0%B8%99%E0%B8%AA%E0%B9%8C-%E0%B8%AE%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%97%E0%B9%80%E0%B8%A5%E0%B8%84-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%B4%E0%B8%A7%E0%B8%AA%E0%B8%B4%E0%B8%84%E0%B8%B1%E0%B8%A5-e1792512464496.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Lego-Friends-Heartlake-the-Musical-2026-%E0%B9%80%E0%B8%A5%E0%B9%82%E0%B8%81%E0%B9%89-%E0%B9%80%E0%B8%9F%E0%B8%A3%E0%B8%99%E0%B8%AA%E0%B9%8C-%E0%B8%AE%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%97%E0%B9%80%E0%B8%A5%E0%B8%84-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%B4%E0%B8%A7%E0%B8%AA%E0%B8%B4%E0%B8%84%E0%B8%B1%E0%B8%A5-e1792512464496.png",
-    "videoUrl": "https://weplayhls.xyz/embed/T-vTDOT5A_DUn",
+    "poster": "images/clean_posters/mobland____________2026.jpg",
+    "backdrop": "images/clean_posters/mobland____________2026.jpg",
+    "videoUrl": "https://torbo007.com/embed/bced97b63f9f325611752b80e88e8acb",
     "sourceType": "embed",
-    "description": "เรื่องย่อ Lego Friends Heartlake the Musical (2026) เลโก้ เฟรนส์ ฮาร์ทเลค เดอะมิวสิคัล เรื่องราวเล่าถึงเด็กหญิงคนหนึ่งที่สร้างโลกขึ้นมาจากตัวต่อเลโก้",
-    "rating": 8.2,
+    "description": "ดูซีรีส์ MobLand ม็อบแลนด์ (2026) อัปเดตใหม่ล่าสุด พากย์ไทยคมชัดระดับ Full HD",
+    "rating": 8.9,
     "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "8.2⭐",
-      "หนังปี 2026"
+      "ซีรีส์",
+      "ดราม่า",
+      "พากย์ไทย"
     ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/sHOPsEww7yg",
-    "cast": [],
-    "source": "24HDX",
+    "duration": "ซีรีส์ 10 ตอนจบ",
+    "trailerUrl": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+    "cast": [
+      "นักแสดงนำคุณภาพ"
+    ],
+    "source": "GOSERIES4K",
+    "sourcePageUrl": "https://goseries4k.com/mobland/",
     "episodes": [
-      "เต็มเรื่อง"
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8",
+      "ตอนที่ 9",
+      "ตอนที่ 10"
     ],
     "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/T-vTDOT5A_DUn"
+      "1": "https://torbo007.com/embed/bced97b63f9f325611752b80e88e8acb",
+      "2": "https://torbo007.com/embed/3b1440d6a5e8640ac80b1ec080af934b",
+      "3": "https://torbo007.com/embed/e5b4f97fcd901606db7cb0b24a10cf22",
+      "4": "https://torbo007.com/embed/ef1fe87082a7f66f154867dc79e885aa",
+      "5": "https://torbo007.com/embed/e0a63001defd3ff552972a4beb1cbe5b",
+      "6": "https://torbo007.com/embed/9454265ef1d87f4e520d0f56948039c2",
+      "7": "https://torbo007.com/embed/798541b4c0f08c1f5d02d04bc359b7dd",
+      "8": "https://torbo007.com/embed/c6342beba40369f5f2e443a948a2b741",
+      "9": "https://torbo007.com/embed/0aa603029cdef115844f69d765c6e48b",
+      "10": "https://torbo007.com/embed/4ae8f653c083bd53d456c2bf3cbe472a"
     },
     "languages": [
       "Thai (พากย์ไทย)"
     ],
-    "id": "24hdx-103036",
-    "postId": "103036",
-    "originalUrl": "https://24-hdx.net/lego-friends-heartlake-the-musical-2026/"
+    "id": "g4-548"
   },
   {
-    "titleTh": "Runner (2026) พี่บึ้ก…โคตรคน ชนนรก",
-    "titleEn": "Runner (2026) พี่บึ้ก…โคตรคน ชนนรก",
+    "titleTh": "PRIDE AND PREJUDICE สาวทรงเสน่ห์ (2026)",
+    "titleEn": "PRIDE AND PREJUDICE สาวทรงเสน่ห์ (2026) พากย์ไทย EP.1-6",
     "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Runner-2026-%E0%B8%9E%E0%B8%B5%E0%B9%88%E0%B8%9A%E0%B8%B6%E0%B9%89%E0%B8%81%E2%80%A6%E0%B9%82%E0%B8%84%E0%B8%95%E0%B8%A3%E0%B8%84%E0%B8%99-%E0%B8%8A%E0%B8%99%E0%B8%99%E0%B8%A3%E0%B8%81-e1792512498137.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Runner-2026-%E0%B8%9E%E0%B8%B5%E0%B9%88%E0%B8%9A%E0%B8%B6%E0%B9%89%E0%B8%81%E2%80%A6%E0%B9%82%E0%B8%84%E0%B8%95%E0%B8%A3%E0%B8%84%E0%B8%99-%E0%B8%8A%E0%B8%99%E0%B8%99%E0%B8%A3%E0%B8%81-e1792512498137.png",
-    "videoUrl": "https://weplayhls.xyz/embed/qT1-FwH_u0ADD",
+    "poster": "images/clean_posters/gs-136499.jpg",
+    "backdrop": "images/clean_posters/gs-136499.jpg",
+    "videoUrl": "https://torbo007.com/embed/b42ff5f2920589fba258f0dfa3ebfec6",
     "sourceType": "embed",
-    "description": "เรื่องย่อ Runner (2026) พี่บึ้ก…โคตรคน ชนนรก ที่กองทหารและคู่หูที่เล่าเรื่องราวของเขาที่มาถึงเป้าหมายของแก๊งค้ายาสีแดงมีการเร่งดำเนินการดำเนินการต่างๆ",
-    "rating": 6.5,
+    "description": "เรื่องย่อ-สาวทรงเสน่ห์ PRIDE AND PREJUDICE (2026)\r\n บอกเล่าเรื่องราวของ เอลิซาเบธ เบนเน็ต หญิงสาวผู้มีความสามารถ และมีความคิดเป็นของตัวเอง เมื่อความแกร่งและไม่ยอมแพ้ให้ใครมากำหนดชีวิต กลับต้องมาพบกับ มิสเตอร์ดาร์ซี่ ชายหนุ่มผู้มั่งคั่งและดูเย่อหยิ่งตั้งแต่แรกเห็น ทั้งคู่เริ่มสานต่อความสัมพันธ์ด้วยความไม่ลงรอยกันตั้งแต่ต้น ต่างเริ่มอคติที่มีต่อกัน แต่เมื่อเวลาผ่านไปนานนับปี ทั้งสองเริ่มพบเจอกับเหตุการณ์ต่างๆ กลับทำให้ความรู้สึกของทั้งสองเริ่มเปลี่ยนแปลงมากขึ้นเรื่อยๆ ต่างกันนั้น เจน พี่สางเพียงคนเดรียวของเธอกลับตกหลุมรัก มิตเตอร์บิงลีย์ ในท่ามกลางความรัก และความแตกต่างจากฐานะ ข่างเรื่องราวไม่ดีต่อครอบครัว รวมไปถึงแรงกดดันจากสังคม ที่พยายามบีบบังคับให้เธอต้องเรียนรู้ที่จะมองเห็นความจริงใจ ของตัวเขาเองและทั้งสองกลับเริ่มสานต่อความสัมพันธ์ของเธอให้สมบูรณ์แบบมากยิ่งขึ้น \r\n",
+    "rating": 8.8,
     "genres": [
-      "ยอดนิยม 2026",
-      "24HDX",
-      "พากย์ไทย",
-      "6.5⭐",
-      "หนังปี 2026"
+      "ดูซีรี่ย์พากย์ไทย",
+      "ซีรีส์แนะนำใหม่ 2026",
+      "พากย์ไทย"
     ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/NYRmqfxTS7E",
+    "duration": "ซีรีส์ 6 ตอนจบ",
+    "trailerUrl": "",
     "cast": [],
-    "source": "24HDX",
+    "source": "GOSERIES4K",
     "episodes": [
-      "เต็มเรื่อง"
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6"
     ],
     "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/qT1-FwH_u0ADD"
+      "1": "https://torbo007.com/embed/b42ff5f2920589fba258f0dfa3ebfec6",
+      "2": "https://torbo007.com/embed/2ea4a288c153e6f668232c344b19640a",
+      "3": "https://torbo007.com/embed/fe178e5b1e0d80c4535b6dfc630f48eb",
+      "4": "https://torbo007.com/embed/2c04a95abc09009ef64c0d1b19a8be98",
+      "5": "https://torbo007.com/embed/3244c0243fc2c46e02f62dbe51ec87da",
+      "6": "https://torbo007.com/embed/7b015b3523765106f0edd04f382b3bf5"
     },
     "languages": [
       "Thai (พากย์ไทย)"
     ],
-    "id": "24hdx-103038",
-    "postId": "103038",
-    "originalUrl": "https://24-hdx.net/runner-2026/"
+    "id": "gs-136499",
+    "postId": "136499",
+    "originalUrl": "https://goseries4k.com/pride-and-prejudice/"
   },
   {
-    "titleTh": "เดอะ สตรอม The Storm (2026)",
-    "titleEn": "เดอะ สตรอม The Storm (2026)",
+    "titleTh": "My Loong (2026) คำสาปรักมังกร",
+    "titleEn": "My Loong (2026) คำสาปรักมังกร",
     "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%AA%E0%B8%95%E0%B8%A3%E0%B8%AD%E0%B8%A1-The-Storm-2026-e1792512534896.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%AA%E0%B8%95%E0%B8%A3%E0%B8%AD%E0%B8%A1-The-Storm-2026-e1792512534896.png",
-    "videoUrl": "https://weplayhls.xyz/embed/Hn_1OY-nOZOT5",
+    "poster": "images/clean_posters/wow-110062.jpg",
+    "backdrop": "images/clean_posters/wow-110062.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/41d897ba7b16aca242552577c58b1264",
     "sourceType": "embed",
-    "description": "เรื่องย่อ เดอะ สตรอม The Storm เมื่อพายุพัดกระหน่ำจนทำให้เพื่อนเก่าสมัยมหาวิทยาลัยติดอยู่ที่รีสอร์ตหรู",
-    "rating": 5.2,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "5.2⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/Zfb-62tjT_Y",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/Hn_1OY-nOZOT5"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103040",
-    "postId": "103040",
-    "originalUrl": "https://24-hdx.net/the-storm-2026/"
-  },
-  {
-    "titleTh": "Norm The Tale of Norm MacDonald (2026) นอร์ม เรื่องเล่าของนอร์ม แม็คโดนัลด์",
-    "titleEn": "Norm The Tale of Norm MacDonald (2026) นอร์ม เรื่องเล่าของนอร์ม แม็คโดนัลด์",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Norm-The-Tale-of-Norm-MacDonald-2026-%E0%B8%99%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A1-%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A5%E0%B9%88%E0%B8%B2%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%99%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A1-%E0%B9%81%E0%B8%A1%E0%B9%87%E0%B8%84%E0%B9%82%E0%B8%94%E0%B8%99%E0%B8%B1%E0%B8%A5%E0%B8%94%E0%B9%8C-e1792512652124.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Norm-The-Tale-of-Norm-MacDonald-2026-%E0%B8%99%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A1-%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A5%E0%B9%88%E0%B8%B2%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%99%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A1-%E0%B9%81%E0%B8%A1%E0%B9%87%E0%B8%84%E0%B9%82%E0%B8%94%E0%B8%99%E0%B8%B1%E0%B8%A5%E0%B8%94%E0%B9%8C-e1792512652124.png",
-    "videoUrl": "https://weplayhls.xyz/embed/mV3_vvG0n-Ixj",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Norm The Tale of Norm MacDonald (2026) นอร์ม เรื่องเล่าของนอร์ม แม็คโดนัลด์ สารคดีของ Judd Apatow เกี่ยวกับ Norm Macdonald ใช้ฟุตเทจจากคลังภาพ",
-    "rating": 8.0,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "8.0⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/dIBNCBAzBos",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/mV3_vvG0n-Ixj"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103042",
-    "postId": "103042",
-    "originalUrl": "https://24-hdx.net/norm-the-tale-of-norm-macdonald-2026/"
-  },
-  {
-    "titleTh": "ดัท ดอท Dutdot (2026)",
-    "titleEn": "ดัท ดอท Dutdot (2026)",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%94%E0%B8%B1%E0%B8%97-%E0%B8%94%E0%B8%AD%E0%B8%97-Dutdot-2026-e1792512617308.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%94%E0%B8%B1%E0%B8%97-%E0%B8%94%E0%B8%AD%E0%B8%97-Dutdot-2026-e1792512617308.png",
-    "videoUrl": "https://weplayhls.xyz/embed/6y-CygJ1_3dtX",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Dutdot รักแรกพบและความหลงใหล: เธอตกหลุมรักช่างสักของเธออย่างรวดเร็ว นำพาเธอไปสู่การเดินทางอันน่าตื่นเต้นของความรักครั้งแรก ความใกล้ชิด",
-    "rating": 4.0,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "4.0⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/v6feiF3iEZA",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/6y-CygJ1_3dtX"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103043",
-    "postId": "103043",
-    "originalUrl": "https://24-hdx.net/dutdot-2026/"
-  },
-  {
-    "titleTh": "เทนซิง Tenzing (2026)",
-    "titleEn": "เทนซิง Tenzing (2026)",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%97%E0%B8%99%E0%B8%8B%E0%B8%B4%E0%B8%87-Tenzing-2026-e1792416129885.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%97%E0%B8%99%E0%B8%8B%E0%B8%B4%E0%B8%87-Tenzing-2026-e1792416129885.png",
-    "videoUrl": "https://weplayhls.xyz/embed/YN_JPntJfX-NB",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ เทนซิง Tenzing “เทนซิง” สร้างจากเรื่องจริง เล่าเรื่องราวที่ไม่ค่อยมีใครรู้จักของเทนซิง นอร์เกย์ นักปีนเขาชาวหิมาลัยผู้มากความสามารถ",
-    "rating": 7.7,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "7.7⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/KkYCY5YR12U",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/YN_JPntJfX-NB"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102961",
-    "postId": "102961",
-    "originalUrl": "https://24-hdx.net/tenzing-2026/"
-  },
-  {
-    "titleTh": "Digger (2026) ดิกเกอร์",
-    "titleEn": "Digger (2026) ดิกเกอร์",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Digger-2026-%E0%B8%94%E0%B8%B4%E0%B8%81%E0%B9%80%E0%B8%81%E0%B8%AD%E0%B8%A3%E0%B9%8C-e1792418346454.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Digger-2026-%E0%B8%94%E0%B8%B4%E0%B8%81%E0%B9%80%E0%B8%81%E0%B8%AD%E0%B8%A3%E0%B9%8C-e1792418346454.png",
-    "videoUrl": "https://weplayhls.xyz/embed/G-1yYG_TRWsnX",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Digger (2026) ดิกเกอร์ ชายผู้ทรงอำนาจที่สุดในโลกเริ่มภารกิจสุดกำลังเพื่อพิสูจน์ว่าตนเองคือผู้กอบกู้มวลมนุษยชาติ",
-    "rating": 7.7,
-    "genres": [
-      "ยอดนิยม 2026",
-      "24HDX",
-      "พากย์ไทย",
-      "7.7⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/job8V254NAE",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/G-1yYG_TRWsnX"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102957",
-    "postId": "102957",
-    "originalUrl": "https://24-hdx.net/digger-2026/"
-  },
-  {
-    "titleTh": "The Last Mecha Tempest (2026) เทมเพสต์ หุ่นรบสุดท้าย",
-    "titleEn": "The Last Mecha Tempest (2026) เทมเพสต์ หุ่นรบสุดท้าย",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/The-Last-Mecha-Tempest-2026-%E0%B9%80%E0%B8%97%E0%B8%A1%E0%B9%80%E0%B8%9E%E0%B8%AA%E0%B8%95%E0%B9%8C-%E0%B8%AB%E0%B8%B8%E0%B9%88%E0%B8%99%E0%B8%A3%E0%B8%9A%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B8%97%E0%B9%89%E0%B8%B2%E0%B8%A2-e1792418521387.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/The-Last-Mecha-Tempest-2026-%E0%B9%80%E0%B8%97%E0%B8%A1%E0%B9%80%E0%B8%9E%E0%B8%AA%E0%B8%95%E0%B9%8C-%E0%B8%AB%E0%B8%B8%E0%B9%88%E0%B8%99%E0%B8%A3%E0%B8%9A%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B8%97%E0%B9%89%E0%B8%B2%E0%B8%A2-e1792418521387.png",
-    "videoUrl": "https://weplayhls.xyz/embed/YzX_1hq-Jxnoy",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ The Last Mecha Tempest (2026) เทมเพสต์ หุ่นรบสุดท้าย เป็นภาพยนตร์ดราม่าไซไฟสุดเข้มข้นที่เล่าเรื่องราวของโคลท์ ธอร์น",
-    "rating": 6.8,
-    "genres": [
-      "ยอดนิยม 2026",
-      "24HDX",
-      "พากย์ไทย",
-      "6.8⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/aAqTsAFZeL0",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/YzX_1hq-Jxnoy"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102955",
-    "postId": "102955",
-    "originalUrl": "https://24-hdx.net/the-last-mecha-tempest-2026/"
-  },
-  {
-    "titleTh": "Definitely Not The Dragon God (2026) ปริศนาสายเลือดมังกร",
-    "titleEn": "Definitely Not The Dragon God (2026) ปริศนาสายเลือดมังกร",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Definitely-Not-The-Dragon-God-2026-%E0%B8%9B%E0%B8%A3%E0%B8%B4%E0%B8%A8%E0%B8%99%E0%B8%B2%E0%B8%AA%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%A5%E0%B8%B7%E0%B8%AD%E0%B8%94%E0%B8%A1%E0%B8%B1%E0%B8%87%E0%B8%81%E0%B8%A3-e1792418586311.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Definitely-Not-The-Dragon-God-2026-%E0%B8%9B%E0%B8%A3%E0%B8%B4%E0%B8%A8%E0%B8%99%E0%B8%B2%E0%B8%AA%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%A5%E0%B8%B7%E0%B8%AD%E0%B8%94%E0%B8%A1%E0%B8%B1%E0%B8%87%E0%B8%81%E0%B8%A3-e1792418586311.png",
-    "videoUrl": "https://weplayhls.xyz/embed/vR-z7_Za2k6Rl",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Definitely Not The Dragon God (2026) ปริศนาสายเลือดมังกร อาริสใช้ชีวิตเป็นผู้รับใช้ที่ต่ำต้อยที่สุดของสถาบัน",
-    "rating": 7.1,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "7.1⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/LuPcqhNQQnQ",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/vR-z7_Za2k6Rl"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102959",
-    "postId": "102959",
-    "originalUrl": "https://24-hdx.net/definitely-not-the-dragon-god-2026/"
-  },
-  {
-    "titleTh": "The Weak Ice Wolf Girl Who Became Dragon Queen (2026) ราชินีหมาป่าน้ำแข็ง",
-    "titleEn": "The Weak Ice Wolf Girl Who Became Dragon Queen (2026) ราชินีหมาป่าน้ำแข็ง",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/The-Weak-Ice-Wolf-Girl-Who-Became-Dragon-Queen-2026-%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%B4%E0%B8%99%E0%B8%B5%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%9B%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B9%81%E0%B8%82%E0%B9%87%E0%B8%87-e1792418622218.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/The-Weak-Ice-Wolf-Girl-Who-Became-Dragon-Queen-2026-%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%B4%E0%B8%99%E0%B8%B5%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%9B%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B9%81%E0%B8%82%E0%B9%87%E0%B8%87-e1792418622218.png",
-    "videoUrl": "https://weplayhls.xyz/embed/l_w-f1A64O3Rv",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ The Weak Ice Wolf Girl Who Became Dragon Queen (2026) ราชินีหมาป่าน้ำแข็ง หลังจากที่เผ่าหมาป่ากำจัดเผ่ามังกรและเข้ายึดครองอาณาจักรได้แล้ว",
-    "rating": 7.5,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "7.5⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/dAuCWhqe0cg",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/l_w-f1A64O3Rv"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102965",
-    "postId": "102965",
-    "originalUrl": "https://24-hdx.net/the-weak-ice-wolf-girl-who-became-dragon-queen-2026/"
-  },
-  {
-    "titleTh": "The Boss Who Lost His Shield (2026) วันที่เขา เสียเธอไป",
-    "titleEn": "The Boss Who Lost His Shield (2026) วันที่เขา เสียเธอไป",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/The-Boss-Who-Lost-His-Shield-2026-%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%80%E0%B8%82%E0%B8%B2-%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B8%A2%E0%B9%80%E0%B8%98%E0%B8%AD%E0%B9%84%E0%B8%9B-e1792418661933.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/The-Boss-Who-Lost-His-Shield-2026-%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%80%E0%B8%82%E0%B8%B2-%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B8%A2%E0%B9%80%E0%B8%98%E0%B8%AD%E0%B9%84%E0%B8%9B-e1792418661933.png",
-    "videoUrl": "https://weplayhls.xyz/embed/iHa-u2A0a_9Us",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ The Boss Who Lost His Shield (2026) วันที่เขา เสียเธอไป",
-    "rating": 7.4,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "7.4⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/yCJe876yimM",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/iHa-u2A0a_9Us"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102967",
-    "postId": "102967",
-    "originalUrl": "https://24-hdx.net/the-boss-who-lost-his-shield-2026/"
-  },
-  {
-    "titleTh": "The Mortal I Married Made Heaven Bow (2026) สามีมนุษย์ ผู้ทำสวรรค์สยบ",
-    "titleEn": "The Mortal I Married Made Heaven Bow (2026) สามีมนุษย์ ผู้ทำสวรรค์สยบ",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/The-Mortal-I-Married-Made-Heaven-Bow-2026-%E0%B8%AA%E0%B8%B2%E0%B8%A1%E0%B8%B5%E0%B8%A1%E0%B8%99%E0%B8%B8%E0%B8%A9%E0%B8%A2%E0%B9%8C-%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%97%E0%B8%B3%E0%B8%AA%E0%B8%A7%E0%B8%A3%E0%B8%A3%E0%B8%84%E0%B9%8C%E0%B8%AA%E0%B8%A2%E0%B8%9A-e1792418698292.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/The-Mortal-I-Married-Made-Heaven-Bow-2026-%E0%B8%AA%E0%B8%B2%E0%B8%A1%E0%B8%B5%E0%B8%A1%E0%B8%99%E0%B8%B8%E0%B8%A9%E0%B8%A2%E0%B9%8C-%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%97%E0%B8%B3%E0%B8%AA%E0%B8%A7%E0%B8%A3%E0%B8%A3%E0%B8%84%E0%B9%8C%E0%B8%AA%E0%B8%A2%E0%B8%9A-e1792418698292.png",
-    "videoUrl": "https://weplayhls.xyz/embed/X-2OXv_WHh3YY",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ The Mortal I Married Made Heaven Bow (2026) สามีมนุษย์ ผู้ทำสวรรค์สยบ",
-    "rating": 7.3,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "7.3⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/08wDLfYznbc",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/X-2OXv_WHh3YY"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102969",
-    "postId": "102969",
-    "originalUrl": "https://24-hdx.net/the-mortal-i-married-made-heaven-bow-2026/"
-  },
-  {
-    "titleTh": "I Am the Hidden Boss (2026) นักสู้กู้สังเวียน",
-    "titleEn": "I Am the Hidden Boss (2026) นักสู้กู้สังเวียน",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/I-Am-the-Hidden-Boss-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%AA%E0%B8%B9%E0%B9%89%E0%B8%81%E0%B8%B9%E0%B9%89%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%A7%E0%B8%B5%E0%B8%A2%E0%B8%99-e1792418738755.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/I-Am-the-Hidden-Boss-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%AA%E0%B8%B9%E0%B9%89%E0%B8%81%E0%B8%B9%E0%B9%89%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%A7%E0%B8%B5%E0%B8%A2%E0%B8%99-e1792418738755.png",
-    "videoUrl": "https://weplayhls.xyz/embed/B-B84sC_cUT7i",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ I Am the Hidden Boss (2026) นักสู้กู้สังเวียน การเปิดเผยและการแก้แค้น: เพ็กกี้ปล่อยให้ตัวร้ายเผยความโหดร้ายและความเย่อหยิ่งของตนเองออกมาอย่างเงียบๆ",
-    "rating": 7.2,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "7.2⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/OtGOXyqh4L4",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/B-B84sC_cUT7i"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102971",
-    "postId": "102971",
-    "originalUrl": "https://24-hdx.net/i-am-the-hidden-boss-2026/"
-  },
-  {
-    "titleTh": "street fighter 2026 สตรีทไฟท์เตอร์",
-    "titleEn": "street fighter 2026 สตรีทไฟท์เตอร์",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/street-fighter-2026-%E0%B8%AA%E0%B8%95%E0%B8%A3%E0%B8%B5%E0%B8%97%E0%B9%84%E0%B8%9F%E0%B8%97%E0%B9%8C%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C-e1792420026234.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/street-fighter-2026-%E0%B8%AA%E0%B8%95%E0%B8%A3%E0%B8%B5%E0%B8%97%E0%B9%84%E0%B8%9F%E0%B8%97%E0%B9%8C%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C-e1792420026234.png",
-    "videoUrl": "https://weplayhls.xyz/embed/X1bKg_O-afrtI",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ street fighter 2026 สตรีทไฟท์เตอร์ ริวและเคน สองนักสู้จาก Street Fighter กลับมาพบกันอีกครั้งเมื่อชุนลี่ชักชวนพวกเขาเข้าร่วมการแข่งขัน World Warrior",
-    "rating": 6.0,
-    "genres": [
-      "ยอดนิยม 2026",
-      "24HDX",
-      "พากย์ไทย",
-      "6.0⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/U6sbm1OaJb8",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/X1bKg_O-afrtI"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103010",
-    "postId": "103010",
-    "originalUrl": "https://24-hdx.net/street-fighter-2026/"
-  },
-  {
-    "titleTh": "Madam Commander The Captain Surrenders (2026) ผู้การหญิง กัปตันขอยอมแพ้",
-    "titleEn": "Madam Commander The Captain Surrenders (2026) ผู้การหญิง กัปตันขอยอมแพ้",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Madam-Commander-The-Captain-Surrenders-2026-%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AB%E0%B8%8D%E0%B8%B4%E0%B8%87-%E0%B8%81%E0%B8%B1%E0%B8%9B%E0%B8%95%E0%B8%B1%E0%B8%99%E0%B8%82%E0%B8%AD%E0%B8%A2%E0%B8%AD%E0%B8%A1%E0%B9%81%E0%B8%9E%E0%B9%89-e1792418779804.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Madam-Commander-The-Captain-Surrenders-2026-%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AB%E0%B8%8D%E0%B8%B4%E0%B8%87-%E0%B8%81%E0%B8%B1%E0%B8%9B%E0%B8%95%E0%B8%B1%E0%B8%99%E0%B8%82%E0%B8%AD%E0%B8%A2%E0%B8%AD%E0%B8%A1%E0%B9%81%E0%B8%9E%E0%B9%89-e1792418779804.png",
-    "videoUrl": "https://weplayhls.xyz/embed/n5-tDI_2UQjhO",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Madam Commander The Captain Surrenders (2026) ผู้การหญิง กัปตันขอยอมแพ้ เฟลลา อดีตนักบินกองทัพอากาศ",
-    "rating": 7.2,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "7.2⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/kJ4gqou6NZo",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/n5-tDI_2UQjhO"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102973",
-    "postId": "102973",
-    "originalUrl": "https://24-hdx.net/madam-commander-the-captain-surrenders-2026/"
-  },
-  {
-    "titleTh": "Our Linked Senses (2026) สัมผัสเชื่อมสองเรา",
-    "titleEn": "Our Linked Senses (2026) สัมผัสเชื่อมสองเรา",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Our-Linked-Senses-2026-%E0%B8%AA%E0%B8%B1%E0%B8%A1%E0%B8%9C%E0%B8%B1%E0%B8%AA%E0%B9%80%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A1%E0%B8%AA%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B2-e1792418812219.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Our-Linked-Senses-2026-%E0%B8%AA%E0%B8%B1%E0%B8%A1%E0%B8%9C%E0%B8%B1%E0%B8%AA%E0%B9%80%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A1%E0%B8%AA%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B2-e1792418812219.png",
-    "videoUrl": "https://weplayhls.xyz/embed/jOmUlZ_P-JUyi",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Our Linked Senses (2026) สัมผัสเชื่อมสองเรา จาก Focus Features และ Working Title สู่ภาพยนตร์ที่น่าหลงใหลซึ่งดัดแปลงมาจากนวนิยายเรื่อง Sense and",
-    "rating": 7.1,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "7.1⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/e3VCRfsbjDM",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/jOmUlZ_P-JUyi"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102975",
-    "postId": "102975",
-    "originalUrl": "https://24-hdx.net/our-linked-senses-2026/"
-  },
-  {
-    "titleTh": "The Zero Talent Nanny Raised Beast Kings (2026) สู้สุดใจเพื่ออสูรน้อยทั้งห้า",
-    "titleEn": "The Zero Talent Nanny Raised Beast Kings (2026) สู้สุดใจเพื่ออสูรน้อยทั้งห้า",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/The-Zero-Talent-Nanny-Raised-Beast-Kings-2026-%E0%B8%AA%E0%B8%B9%E0%B9%89%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B9%83%E0%B8%88%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%AD%E0%B8%AA%E0%B8%B9%E0%B8%A3%E0%B8%99%E0%B9%89%E0%B8%AD%E0%B8%A2%E0%B8%97%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B8%AB%E0%B9%89%E0%B8%B2-e1792170831863.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/The-Zero-Talent-Nanny-Raised-Beast-Kings-2026-%E0%B8%AA%E0%B8%B9%E0%B9%89%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B9%83%E0%B8%88%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%AD%E0%B8%AA%E0%B8%B9%E0%B8%A3%E0%B8%99%E0%B9%89%E0%B8%AD%E0%B8%A2%E0%B8%97%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B8%AB%E0%B9%89%E0%B8%B2-e1792170831863.png",
-    "videoUrl": "https://weplayhls.xyz/embed/D-g_aT3NhIF7n",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ The Zero Talent Nanny Raised Beast Kings สู้สุดใจเพื่ออสูรน้อยทั้งห้า เรื่องย่อ: เรื่องราวติดตามชีวิตของมีอา ฮาร์เปอร์",
-    "rating": 7.5,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "7.5⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/dNw0owVJOcI",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/D-g_aT3NhIF7n"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102925",
-    "postId": "102925",
-    "originalUrl": "https://24-hdx.net/the-zero-talent-nanny-raised-beast-kings/"
-  },
-  {
-    "titleTh": "The Charming Beast Tamer (2026) นักฝึกอสูรเสน่ห์ล้น",
-    "titleEn": "The Charming Beast Tamer (2026) นักฝึกอสูรเสน่ห์ล้น",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/The-Charming-Beast-Tamer-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%9D%E0%B8%B6%E0%B8%81%E0%B8%AD%E0%B8%AA%E0%B8%B9%E0%B8%A3%E0%B9%80%E0%B8%AA%E0%B8%99%E0%B9%88%E0%B8%AB%E0%B9%8C%E0%B8%A5%E0%B9%89%E0%B8%99-e1792170773297.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/The-Charming-Beast-Tamer-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%9D%E0%B8%B6%E0%B8%81%E0%B8%AD%E0%B8%AA%E0%B8%B9%E0%B8%A3%E0%B9%80%E0%B8%AA%E0%B8%99%E0%B9%88%E0%B8%AB%E0%B9%8C%E0%B8%A5%E0%B9%89%E0%B8%99-e1792170773297.png",
-    "videoUrl": "https://weplayhls.xyz/embed/nbOpR_DI1-P2d",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ The Charming Beast Tamer นักฝึกอสูรเสน่ห์ล้น เรื่องย่อ: เรน นักฝึกสัตว์อสูร ถูกขับออกจากกลุ่มของเหล่าฮีโร่ เพราะพวกเขาเห็นว่าทักษะของเขาอ่อนแอ",
-    "rating": 7.4,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "7.4⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/hPmO5vPMC8M",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/nbOpR_DI1-P2d"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102924",
-    "postId": "102924",
-    "originalUrl": "https://24-hdx.net/the-charming-beast-tamer-2026/"
-  },
-  {
-    "titleTh": "บัดดี้ Buddy (2026)",
-    "titleEn": "บัดดี้ Buddy (2026)",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%9A%E0%B8%B1%E0%B8%94%E0%B8%94%E0%B8%B5%E0%B9%89-Buddy-2026-e1792170716717.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%9A%E0%B8%B1%E0%B8%94%E0%B8%94%E0%B8%B5%E0%B9%89-Buddy-2026-e1792170716717.png",
-    "videoUrl": "https://weplayhls.xyz/embed/XDVqN_eJIx-hs",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ บัดดี้ Buddy เด็กหญิงผู้กล้าหาญและเพื่อนๆ ของเธอต้องหนีออกจากรายการโทรทัศน์สำหรับเด็กรายการหนึ่ง",
-    "rating": 7.2,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "7.2⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/i4wFMteQwWY",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/XDVqN_eJIx-hs"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102923",
-    "postId": "102923",
-    "originalUrl": "https://24-hdx.net/buddy-2026/"
-  },
-  {
-    "titleTh": "Khlung (2026) คลึง ( )",
-    "titleEn": "Khlung (2026) คลึง ตอนที่ 1-8 (เต็มเรื่อง)",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-107718.jpg",
-    "backdrop": "images/clean_posters/wow-107718.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/1d531eb762dee09ce7afd8f29b787c28",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ไทย Khlung (2026) คลึง นางเอกหญิงสาวที่พยายามใช้ชีวิตต่อหลังสูญเสียครอบครัวต้องกลับมาเผชิญหน้ากับตงหยางชายผู้เชื่อมโยงกับเหตุการณ์ใน",
+    "description": "ซีรี่ส์จีน My Loong (2026) คำสาปรักมังกร ชะตาชีวิตของนางเอกเปลี่ยนไปหลังถูกส่งไปสังเวยที่หุบเหวมังกรและบังเอิญปลดผนึกพระเอกเจ้ามังกร",
     "rating": 8.7,
     "genres": [
       "พากย์ไทย",
-      "ละครไทย",
-      "ละครไทย ย้อนหลัง",
+      "ซีรีส์จีน",
+      "ซีรีส์จีน พากย์ไทย",
       "ซีรีส์ใหม่ 2026"
     ],
-    "duration": "ซีรีส์ 8 ตอนจบ",
+    "duration": "ซีรีส์ 24 ตอนจบ",
     "trailerUrl": "",
     "cast": [],
     "source": "WOW-DRAMA",
@@ -2224,857 +1036,270 @@ window.movies = [
       "ตอนที่ 5",
       "ตอนที่ 6",
       "ตอนที่ 7",
-      "ตอนที่ 8"
+      "ตอนที่ 8",
+      "ตอนที่ 9",
+      "ตอนที่ 10",
+      "ตอนที่ 11",
+      "ตอนที่ 12",
+      "ตอนที่ 13",
+      "ตอนที่ 14",
+      "ตอนที่ 15",
+      "ตอนที่ 16",
+      "ตอนที่ 17",
+      "ตอนที่ 18",
+      "ตอนที่ 19",
+      "ตอนที่ 20",
+      "ตอนที่ 21",
+      "ตอนที่ 22",
+      "ตอนที่ 23",
+      "ตอนที่ 24"
     ],
     "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/1d531eb762dee09ce7afd8f29b787c28",
-      "2": "https://getplay-cdn.com/embed/b428d6f61bcf78075d6fca14731536ac",
-      "3": "https://getplay-cdn.com/embed/7fc8eb73ea2ec1e5eb52e889a9a3d225",
-      "4": "https://getplay-cdn.com/embed/8afa5b015e911bbc50e557b02a0a8221",
-      "5": "https://getplay-cdn.com/embed/783da2aef0303687ac66a0934810d17b",
-      "6": "https://getplay-cdn.com/embed/d45732288b9e1f0d62c21d2feb697d7b",
-      "7": "https://getplay-cdn.com/embed/cb451a1cdbda0944f006e087ea82d69f",
-      "8": "https://getplay-cdn.com/embed/9eccbe4288281fce9fc5dd0f81acbc85"
+      "1": "https://getplay-cdn.com/embed/41d897ba7b16aca242552577c58b1264",
+      "2": "https://getplay-cdn.com/embed/dadd7de904f8ec11e061161828fede7a",
+      "3": "https://getplay-cdn.com/embed/d27bf66184b409cc0c80ad00adb8143e",
+      "4": "https://getplay-cdn.com/embed/fe6c0df79aa7496e9d8b5a941c5f440f",
+      "5": "https://getplay-cdn.com/embed/2866f35573d07f3e38faa30635dbfb6f",
+      "6": "https://getplay-cdn.com/embed/125db34a5e464ca7fa09a7fb2f1489f1",
+      "7": "https://getplay-cdn.com/embed/0a017bc194971ad006b173eabcc19660",
+      "8": "https://getplay-cdn.com/embed/4deea5a9b9a79177a5f6baaf9d5b338a",
+      "9": "https://getplay-cdn.com/embed/d7ebf0d4864a8f8c0b5eed7ac254a79e",
+      "10": "https://getplay-cdn.com/embed/067763f1df575f6ec830a220f4d3de20",
+      "11": "https://getplay-cdn.com/embed/b19d96266a133f3d3c40427b9d259cfa",
+      "12": "https://getplay-cdn.com/embed/d1c9275bd92fdd35ebd349c812fdc646",
+      "13": "https://getplay-cdn.com/embed/06393ae10df8bc53a2f5063ba8be0b38",
+      "14": "https://getplay-cdn.com/embed/9d0dd5eb8b7d29fdbe6cfc5f956146fe",
+      "15": "https://getplay-cdn.com/embed/b55645478c3b3a25286d7b8982bd1f17",
+      "16": "https://getplay-cdn.com/embed/5276908a2cd8e98105d0a59804175d77",
+      "17": "https://getplay-cdn.com/embed/d1722e1a9cfd38aa43d0fba65d083cc7",
+      "18": "https://getplay-cdn.com/embed/c98625453a678411374ca0f4a22ef7d4",
+      "19": "https://getplay-cdn.com/embed/cba191a182ac965cc0d91b476b687ca9",
+      "20": "https://getplay-cdn.com/embed/e537339fa03f487c16065b907a030b59",
+      "21": "https://getplay-cdn.com/embed/9af1c7189ad8edc02025f31db1a7a376",
+      "22": "https://getplay-cdn.com/embed/027ee2f4d7e9cd66d87bdc1d0daaa447",
+      "23": "https://getplay-cdn.com/embed/1453953923e9d080734a6edbf78753ee",
+      "24": "https://getplay-cdn.com/embed/adc5408f080b9f6fbc6e0db0bee6bf56"
     },
     "languages": [
       "Thai (พากย์ไทย)"
     ],
-    "id": "wow-107718",
-    "postId": "107718",
-    "originalUrl": "https://wow-drama.com/khlung-2026/"
+    "id": "wow-110062",
+    "postId": "110062",
+    "originalUrl": "https://wow-drama.com/my-loong-2026/"
   },
   {
-    "titleTh": "VisionQuest วิกฤตวิชั่น (2026)",
-    "titleEn": "VisionQuest วิกฤตวิชั่น (2026) พากย์ไทย EP.1-8",
+    "titleTh": "Tigers Sniff the Rose (2026) พยัคฆ์หลงกลิ่นบุปผา จบ",
+    "titleEn": "Tigers Sniff the Rose (2026) พยัคฆ์หลงกลิ่นบุปผา จบ",
     "year": 2026,
-    "poster": "images/clean_posters/gs-134058.jpg",
-    "backdrop": "images/clean_posters/gs-134058.jpg",
-    "videoUrl": "https://torbo007.com/embed/ca1d6ee9488c56827c7d4f17b7027dcd",
+    "poster": "images/clean_posters/wow-110135.jpg",
+    "backdrop": "images/clean_posters/wow-110135.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/5a53912efe2ce00179e10a65a1be204f",
     "sourceType": "embed",
-    "description": "เรื่องย่อ-วิกฤตวิชั่น👥🖤\r\n เรื่องราวหลังจากได้รับการประกอบร่างขึ้นมาใหม่ วิชั่น หรือ ไวต์วิชั่น (White Vision) ต้องใช้ชีวิตหลบซ่อนจากผู้ที่ต้องการจับตัวเขาไปเป็นอาวุธ ท่ามกลางความทรงจำที่ยังหลงเหลืออยู่ เขาพยายามค้นหาคำตอบว่าตัวเองเป็นใคร และควรมีชีวิตอยู่ต่อไปเพื่อจุดประสงค์ใด วิชั่นจึงหันไปสำรวจระบบปัญญาประดิษฐ์ที่ฝังอยู่ภายในตัวเอง ไม่ว่าจะเป็น F.R.I.D.A.Y., E.D.I.T.H. และ J.A.R.V.I.S. รวมถึงอัลตรอน (Ultron) ศัตรูเก่าที่เต็มไปด้วยความอันตราย แต่ชีวิตที่เคยสงบกลับพังทลาย เมื่อมีค่าหัวถูกตั้งขึ้นเพื่อตามล่าตัวเขา วิชั่นจึงต้องหลบหนีไปพร้อมกับโทมัส เชพเพิร์ด (Thomas Shepherd) เด็กหนุ่มปริศนาที่อาจเกี่ยวข้องกับทอมมี่ ลูกชายของเขาในอดีต ระหว่างการเดินทาง วิชั่นต้องเผชิญหน้ากับความจริงเกี่ยวกับตัวตนของตัวเอง พร้อมต่อสู้กับอิทธิพลของอัลตรอนที่อาจเปลี่ยนแปลงความคิดและการตัดสินใจของเขาไปตลอดกาล การเดินทางครั้งนี้จึงไม่ใช่เพียงการเอาชีวิตรอดจากผู้ไล่ล่า แต่เป็นการค้นหาความหมายของการมีชีวิต ความทรงจำ และความเป็นมนุษย์ ท่ามกลางปริศนาที่อาจเชื่อมโยงเขากับครอบครัวที่สูญเสียไป วิชั่นจะสามารถค้นพบตัวตนที่แท้จริงของตัวเองได้หรือไม่ ต้องติดตามในซีรี่ย์ซูเปอร์ฮีโร่จาก Marvel\r\n",
-    "rating": 8.8,
-    "genres": [
-      "ดูซีรี่ย์พากย์ไทย",
-      "ซีรีส์แนะนำใหม่ 2026",
-      "พากย์ไทย"
-    ],
-    "duration": "ซีรีส์ 8 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "GOSERIES4K",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8"
-    ],
-    "episodeUrls": {
-      "1": "https://torbo007.com/embed/ca1d6ee9488c56827c7d4f17b7027dcd",
-      "2": "https://torbo007.com/embed/9cb1ebdb19e7c18c02645aad26bad93d",
-      "3": "https://torbo007.com/embed/2005d31f5ab5a0efd0f16a2c5869b7ae",
-      "4": "https://torbo007.com/embed/b8a34314c9efbc8a5acab5f9ac5eba73",
-      "5": "https://torbo007.com/embed/079ef5d998ac182f648e42f30a96948c",
-      "6": "https://torbo007.com/embed/7cf7550bca4b2b7325e0b97b1ec4a49d",
-      "7": "https://torbo007.com/embed/0a1a8042fef0dd7a3cc6af8c6e2d0ac3",
-      "8": "https://torbo007.com/embed/11bc7540cfc9e3dc1d892c902c558e28"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "gs-134058",
-    "postId": "134058",
-    "originalUrl": "https://goseries4k.com/visionquest/"
-  },
-  {
-    "titleTh": "Onslaught แม่คลั่ง ล้างหน่วยนรก (2026)",
-    "titleEn": "Onslaught แม่คลั่ง ล้างหน่วยนรก (2026)",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Onslaught-%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B9%88%E0%B8%87-%E0%B8%A5%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%AB%E0%B8%99%E0%B9%88%E0%B8%A7%E0%B8%A2%E0%B8%99%E0%B8%A3%E0%B8%81-2026-e1792091985902.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Onslaught-%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B9%88%E0%B8%87-%E0%B8%A5%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%AB%E0%B8%99%E0%B9%88%E0%B8%A7%E0%B8%A2%E0%B8%99%E0%B8%A3%E0%B8%81-2026-e1792091985902.png",
-    "videoUrl": "https://weplayhls.xyz/embed/Zi-8kTnX8J_h3",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Onslaught แม่คลั่ง ล้างหน่วยนรก เมื่อหน่วยทหารสุดยอดที่ได้รับการดัดแปลงพันธุกรรมหลุดออกมาอาละวาดในทะเลทราย",
-    "rating": 5.4,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "5.4⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/L24CYVpQ-LI",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/Zi-8kTnX8J_h3"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102871",
-    "postId": "102871",
-    "originalUrl": "https://24-hdx.net/onslaught-2026/"
-  },
-  {
-    "titleTh": "แฟนสาวเฮนไทของฉัน My Hentai Girlfriend (2026)",
-    "titleEn": "แฟนสาวเฮนไทของฉัน My Hentai Girlfriend (2026)",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%81%E0%B8%9F%E0%B8%99%E0%B8%AA%E0%B8%B2%E0%B8%A7%E0%B9%80%E0%B8%AE%E0%B8%99%E0%B9%84%E0%B8%97%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%89%E0%B8%B1%E0%B8%99-My-Hentai-Girlfriend-2026-e1792092170140.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%81%E0%B8%9F%E0%B8%99%E0%B8%AA%E0%B8%B2%E0%B8%A7%E0%B9%80%E0%B8%AE%E0%B8%99%E0%B9%84%E0%B8%97%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%89%E0%B8%B1%E0%B8%99-My-Hentai-Girlfriend-2026-e1792092170140.png",
-    "videoUrl": "https://weplayhls.xyz/embed/xHY-LO_ZzeFG1",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ แฟนสาวเฮนไทของฉัน My Hentai Girlfriend  อากิระ ทาคามูระ คือคอสเพลเยอร์สาวสุดเย้ายวนที่เข้ามาแทรกกลางระหว่างพวกเขา",
-    "rating": 4.3,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "4.3⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/H1UC2_MHXl0",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/xHY-LO_ZzeFG1"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102870",
-    "postId": "102870",
-    "originalUrl": "https://24-hdx.net/my-hentai-girlfriend-2026/"
-  },
-  {
-    "titleTh": "Renegade Immortal Slaying the Blood Progenitor (2026) ฝืนลิขิตฟ้าข้าขอเป็นเซียน เดอะมูฟวี่ ศึกสังหารเซียน",
-    "titleEn": "Renegade Immortal Slaying the Blood Progenitor (2026) ฝืนลิขิตฟ้าข้าขอเป็นเซียน เดอะมูฟวี่ ศึกสังหารเซียน",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Renegade-Immortal-Slaying-the-Blood-Progenitor-2026-%E0%B8%9D%E0%B8%B7%E0%B8%99%E0%B8%A5%E0%B8%B4%E0%B8%82%E0%B8%B4%E0%B8%95%E0%B8%9F%E0%B9%89%E0%B8%B2%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%82%E0%B8%AD%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B9%80%E0%B8%8B%E0%B8%B5%E0%B8%A2%E0%B8%99-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88-%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%8B%E0%B8%B5%E0%B8%A2%E0%B8%99-e1792092140212.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Renegade-Immortal-Slaying-the-Blood-Progenitor-2026-%E0%B8%9D%E0%B8%B7%E0%B8%99%E0%B8%A5%E0%B8%B4%E0%B8%82%E0%B8%B4%E0%B8%95%E0%B8%9F%E0%B9%89%E0%B8%B2%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%82%E0%B8%AD%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B9%80%E0%B8%8B%E0%B8%B5%E0%B8%A2%E0%B8%99-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88-%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%8B%E0%B8%B5%E0%B8%A2%E0%B8%99-e1792092140212.png",
-    "videoUrl": "https://weplayhls.xyz/embed/FXqs-4jy_xO8F",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Renegade Immortal Slaying the Blood Progenitor (2026) ฝืนลิขิตฟ้าข้าขอเป็นเซียน เดอะมูฟวี่ ศึกสังหารเซียน ความขัดแย้ง: หวังหลิน ตัวเอกของเรื่อง",
-    "rating": 7.2,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "7.2⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/HM2gbOnFNfw",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/FXqs-4jy_xO8F"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102839",
-    "postId": "102839",
-    "originalUrl": "https://24-hdx.net/renegade-immortal-slaying-the-blood-progenitor-2026/"
-  },
-  {
-    "titleTh": "Infinite Mana The Peerless Rank F (2026) แรงก์เอฟไร้เทียมทาน",
-    "titleEn": "Infinite Mana The Peerless Rank F (2026) แรงก์เอฟไร้เทียมทาน",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Infinite-Mana-The-Peerless-Rank-F-2026-%E0%B9%81%E0%B8%A3%E0%B8%87%E0%B8%81%E0%B9%8C%E0%B9%80%E0%B8%AD%E0%B8%9F%E0%B9%84%E0%B8%A3%E0%B9%89%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B8%A2%E0%B8%A1%E0%B8%97%E0%B8%B2%E0%B8%99-e1792092107841.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Infinite-Mana-The-Peerless-Rank-F-2026-%E0%B9%81%E0%B8%A3%E0%B8%87%E0%B8%81%E0%B9%8C%E0%B9%80%E0%B8%AD%E0%B8%9F%E0%B9%84%E0%B8%A3%E0%B9%89%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B8%A2%E0%B8%A1%E0%B8%97%E0%B8%B2%E0%B8%99-e1792092107841.png",
-    "videoUrl": "https://weplayhls.xyz/embed/gi1_uvpDI-0MQ",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Infinite Mana The Peerless Rank F (2026) แรงก์เอฟไร้เทียมทาน ในบริบทของซีรีส์อย่าง Infinite Mana in the Apocalypse",
-    "rating": 6.7,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "6.7⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/420csZu8A_8",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/gi1_uvpDI-0MQ"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102838",
-    "postId": "102838",
-    "originalUrl": "https://24-hdx.net/infinite-mana-the-peerless-rank-f-2026/"
-  },
-  {
-    "titleTh": "Werewolf Fantasy (2026) หมาป่าน้อย พลิกชะตาฝูง",
-    "titleEn": "Werewolf Fantasy (2026) หมาป่าน้อย พลิกชะตาฝูง",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Werewolf-Fantasy-2026-%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%9B%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B9%89%E0%B8%AD%E0%B8%A2-%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%81%E0%B8%8A%E0%B8%B0%E0%B8%95%E0%B8%B2%E0%B8%9D%E0%B8%B9%E0%B8%87-e1792092066698.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Werewolf-Fantasy-2026-%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%9B%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B9%89%E0%B8%AD%E0%B8%A2-%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%81%E0%B8%8A%E0%B8%B0%E0%B8%95%E0%B8%B2%E0%B8%9D%E0%B8%B9%E0%B8%87-e1792092066698.png",
-    "videoUrl": "https://weplayhls.xyz/embed/V8rR_Sa-Yi5Rz",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Werewolf Fantasy (2026) หมาป่าน้อย พลิกชะตาฝูง มนุษย์หมาป่า (ภาพยนตร์): เรื่องราวเกิดขึ้นในบริเตนยุคกลางปี ​​1305",
-    "rating": 7.1,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "7.1⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/3j_F09Ml4SI",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/V8rR_Sa-Yi5Rz"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102837",
-    "postId": "102837",
-    "originalUrl": "https://24-hdx.net/werewolf-fantasy-2026/"
-  },
-  {
-    "titleTh": "Get Out of My Bugatti (2026) รถหรูเป็นเหตุ สังเกตได้",
-    "titleEn": "Get Out of My Bugatti (2026) รถหรูเป็นเหตุ สังเกตได้",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Get-Out-of-My-Bugatti-2026-%E0%B8%A3%E0%B8%96%E0%B8%AB%E0%B8%A3%E0%B8%B9%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B9%80%E0%B8%AB%E0%B8%95%E0%B8%B8-%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%81%E0%B8%95%E0%B9%84%E0%B8%94%E0%B9%89-e1792092035963.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Get-Out-of-My-Bugatti-2026-%E0%B8%A3%E0%B8%96%E0%B8%AB%E0%B8%A3%E0%B8%B9%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B9%80%E0%B8%AB%E0%B8%95%E0%B8%B8-%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%81%E0%B8%95%E0%B9%84%E0%B8%94%E0%B9%89-e1792092035963.png",
-    "videoUrl": "https://weplayhls.xyz/embed/RCn_mQCoQg-6I",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Get Out of My Bugatti (2026) รถหรูเป็นเหตุ สังเกตได้ เรื่องราวเริ่มต้น: ไรอัน คาร์เตอร์ มหาเศรษฐีผู้ก่อตั้งบริษัท",
-    "rating": 6.8,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "6.8⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/tFTyhIJUHpA",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/RCn_mQCoQg-6I"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102836",
-    "postId": "102836",
-    "originalUrl": "https://24-hdx.net/get-out-of-my-bugatti-2026/"
-  },
-  {
-    "titleTh": "Doing Life (2026) ชั่วชีวิต",
-    "titleEn": "Doing Life (2026) ชั่วชีวิต",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Doing-Life-2026-%E0%B8%8A%E0%B8%B1%E0%B9%88%E0%B8%A7%E0%B8%8A%E0%B8%B5%E0%B8%A7%E0%B8%B4%E0%B8%95-e1792001874593.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Doing-Life-2026-%E0%B8%8A%E0%B8%B1%E0%B9%88%E0%B8%A7%E0%B8%8A%E0%B8%B5%E0%B8%A7%E0%B8%B4%E0%B8%95-e1792001874593.png",
-    "videoUrl": "https://weplayhls.xyz/embed/X1D-m72j_sp6h",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Doing Life (2026) ชั่วชีวิต",
-    "rating": 6.8,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "6.8⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/zrOtmDQawas",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/X1D-m72j_sp6h"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102833",
-    "postId": "102833",
-    "originalUrl": "https://24-hdx.net/doing-life-2026/"
-  },
-  {
-    "titleTh": "ปาโศก Unang pasok (2026)",
-    "titleEn": "ปาโศก Unang pasok (2026)",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%9B%E0%B8%B2%E0%B9%82%E0%B8%A8%E0%B8%81-Unang-pasok-2026-e1792001696120.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%9B%E0%B8%B2%E0%B9%82%E0%B8%A8%E0%B8%81-Unang-pasok-2026-e1792001696120.png",
-    "videoUrl": "https://weplayhls.xyz/embed/jofM-EC_AaVDh",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ ปาโศก Unang pasok คิม ยาชิ และ มายูมิ เดอ เวรา สร้างเคมีที่เข้ากันอย่างลงตัวบนหน้าจอ พร้อมเผยประสบการณ์เปิดตัวสุดเร่าร้อนจากภาพยนตร์ VMX",
-    "rating": 4.0,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "4.0⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/SE4EXZ8Ljro",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/jofM-EC_AaVDh"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102835",
-    "postId": "102835",
-    "originalUrl": "https://24-hdx.net/unang-pasok-2026/"
-  },
-  {
-    "titleTh": "เดอะ อิน คัมเมอร์ The Incomer (2026)",
-    "titleEn": "เดอะ อิน คัมเมอร์ The Incomer (2026)",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%AD%E0%B8%B4%E0%B8%99-%E0%B8%84%E0%B8%B1%E0%B8%A1%E0%B9%80%E0%B8%A1%E0%B8%AD%E0%B8%A3%E0%B9%8C-The-Incomer-2026-e1792001404212.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%AD%E0%B8%B4%E0%B8%99-%E0%B8%84%E0%B8%B1%E0%B8%A1%E0%B9%80%E0%B8%A1%E0%B8%AD%E0%B8%A3%E0%B9%8C-The-Incomer-2026-e1792001404212.png",
-    "videoUrl": "https://weplayhls.xyz/embed/o_X7x-7JecgM3",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ เดอะ อิน คัมเมอร์ The Incomer (2026) บนเกาะห่างไกลแห่งหนึ่งในสกอตแลนด์ สองพี่น้อง อิสลาและแซนดี้",
-    "rating": 7.3,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "7.3⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/2zVY-1LGNO0",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/o_X7x-7JecgM3"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102834",
-    "postId": "102834",
-    "originalUrl": "https://24-hdx.net/the-incomer-2026/"
-  },
-  {
-    "titleTh": "เลดี้ กาก้า เมย์เฮม เรเควียม Lady Gaga MAYHEM Requiem 2026",
-    "titleEn": "เลดี้ กาก้า เมย์เฮม เรเควียม Lady Gaga MAYHEM Requiem 2026",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%A5%E0%B8%94%E0%B8%B5%E0%B9%89-%E0%B8%81%E0%B8%B2%E0%B8%81%E0%B9%89%E0%B8%B2-%E0%B9%80%E0%B8%A1%E0%B8%A2%E0%B9%8C%E0%B9%80%E0%B8%AE%E0%B8%A1-%E0%B9%80%E0%B8%A3%E0%B9%80%E0%B8%84%E0%B8%A7%E0%B8%B5%E0%B8%A2%E0%B8%A1-Lady-Gaga-MAYHEM-Requiem-2026-e1791920984339.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%A5%E0%B8%94%E0%B8%B5%E0%B9%89-%E0%B8%81%E0%B8%B2%E0%B8%81%E0%B9%89%E0%B8%B2-%E0%B9%80%E0%B8%A1%E0%B8%A2%E0%B9%8C%E0%B9%80%E0%B8%AE%E0%B8%A1-%E0%B9%80%E0%B8%A3%E0%B9%80%E0%B8%84%E0%B8%A7%E0%B8%B5%E0%B8%A2%E0%B8%A1-Lady-Gaga-MAYHEM-Requiem-2026-e1791920984339.png",
-    "videoUrl": "https://weplayhls.xyz/embed/fBtn_H-d2ITti",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ เลดี้ กาก้า เมย์เฮม เรเควียม Lady Gaga MAYHEM Requiem โรงละครโอเปร่าสำหรับทัวร์ MAYHEM Ball ของ Lady Gaga พังทลายลงจนเหลือซาก",
-    "rating": 7.7,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "7.7⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/lAbROEVxhZc",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/fBtn_H-d2ITti"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102748",
-    "postId": "102748",
-    "originalUrl": "https://24-hdx.net/lady-gaga-mayhem-requiem-2026/"
-  },
-  {
-    "titleTh": "ทองคำแห่งบ้านของเรา Maa Inti Bangaram (2026)",
-    "titleEn": "ทองคำแห่งบ้านของเรา Maa Inti Bangaram (2026)",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%97%E0%B8%AD%E0%B8%87%E0%B8%84%E0%B8%B3%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B2-Maa-Inti-Bangaram-2026-e1791920953293.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%97%E0%B8%AD%E0%B8%87%E0%B8%84%E0%B8%B3%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B2-Maa-Inti-Bangaram-2026-e1791920953293.png",
-    "videoUrl": "https://weplayhls.xyz/embed/LIrHunkj-q_zG",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ ทองคำแห่งบ้านของเรา Maa Inti Bangaram สวาร์นาและดร.อนิรุธกลับไปยังหมู่บ้านของครอบครัวเขา",
-    "rating": 7.5,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "7.5⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/B9d-wISnm8s",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/LIrHunkj-q_zG"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102530",
-    "postId": "102530",
-    "originalUrl": "https://24-hdx.net/maa-inti-bangaram-2026/"
-  },
-  {
-    "titleTh": "แบลค บ็อกซ์ Black Box (2026)",
-    "titleEn": "แบลค บ็อกซ์ Black Box (2026)",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%81%E0%B8%9A%E0%B8%A5%E0%B8%84-%E0%B8%9A%E0%B9%87%E0%B8%AD%E0%B8%81%E0%B8%8B%E0%B9%8C-Black-Box-2026-e1791920924512.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%81%E0%B8%9A%E0%B8%A5%E0%B8%84-%E0%B8%9A%E0%B9%87%E0%B8%AD%E0%B8%81%E0%B8%8B%E0%B9%8C-Black-Box-2026-e1791920924512.png",
-    "videoUrl": "https://weplayhls.xyz/embed/wi-IU_YVdQuUw",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ แบลค บ็อกซ์ Black Box เที่ยวบิน Vero Airlines หมายเลข 298 จากนิวออร์ลีนส์ไปยังซีแอตเติล กลายเป็นจุดศูนย์กลางของปริศนาเหนือธรรมชาติสุดสะพรึงกลัว",
-    "rating": 5.0,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "5.0⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/y-nf8hUFd98",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/wi-IU_YVdQuUw"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102522",
-    "postId": "102522",
-    "originalUrl": "https://24-hdx.net/black-box-2026/"
-  },
-  {
-    "titleTh": "ภัยคุกคามจากภายนอก The Outer Threat (2026)",
-    "titleEn": "ภัยคุกคามจากภายนอก The Outer Threat (2026)",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%A0%E0%B8%B1%E0%B8%A2%E0%B8%84%E0%B8%B8%E0%B8%81%E0%B8%84%E0%B8%B2%E0%B8%A1%E0%B8%88%E0%B8%B2%E0%B8%81%E0%B8%A0%E0%B8%B2%E0%B8%A2%E0%B8%99%E0%B8%AD%E0%B8%81-The-Outer-Threat-2026-e1791920897326.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%A0%E0%B8%B1%E0%B8%A2%E0%B8%84%E0%B8%B8%E0%B8%81%E0%B8%84%E0%B8%B2%E0%B8%A1%E0%B8%88%E0%B8%B2%E0%B8%81%E0%B8%A0%E0%B8%B2%E0%B8%A2%E0%B8%99%E0%B8%AD%E0%B8%81-The-Outer-Threat-2026-e1791920897326.png",
-    "videoUrl": "https://weplayhls.xyz/embed/h-C_LjykdD3ao",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ ภัยคุกคามจากภายนอก The Outer Threat การค้นพบสิ่งมีชีวิตต่างดาวของนักฟิสิกส์ดาราศาสตร์ทำให้เขาและครอบครัวต้องหนีออกจากบ้าน",
-    "rating": 4.3,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "4.3⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/ky6RqC2LBac",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/h-C_LjykdD3ao"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102523",
-    "postId": "102523",
-    "originalUrl": "https://24-hdx.net/the-outer-threat/"
-  },
-  {
-    "titleTh": "My Best Friend, His Girlfriend and Me เพื่อนรัก แฟนเพื่อน และตัวผม (2026)",
-    "titleEn": "My Best Friend, His Girlfriend and Me เพื่อนรัก แฟนเพื่อน และตัวผม (2026)",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/My-Best-Friend-His-Girlfriend-and-Me-%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%A3%E0%B8%B1%E0%B8%81-%E0%B9%81%E0%B8%9F%E0%B8%99%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99-%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B8%9C%E0%B8%A1-2026-e1791920867782.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/My-Best-Friend-His-Girlfriend-and-Me-%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%A3%E0%B8%B1%E0%B8%81-%E0%B9%81%E0%B8%9F%E0%B8%99%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99-%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B8%9C%E0%B8%A1-2026-e1791920867782.png",
-    "videoUrl": "https://weplayhls.xyz/embed/j-M2pe5l_vjF5",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ My Best Friend, His Girlfriend and Me เพื่อนรัก แฟนเพื่อน และตัวผม โอลลี่เชื่อว่าแมทเซ่ เพื่อนสนิทของเขาถูกแฟนสาวคนใหม่ล้างสมอง",
-    "rating": 5.2,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "5.2⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/Mv0MRQ-Gnb4",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/j-M2pe5l_vjF5"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102548",
-    "postId": "102548",
-    "originalUrl": "https://24-hdx.net/my-best-friend-his-girlfriend-and-me/"
-  },
-  {
-    "titleTh": "Below 2026 มันซ่อนอยู่ใต้น้ำลึก",
-    "titleEn": "Below 2026 มันซ่อนอยู่ใต้น้ำลึก",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Below-2026-%E0%B8%A1%E0%B8%B1%E0%B8%99%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%AD%E0%B8%A2%E0%B8%B9%E0%B9%88%E0%B9%83%E0%B8%95%E0%B9%89%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%A5%E0%B8%B6%E0%B8%81-e1791920684608.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Below-2026-%E0%B8%A1%E0%B8%B1%E0%B8%99%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%AD%E0%B8%A2%E0%B8%B9%E0%B9%88%E0%B9%83%E0%B8%95%E0%B9%89%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%A5%E0%B8%B6%E0%B8%81-e1791920684608.png",
-    "videoUrl": "https://weplayhls.xyz/embed/qp9-Mnz6_ME50",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Below 2026 มันซ่อนอยู่ใต้น้ำลึก เมื่อสัตว์ทะเลลึกลับคุกคามเมืองห่างไกล ชาวประมงต้องต่อสู้เพื่อปกป้องครอบครัว ชุมชน และวิถีชีวิตของเขา",
-    "rating": 6.3,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "6.3⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/U57CNxSgoss",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/qp9-Mnz6_ME50"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102750",
-    "postId": "102750",
-    "originalUrl": "https://24-hdx.net/below-2026/"
-  },
-  {
-    "titleTh": "Doctor X Mafia in White ด็อกเตอร์เอ็กซ์ (2026)",
-    "titleEn": "Doctor X: Mafia in White ด็อกเตอร์เอ็กซ์ (2026) EP.1-12",
-    "year": 2026,
-    "poster": "images/clean_posters/gs-133545.jpg",
-    "backdrop": "images/clean_posters/gs-133545.jpg",
-    "videoUrl": "https://torbo007.com/embed/7f1678aad7aa80bfc41a0f8f17c1061d",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ-ด็อกเตอร์เอ็กซ์ จากหมอฝีมือดี ที่เข้ามาเสาะหาเรื่องราวเบื้องหลังความลึกลับของโรงพยาบาลแห่งนี้ เมื่อมี คเยซูจอง แพทย์สาวผู้มีความสามารถและไม่เชื่อต่ออำนาจทางการเมือง หรือเคสVip ที่ผ่านการรักษาผ่านโรงพยาบาลแห่งนี้ แต่แล้วเมื่อเธอได้กลับเข้ามาเติบเต็มช่องว่างในการวางแผนสัลยกรรมที่เกี่ยวกับโรงพยาบาล (กูซอง) ภายใต้ฐานะหมอรับจ้าง ทว่าความเชื่อมั่นและทักษะความสามารถของเธอ ที่เชื่อมั่นในฝีมือการผ่าตัดที่หมอในโรงพยาบาลแห่งนี้ไม่สามารถมาแทนที่เธอได้ ด้วยฝีมือและความสามารถกลับทำให้เธอต้องพยายามหลบหลีกกับการต่อรอง แต่เพื่อการพิสูจนืตัวตนของเธอเอง จนทำให้ตนเองได้มองเห็นคุณค่าทางการแพทย์ เมื่อความไม่เป็นธรรมกลับทำให้เธอต้องเผชิญหน้ากับเหล่ามาเฟียข่าว ที่เป็นอีกหนึ่งกลุ่มเหล่าผู้มีอำนาจที่ฝังรากติดอยู่ในโรงพยสบาล ทุกอย่างกลับเต็มไปด้วยการทุจริตต่างๆ เพราะเหตุนี้เองกลับทำให้ คเยซูจอง ต้องลุกขึ้นสู้และพร้อมเปิดดปงผู้ผู้เบื้องหลังในเกมโกมินาจครั้งนี้ เพื่อการทวงคืนความยุติธรรมกลับคืนมาอีกครั้ง สุดท้ายจากชีวิตของหญิงสาวคนนี้จะสามารถต่อสู้เหล่าผู้มอำนาจได้หรือไม่ สำหรับวีรี่ย์เรื่องนี้ต้องบอกเลยว่าไม่ควรพลาดในการรับชมอย่างแน่นอน ทั้งการเล่าเรื่อง การแสดง โดยรวมแล้วซีรี่ย์เรื่องนี้ไม่ทำให้คนดูต้องผิดหวังอย่างแน่นอน สานต่อความสนุกของเรื่องไปพร้อมกันกับเราต่อได้ที่ดูซีรี่ยืออนไลน์G4",
-    "rating": 8.8,
-    "genres": [
-      "ดูซีรี่ย์พากย์ไทย",
-      "ซีรีส์แนะนำใหม่ 2026",
-      "พากย์ไทย"
-    ],
-    "duration": "ซีรีส์ 8 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "GOSERIES4K",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8"
-    ],
-    "episodeUrls": {
-      "1": "https://torbo007.com/embed/7f1678aad7aa80bfc41a0f8f17c1061d",
-      "2": "https://torbo007.com/embed/fae030b4eeb11958b58c9cb3ccec47cb",
-      "3": "https://torbo007.com/embed/5f02e4beef3905c314daabf22963803f",
-      "4": "https://torbo007.com/embed/7d95f5a7ddee6f8da9f842e5be3c5a9e",
-      "5": "https://torbo007.com/embed/6918663480d07ce5c778be8adbdfbb6e",
-      "6": "https://torbo007.com/embed/48c1b9acd83ff1616f0dbd43fe91350c",
-      "7": "https://torbo007.com/embed/51d0bddbbdabe8915605d570f7005fb1",
-      "8": "https://torbo007.com/embed/4dad19ac2fed4cebf4f59b1f40118fc4"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "gs-133545",
-    "postId": "133545",
-    "originalUrl": "https://goseries4k.com/doctor-x-mafia-in-white/"
-  },
-  {
-    "titleTh": "Mystery Arena กลเกมมรณะ (2026)",
-    "titleEn": "Mystery Arena กลเกมมรณะ (2026)",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Mystery-Arena-%E0%B8%81%E0%B8%A5%E0%B9%80%E0%B8%81%E0%B8%A1%E0%B8%A1%E0%B8%A3%E0%B8%93%E0%B8%B0-2026-e1791920448142.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Mystery-Arena-%E0%B8%81%E0%B8%A5%E0%B9%80%E0%B8%81%E0%B8%A1%E0%B8%A1%E0%B8%A3%E0%B8%93%E0%B8%B0-2026-e1791920448142.png",
-    "videoUrl": "https://weplayhls.xyz/embed/tg5aV-Y4Bq_HL",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Mystery Arena กลเกมมรณะ พิธีกรรายการเกมโชว์เสนอเงินรางวัลหนึ่งหมื่นล้านเยนให้แก่ใครก็ตามที่สามารถไขปริศนาที่ยังไม่คลี่คลายได้",
-    "rating": 5.5,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "5.5⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/6TjBHCyFuwY",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/tg5aV-Y4Bq_HL"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102551",
-    "postId": "102551",
-    "originalUrl": "https://24-hdx.net/mystery-arena/"
-  },
-  {
-    "titleTh": "Nothing to Lose เมื่อไม่มีอะไรจะเสีย (2026)",
-    "titleEn": "Nothing to Lose เมื่อไม่มีอะไรจะเสีย (2026)",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Nothing-to-Lose-%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B8%A1%E0%B8%B5%E0%B8%AD%E0%B8%B0%E0%B9%84%E0%B8%A3%E0%B8%88%E0%B8%B0%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B8%A2-2026-e1791920267101.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Nothing-to-Lose-%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B8%A1%E0%B8%B5%E0%B8%AD%E0%B8%B0%E0%B9%84%E0%B8%A3%E0%B8%88%E0%B8%B0%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B8%A2-2026-e1791920267101.png",
-    "videoUrl": "https://weplayhls.xyz/embed/XL_KuFVCG-2Yo",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Nothing to Lose เมื่อไม่มีอะไรจะเสีย จาดา คุณแม่ผู้ทุ่มเท",
-    "rating": 5.8,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "5.8⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/-ST6xtcXq7s",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/XL_KuFVCG-2Yo"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102554",
-    "postId": "102554",
-    "originalUrl": "https://24-hdx.net/nothing-to-lose/"
-  },
-  {
-    "titleTh": "Desire ปรารถนาต้องห้าม (2026)",
-    "titleEn": "Desire ปรารถนาต้องห้าม (2026)",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Desire-%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%A3%E0%B8%96%E0%B8%99%E0%B8%B2%E0%B8%95%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%AB%E0%B9%89%E0%B8%B2%E0%B8%A1-2026-e1791919387373.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Desire-%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%A3%E0%B8%96%E0%B8%99%E0%B8%B2%E0%B8%95%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%AB%E0%B9%89%E0%B8%B2%E0%B8%A1-2026-e1791919387373.png",
-    "videoUrl": "https://weplayhls.xyz/embed/z-hgsMPP_9RNp",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Desire ปรารถนาต้องห้าม หญิงที่แต่งงานแล้วตกหลุมรักโค้ชว่ายน้ำของลูกสาวและมีความสัมพันธ์ชู้สาว แต่ลูกสาวก็เริ่มรู้สึกชอบเขาเช่นกัน",
-    "rating": 4.2,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "4.2⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/GTV1Cs7zvLQ",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/z-hgsMPP_9RNp"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102555",
-    "postId": "102555",
-    "originalUrl": "https://24-hdx.net/desire-2026/"
-  },
-  {
-    "titleTh": "อ้าง Siping (2026)",
-    "titleEn": "อ้าง Siping (2026)",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%AD%E0%B9%89%E0%B8%B2%E0%B8%87-Siping-2026-e1791919331754.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%AD%E0%B9%89%E0%B8%B2%E0%B8%87-Siping-2026-e1791919331754.png",
-    "videoUrl": "https://weplayhls.xyz/embed/4JFE_4l9iv-B8",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Siping (2026) เรื่องราวสุดระทึกเกี่ยวกับหญิงสาวที่ถูกเดิมพันในเกมไพ่ที่มีเดิมพันสูง",
-    "rating": 5.7,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "5.7⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/rcbAAhow63M",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/4JFE_4l9iv-B8"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102556",
-    "postId": "102556",
-    "originalUrl": "https://24-hdx.net/siping-2026/"
-  },
-  {
-    "titleTh": "แก๊งโอเวอร์ GangOver 2026",
-    "titleEn": "แก๊งโอเวอร์ GangOver 2026",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%81%E0%B8%81%E0%B9%8A%E0%B8%87%E0%B9%82%E0%B8%AD%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B9%8C-GangOver-2026-e1791918989386.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%81%E0%B8%81%E0%B9%8A%E0%B8%87%E0%B9%82%E0%B8%AD%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B9%8C-GangOver-2026-e1791918989386.png",
-    "videoUrl": "https://weplayhls.xyz/embed/hqHa_D6p7z-on",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ แก๊งโอเวอร์ GangOver 2026 เมื่ออดีตตำรวจความจำเสื่อม ลาออกไปแล้วกลับมาคิดว่าตำเองยังเป็นตำรวจตื่นมาทำงานทุกวันจะเกิดอะไรขึ้นมาดูกัน",
-    "rating": 7.4,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "7.4⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/a28p9c4zTdI",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/hqHa_D6p7z-on"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102766",
-    "postId": "102766",
-    "originalUrl": "https://24-hdx.net/gangover-2026/"
-  },
-  {
-    "titleTh": "The Monkey Goes West (1966) ไซอิ๋ว ตอน กำเนิดเห้งเจีย",
-    "titleEn": "The Monkey Goes West (1966) ไซอิ๋ว ตอน กำเนิดเห้งเจีย",
-    "year": 1966,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/The-Monkey-Goes-West-1966.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/The-Monkey-Goes-West-1966.webp",
-    "videoUrl": "https://player77hdfree.xyz/embed/9_6K-0QausLFj",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ เรื่อง The Monkey Goes West (1966) ไซอิ๋ว ตอน กำเนิดเห้งเจีย ปีที่ฉาย 1966 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
-    "rating": 6.6,
-    "genres": [
-      "24HD.TODAY",
-      "พากย์ไทย",
-      "6.6⭐",
-      "ดูซีรี่ย์พากย์ไทย"
-    ],
-    "duration": "ซีรีส์",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "24HD.TODAY",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://player77hdfree.xyz/embed/9_6K-0QausLFj"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdtoday-138649",
-    "postId": "138649",
-    "originalUrl": "https://www.24hd.today/the-monkey-goes-west-1966"
-  },
-  {
-    "titleTh": "Hook Your Heart (2026) ศึกวันชิงใจ",
-    "titleEn": "Hook Your Heart (2026) ศึกวันชิงใจ EP.1-8",
-    "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/Hook-Your-Heart-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/Hook-Your-Heart-2026.webp",
-    "videoUrl": "https://player77hdfree.xyz/embed/x_uSBnK-YBJGf",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ เรื่อง Hook Your Heart (2026) ศึกวันชิงใจ EP.1-8 ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
-    "rating": 7.6,
-    "genres": [
-      "24HD.TODAY",
-      "พากย์ไทย",
-      "7.6⭐",
-      "ดูซีรี่ย์พากย์ไทย"
-    ],
-    "duration": "ซีรีส์",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "24HD.TODAY",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://player77hdfree.xyz/embed/x_uSBnK-YBJGf"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdtoday-138652",
-    "postId": "138652",
-    "originalUrl": "https://www.24hd.today/hook-your-heart-2026"
-  },
-  {
-    "titleTh": "Head 2 Head (2025) ไหนใครว่าพวกมันไม่ถูกกัน",
-    "titleEn": "Head 2 Head (2025) ไหนใครว่าพวกมันไม่ถูกกัน",
-    "year": 2025,
-    "poster": "images/clean_posters/wow-109140.jpg",
-    "backdrop": "images/clean_posters/wow-109140.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/a7181408ed90c8d765a7b6cc4d7a13ae",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ Head 2 Head ไหนใครว่าพวกมันไม่ถูกกัน พระเอกเกิดอุบัติอุบัติเหตุซึ่งเรื่องนั้นเกิดมาจากนายเอกทำให้ทั้งคู่ต้องอยู่ที่เดียวกันตลอดเวลา",
+    "description": "ซีรี่ส์จีน Tigers Sniff the Rose (2026) พยัคฆ์หลงกลิ่นบุปผา นางเอกในตอนนี้นั้นกำลังใช้พระเอกเป็นหมากในเกมของตัวเองด้วยเหตุผลบางอย่าง",
     "rating": 8.7,
     "genres": [
       "พากย์ไทย",
-      "ละครไทย",
-      "ละครไทย ย้อนหลัง"
+      "ซีรีส์จีน",
+      "ซีรีส์จีน พากย์ไทย",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 40 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8",
+      "ตอนที่ 9",
+      "ตอนที่ 10",
+      "ตอนที่ 11",
+      "ตอนที่ 12",
+      "ตอนที่ 13",
+      "ตอนที่ 14",
+      "ตอนที่ 15",
+      "ตอนที่ 16",
+      "ตอนที่ 17",
+      "ตอนที่ 18",
+      "ตอนที่ 19",
+      "ตอนที่ 20",
+      "ตอนที่ 21",
+      "ตอนที่ 22",
+      "ตอนที่ 23",
+      "ตอนที่ 24",
+      "ตอนที่ 25",
+      "ตอนที่ 26",
+      "ตอนที่ 27",
+      "ตอนที่ 28",
+      "ตอนที่ 29",
+      "ตอนที่ 30",
+      "ตอนที่ 31",
+      "ตอนที่ 32",
+      "ตอนที่ 33",
+      "ตอนที่ 34",
+      "ตอนที่ 35",
+      "ตอนที่ 36",
+      "ตอนที่ 37",
+      "ตอนที่ 38",
+      "ตอนที่ 39",
+      "ตอนที่ 40"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/5a53912efe2ce00179e10a65a1be204f",
+      "2": "https://getplay-cdn.com/embed/37abfb8d718661c9dddf07f07a34c7da",
+      "3": "https://getplay-cdn.com/embed/d470cbd33407257c98051a01410c1b12",
+      "4": "https://getplay-cdn.com/embed/4dc6a5aef3028e4a129b467e6c40dbd4",
+      "5": "https://getplay-cdn.com/embed/52332bc7e8eb38a0f1d6d94dcc30a609",
+      "6": "https://getplay-cdn.com/embed/c6759e9123532588c10e24833485d29e",
+      "7": "https://getplay-cdn.com/embed/e367ae824aeb050b280caa6fa202a5b6",
+      "8": "https://getplay-cdn.com/embed/9a20a1fce5f90321656f1efc637db15a",
+      "9": "https://getplay-cdn.com/embed/9f2aa4524c059e81653c0c8fb9b74de6",
+      "10": "https://getplay-cdn.com/embed/7ad813cfdab6b0c3a6e1cf9fe9cd7335",
+      "11": "https://getplay-cdn.com/embed/140d6d83f9c32f82f9c4f6e27f9315c9",
+      "12": "https://getplay-cdn.com/embed/950b0ab9a32f6a920666a476627ede35",
+      "13": "https://getplay-cdn.com/embed/cf96ef06795206be58e37622a6740d1d",
+      "14": "https://getplay-cdn.com/embed/4aa334f888794557ba6d5154b81c7bf7",
+      "15": "https://getplay-cdn.com/embed/10c9e7ca676d7b936d74f7842f01443e",
+      "16": "https://getplay-cdn.com/embed/b231d1e9ac73ee37e43e6c5a57662b4d",
+      "17": "https://getplay-cdn.com/embed/dd66cebd0d619d911f74c39bc4fde345",
+      "18": "https://getplay-cdn.com/embed/b4376a7b6fe52104b07cee6cc2d2ac38",
+      "19": "https://getplay-cdn.com/embed/bd81b4374d5307e318790fdad76e353f",
+      "20": "https://getplay-cdn.com/embed/f83c4a71ba16a13eea2488c6b0b40e8b",
+      "21": "https://getplay-cdn.com/embed/3e88ce4ea2f613edc441b2129477d858",
+      "22": "https://getplay-cdn.com/embed/3226c7d3a79d09522243a8ba855fad05",
+      "23": "https://getplay-cdn.com/embed/2477d7a8defaa97e8222c015acff7f6b",
+      "24": "https://getplay-cdn.com/embed/02b38c8e837fea3e9479f96c528c466c",
+      "25": "https://getplay-cdn.com/embed/1151d9d2325ab02f72c4163537af8a63",
+      "26": "https://getplay-cdn.com/embed/e97de8ce5fe0b96e970771c1c97ffcc2",
+      "27": "https://getplay-cdn.com/embed/cc6947685ecef8ce6112421a01bb401f",
+      "28": "https://getplay-cdn.com/embed/a5742d583b520dad087b4ffa5b1390a9",
+      "29": "https://getplay-cdn.com/embed/8f94e9d12263312d85dfbc428c3eb48c",
+      "30": "https://getplay-cdn.com/embed/e49956771619c105163c8987281b47ad",
+      "31": "https://getplay-cdn.com/embed/1ccbcc2dd8bee3499e6cb41da858e966",
+      "32": "https://getplay-cdn.com/embed/e3053bed0b7062f7997e3a07e687a1a0",
+      "33": "https://getplay-cdn.com/embed/e9b1819c03b170c1b56ea757a8589e22",
+      "34": "https://getplay-cdn.com/embed/bfc60d40c59c96d0fbe556f8f4e2f2b8",
+      "35": "https://getplay-cdn.com/embed/1f0947c1d4830663893622d10c61ccb8",
+      "36": "https://getplay-cdn.com/embed/3e60511f9ab68959d1032d2d4442bd7c",
+      "37": "https://getplay-cdn.com/embed/b8898bbc44919c045f0ad815d4700f8c",
+      "38": "https://getplay-cdn.com/embed/709c83bb99006306798103737ecbc773",
+      "39": "https://getplay-cdn.com/embed/75a7a553811205be0f19a92de23ecaad",
+      "40": "https://getplay-cdn.com/embed/4aaa5e38957c787038531a60aa74ea5b"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-110135",
+    "postId": "110135",
+    "originalUrl": "https://wow-drama.com/tigers-sniff-the-rose-2026/"
+  },
+  {
+    "titleTh": "The Vanishing Beauty (2026) เมื่อชีวิตไม่เหมือนฝัน",
+    "titleEn": "The Vanishing Beauty (2026) เมื่อชีวิตไม่เหมือนฝัน",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-108793.jpg",
+    "backdrop": "images/clean_posters/wow-108793.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/9ece0ba521b9bf28e9ae21b3e362badb",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ The Vanishing Beauty 2026 เมื่อชีวิตไม่เหมือนฝัน นางเอกในตอนนี้นั้นกำลังเผชิญกับปัญหาในชีวิตคู่อย่างมากและเธอจะแก้ปัญหาอย่างไร",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ซีรีส์จีน",
+      "ซีรีส์จีน พากย์ไทย",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 28 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8",
+      "ตอนที่ 9",
+      "ตอนที่ 10",
+      "ตอนที่ 11",
+      "ตอนที่ 12",
+      "ตอนที่ 13",
+      "ตอนที่ 14",
+      "ตอนที่ 15",
+      "ตอนที่ 16",
+      "ตอนที่ 17",
+      "ตอนที่ 18",
+      "ตอนที่ 19",
+      "ตอนที่ 20",
+      "ตอนที่ 21",
+      "ตอนที่ 22",
+      "ตอนที่ 23",
+      "ตอนที่ 24",
+      "ตอนที่ 25",
+      "ตอนที่ 26",
+      "ตอนที่ 27",
+      "ตอนที่ 28"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/9ece0ba521b9bf28e9ae21b3e362badb",
+      "2": "https://getplay-cdn.com/embed/e4c850c46dc1f064bfc79e765144bd45",
+      "3": "https://getplay-cdn.com/embed/5fcce8938198dae0b8ba7337ed2387e2",
+      "4": "https://getplay-cdn.com/embed/b153784a876a057fe1b7cf52510bcaca",
+      "5": "https://getplay-cdn.com/embed/48653614089be7b0dfd60a92841c8e46",
+      "6": "https://getplay-cdn.com/embed/3dc0a1f5264c113fbab53183d3662ca4",
+      "7": "https://getplay-cdn.com/embed/dcdda6c280ca8e382296c392aa9b6dc6",
+      "8": "https://getplay-cdn.com/embed/f7745cc7c468277272e4cdf733c37da7",
+      "9": "https://getplay-cdn.com/embed/85f8f4dd536f691b919f0aceda2d7e10",
+      "10": "https://getplay-cdn.com/embed/de770a071bd31349b43ced97d272d13f",
+      "11": "https://getplay-cdn.com/embed/1bc4f280e451a47f784205245eab234f",
+      "12": "https://getplay-cdn.com/embed/5e0f04fa72830aba93efab34ef72a6da",
+      "13": "https://getplay-cdn.com/embed/5f278d3f2726f35756c6fd1f7de5bb95",
+      "14": "https://getplay-cdn.com/embed/ccb568fe508b6fe225f121ea69f1c4f6",
+      "15": "https://getplay-cdn.com/embed/5823f237c2dedfdec16e2c07c3f7f81d",
+      "16": "https://getplay-cdn.com/embed/7470448de1d2086ca3aeb808efbce3b4",
+      "17": "https://getplay-cdn.com/embed/a51851f8a087d0c2c4f6094abc1cab3c",
+      "18": "https://getplay-cdn.com/embed/319c8facd259d39d5c645e3414f25265",
+      "19": "https://getplay-cdn.com/embed/6c8f07a97e13d015ba65389e6c24b671",
+      "20": "https://getplay-cdn.com/embed/90cfa7a044847ffabed5f3facc885015",
+      "21": "https://getplay-cdn.com/embed/0840bc975117dbb30f785db86f6352af",
+      "22": "https://getplay-cdn.com/embed/c746cba78b7a09177efc60a0f84e1730",
+      "23": "https://getplay-cdn.com/embed/0be915e2eae9eaed7d6b3e3f24ad8330",
+      "24": "https://getplay-cdn.com/embed/e99f331d4878047c9dbc5d50a38007c8",
+      "25": "https://getplay-cdn.com/embed/b207d697660fc35f18334662c1b399b4",
+      "26": "https://getplay-cdn.com/embed/06728347ea67dcbb9b051516538dbb39",
+      "27": "https://getplay-cdn.com/embed/7903b7debac158e778b4aa6ce534b34d",
+      "28": "https://getplay-cdn.com/embed/66d081733d680cd167b6168894f9664d"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-108793",
+    "postId": "108793",
+    "originalUrl": "https://wow-drama.com/the-vanishing-beauty-2026/"
+  },
+  {
+    "titleTh": "Final Table (2026) สงครามนักปรุง",
+    "titleEn": "Final Table (2026) สงครามนักปรุงพากย์ไทย",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-110258.jpg",
+    "backdrop": "images/clean_posters/wow-110258.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/c021c4e45cbe21eebf7daf6021a4a100",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ Final Table สงครามนักปรุงพากย์ไทยพระเอกในตอนนี้นั้นกลับมาที่เกาหลีเพื่อเข้าร่วมการแข่งขันทำอาหารและกอบกู้ชื่อเสียงของร้าน",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ซีรีส์เกาหลี",
+      "ซีรีส์เกาหลี พากย์ไทย",
+      "ซีรีส์ใหม่ 2026"
     ],
     "duration": "ซีรีส์ 12 ตอนจบ",
     "trailerUrl": "",
@@ -3095,43 +1320,43 @@ window.movies = [
       "ตอนที่ 12"
     ],
     "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/a7181408ed90c8d765a7b6cc4d7a13ae",
-      "2": "https://getplay-cdn.com/embed/2a1440682937bf3df3aa35b88f4023c1",
-      "3": "https://getplay-cdn.com/embed/269f816500ad258af1a66eb12c18d3c5",
-      "4": "https://getplay-cdn.com/embed/e82b8f87e91c50f67703c9b7e207fbc9",
-      "5": "https://getplay-cdn.com/embed/e7a514a11e2a4e60064843a81e8e9753",
-      "6": "https://getplay-cdn.com/embed/2c6586a6f19935a0cb72d376f7b260c2",
-      "7": "https://getplay-cdn.com/embed/bb7078ade802baf0c5d7e3c06680a673",
-      "8": "https://getplay-cdn.com/embed/0d9901a5eaa875be82d90cb1816e5a0b",
-      "9": "https://getplay-cdn.com/embed/c55a7de2f15a531c3da94cdc10c98b24",
-      "10": "https://getplay-cdn.com/embed/285240b9555a9d3ab957161ff435ac88",
-      "11": "https://getplay-cdn.com/embed/420766c408fab6227429fafa895244cf",
-      "12": "https://getplay-cdn.com/embed/5e62ce0827a6931d987a8275d13601cb"
+      "1": "https://getplay-cdn.com/embed/c021c4e45cbe21eebf7daf6021a4a100",
+      "2": "https://getplay-cdn.com/embed/cae43cf32c22373b8b096a725c6eb4e3",
+      "3": "https://getplay-cdn.com/embed/2bf4feb9ed46690f53cd499fa2a5bb3f",
+      "4": "https://getplay-cdn.com/embed/d5a1d8b8d80c2982bbfeefa15fa3361e",
+      "5": "https://getplay-cdn.com/embed/da5b5842d30f98aea9e826bd62edf5db",
+      "6": "https://getplay-cdn.com/embed/bce444b90b9fe34f98d9acf7336f87f4",
+      "7": "https://getplay-cdn.com/embed/8b8b780c1ca30fb4db7ffeb6bf64f68d",
+      "8": "https://getplay-cdn.com/embed/2ea1dd5a4d0983526c44e2fc3993d1b6",
+      "9": "https://getplay-cdn.com/embed/a24c8ca1500ee6381e61416ccb0fb508",
+      "10": "https://getplay-cdn.com/embed/94e07ed70726e4ce3f21564d6e975c23",
+      "11": "https://getplay-cdn.com/embed/4a62cf8c0da11684227d1146d589e8be",
+      "12": "https://getplay-cdn.com/embed/a5ea4ce3207baf09c3f7b61fe9a128fd"
     },
     "languages": [
       "Thai (พากย์ไทย)"
     ],
-    "id": "wow-109140",
-    "postId": "109140",
-    "originalUrl": "https://wow-drama.com/head-2-head-2025/"
+    "id": "wow-110258",
+    "postId": "110258",
+    "originalUrl": "https://wow-drama.com/final-table-2026/"
   },
   {
-    "titleTh": "Empress of Flames (2026) เพลิงพระนาง",
-    "titleEn": "Empress of Flames (2026) เพลิงพระนาง ตอนที่ 1-6",
+    "titleTh": "Her Willing Subject สยบรักใต้ชายกระโปรง (2026)",
+    "titleEn": "Her Willing Subject สยบรักใต้ชายกระโปรง (2026)",
     "year": 2026,
-    "poster": "images/clean_posters/wow-113771.jpg",
-    "backdrop": "images/clean_posters/wow-113771.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/21e7f60f58af48e4d634633be89cf7e5",
+    "poster": "images/clean_posters/wow-112790.jpg",
+    "backdrop": "images/clean_posters/wow-112790.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/e94f2a39e66a22f336b92a101dd6bcea",
     "sourceType": "embed",
-    "description": "ซีรี่ส์ไทย Empress of Flames (2026) เพลิงพระนาง การต่อสู้เพื่ออำนาจและการทวงคืนบัลลังก์แห่งเมืองทิพย์หลังราชวงศ์ทิพยวงศ์ที่เคยถูกโค่นล้มเมื่อ",
+    "description": "ซีรี่ส์ Her Willing Subject สยบรักใต้ชายกระโปรงพากย์ไทยนางเอกและพระเอกไม่สามารถอยู่ร่วมกันได้จนกระทั่งเกิดเหตุการณ์ไม่คาดฝันขึ้น",
     "rating": 8.7,
     "genres": [
       "พากย์ไทย",
-      "ละครไทย",
-      "ละครไทย ย้อนหลัง",
+      "ซีรีส์จีน",
+      "ซีรีส์จีน พากย์ไทย",
       "ซีรีส์ใหม่ 2026"
     ],
-    "duration": "ซีรีส์ 6 ตอนจบ",
+    "duration": "ซีรีส์ 24 ตอนจบ",
     "trailerUrl": "",
     "cast": [],
     "source": "WOW-DRAMA",
@@ -3141,22 +1366,192 @@ window.movies = [
       "ตอนที่ 3",
       "ตอนที่ 4",
       "ตอนที่ 5",
-      "ตอนที่ 6"
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8",
+      "ตอนที่ 9",
+      "ตอนที่ 10",
+      "ตอนที่ 11",
+      "ตอนที่ 12",
+      "ตอนที่ 13",
+      "ตอนที่ 14",
+      "ตอนที่ 15",
+      "ตอนที่ 16",
+      "ตอนที่ 17",
+      "ตอนที่ 18",
+      "ตอนที่ 19",
+      "ตอนที่ 20",
+      "ตอนที่ 21",
+      "ตอนที่ 22",
+      "ตอนที่ 23",
+      "ตอนที่ 24"
     ],
     "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/21e7f60f58af48e4d634633be89cf7e5",
-      "2": "https://getplay-cdn.com/embed/33cabcfeb22b2b4e20ed3b38b3193c0f",
-      "3": "https://getplay-cdn.com/embed/6475daf76920a539d7fcfac494e1bf89",
-      "4": "https://getplay-cdn.com/embed/960c5277e33fca8052eca691045accb4",
-      "5": "https://getplay-cdn.com/embed/7d012a5dfcea08ecd4ca649fc892224a",
-      "6": "https://getplay-cdn.com/embed/a16b29a8fc60388d9b8aa4c1cf0c43af"
+      "1": "https://getplay-cdn.com/embed/e94f2a39e66a22f336b92a101dd6bcea",
+      "2": "https://getplay-cdn.com/embed/d51fae8f36bcddb7a8147e365a1ea3f8",
+      "3": "https://getplay-cdn.com/embed/9071086657ce2f78207bfb0c906802d5",
+      "4": "https://getplay-cdn.com/embed/8311c0fbcec1c49a807429854e1e5aa4",
+      "5": "https://getplay-cdn.com/embed/700d014c0f5a322128f3bb5e49d8b4ff",
+      "6": "https://getplay-cdn.com/embed/ce6572a85624541b15ca57fc63e266be",
+      "7": "https://getplay-cdn.com/embed/6fe2ee2365f8ad67a4880fe04f550bc0",
+      "8": "https://getplay-cdn.com/embed/b1dc68663ebeefe5666e04d9ea68711f",
+      "9": "https://getplay-cdn.com/embed/14dcb950829b3990a7159308edc983ed",
+      "10": "https://getplay-cdn.com/embed/920c537200bfe63d86a0688094904596",
+      "11": "https://getplay-cdn.com/embed/f52e590eabf815ec70f099747695b55a",
+      "12": "https://getplay-cdn.com/embed/691664e963d21c853ad02137451e4f48",
+      "13": "https://getplay-cdn.com/embed/7a46bacedf99a5baebedbcea93870d2b",
+      "14": "https://getplay-cdn.com/embed/8bb4a326d31fe6651caaee59bd674c8b",
+      "15": "https://getplay-cdn.com/embed/3a7aa0dc7fd5cd13fd55526d0721579c",
+      "16": "https://getplay-cdn.com/embed/b713a868b7cee20055f604feac5e6521",
+      "17": "https://getplay-cdn.com/embed/014f9a0178c838669552b8ffa51cc42e",
+      "18": "https://getplay-cdn.com/embed/84b2175cfae8041a9345a18796cd14b9",
+      "19": "https://getplay-cdn.com/embed/286899b3e178c1ccf5fabea0092f762c",
+      "20": "https://getplay-cdn.com/embed/55bd8e5a4486b91f178d7e0cf16b03e8",
+      "21": "https://getplay-cdn.com/embed/a32ed50c68b70a576ec9920b2c8bb970",
+      "22": "https://getplay-cdn.com/embed/0e78197c26eb3cbebdd43dabc66ee074",
+      "23": "https://getplay-cdn.com/embed/38b0b765dab1cdf78ea64ac0dd6f54b6",
+      "24": "https://getplay-cdn.com/embed/e77fcddaefe1e5d468a6ff030b2f20ee"
     },
     "languages": [
       "Thai (พากย์ไทย)"
     ],
-    "id": "wow-113771",
-    "postId": "113771",
-    "originalUrl": "https://wow-drama.com/empress-of-flames-2026/"
+    "id": "wow-112790",
+    "postId": "112790",
+    "originalUrl": "https://wow-drama.com/her-willing-subject-2026/"
+  },
+  {
+    "titleTh": "Love in Disguise (2026) รักต้องสงสัย",
+    "titleEn": "Love in Disguise (2026) รักต้องสงสัย",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-109915.jpg",
+    "backdrop": "images/clean_posters/wow-109915.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/39be734ff8584a5ba00bcf81bde06b4f",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ Love in Disguise รักต้องสงสัยพากย์ไทยนางเอกตอนนี้ได้สอบสวนเกี่ยวกับคดีการตายของเลขาพระเอกโดยมีพระเอกเป็นผู้ต้องสงสัย",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ซีรีส์เกาหลี",
+      "ซีรีส์เกาหลี พากย์ไทย",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 12 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8",
+      "ตอนที่ 9",
+      "ตอนที่ 10",
+      "ตอนที่ 11",
+      "ตอนที่ 12"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/39be734ff8584a5ba00bcf81bde06b4f",
+      "2": "https://getplay-cdn.com/embed/a884035e90d4ef57992efb12abbe83c5",
+      "3": "https://getplay-cdn.com/embed/0999978df655be9a50c2f34ab89d05ef",
+      "4": "https://getplay-cdn.com/embed/17f7b09e5d8e64d38e2716517b3b8e20",
+      "5": "https://getplay-cdn.com/embed/22937b59b15d2f8c02b6e58645b98d9c",
+      "6": "https://getplay-cdn.com/embed/74f34d92aa9e51d0bf68fe80e380d767",
+      "7": "https://getplay-cdn.com/embed/435d49800d17545c80069adbbaaba284",
+      "8": "https://getplay-cdn.com/embed/0fc99a48ef5ea95608c23b51c27207cd",
+      "9": "https://getplay-cdn.com/embed/9658c93a7e29d132ac835c4b3290d68f",
+      "10": "https://getplay-cdn.com/embed/0afe9b6f76ef9c131caf4415bc7fe06a",
+      "11": "https://getplay-cdn.com/embed/d3c690a0930793cf2b2b49f3292804a4",
+      "12": "https://getplay-cdn.com/embed/45c5161d2b78a5016f718320c0b89e92"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-109915",
+    "postId": "109915",
+    "originalUrl": "https://wow-drama.com/love-in-disguise-2026/"
+  },
+  {
+    "titleTh": "Too Young To Love ชายกระโปรงในวันวาน",
+    "titleEn": "Too Young To Love ชายกระโปรงในวันวาน",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-91132.jpg",
+    "backdrop": "images/clean_posters/wow-91132.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/a33a23b5351376239ddd3ef5c6e1d4d9",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์จีน Too Young To Love (2026) ชายกระโปรงในวันวาน นางเอกพยายามที่จะชวนให้พระเอกนั้นตั้งวงดนตรีด้วยกันและจะสำเร็จหรือไม่ต้องชม",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ซีรีส์จีน",
+      "ซีรีส์จีน พากย์ไทย",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 24 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8",
+      "ตอนที่ 9",
+      "ตอนที่ 10",
+      "ตอนที่ 11",
+      "ตอนที่ 12",
+      "ตอนที่ 13",
+      "ตอนที่ 14",
+      "ตอนที่ 15",
+      "ตอนที่ 16",
+      "ตอนที่ 17",
+      "ตอนที่ 18",
+      "ตอนที่ 19",
+      "ตอนที่ 20",
+      "ตอนที่ 21",
+      "ตอนที่ 22",
+      "ตอนที่ 23",
+      "ตอนที่ 24"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/a33a23b5351376239ddd3ef5c6e1d4d9",
+      "2": "https://getplay-cdn.com/embed/0e969e60287c997bc8a19055b008f4a9",
+      "3": "https://getplay-cdn.com/embed/73af8dd02b26775956539e09e09260b5",
+      "4": "https://getplay-cdn.com/embed/6f7cddc8e8633946bcffc05b2581adf7",
+      "5": "https://getplay-cdn.com/embed/5498dc019c59d6f39523cf70fedc9c3f",
+      "6": "https://getplay-cdn.com/embed/e4fe3a41bb64d23507f4e7efb295b757",
+      "7": "https://getplay-cdn.com/embed/b357643109477418691b4eafb4b56ed7",
+      "8": "https://getplay-cdn.com/embed/76d90f3f6b6f05e73b4adefebe53801f",
+      "9": "https://getplay-cdn.com/embed/9dd5276d3ba43aae326413a351f840e9",
+      "10": "https://getplay-cdn.com/embed/1317ae388b5df2d4e6b49fb2b62b1db8",
+      "11": "https://getplay-cdn.com/embed/9dfec34d8e2c4eb7d4cba54c4ed97764",
+      "12": "https://getplay-cdn.com/embed/9f82449f12aa753608fa01c84e83553c",
+      "13": "https://getplay-cdn.com/embed/d5a129950108e5cb5937d357d73386a9",
+      "14": "https://getplay-cdn.com/embed/0a5902386715d7aa2aa96bf5223fbd33",
+      "15": "https://getplay-cdn.com/embed/4ab1ebf9bd0d19326fc8052a356be6f4",
+      "16": "https://getplay-cdn.com/embed/4e53af4b6c83829af3b320ff2056572d",
+      "17": "https://getplay-cdn.com/embed/3a0f4722507f89b2ad817a2447ff86fe",
+      "18": "https://getplay-cdn.com/embed/0cb3209db5ff1537c91cdb92b1142e42",
+      "19": "https://getplay-cdn.com/embed/0fb8b6646d08420c6ef98050e5b2f9da",
+      "20": "https://getplay-cdn.com/embed/700fcdab34b65de4542f95b5a81f21af",
+      "21": "https://getplay-cdn.com/embed/a82e246a917554f3771198e3fffce4de",
+      "22": "https://getplay-cdn.com/embed/ff8e9147fc97fb68932b36e79813bd03",
+      "23": "https://getplay-cdn.com/embed/715c2f7036211d3a5562947d4ec583fb",
+      "24": "https://getplay-cdn.com/embed/3f6823d07b2ec8f9cf775d8ccb924026"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-91132",
+    "postId": "91132",
+    "originalUrl": "https://wow-drama.com/too-young-to-love-2026/"
   },
   {
     "titleTh": "The Blue Road (2026) ถนนสายสีน้ำเงิน",
@@ -3204,52 +1599,6 @@ window.movies = [
     "id": "wow-112901",
     "postId": "112901",
     "originalUrl": "https://wow-drama.com/the-blue-road-2026/"
-  },
-  {
-    "titleTh": "Miracles of the ER ปาฏิหาริย์ในห้องฉุกเฉิน (2026)",
-    "titleEn": "Miracles of the ER ปาฏิหาริย์ในห้องฉุกเฉิน (2026)พากย์ไทยEP.1-8",
-    "year": 2026,
-    "poster": "images/clean_posters/gs-135453.jpg",
-    "backdrop": "images/clean_posters/gs-135453.jpg",
-    "videoUrl": "https://torbo007.com/embed/49c0088d66da2ee7d581e307b838a1c4",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ-ปาฏิหาริย์ในห้องฉุกเฉิน\r\n เมื่อเรื่องราวความวุ่นวายที่กำลังจะเกิดขึ้นในช่วงเวลานี้เหล่านี้ พร้อมทุกอย่างกลับทำให้เหล่าทีมแพทย์ฉุกเฉิน ที่ต้องต้อนรับนักศุกษาแพทยคืคนใหม่เข้ามาโปรไฟล์ธรรมดาๆ คนหนึ่งเข้ามาสู่ทีมระดับอีลิทหลังจากการตัดสินใจอันเด็ดเดี่ยว แต่แล้วเมื่อพวกเขาได้ร่วมมือกับเศสคนไข้วิกฤสารพัดรูปแบบพร้อมการแข่งขันกับเวลา และการเผชิญหน้ากับจริยธรรมทางการแพทย์ การเติบโตของชีวิต และการแย้งชิงดีชิงเด่นในโรงพยาบาลแห่งนี้ สำหรับความสนุกของซีรี่ย์เรื่องนี้ที่ยังเป้นอีกหนึ่งการนำแสดงของเหล่านักแสดงชื่อดังของวงการบันเทิงเลยก็ว่าได้ พร้อมเสิร์ฟความสนุกให้แฟนๆได้รับชมกันแล้วในวันที่ 12 พฤศจิกายน 2026 เพียง 8 ตอนเท่านั้น พร้อมสาดความสนุกและความเข้มข้นของซีรี่ย์เรื่องนี้ไปพร้อมกันกับเราต่อได้ที่ดูซีรี่ย์ G4\r\n",
-    "rating": 8.8,
-    "genres": [
-      "ดูซีรี่ย์พากย์ไทย",
-      "ซีรีส์แนะนำใหม่ 2026",
-      "พากย์ไทย"
-    ],
-    "duration": "ซีรีส์ 8 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "GOSERIES4K",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8"
-    ],
-    "episodeUrls": {
-      "1": "https://torbo007.com/embed/49c0088d66da2ee7d581e307b838a1c4",
-      "2": "https://torbo007.com/embed/d1ebee338230427b91d04dbdf011bb73",
-      "3": "https://torbo007.com/embed/91ef34a06ecf8f59a28f3dbcbf71426b",
-      "4": "https://torbo007.com/embed/950208d1a26ed8c8962a215c450344c0",
-      "5": "https://torbo007.com/embed/e09ba0c08ab024428c91c1516d16aabf",
-      "6": "https://torbo007.com/embed/a2dbc442e2cd504d408c5ace8b435fc1",
-      "7": "https://torbo007.com/embed/dafe4ffb014ebd568762039a4332dd02",
-      "8": "https://torbo007.com/embed/bd803bb6af8a250b3b69550a6b9f8355"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "gs-135453",
-    "postId": "135453",
-    "originalUrl": "https://goseries4k.com/miracles-of-the-er/"
   },
   {
     "titleTh": "Sunshine through the Rain แดดใสในวันฝนพรำ",
@@ -3331,2489 +1680,40 @@ window.movies = [
     "originalUrl": "https://wow-drama.com/sunshine-through-the-rain-2026/"
   },
   {
-    "titleTh": "Dead Job งานสนุก จะตาย (2026)",
-    "titleEn": "Dead-End Job งานสนุก จะตาย (2026) พากย์ไทย EP.1-8",
+    "titleTh": "Murder in Galicia ฆาตกรรมในกาลิเซีย (2026)",
+    "titleEn": "Murder in Galicia ฆาตกรรมในกาลิเซีย (2026) พากย์ไทย EP.1-3",
     "year": 2026,
-    "poster": "images/clean_posters/gs-134824.jpg",
-    "backdrop": "images/clean_posters/gs-134824.jpg",
-    "videoUrl": "https://torbo007.com/embed/800d941c479fdaf9113b7cbf25b8adf3",
+    "poster": "images/clean_posters/gs-135484.jpg",
+    "backdrop": "images/clean_posters/gs-135484.jpg",
+    "videoUrl": "https://torbo007.com/embed/f1878d9a174ea2586f91de6cff4a56a8",
     "sourceType": "embed",
-    "description": "เรื่องย่อ-งานสนุก จะตาย\r\n เรื่องราวของ บยอนฮยอกจุน ชายหนุ่มที่กำลังเผชิญกับปัญหาหนี้สินอย่างหนัก จนแทบมองไม่เห็นหนทางที่จะหลุดพ้นจากความทุกข์ยาก กระทั่งวันหนึ่งเขาได้พบกับประกาศรับสมัครงานจากสำนักงานจัดหางานลึกลับที่ชื่อว่า Spider Staffing Agency ซึ่งเสนอค่าตอบแทนสูงถึง 50 เท่าของค่าแรงขั้นต่ำต่อชั่วโมง ข้อเสนอนี้ทำให้เขาตัดสินใจก้าวเข้าสู่โลกของการทำงานที่ไม่เหมือนใคร โดยหารู้ไม่ว่ารายได้ก้อนโตที่รออยู่ต้องแลกมาด้วยความเสี่ยงถึงชีวิต เมื่อเริ่มงาน ฮยอกจุนกลับต้องเผชิญกับเหตุการณ์เหนือธรรมชาติสุดสยองในสถานที่ทำงานที่ดูเหมือนธรรมดา ไม่ว่าจะเป็นกะกลางคืนในร้านสะดวกซื้อที่กลายเป็นสนามเอาชีวิตรอด หรือภารกิจอื่น ๆ ที่เต็มไปด้วยสิ่งลี้ลับและความน่าสะพรึงกลัว ยิ่งเขาพยายามหาเงินมากเท่าไร ก็ยิ่งต้องเข้าไปพัวพันกับอันตรายมากขึ้นเท่านั้น ขณะเดียวกัน ยอนจู เจ้าหน้าที่สืบสวนคดีอุบัติเหตุจากการทำงาน ก็เริ่มขุดคุ้ยความผิดปกติที่เกิดขึ้นภายในสำนักงานจัดหางานแห่งนี้ ส่วน จียุน น้องสาวของฮยอกจุน แม้จะเป็นคนที่เชื่อว่าความยากจนน่ากลัวกว่าผี แต่เมื่อเห็นพี่ชายมีพฤติกรรมเปลี่ยนไป เธอจึงเริ่มสงสัยและพยายามค้นหาความจริงเช่นกัน\r\n",
+    "description": "เรื่องย่อ-ฆาตกรรมในกาลิเซีย\r\n  บอกเล่าเรื่องราวความวุ่นวของเมืองปาโซส ซึ่งเป็นหมู่บ้านอันเงียบสงบในแคว้นกาลินเซียของประเทศสเปน ซึ่งกำลังเผชิยหน้ากับคลื่นคดีงัดแงะปล้มบ้านที่สร้างความหงาดกลัวให้กับคนในพื้นที่ แต่แล้วเหตุการณ์กับเริ่มทวีความรุนแรงมากขึ้นเรื่อยๆ แต่แล้ว ไอรีน ซึ่งเป็นชาวเมืองได้รับการบาดเจ็บสาหัว จาการลอบสังหารคนในหมู่บ้าน ในขณะเดียวกันนั้นการพักรักษาตัวของเธอ และการต่อสู้เพื่อการมีชีวิตรอดอยู่โรงพยาบาล ทุกคนต่างปักใจเชื่อว่าเป็นฝีมือของโจรขึ้นบ้านตามกระแสข่าวก่อนหน้า ทว่า เอเลียส นายสิบแห่งหน่วยพิทักษ์พลเรือน กลับสังเกตเห็นสิ่งผิดปกติ และการปักใจเชื่อว่า อานิเซโต สามีของเหยื่อที่ภายนอกดูเหมือน จะเป็นคู่รักที่สมบูรณ์แบบโดยแท้จริงแล้วทั้งสองกลับเป็นผู้อยู่ในเบื้องหลังเหตุการณ์ความวุ่นวายในครั้งนี้ ด้วยอุปสรรคสำคัญคือไม่ใช่การไม่ยอมแพ้คนจากหลักฐานของเขาเลย ที่ติดอยู่ในขณะที่ตัวของผู้ต้องสงสัยยังคงลอยนวลและชีวิตของ ไอรีน ที่ยังติดอยู่บนเส้นด้าย พร้อมทำให้ เอเลียส จึงต้องเดินหน้าเพื่อการเปิดโปงความจริงที่เก็บซ่อนเอาไว้อย่างนานแสนนาน และการปลดล็อคหน้ากากของครอบครัวที่แสนอบอุ่น     \r\n",
     "rating": 8.8,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
       "พากย์ไทย"
-    ],
-    "duration": "ซีรีส์ 8 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "GOSERIES4K",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8"
-    ],
-    "episodeUrls": {
-      "1": "https://torbo007.com/embed/800d941c479fdaf9113b7cbf25b8adf3",
-      "2": "https://torbo007.com/embed/be4c79af86ffa8cd9c424d4990433c3d",
-      "3": "https://torbo007.com/embed/3a9f74f01e8b7fc5cdf86026a495a31c",
-      "4": "https://torbo007.com/embed/836cec93de1f37a6bc0e10c7d12abb0f",
-      "5": "https://torbo007.com/embed/6640822cd6a3392600952b32eb98d1d2",
-      "6": "https://torbo007.com/embed/49491507dc0fe7f94efb4cd587a7125a",
-      "7": "https://torbo007.com/embed/eac58649d7ae329f2347bb2292032bde",
-      "8": "https://torbo007.com/embed/949ef6b72b0f87d8ffeab93b1491b4d7"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "gs-134824",
-    "postId": "134824",
-    "originalUrl": "https://goseries4k.com/dead-end-job/"
-  },
-  {
-    "titleTh": "Lupin จอมโจรลูแปง ซีซั่น 4 (2026)",
-    "titleEn": "Lupin จอมโจรลูแปง ซีซั่น 4 (2026) พากย์ไทย EP.1-8",
-    "year": 2026,
-    "poster": "images/clean_posters/gs-134644.jpg",
-    "backdrop": "images/clean_posters/gs-134644.jpg",
-    "videoUrl": "https://torbo007.com/embed/ba9606ab8c344ba308f8ce508dcc044a",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ-จอมโจรลูแปง ซีซั่น 4\r\n เป็นอีกหนึ่งเรื่องราวต่อซีซั่นแรก พร้อมการบอกเล่าเรื่องราวของ อัสซาน ดิออป ผู้มีชีวิตอยู่ในคุกมานานนับ 4 ปี จนกระทั่งมีการพ้นโทษ และการตั้งใจกลับมาเริ่มต้นชีวิตครั้งใหม่ อย่างสงบสุขพร้อมหน้ากับครอบครัว ในเมื่อการปรากฎตัวสของเขาเอง กลับเป็นการลอกเลียนแบบแผนการใชีชีวิตอย่างเงียบๆ แต่ต้องพังลงไปเมื่อกลุ่มคนที่ป้นอสชญกรลอกเลียนแบบ พร้อมการก่อเหตุปล้นโดยใช้สไตล์ และกลโกงถอกแบบมาจาก อาร์แซน ลูแปง จนทำให้ทุกอย่างกลางเป็นอัสซานถูกป้ายยาความผิดพลาดในครั้งนี้ กลับต้องตกเป็นเป้าหมายที่ต้องสงสัยอีกครั้ง และนี่เองกลับเป็นการกลับมาทวงคืนความยุติธรรมของเขาอีกครั้ง และพร้อมก้าวเข้ามาสู่วงการจอมโจรสุภาพบุรุษอีกครั้ง เพื่อการออกตามล่าและงัดเหลี่ยมกับตัวลอมที่กำลังลอยนวนอยู่ในตอนนี้ พร้อมทั้งการพิสูจน์ความบริสุทธิ์ของตังเองในกรุงปารีส เพราะเหตุนี้เองเรื่องราวทั้งหมดจึงเริ่มวุ่นวายมากขึ้นเรื่อยๆ \r\n",
-    "rating": 8.8,
-    "genres": [
-      "ดูซีรี่ย์พากย์ไทย",
-      "ซีรีส์แนะนำใหม่ 2026",
-      "พากย์ไทย"
-    ],
-    "duration": "ซีรีส์ 8 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "GOSERIES4K",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8"
-    ],
-    "episodeUrls": {
-      "1": "https://torbo007.com/embed/ba9606ab8c344ba308f8ce508dcc044a",
-      "2": "https://torbo007.com/embed/bc1c441cd10b32272d66b3f18ad78e81",
-      "3": "https://torbo007.com/embed/4de8664183452006e4beda083b903cf2",
-      "4": "https://torbo007.com/embed/46376c347632e57be58ab34cda9381f2",
-      "5": "https://torbo007.com/embed/dfa0786d8c749ae34bca5a85894072bf",
-      "6": "https://torbo007.com/embed/369dd4fdd2c7c38b34e57baca333cf31",
-      "7": "https://torbo007.com/embed/ffd24188a04becb5e5f9ef2a4f2d41d8",
-      "8": "https://torbo007.com/embed/ae67104d0ac4ec1d3ed43d4cbc645ca3"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "gs-134644",
-    "postId": "134644",
-    "originalUrl": "https://goseries4k.com/lupin-4/"
-  },
-  {
-    "titleTh": "You Maniac (2026) เดี๋ยวจะรักซะให้บ้า",
-    "titleEn": "You Maniac (2026) เดี๋ยวจะรักซะให้บ้า ตอนที่ 1-10",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-105045.jpg",
-    "backdrop": "images/clean_posters/wow-105045.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/09c306ebb22b3ee53a406744aa60315b",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ You Maniac เดี๋ยวจะรักซะให้บ้า พระเอกโดนท้าจากเพื่อนให้มาจีบนายเอกเพราะเป็นคนที่เข้าถึงได้ยากมากๆพระเอกจึงตอบรับเพราะคิดว่าทำได้",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ละครไทย",
-      "ละครไทย ย้อนหลัง",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 10 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8",
-      "ตอนที่ 9",
-      "ตอนที่ 10"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/09c306ebb22b3ee53a406744aa60315b",
-      "2": "https://getplay-cdn.com/embed/ad05bcc93866ec41e1bd773325e06372",
-      "3": "https://getplay-cdn.com/embed/480fb6f9c0a23813f01c5107a4a475c9",
-      "4": "https://getplay-cdn.com/embed/b8590a91483ba6dfcae0fa668e19f394",
-      "5": "https://getplay-cdn.com/embed/c4606ab07d5e08b563da4d7cfead4fe0",
-      "6": "https://getplay-cdn.com/embed/db4bccc6de827cd25db4183cecac3335",
-      "7": "https://getplay-cdn.com/embed/eae8be5221dd0832f7ee1653912e21e9",
-      "8": "https://getplay-cdn.com/embed/adecdbc500c16b60cad46e6d746d96c3",
-      "9": "https://getplay-cdn.com/embed/3b5ee21cab68512ac2fafca2ca3bc833",
-      "10": "https://getplay-cdn.com/embed/6fdc4d078744a6714f277aa4130347e0"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-105045",
-    "postId": "105045",
-    "originalUrl": "https://wow-drama.com/you-maniac-%e0%b8%9e%e0%b8%b2%e0%b8%81%e0%b8%a2%e0%b9%8c%e0%b9%84%e0%b8%97%e0%b8%a2/"
-  },
-  {
-    "titleTh": "The Mentalist Season 7 (2014) เจาะจิตผ่าปริศนา ซีซั่น 7",
-    "titleEn": "The Mentalist Season 7 (2014) เจาะจิตผ่าปริศนา ซีซั่น 7 EP.1-13",
-    "year": 2014,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/The-Mentalist-Season-7-2014.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/The-Mentalist-Season-7-2014.webp",
-    "videoUrl": "https://player77hdfree.xyz/embed/HFLfEDk-Cc_Ez",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ เรื่อง The Mentalist Season 7 (2014) เจาะจิตผ่าปริศนา ซีซั่น 7 EP.1-13 ปีที่ฉาย 2014 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
-    "rating": 8.1,
-    "genres": [
-      "24HD.TODAY",
-      "พากย์ไทย",
-      "8.1⭐",
-      "ดูซีรี่ย์พากย์ไทย"
-    ],
-    "duration": "ซีรีส์",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "24HD.TODAY",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://player77hdfree.xyz/embed/HFLfEDk-Cc_Ez"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdtoday-138460",
-    "postId": "138460",
-    "originalUrl": "https://www.24hd.today/the-mentalist-season-7-2014"
-  },
-  {
-    "titleTh": "V (2026) ปืนเปล่าท้าชะตา",
-    "titleEn": "V (2026) ปืนเปล่าท้าชะตา",
-    "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/V-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/V-2026.webp",
-    "videoUrl": "https://player77hdfree.xyz/embed/bbSy-hY_R3nNQ",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ เรื่อง V (2026) ปืนเปล่าท้าชะตา ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
-    "rating": 6.9,
-    "genres": [
-      "24HD.TODAY",
-      "พากย์ไทย",
-      "6.9⭐"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "24HD.TODAY",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://player77hdfree.xyz/embed/bbSy-hY_R3nNQ"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdtoday-138478",
-    "postId": "138478",
-    "originalUrl": "https://www.24hd.today/v-2026"
-  },
-  {
-    "titleTh": "One of a Kind Romance พี่ดาราเขาเป็นติ่งหนู",
-    "titleEn": "One of a Kind Romance พี่ดาราเขาเป็นติ่งหนู",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-111910.jpg",
-    "backdrop": "images/clean_posters/wow-111910.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/1168ff9c603b5832eac63dbc2813f6ee",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ One of a Kind Romance พี่ดาราเขาเป็นติ่งหนู นางเอกล้มเลิกความฝันเดิมในการเป็นนักเขียนเพื่อเป็นผู้จัดให้กับดาราอย่างพระเอก",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ซีรีส์เกาหลี",
-      "ซีรีส์เกาหลี พากย์ไทย",
-      "ซีรีส์ใหม่ 2026"
     ],
     "duration": "ซีรีส์ 3 ตอนจบ",
     "trailerUrl": "",
     "cast": [],
-    "source": "WOW-DRAMA",
+    "source": "GOSERIES4K",
     "episodes": [
       "ตอนที่ 1",
       "ตอนที่ 2",
       "ตอนที่ 3"
     ],
     "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/1168ff9c603b5832eac63dbc2813f6ee",
-      "2": "https://getplay-cdn.com/embed/15ef6e4887899232c5bdce009691f7c8",
-      "3": "https://getplay-cdn.com/embed/2a71fe085ddb62d9d5127a550acec3b1"
+      "1": "https://torbo007.com/embed/f1878d9a174ea2586f91de6cff4a56a8",
+      "2": "https://torbo007.com/embed/4e5e34abf8204042ae208634bd7e8170",
+      "3": "https://torbo007.com/embed/cd57dcefac0edd877c43f59fdf0f7a0a"
     },
     "languages": [
       "Thai (พากย์ไทย)"
     ],
-    "id": "wow-111910",
-    "postId": "111910",
-    "originalUrl": "https://wow-drama.com/one-of-a-kind-romance-2026/"
-  },
-  {
-    "titleTh": "Extraordinary Attorney Minami มินามิ ทนายอัจฉริยะ",
-    "titleEn": "Extraordinary Attorney Minami มินามิ ทนายอัจฉริยะ",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-110522.jpg",
-    "backdrop": "images/clean_posters/wow-110522.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/b44c87d5357c3ee781ebad8b485d936e",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ Extraordinary Attorney Minami มินามิ ทนายอัจฉริยะ นางเอกตอนนี้นั้นได้รับอคติจากผู้คนรอบข้างเพียงเพราะเธอนั้นเป็นภาวะออทิสติกสเปกตรัม",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ซีรีส์ญี่ปุ่น",
-      "ซีรีส์ญี่ปุ่น พากย์ไทย",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 8 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8"
-    ],
-    "episodeUrls": {
-      "1": "https://torbo007.com/embed/dfba20fd430f6fb33a3b3a84d610eae3",
-      "2": "https://torbo007.com/embed/f668597ff8a976bc9071aa3529e1d0e3",
-      "3": "https://torbo007.com/embed/09e2fbc0ae28be0806409782b460d671",
-      "4": "https://torbo007.com/embed/319642131ef8811a4157f8d3861f98c7",
-      "5": "https://torbo007.com/embed/d5f4a6886c1f0cca552da2304bbe636d",
-      "6": "https://torbo007.com/embed/f6e4d3855a6f2fb170d1647cd8151f5b",
-      "7": "https://torbo007.com/embed/157e33ade2b80d8345ddf1d929b928a8",
-      "8": "https://torbo007.com/embed/d17accdf306ff815fcc6874f1e3841ea"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-110522",
-    "postId": "110522",
-    "originalUrl": "https://wow-drama.com/extraordinary-attorney-minami-2026/"
-  },
-  {
-    "titleTh": "Love Me to Hurt Me (2026) รัก = ร้าย",
-    "titleEn": "Love Me to Hurt Me (2026) รัก = ร้าย ตอนที่ 1-8",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-111713.jpg",
-    "backdrop": "images/clean_posters/wow-111713.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/f315129b814a94461af86c8b470e9b1c",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ไทย Love Me to Hurt Me (2026) รัก = ร้าย นางเอกในตอนนี้นั้นได้มีโอกาสกลับมาเจอรักเก่าอีกครั้งจึงพยามที่จะแก้แค้นเขาให้ได้ต้องติดตาม",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ละครไทย",
-      "ละครไทย ย้อนหลัง",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 5 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/f315129b814a94461af86c8b470e9b1c",
-      "2": "https://getplay-cdn.com/embed/4a08309222852513d9286b383fcbcfc0",
-      "3": "https://getplay-cdn.com/embed/f9aaaca5c8165c50117b000a0b6551cd",
-      "4": "https://getplay-cdn.com/embed/3b3e339bca9170c0ccb6931d55080fdb",
-      "5": "https://getplay-cdn.com/embed/5080cf6197c312f71f1d8b395a5fc6dd"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-111713",
-    "postId": "111713",
-    "originalUrl": "https://wow-drama.com/love-me-to-hurt-me-2026/"
-  },
-  {
-    "titleTh": "The Melody of Love ลำนำหัวใจใต้จันทรา",
-    "titleEn": "The Melody of Love ลำนำหัวใจใต้จันทรา",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-113626.jpg",
-    "backdrop": "images/clean_posters/wow-113626.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/f8662a17791cb203316ea1437df49df3",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์จีน The Melody of Love (2026) ลำนำหัวใจใต้จันทรา โลกที่มนุษย์และวิญญาณแห่งดนตรีมีความเกี่ยวข้องกันนางเอกจึงตัดสินใจสละพลัง",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ซีรีส์จีน",
-      "ซีรีส์จีน พากย์ไทย",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 19 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8",
-      "ตอนที่ 9",
-      "ตอนที่ 10",
-      "ตอนที่ 11",
-      "ตอนที่ 12",
-      "ตอนที่ 13",
-      "ตอนที่ 14",
-      "ตอนที่ 15",
-      "ตอนที่ 16",
-      "ตอนที่ 17",
-      "ตอนที่ 18",
-      "ตอนที่ 19"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/f8662a17791cb203316ea1437df49df3",
-      "2": "https://getplay-cdn.com/embed/ebd2758d493048fc19907644f241afcc",
-      "3": "https://getplay-cdn.com/embed/a543a34ca04c9e87c5dc3642f58ca559",
-      "4": "https://getplay-cdn.com/embed/65fe18ec847aad3362be2f8c203ec59c",
-      "5": "https://getplay-cdn.com/embed/e840169c4ff27402eb7e17f5fc032002",
-      "6": "https://getplay-cdn.com/embed/3f22b916bd6878e852ce513927a0f9ef",
-      "7": "https://getplay-cdn.com/embed/8b089bca063a246b094ebf97314e6049",
-      "8": "https://getplay-cdn.com/embed/6a17908e600e1a0004d176492ce33c9b",
-      "9": "https://getplay-cdn.com/embed/0aef44a6efd47a41f81bb3896fab1c05",
-      "10": "https://getplay-cdn.com/embed/3bd57f45067c78cf44b0319dd209636f",
-      "11": "https://getplay-cdn.com/embed/acff21170229f76866afc079f36d50ec",
-      "12": "https://getplay-cdn.com/embed/a6e25d7d619b40eee182f8b4a1422e59",
-      "13": "https://getplay-cdn.com/embed/d5bc630a3b282ab052aa9074d286906f",
-      "14": "https://getplay-cdn.com/embed/f7cae39be7eb39597dc2946c65c54213",
-      "15": "https://getplay-cdn.com/embed/ad9b8a72e0e944774c56e20d3f447696",
-      "16": "https://getplay-cdn.com/embed/bc9df9fb1af3cc57ed1fb4b5fd7a87f2",
-      "17": "https://getplay-cdn.com/embed/f1ab9d1f92e9e5028794a7bf187334ae",
-      "18": "https://getplay-cdn.com/embed/ce8942a88608fbd9c8c8643bb757cbef",
-      "19": "https://getplay-cdn.com/embed/0aed0962f47307bec0f24863f29e5336"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-113626",
-    "postId": "113626",
-    "originalUrl": "https://wow-drama.com/the-melody-of-love-2026/"
-  },
-  {
-    "titleTh": "Oh! My Guard นี่ฉันอยากมีบอดี้การ์ดหรือนี่",
-    "titleEn": "Oh! My Guard นี่ฉันอยากมีบอดี้การ์ดหรือนี่",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-110251.jpg",
-    "backdrop": "images/clean_posters/wow-110251.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/232a57920de6c50936d40944cf8e29f5",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ Oh! My Guard นี่ฉันอยากมีบอดี้การ์ดหรือนี่ นางเอกเข้าไปอยู่ในนิยายเรื่องโปรดของตัวเองและพยายามที่จะปกป้องพระเอกจากปัญหาต่างๆ",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ซีรีส์เกาหลี",
-      "ซีรีส์เกาหลี พากย์ไทย",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 8 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/232a57920de6c50936d40944cf8e29f5",
-      "2": "https://getplay-cdn.com/embed/a38301ea84bfc37d2a433fb49c9895db",
-      "3": "https://getplay-cdn.com/embed/4903beb5ab4ce2bd5f9798ac2d2c28f8",
-      "4": "https://getplay-cdn.com/embed/122798c2c3fa708290631395af076269",
-      "5": "https://getplay-cdn.com/embed/4b6b6b5759c9593f4fc67ea314a70a4a",
-      "6": "https://getplay-cdn.com/embed/b7eb69ceb5eb699ad6d33c11d58791d6",
-      "7": "https://getplay-cdn.com/embed/ff858e39e2ba169291cfc196332fdd5f",
-      "8": "https://getplay-cdn.com/embed/6d66301a09260d60d21997056db39c02"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-110251",
-    "postId": "110251",
-    "originalUrl": "https://wow-drama.com/oh-my-guard-2026/"
-  },
-  {
-    "titleTh": "Sacred Jewel (2026) ศึกชิงมณีศักดิ์สิทธิ์",
-    "titleEn": "Sacred Jewel (2026) ศึกชิงมณีศักดิ์สิทธิ์ พากย์ไทย",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-114004.jpg",
-    "backdrop": "images/clean_posters/wow-114004.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/b78f1095b9768b6d731316e71b9e1661",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ : ซีรี่ส์เกาหลีเรื่อง ศึกชิงมณีศักดิ์สิทธิ์ พ [&hellip;]",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ซีรีส์เกาหลี",
-      "ซีรีส์เกาหลี พากย์ไทย",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 2 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/b78f1095b9768b6d731316e71b9e1661",
-      "2": "https://getplay-cdn.com/embed/7c53690f810956a886851c34408d3f2d"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-114004",
-    "postId": "114004",
-    "originalUrl": "https://wow-drama.com/sacred-jewel-2026/"
-  },
-  {
-    "titleTh": "The Mentalist Season 6 (2013) เจาะจิตผ่าปริศนา ซีซั่น 6",
-    "titleEn": "The Mentalist Season 6 (2013) เจาะจิตผ่าปริศนา ซีซั่น 6 EP.1-22",
-    "year": 2013,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/The-Mentalist-Season-6-2013.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/The-Mentalist-Season-6-2013.webp",
-    "videoUrl": "https://player77hdfree.xyz/embed/K-BAOR_3Cxr8M",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ เรื่อง The Mentalist Season 6 (2013) เจาะจิตผ่าปริศนา ซีซั่น 6 EP.1-22 ปีที่ฉาย 2013 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
-    "rating": 8.2,
-    "genres": [
-      "24HD.TODAY",
-      "พากย์ไทย",
-      "8.2⭐",
-      "ดูซีรี่ย์พากย์ไทย"
-    ],
-    "duration": "ซีรีส์",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "24HD.TODAY",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://player77hdfree.xyz/embed/K-BAOR_3Cxr8M"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdtoday-138457",
-    "postId": "138457",
-    "originalUrl": "https://www.24hd.today/the-mentalist-season-6-2013"
-  },
-  {
-    "titleTh": "My Crazy Feminist Girlfriend (2026) เมื่อแฟนผมเป็นสาวเฟมินิสต์",
-    "titleEn": "My Crazy Feminist Girlfriend (2026) เมื่อแฟนผมเป็นสาวเฟมินิสต์",
-    "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/My-Crazy-Feminist-Girlfriend-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/My-Crazy-Feminist-Girlfriend-2026.webp",
-    "videoUrl": "https://player77hdfree.xyz/embed/6_X1d-A99DVmj",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ เรื่อง My Crazy Feminist Girlfriend (2026) เมื่อแฟนผมเป็นสาวเฟมินิสต์ ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
-    "rating": 6.2,
-    "genres": [
-      "24HD.TODAY",
-      "พากย์ไทย",
-      "6.2⭐"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "24HD.TODAY",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://player77hdfree.xyz/embed/6_X1d-A99DVmj"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdtoday-138392",
-    "postId": "138392",
-    "originalUrl": "https://www.24hd.today/my-crazy-feminist-girlfriend-2026"
-  },
-  {
-    "titleTh": "The Story of Minglan ตำนานหมิงหลัน",
-    "titleEn": "The Story of Minglan - ตำนานหมิงหลัน",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-111434.jpg",
-    "backdrop": "images/clean_posters/wow-111434.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/09827e5869a94856788256108ee08924",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ The Story of Minglan (2019) ตำนานหมิงหลัน นางเอกในตอนนี้นั้นได้มีโอกาสมารู้จักกับพระเอกซึ่งเป็นลูกขุนนางผู้ที่เต็มไปด้วยความสามารถ",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ซีรีส์จีน",
-      "ซีรีส์จีน พากย์ไทย",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 73 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8",
-      "ตอนที่ 9",
-      "ตอนที่ 10",
-      "ตอนที่ 11",
-      "ตอนที่ 12",
-      "ตอนที่ 13",
-      "ตอนที่ 14",
-      "ตอนที่ 15",
-      "ตอนที่ 16",
-      "ตอนที่ 17",
-      "ตอนที่ 18",
-      "ตอนที่ 19",
-      "ตอนที่ 20",
-      "ตอนที่ 21",
-      "ตอนที่ 22",
-      "ตอนที่ 23",
-      "ตอนที่ 24",
-      "ตอนที่ 25",
-      "ตอนที่ 26",
-      "ตอนที่ 27",
-      "ตอนที่ 28",
-      "ตอนที่ 29",
-      "ตอนที่ 30",
-      "ตอนที่ 31",
-      "ตอนที่ 32",
-      "ตอนที่ 33",
-      "ตอนที่ 34",
-      "ตอนที่ 35",
-      "ตอนที่ 36",
-      "ตอนที่ 37",
-      "ตอนที่ 38",
-      "ตอนที่ 39",
-      "ตอนที่ 40",
-      "ตอนที่ 41",
-      "ตอนที่ 42",
-      "ตอนที่ 43",
-      "ตอนที่ 44",
-      "ตอนที่ 45",
-      "ตอนที่ 46",
-      "ตอนที่ 47",
-      "ตอนที่ 48",
-      "ตอนที่ 49",
-      "ตอนที่ 50",
-      "ตอนที่ 51",
-      "ตอนที่ 52",
-      "ตอนที่ 53",
-      "ตอนที่ 54",
-      "ตอนที่ 55",
-      "ตอนที่ 56",
-      "ตอนที่ 57",
-      "ตอนที่ 58",
-      "ตอนที่ 59",
-      "ตอนที่ 60",
-      "ตอนที่ 61",
-      "ตอนที่ 62",
-      "ตอนที่ 63",
-      "ตอนที่ 64",
-      "ตอนที่ 65",
-      "ตอนที่ 66",
-      "ตอนที่ 67",
-      "ตอนที่ 68",
-      "ตอนที่ 69",
-      "ตอนที่ 70",
-      "ตอนที่ 71",
-      "ตอนที่ 72",
-      "ตอนที่ 73"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/09827e5869a94856788256108ee08924",
-      "2": "https://getplay-cdn.com/embed/2d96449c542b2f8c392ea2e3fecc5771",
-      "3": "https://getplay-cdn.com/embed/36141d8361709c413115da4c586e51b0",
-      "4": "https://getplay-cdn.com/embed/74dcea38a3e4bf167f963fdb69b73e66",
-      "5": "https://getplay-cdn.com/embed/ea75e299524580a844e8c623d543f45a",
-      "6": "https://getplay-cdn.com/embed/3d4349c0a2ad48d97928220519de67fe",
-      "7": "https://getplay-cdn.com/embed/52055cca05c8a9df2cfb34ce7a1231f0",
-      "8": "https://getplay-cdn.com/embed/205bf8067db6358dc655145c9d58c63e",
-      "9": "https://getplay-cdn.com/embed/01ecbe992aefb0022073db601a875e6d",
-      "10": "https://getplay-cdn.com/embed/0a65acd495303f61799ecd4e7b7c0116",
-      "11": "https://getplay-cdn.com/embed/30e8432360be1b58d663d3e4056060ab",
-      "12": "https://getplay-cdn.com/embed/7b6de782f305b0c21cc78323261ffc2f",
-      "13": "https://getplay-cdn.com/embed/347e08801af694150d74a0a875698f00",
-      "14": "https://getplay-cdn.com/embed/202cb80d93e6b66d79890d72bcdb8e4d",
-      "15": "https://getplay-cdn.com/embed/517b0cff95723bd7c24f88acca719ed4",
-      "16": "https://getplay-cdn.com/embed/2eecb248424096b7def7fe19950326d8",
-      "17": "https://getplay-cdn.com/embed/5abbf41f358cdb622952b4df1ad26516",
-      "18": "https://getplay-cdn.com/embed/bee2b22f45fcb58cf2062e35d37b6e8d",
-      "19": "https://getplay-cdn.com/embed/3a12b3a318bd0d8465a392827de01813",
-      "20": "https://getplay-cdn.com/embed/052a8679afab2bdc9a57607b46cebb78",
-      "21": "https://getplay-cdn.com/embed/082f1a7bb082c1338e846acfa32b63d7",
-      "22": "https://getplay-cdn.com/embed/4f04c3cb88451fbc6173ef4895d1e6ef",
-      "23": "https://getplay-cdn.com/embed/f6443da0a59501a1e7eb4a6d2424192b",
-      "24": "https://getplay-cdn.com/embed/af1bdceb63c6bbc0565ad332651fbf32",
-      "25": "https://getplay-cdn.com/embed/a2f9065452fad6bd4498a5885a1b148f",
-      "26": "https://getplay-cdn.com/embed/3a8f3618c5598c6756ee118c1358bf94",
-      "27": "https://getplay-cdn.com/embed/9290f3becf0493d7bbfc354be70c1c32",
-      "28": "https://getplay-cdn.com/embed/507aa87aa274c9714720e5f5293167de",
-      "29": "https://getplay-cdn.com/embed/e4e9c0e295836d8c1b8347e6e8b9ea3d",
-      "30": "https://getplay-cdn.com/embed/e1c0779838162d1c665c2a43aca82dda",
-      "31": "https://getplay-cdn.com/embed/f31f67d380645d540cccae138f1a89bf",
-      "32": "https://getplay-cdn.com/embed/0a47ece7e32e80590cfdfb5e6c40c57d",
-      "33": "https://getplay-cdn.com/embed/0795d00ca2fe9daf4b16591ce55ce6f8",
-      "34": "https://getplay-cdn.com/embed/8960d25eb85de47d734fa3850d61d250",
-      "35": "https://getplay-cdn.com/embed/8a92941b2bd532d2e8d878237a8fbab4",
-      "36": "https://getplay-cdn.com/embed/974e92a21ddfc293f10ab4e85af616db",
-      "37": "https://getplay-cdn.com/embed/4109df76e31a7360899487add7e2e514",
-      "38": "https://getplay-cdn.com/embed/14047c6461904e93701f4c3721785985",
-      "39": "https://getplay-cdn.com/embed/f1c700903a3c56a81afcf46fd1dfc363",
-      "40": "https://getplay-cdn.com/embed/cfbf74dc0052b84ddc6905b82beb51e8",
-      "41": "https://getplay-cdn.com/embed/0e6be483286191aa6a5b25044c054aec",
-      "42": "https://getplay-cdn.com/embed/e5111ff3f6fc2d974fc2eeba5f975ffe",
-      "43": "https://getplay-cdn.com/embed/ad4b50467a252e0314466771255f795c",
-      "44": "https://getplay-cdn.com/embed/b6d8b1f47a7238ca17cf5285e3c82258",
-      "45": "https://getplay-cdn.com/embed/a003a663157b15083307753e3db250de",
-      "46": "https://getplay-cdn.com/embed/256f2d8c7d2406f96bcb056f4cdceaed",
-      "47": "https://getplay-cdn.com/embed/1f9cbeeaaec5865c8e526d8caa1e7288",
-      "48": "https://getplay-cdn.com/embed/275fe8a185aea1545efb9170ffcda948",
-      "49": "https://getplay-cdn.com/embed/9a3984b1b27447c9c9cbe64033ca75a0",
-      "50": "https://getplay-cdn.com/embed/c7e7c12a0af77e8cf96a86ccca09c110",
-      "51": "https://getplay-cdn.com/embed/dd30d62817daca47fc10804cbf1a9abc",
-      "52": "https://getplay-cdn.com/embed/d58df3933602e4e7b18b0e6b7323dc64",
-      "53": "https://getplay-cdn.com/embed/98fb6d383264662e5818f999b91aca94",
-      "54": "https://getplay-cdn.com/embed/37f5310113c991ee24ec454fdf91220d",
-      "55": "https://getplay-cdn.com/embed/8ed55c6ef257558624d42bca2f1dd2f8",
-      "56": "https://getplay-cdn.com/embed/e4909651c9ca9b10b05cce6494706077",
-      "57": "https://getplay-cdn.com/embed/2650115a607f1bb107c6abad77f9ff83",
-      "58": "https://getplay-cdn.com/embed/7930555874f9f0ebb8f3ee070b1c773e",
-      "59": "https://getplay-cdn.com/embed/f586a72791a6a122153515c94fd7fc85",
-      "60": "https://getplay-cdn.com/embed/9ff1a3e8a746cbb49dd4d8a27d046f17",
-      "61": "https://getplay-cdn.com/embed/31407333595360c0bf5faeda9e62a5f3",
-      "62": "https://getplay-cdn.com/embed/829c994468937bcf4603813ce0785776",
-      "63": "https://getplay-cdn.com/embed/7e82388a1e98f01aa31513bea24356b6",
-      "64": "https://getplay-cdn.com/embed/b62a0be4bb2495d3dae5a669f256756a",
-      "65": "https://getplay-cdn.com/embed/0a464e260ab432ecc10ff1fdc2f91670",
-      "66": "https://getplay-cdn.com/embed/90744b9b896d765541c5dae7f10a2a36",
-      "67": "https://getplay-cdn.com/embed/d2654bd52a7e61e604ad42fe1ebbe315",
-      "68": "https://getplay-cdn.com/embed/a9dfb82e2bb6d814f4935b04089b9a1b",
-      "69": "https://getplay-cdn.com/embed/30265d5529fa8f6dd0db1551e3540262",
-      "70": "https://getplay-cdn.com/embed/e46be8e6c2b5bd470284f981cdd4b1e8",
-      "71": "https://getplay-cdn.com/embed/938f0d6a27bf9ff19efa3248ae5a33f8",
-      "72": "https://getplay-cdn.com/embed/d28906787c534a5fb7fd4cd303a6e602",
-      "73": "https://getplay-cdn.com/embed/8725470bb70c24a805c4e1dc07c3f1df"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-111434",
-    "postId": "111434",
-    "originalUrl": "https://wow-drama.com/the-story-of-minglan-2019/"
-  },
-  {
-    "titleTh": "The Mentalist Season 5 (2012) เจาะจิตผ่าปริศนา ซีซั่น 5",
-    "titleEn": "The Mentalist Season 5 (2012) เจาะจิตผ่าปริศนา ซีซั่น 5 EP.1-22",
-    "year": 2012,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/The-Mentalist-Season-5-2012.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/The-Mentalist-Season-5-2012.webp",
-    "videoUrl": "https://player77hdfree.xyz/embed/Z-F4PrgWV_meE",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ เรื่อง The Mentalist Season 5 (2012) เจาะจิตผ่าปริศนา ซีซั่น 5 EP.1-22 ปีที่ฉาย 2012 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
-    "rating": 8.0,
-    "genres": [
-      "24HD.TODAY",
-      "พากย์ไทย",
-      "8.0⭐",
-      "ดูซีรี่ย์พากย์ไทย"
-    ],
-    "duration": "ซีรีส์",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "24HD.TODAY",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://player77hdfree.xyz/embed/Z-F4PrgWV_meE"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdtoday-138350",
-    "postId": "138350",
-    "originalUrl": "https://www.24hd.today/the-mentalist-season-5-2012"
-  },
-  {
-    "titleTh": "An Open Field (2025) ทุ่งแห่งความอาลัย",
-    "titleEn": "An Open Field (2025) ทุ่งแห่งความอาลัย",
-    "year": 2025,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/An-Open-Field-2025.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/An-Open-Field-2025.webp",
-    "videoUrl": "https://player77hdfree.xyz/embed/wjou-GKN_NYxR",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ เรื่อง An Open Field (2025) ทุ่งแห่งความอาลัย ปีที่ฉาย 2025 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
-    "rating": 6.0,
-    "genres": [
-      "24HD.TODAY",
-      "พากย์ไทย",
-      "6.0⭐"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "24HD.TODAY",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://player77hdfree.xyz/embed/wjou-GKN_NYxR"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdtoday-138292",
-    "postId": "138292",
-    "originalUrl": "https://www.24hd.today/an-open-field-2025"
-  },
-  {
-    "titleTh": "Outlander Blood Of My Blood Season 2 (2026)",
-    "titleEn": "Outlander Blood Of My Blood Season 2 (2026) EP.1-10",
-    "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/Outlander-Blood-of-My-Blood-Season-2-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/Outlander-Blood-of-My-Blood-Season-2-2026.webp",
-    "videoUrl": "https://player77hdfree.xyz/embed/a_E5p-m64Bk78",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ เรื่อง Outlander Blood of My Blood Season 2 (2026) EP.1-10 ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
-    "rating": 8.1,
-    "genres": [
-      "24HD.TODAY",
-      "พากย์ไทย",
-      "8.1⭐",
-      "ดูซีรี่ย์พากย์ไทย"
-    ],
-    "duration": "ซีรีส์",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "24HD.TODAY",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://player77hdfree.xyz/embed/a_E5p-m64Bk78"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdtoday-138271",
-    "postId": "138271",
-    "originalUrl": "https://www.24hd.today/outlander-blood-of-my-blood-season-2-2026"
-  },
-  {
-    "titleTh": "World War 2 Behind Enemy Lines (2026) สงครามโลกครั้งที่ 2 หลังแนวข้าศึก",
-    "titleEn": "World War 2 Behind Enemy Lines (2026) สงครามโลกครั้งที่ 2 หลังแนวข้าศึก EP.1-4",
-    "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/World-War-2-Behind-Enemy-Lines-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/World-War-2-Behind-Enemy-Lines-2026.webp",
-    "videoUrl": "https://player77hdfree.xyz/embed/z_ldsYIavE-bf",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ เรื่อง World War 2 Behind Enemy Lines (2026) สงครามโลกครั้งที่ 2 หลังแนวข้าศึก EP.1-4 ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
-    "rating": 6.9,
-    "genres": [
-      "24HD.TODAY",
-      "พากย์ไทย",
-      "6.9⭐",
-      "ดูซีรี่ย์พากย์ไทย"
-    ],
-    "duration": "ซีรีส์",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "24HD.TODAY",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://player77hdfree.xyz/embed/z_ldsYIavE-bf"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdtoday-138270",
-    "postId": "138270",
-    "originalUrl": "https://www.24hd.today/world-war-2-behind-enemy-lines-2026"
-  },
-  {
-    "titleTh": "The Mentalist Season 4 (2011) เจาะจิตผ่าปริศนา ซีซั่น 4",
-    "titleEn": "The Mentalist Season 4 (2011) เจาะจิตผ่าปริศนา ซีซั่น 4 EP.1-24",
-    "year": 2011,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/The-Mentalist-Season-4-2011.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/The-Mentalist-Season-4-2011.webp",
-    "videoUrl": "https://player77hdfree.xyz/embed/w3_1wWzPLt-ZI",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ เรื่อง The Mentalist Season 4 (2011) เจาะจิตผ่าปริศนา ซีซั่น 4 EP.1-24 ปีที่ฉาย 2011 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
-    "rating": 7.9,
-    "genres": [
-      "24HD.TODAY",
-      "พากย์ไทย",
-      "7.9⭐",
-      "ดูซีรี่ย์พากย์ไทย"
-    ],
-    "duration": "ซีรีส์",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "24HD.TODAY",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://player77hdfree.xyz/embed/w3_1wWzPLt-ZI"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdtoday-138265",
-    "postId": "138265",
-    "originalUrl": "https://www.24hd.today/the-mentalist-season-4-2011"
-  },
-  {
-    "titleTh": "Red Light Elegy (2026)",
-    "titleEn": "Red Light Elegy (2026)พากย์ไทย",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-108855.jpg",
-    "backdrop": "images/clean_posters/wow-108855.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/5634fedcbc9e9e99d8a9abd5f3957a91",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ Red Light Elegy (2026)พากย์ไทยนางเอกตัดสินใจที่จะย้ายมาอยู่กับพระเอกแต่แล้วก็ดันมีแฟนแฟนเก่าของเธอกลับมาใหม่อีกครั้ง",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ซีรีส์ญี่ปุ่น",
-      "ซีรีส์ญี่ปุ่น พากย์ไทย",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 5 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/5634fedcbc9e9e99d8a9abd5f3957a91",
-      "2": "https://getplay-cdn.com/embed/fc01ec6c0f3a6a18218d17b41c534d12",
-      "3": "https://getplay-cdn.com/embed/b8b01ce5b32571b1c50d6dfed9ee2f1b",
-      "4": "https://getplay-cdn.com/embed/b15fa86e17f318ed46aca5bbcdfc9d6a",
-      "5": "https://getplay-cdn.com/embed/e457f25c632c6e9c8089d90cc1c5b331"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-108855",
-    "postId": "108855",
-    "originalUrl": "https://wow-drama.com/red-light-elegy-2026/"
-  },
-  {
-    "titleTh": "You Are My Fateful Love เธอคือรักแท้ที่รอคอย",
-    "titleEn": "You Are My Fateful Love เธอคือรักแท้ที่รอคอย",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-93507.jpg",
-    "backdrop": "images/clean_posters/wow-93507.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/12ffd0e53009fa20ae4c108196f43f35",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ You Are My Fateful Love เธอคือรักแท้ที่รอคอย พระเอกตอนนี้ได้เข้ามาในชีวิตของนางเอกช่วงเวลาที่นางเอกนั้นเจอกับความลำบากพอดี",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ซีรีส์จีน",
-      "ซีรีส์จีน พากย์ไทย",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 20 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8",
-      "ตอนที่ 9",
-      "ตอนที่ 10",
-      "ตอนที่ 11",
-      "ตอนที่ 12",
-      "ตอนที่ 13",
-      "ตอนที่ 14",
-      "ตอนที่ 15",
-      "ตอนที่ 16",
-      "ตอนที่ 17",
-      "ตอนที่ 18",
-      "ตอนที่ 19",
-      "ตอนที่ 20"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/12ffd0e53009fa20ae4c108196f43f35",
-      "2": "https://getplay-cdn.com/embed/75a2ccc0494322acf192e58e7409fa35",
-      "3": "https://getplay-cdn.com/embed/25a423a61849cdc6c861901bb9a5c4b8",
-      "4": "https://getplay-cdn.com/embed/a3a49848400c4622aaaafb506068cd4d",
-      "5": "https://getplay-cdn.com/embed/5615ee1212b1ae6c95c32c03e368f580",
-      "6": "https://getplay-cdn.com/embed/bd8d0bff70f20ea0e066e49222cfc368",
-      "7": "https://getplay-cdn.com/embed/96ad383bc71a4de8a4cdfd8c7f863427",
-      "8": "https://getplay-cdn.com/embed/36da8cc6bb90ee09c96f5b593713a5f2",
-      "9": "https://getplay-cdn.com/embed/3c6c28890452844dc908c5a665276aa9",
-      "10": "https://getplay-cdn.com/embed/c8bed17c321510c23574e2aa1aa47f72",
-      "11": "https://getplay-cdn.com/embed/38081567eec1c232c305a859d2661663",
-      "12": "https://getplay-cdn.com/embed/e0e838ba687dea591afc4d32d4ea8c89",
-      "13": "https://getplay-cdn.com/embed/23ca61040fcd3a27da08cd8b4b55a093",
-      "14": "https://getplay-cdn.com/embed/51977ebdcef97a21ddd26bb04090c7bc",
-      "15": "https://getplay-cdn.com/embed/096f13fccd6f511eebe6e0579ff3bf14",
-      "16": "https://getplay-cdn.com/embed/a9946a7a8c99a60de181c992bea29a0d",
-      "17": "https://getplay-cdn.com/embed/29d937d678435edeba3eeb7e3203c51b",
-      "18": "https://getplay-cdn.com/embed/932619ca2fe39b02d2b62ed259ba6c47",
-      "19": "https://getplay-cdn.com/embed/1cc1ab74dea02b00f5aae9b0c22e6438",
-      "20": "https://getplay-cdn.com/embed/6e53ef3ace0b08841835c6f086f641d2"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-93507",
-    "postId": "93507",
-    "originalUrl": "https://wow-drama.com/you-are-my-fateful-love-2026/"
-  },
-  {
-    "titleTh": "Under Her Rules ใต้เงาจันทรา (2026)",
-    "titleEn": "Under Her Rules ใต้เงาจันทรา (2026)",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-111921.jpg",
-    "backdrop": "images/clean_posters/wow-111921.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/4dfcf5c26eb7de420842d6b7cd6e6872",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ Under Her Rules ใต้เงาจันทรา (2026) นางเอกในตอนนี้นั้นเพิ่งได้งานมาใหม่แต่ดันมาเจอกับบุคคลที่คาดไม่ถึงซึ่งเคยพบเจอกันเมื่อสองปีก่อน",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ละครไทย",
-      "ละครไทย ย้อนหลัง",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 5 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/4dfcf5c26eb7de420842d6b7cd6e6872",
-      "2": "https://getplay-cdn.com/embed/1ee39862960c53eee68bfa2ecd085833",
-      "3": "https://getplay-cdn.com/embed/b9bb06a41866c3cf9bf37c35140f232d",
-      "4": "https://getplay-cdn.com/embed/7b595b6aab6035d499918ea3d266139d",
-      "5": "https://getplay-cdn.com/embed/0543a3c7ee85f9c16d2551b2aa741345"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-111921",
-    "postId": "111921",
-    "originalUrl": "https://wow-drama.com/under-her-rules-2026/"
-  },
-  {
-    "titleTh": "Haunted Universities 4 (2026) เทอม 4",
-    "titleEn": "Haunted Universities 4 (2026) เทอม 4",
-    "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/07/Haunted-Universities-4-2026-%E0%B9%80%E0%B8%97%E0%B8%AD%E0%B8%A1-4.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/07/Haunted-Universities-4-2026-%E0%B9%80%E0%B8%97%E0%B8%AD%E0%B8%A1-4.png",
-    "videoUrl": "https://main.24playerhd.com/index_th.php?id=0795a41ba3c27b1ab6916f7d&b=6860",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ ฟรี Haunted Universities 4 (2026) เทอม 4 (2026) พากย์ไทย เต็มเรื่อง HD",
-    "rating": 6.2,
-    "genres": [
-      "ยอดนิยม 2026",
-      "พากย์ไทย",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/Vjj39G4E2qA",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-40152",
-    "postId": "40152",
-    "originalUrl": "https://www.24-hda.com/haunted-universities-4/"
-  },
-  {
-    "titleTh": "Tell The World I Love You (2022) บอกโลกให้รู้ว่า กูรักมึง",
-    "titleEn": "Tell The World I Love You (2022) บอกโลกให้รู้ว่า กูรักมึง",
-    "year": 2022,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/09/Tell-the-World-I-Love-You-2022-e1788402796490.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/09/Tell-the-World-I-Love-You-2022-e1788402796490.webp",
-    "videoUrl": "https://player77hdfree.xyz/embed/wf-E_BqJICDsU",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ เรื่อง Tell the World I Love You (2022) บอกโลกให้รู้ว่า กูรักมึง ปีที่ฉาย 2022 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
-    "rating": 7.3,
-    "genres": [
-      "24HD.TODAY",
-      "พากย์ไทย",
-      "7.3⭐"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "24HD.TODAY",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://player77hdfree.xyz/embed/wf-E_BqJICDsU"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdtoday-132920",
-    "postId": "132920",
-    "originalUrl": "https://www.24hd.today/tell-the-world-i-love-you-2022"
-  },
-  {
-    "titleTh": "Gohan (2026) โกฮัง..หัวใจโกโฮม",
-    "titleEn": "Gohan (2026) โกฮัง..หัวใจโกโฮม",
-    "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/08/Gohan-2026-%E0%B9%82%E0%B8%81%E0%B8%AE%E0%B8%B1%E0%B8%87.%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B9%83%E0%B8%88%E0%B9%82%E0%B8%81%E0%B9%82%E0%B8%AE%E0%B8%A1.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/08/Gohan-2026-%E0%B9%82%E0%B8%81%E0%B8%AE%E0%B8%B1%E0%B8%87.%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B9%83%E0%B8%88%E0%B9%82%E0%B8%81%E0%B9%82%E0%B8%AE%E0%B8%A1.png",
-    "videoUrl": "https://main.24playerhd.com/index_th.php?id=095cb8755971f5e2bdc300d4&b=7762",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ ฟรี Gohan (2026) โกฮัง..หัวใจโกโฮม (2026) พากย์ไทย เต็มเรื่อง HD",
-    "rating": 7.7,
-    "genres": [
-      "ยอดนิยม 2026",
-      "พากย์ไทย",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/upaQ2e1KHKU",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-40523",
-    "postId": "40523",
-    "originalUrl": "https://www.24-hda.com/gohan/"
-  },
-  {
-    "titleTh": "Happiness Of Kati (2009) ความสุขของกะทิ",
-    "titleEn": "Happiness Of Kati (2009) ความสุขของกะทิ",
-    "year": 2009,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/08/Happiness-of-kati-2009.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/08/Happiness-of-kati-2009.webp",
-    "videoUrl": "https://player77hdfree.xyz/embed/umKZk_Wfg-z7l",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ เรื่อง Happiness of kati (2009) ความสุขของกะทิ ปีที่ฉาย 2009 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
-    "rating": 6.4,
-    "genres": [
-      "24HD.TODAY",
-      "พากย์ไทย",
-      "6.4⭐"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "24HD.TODAY",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://player77hdfree.xyz/embed/umKZk_Wfg-z7l"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdtoday-132173",
-    "postId": "132173",
-    "originalUrl": "https://www.24hd.today/happiness-of-kati-2009"
-  },
-  {
-    "titleTh": "Dangerous Years (1996) เด็กเสเพล",
-    "titleEn": "Dangerous Years (1996) เด็กเสเพล",
-    "year": 1996,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/07/Dangerous-Years-1996-e1785466534283.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/07/Dangerous-Years-1996-e1785466534283.webp",
-    "videoUrl": "https://player77hdfree.xyz/embed/LVXtf6k-d_qmT",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ เรื่อง Dangerous Years (1996) เด็กเสเพล ปีที่ฉาย 1996 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
-    "rating": 6.8,
-    "genres": [
-      "24HD.TODAY",
-      "พากย์ไทย",
-      "6.8⭐"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "24HD.TODAY",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://player77hdfree.xyz/embed/LVXtf6k-d_qmT"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdtoday-130900",
-    "postId": "130900",
-    "originalUrl": "https://www.24hd.today/dangerous-years-1996"
-  },
-  {
-    "titleTh": "Ghost Board กล่องผีสุ่มวิญญาณ (2026)",
-    "titleEn": "Ghost Board กล่องผีสุ่มวิญญาณ (2026)",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Ghost-Board-%E0%B8%81%E0%B8%A5%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%9C%E0%B8%B5%E0%B8%AA%E0%B8%B8%E0%B9%88%E0%B8%A1%E0%B8%A7%E0%B8%B4%E0%B8%8D%E0%B8%8D%E0%B8%B2%E0%B8%93-2026-e1791646093583.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Ghost-Board-%E0%B8%81%E0%B8%A5%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%9C%E0%B8%B5%E0%B8%AA%E0%B8%B8%E0%B9%88%E0%B8%A1%E0%B8%A7%E0%B8%B4%E0%B8%8D%E0%B8%8D%E0%B8%B2%E0%B8%93-2026-e1791646093583.png",
-    "videoUrl": "https://weplayhls.xyz/embed/L2TX3_q-GxYWl",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Ghost Board กล่องผีสุ่มวิญญาณ เด็กๆ กลุ่มหนึ่งบังเอิญไปพบเกมกระดานโบราณที่ซ่อนอยู่ในวัดห่างไกล เมื่อทอยลูกเต๋า วิญญาณอาฆาตก็ถูกปลดปล่อยออกมา",
-    "rating": 5.1,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "5.1⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/vZRCxzpj6dw",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/L2TX3_q-GxYWl"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102524",
-    "postId": "102524",
-    "originalUrl": "https://24-hdx.net/ghost-board-2026/"
-  },
-  {
-    "titleTh": "The Undertaker 2 Afterlife (2026) สัปเหร่อ 2",
-    "titleEn": "The Undertaker 2 Afterlife (2026) สัปเหร่อ 2",
-    "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/07/The-Undertaker-2-Afterlife-2026-%E0%B8%AA%E0%B8%B1%E0%B8%9B%E0%B9%80%E0%B8%AB%E0%B8%A3%E0%B9%88%E0%B8%AD-2.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/07/The-Undertaker-2-Afterlife-2026-%E0%B8%AA%E0%B8%B1%E0%B8%9B%E0%B9%80%E0%B8%AB%E0%B8%A3%E0%B9%88%E0%B8%AD-2.png",
-    "videoUrl": "https://main.24playerhd.com/index_th.php?id=3bf54f6a1faad5ab77b6c114&b=7709",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ ฟรี The Undertaker 2 Afterlife (2026) สัปเหร่อ 2 (2026) พากย์ไทย เต็มเรื่อง HD",
-    "rating": 7.9,
-    "genres": [
-      "ยอดนิยม 2026",
-      "พากย์ไทย",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/QQi14LNqYHk",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-40046",
-    "postId": "40046",
-    "originalUrl": "https://www.24-hda.com/the-undertaker-2-afterlife/"
-  },
-  {
-    "titleTh": "The Elephant Boy 2 (2004) ช้างเพื่อนแก้ว 2",
-    "titleEn": "The Elephant Boy 2 (2004) ช้างเพื่อนแก้ว 2",
-    "year": 2004,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/07/The-Elephant-Boy-2-2004-e1783655546882.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/07/The-Elephant-Boy-2-2004-e1783655546882.webp",
-    "videoUrl": "https://player77hdfree.xyz/embed/Qha-32_FPN3p6",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ เรื่อง The Elephant Boy 2 (2004) ช้างเพื่อนแก้ว 2 ปีที่ฉาย 2004 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
-    "rating": 7.0,
-    "genres": [
-      "24HD.TODAY",
-      "พากย์ไทย",
-      "7.0⭐",
-      "ดูซีรี่ย์พากย์ไทย"
-    ],
-    "duration": "ซีรีส์",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "24HD.TODAY",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://player77hdfree.xyz/embed/Qha-32_FPN3p6"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdtoday-129694",
-    "postId": "129694",
-    "originalUrl": "https://www.24hd.today/the-elephant-boy-2-2004"
-  },
-  {
-    "titleTh": "The Debt Collector (2026) คนเดือดทวงแค้น",
-    "titleEn": "The Debt Collector (2026) คนเดือดทวงแค้น",
-    "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/07/The-Debt-Collector-2026-%E0%B8%84%E0%B8%99%E0%B9%80%E0%B8%94%E0%B8%B7%E0%B8%AD%E0%B8%94%E0%B8%97%E0%B8%A7%E0%B8%87%E0%B9%81%E0%B8%84%E0%B9%89%E0%B8%99.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/07/The-Debt-Collector-2026-%E0%B8%84%E0%B8%99%E0%B9%80%E0%B8%94%E0%B8%B7%E0%B8%AD%E0%B8%94%E0%B8%97%E0%B8%A7%E0%B8%87%E0%B9%81%E0%B8%84%E0%B9%89%E0%B8%99.png",
-    "videoUrl": "https://main.24playerhd.com/index_th.php?id=96a98ccc33777b8e9a6570ec&b=5791",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ ฟรี The Debt Collector (2026) คนเดือดทวงแค้น (2026) พากย์ไทย เต็มเรื่อง HD",
-    "rating": 6.8,
-    "genres": [
-      "พากย์ไทย",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/U9vJ2Z4SFQI",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-40147",
-    "postId": "40147",
-    "originalUrl": "https://www.24-hda.com/the-debt-collector/"
-  },
-  {
-    "titleTh": "Stolen Love And Moo Deng (2025) ฟู้ดทรัค รักหมูเด้ง",
-    "titleEn": "Stolen Love And Moo Deng (2025) ฟู้ดทรัค รักหมูเด้ง",
-    "year": 2025,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/05/Stolen-Love-and-Moo-Deng-2025.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/05/Stolen-Love-and-Moo-Deng-2025.webp",
-    "videoUrl": "https://player77hdfree.xyz/embed/7-vRpeJ_ee1Ju",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ เรื่อง Stolen Love and Moo Deng (2025) ฟู้ดทรัค รักหมูเด้ง ปีที่ฉาย 2025 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
-    "rating": 6.2,
-    "genres": [
-      "24HD.TODAY",
-      "พากย์ไทย",
-      "6.2⭐"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "24HD.TODAY",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://player77hdfree.xyz/embed/7-vRpeJ_ee1Ju"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdtoday-126987",
-    "postId": "126987",
-    "originalUrl": "https://www.24hd.today/stolen-love-and-moo-deng-2025"
-  },
-  {
-    "titleTh": "Art Of The Devil Rebirth (2026) พนอ 2",
-    "titleEn": "Art Of The Devil Rebirth (2026) พนอ 2",
-    "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/05/Art-of-the-Devil-Rebirth-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/05/Art-of-the-Devil-Rebirth-2026.webp",
-    "videoUrl": "https://player77hdfree.xyz/embed/jDYiN_qtge-vI",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ เรื่อง Art of the Devil Rebirth (2026) พนอ 2 ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
-    "rating": 7.9,
-    "genres": [
-      "24HD.TODAY",
-      "พากย์ไทย",
-      "7.9⭐"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "24HD.TODAY",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://player77hdfree.xyz/embed/jDYiN_qtge-vI"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdtoday-126555",
-    "postId": "126555",
-    "originalUrl": "https://www.24hd.today/art-of-the-devil-rebirth-2026"
-  },
-  {
-    "titleTh": "Omukade (2026) โอมุคาเดะ",
-    "titleEn": "Omukade (2026) โอมุคาเดะ",
-    "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/05/Omukade-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/05/Omukade-2026.webp",
-    "videoUrl": "https://player77hdfree.xyz/embed/iNK_nNq-QEtKS",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ เรื่อง Omukade (2026) โอมุคาเดะ ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
-    "rating": 6.1,
-    "genres": [
-      "24HD.TODAY",
-      "พากย์ไทย",
-      "6.1⭐"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "24HD.TODAY",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://player77hdfree.xyz/embed/iNK_nNq-QEtKS"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdtoday-126489",
-    "postId": "126489",
-    "originalUrl": "https://www.24hd.today/omukade-2026"
-  },
-  {
-    "titleTh": "Human Resource (2026) พนักงานใหม่ (โปรดรับไว้พิจารณา)",
-    "titleEn": "Human Resource (2026) พนักงานใหม่ (โปรดรับไว้พิจารณา)",
-    "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/05/Human-Resource-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/05/Human-Resource-2026.webp",
-    "videoUrl": "https://player77hdfree.xyz/embed/OoQf-nnLyI_nh",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ เรื่อง Human Resource (2026) พนักงานใหม่ (โปรดรับไว้พิจารณา) ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
-    "rating": 6.9,
-    "genres": [
-      "24HD.TODAY",
-      "พากย์ไทย",
-      "6.9⭐"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "24HD.TODAY",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://player77hdfree.xyz/embed/OoQf-nnLyI_nh"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdtoday-125766",
-    "postId": "125766",
-    "originalUrl": "https://www.24hd.today/human-resource-2026"
-  },
-  {
-    "titleTh": "My Dearest Assassin (2026) เลือดรักนักฆ่า",
-    "titleEn": "My Dearest Assassin (2026) เลือดรักนักฆ่า",
-    "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/05/My-Dearest-Assassin-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/05/My-Dearest-Assassin-2026.webp",
-    "videoUrl": "https://player77hdfree.xyz/embed/XpU-lsn2_unrF",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ เรื่อง My Dearest Assassin (2026) เลือดรักนักฆ่า ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
-    "rating": 6.1,
-    "genres": [
-      "24HD.TODAY",
-      "พากย์ไทย",
-      "6.1⭐"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "24HD.TODAY",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://player77hdfree.xyz/embed/XpU-lsn2_unrF"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdtoday-125669",
-    "postId": "125669",
-    "originalUrl": "https://www.24hd.today/my-dearest-assassin-2026"
-  },
-  {
-    "titleTh": "The Last Shot (2025) มือปืน",
-    "titleEn": "The Last Shot (2025) มือปืน",
-    "year": 2025,
-    "poster": "https://www.24hd.today/wp-content/uploads/2025/10/The-Last-Shot-2025.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2025/10/The-Last-Shot-2025.webp",
-    "videoUrl": "https://player77hdfree.xyz/embed/A_BUy7n-TkOPS",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ เรื่อง The Last Shot (2025) มือปืน ปีที่ฉาย 2025 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
-    "rating": 6.1,
-    "genres": [
-      "24HD.TODAY",
-      "พากย์ไทย",
-      "6.1⭐"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "24HD.TODAY",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://player77hdfree.xyz/embed/A_BUy7n-TkOPS"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdtoday-119815",
-    "postId": "119815",
-    "originalUrl": "https://www.24hd.today/the-last-shot-2025"
-  },
-  {
-    "titleTh": "The Cursed Mask (2025) ตาโขน",
-    "titleEn": "The Cursed Mask (2025) ตาโขน",
-    "year": 2025,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/04/The-Cursed-Mask-2025.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/04/The-Cursed-Mask-2025.webp",
-    "videoUrl": "https://player77hdfree.xyz/embed/HASC-DM_oSu8h",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ เรื่อง The Cursed Mask (2025) ตาโขน ปีที่ฉาย 2025 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
-    "rating": 6.9,
-    "genres": [
-      "24HD.TODAY",
-      "พากย์ไทย",
-      "6.9⭐"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "24HD.TODAY",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://player77hdfree.xyz/embed/HASC-DM_oSu8h"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdtoday-124431",
-    "postId": "124431",
-    "originalUrl": "https://www.24hd.today/the-cursed-mask-2025"
-  },
-  {
-    "titleTh": "Diva La Vie (2025) ดีว่า..ราวี",
-    "titleEn": "Diva La Vie (2025) ดีว่า..ราวี",
-    "year": 2025,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/04/Diva-La-Vie-2025.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/04/Diva-La-Vie-2025.webp",
-    "videoUrl": "https://player77hdfree.xyz/embed/DLy-PFuetP_XB",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ เรื่อง Diva La Vie (2025) ดีว่า..ราวี ปีที่ฉาย 2025 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
-    "rating": 8.1,
-    "genres": [
-      "24HD.TODAY",
-      "พากย์ไทย",
-      "8.1⭐"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "24HD.TODAY",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://player77hdfree.xyz/embed/DLy-PFuetP_XB"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdtoday-124226",
-    "postId": "124226",
-    "originalUrl": "https://www.24hd.today/diva-la-vie-2025"
-  },
-  {
-    "titleTh": "The Red Line (2026) เส้นตาย สายลวง",
-    "titleEn": "The Red Line (2026) เส้นตาย สายลวง",
-    "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/03/The-Red-Line-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/03/The-Red-Line-2026.webp",
-    "videoUrl": "https://player77hdfree.xyz/embed/me4_Vu-xbxvNj",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ เรื่อง The Red Line (2026) เส้นตาย สายลวง ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
-    "rating": 6.2,
-    "genres": [
-      "24HD.TODAY",
-      "พากย์ไทย",
-      "6.2⭐"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "24HD.TODAY",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://player77hdfree.xyz/embed/me4_Vu-xbxvNj"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdtoday-123118",
-    "postId": "123118",
-    "originalUrl": "https://www.24hd.today/the-red-line-2026"
-  },
-  {
-    "titleTh": "My Boo 2 (2025) อนงค์ สอง..สามสี่ชาติ",
-    "titleEn": "My Boo 2 (2025) อนงค์ สอง..สามสี่ชาติ",
-    "year": 2025,
-    "poster": "https://www.24hd.today/wp-content/uploads/2025/10/My-Boo-2-2025.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2025/10/My-Boo-2-2025.webp",
-    "videoUrl": "https://player77hdfree.xyz/embed/M_UGVmTy6-zOs",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ เรื่อง My Boo 2 (2025) อนงค์ สอง..สามสี่ชาติ ปีที่ฉาย 2025 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
-    "rating": 6.6,
-    "genres": [
-      "24HD.TODAY",
-      "พากย์ไทย",
-      "6.6⭐"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "24HD.TODAY",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://player77hdfree.xyz/embed/M_UGVmTy6-zOs"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdtoday-119593",
-    "postId": "119593",
-    "originalUrl": "https://www.24hd.today/my-boo-2-2025"
-  },
-  {
-    "titleTh": "Death Whisperer 3 (2025) ธี่หยด 3",
-    "titleEn": "Death Whisperer 3 (2025) ธี่หยด 3",
-    "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2025/10/Death-Whisperer-3-2025-%E0%B8%98%E0%B8%B5%E0%B9%88%E0%B8%AB%E0%B8%A2%E0%B8%94-3.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2025/10/Death-Whisperer-3-2025-%E0%B8%98%E0%B8%B5%E0%B9%88%E0%B8%AB%E0%B8%A2%E0%B8%94-3.png",
-    "videoUrl": "https://main.24playerhd.com/index_th.php?id=abd82a71ec04762c078c4432&typew=W",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ Death Whisperer 3 (2025) ธี่หยด 3 (2026) พากย์ไทย ยอดนิยม เต็มเรื่อง HD",
-    "rating": 8.0,
-    "genres": [
-      "ยอดนิยม 2026",
-      "พากย์ไทย",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/DXV3x2Htbyg",
-    "cast": [],
-    "source": "24-HD",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "id": "24hdx-36746",
-    "postId": "36746",
-    "originalUrl": "https://www.24-hda.com/death-whisperer-%e0%b8%a0%e0%b8%b2%e0%b8%84-3/",
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ]
-  },
-  {
-    "titleTh": "Tyson Fury (2026) ฟิวรี่ เส้นทางชีวิตแชมป์โลกรุ่นเฮฟวีเวท",
-    "titleEn": "Tyson Fury (2026) ฟิวรี่ เส้นทางชีวิตแชมป์โลกรุ่นเฮฟวีเวท",
-    "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/Tyson-Fury-2026-e1796007668495.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/Tyson-Fury-2026-e1796007668495.webp",
-    "videoUrl": "https://player77hdfree.xyz/embed/f3m1_EzZy8-iZ",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ เรื่อง Tyson Fury (2026) ฟิวรี่ เส้นทางชีวิตแชมป์โลกรุ่นเฮฟวีเวท ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
-    "rating": 7.4,
-    "genres": [
-      "24HD.TODAY",
-      "พากย์ไทย",
-      "7.4⭐"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "24HD.TODAY",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://player77hdfree.xyz/embed/f3m1_EzZy8-iZ"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdtoday-138004",
-    "postId": "138004",
-    "originalUrl": "https://www.24hd.today/tyson-fury-2026"
-  },
-  {
-    "titleTh": "The Hunchback Soul Of Paris (2026) กาซีโมโด จิตวิญญาณแห่งปารีส",
-    "titleEn": "The Hunchback Soul Of Paris (2026) กาซีโมโด จิตวิญญาณแห่งปารีส",
-    "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/The-Hunchback-Soul-of-Paris-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/The-Hunchback-Soul-of-Paris-2026.webp",
-    "videoUrl": "https://player77hdfree.xyz/embed/LRhgqMt_AP-Ev",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ เรื่อง The Hunchback Soul of Paris (2026) กาซีโมโด จิตวิญญาณแห่งปารีส ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
-    "rating": 6.1,
-    "genres": [
-      "24HD.TODAY",
-      "พากย์ไทย",
-      "6.1⭐"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "24HD.TODAY",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://player77hdfree.xyz/embed/LRhgqMt_AP-Ev"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdtoday-138005",
-    "postId": "138005",
-    "originalUrl": "https://www.24hd.today/the-hunchback-soul-of-paris-2026"
-  },
-  {
-    "titleTh": "One Last Order (2026) ออร์เดอร์สุดท้ายก่อนอำลา",
-    "titleEn": "One Last Order (2026) ออร์เดอร์สุดท้ายก่อนอำลา",
-    "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/One-Last-Order-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/One-Last-Order-2026.webp",
-    "videoUrl": "https://player77hdfree.xyz/embed/eQM7d-hQq_g8h",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ เรื่อง One Last Order (2026) ออร์เดอร์สุดท้ายก่อนอำลา ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
-    "rating": 7.4,
-    "genres": [
-      "24HD.TODAY",
-      "พากย์ไทย",
-      "7.4⭐"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "24HD.TODAY",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://player77hdfree.xyz/embed/eQM7d-hQq_g8h"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdtoday-137764",
-    "postId": "137764",
-    "originalUrl": "https://www.24hd.today/one-last-order-2026"
-  },
-  {
-    "titleTh": "Rob Lowe The Outsider (2026) ร็อบ โลว์ คนนอก",
-    "titleEn": "Rob Lowe The Outsider (2026) ร็อบ โลว์ คนนอก",
-    "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/Rob-Lowe-The-Outsider-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/Rob-Lowe-The-Outsider-2026.webp",
-    "videoUrl": "https://player77hdfree.xyz/embed/E_ypq91cA-hBI",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ เรื่อง Rob Lowe The Outsider (2026) ร็อบ โลว์ คนนอก ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
-    "rating": 7.1,
-    "genres": [
-      "24HD.TODAY",
-      "พากย์ไทย",
-      "7.1⭐"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "24HD.TODAY",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://player77hdfree.xyz/embed/E_ypq91cA-hBI"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdtoday-137772",
-    "postId": "137772",
-    "originalUrl": "https://www.24hd.today/rob-lowe-the-outsider-2026"
-  },
-  {
-    "titleTh": "Steps (2026) พี่น้องรองเท้าแก้ว",
-    "titleEn": "Steps (2026) พี่น้องรองเท้าแก้ว",
-    "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/Steps-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/Steps-2026.webp",
-    "videoUrl": "https://player77hdfree.xyz/embed/I90-dBi_9IaTs",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ เรื่อง Steps (2026) พี่น้องรองเท้าแก้ว ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
-    "rating": 6.8,
-    "genres": [
-      "24HD.TODAY",
-      "พากย์ไทย",
-      "6.8⭐",
-      "ดูซีรี่ย์พากย์ไทย"
-    ],
-    "duration": "ซีรีส์",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "24HD.TODAY",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://player77hdfree.xyz/embed/I90-dBi_9IaTs"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdtoday-137457",
-    "postId": "137457",
-    "originalUrl": "https://www.24hd.today/steps-2026"
-  },
-  {
-    "titleTh": "Guarding Stars (2026) ภารกิจรัก พิทักษ์ซุปตาร์",
-    "titleEn": "Guarding Stars (2026) ภารกิจรัก พิทักษ์ซุปตาร์",
-    "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/Guarding-Stars-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/Guarding-Stars-2026.webp",
-    "videoUrl": "https://player77hdfree.xyz/embed/mu_jh4O7-KcAD",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ เรื่อง Guarding Stars (2026) ภารกิจรัก พิทักษ์ซุปตาร์ ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
-    "rating": 6.3,
-    "genres": [
-      "24HD.TODAY",
-      "พากย์ไทย",
-      "6.3⭐"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "24HD.TODAY",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://player77hdfree.xyz/embed/mu_jh4O7-KcAD"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdtoday-137301",
-    "postId": "137301",
-    "originalUrl": "https://www.24hd.today/guarding-stars-2026"
-  },
-  {
-    "titleTh": "Never Surrender (2026) สู้ไม่ถอย",
-    "titleEn": "Never Surrender (2026) สู้ไม่ถอย",
-    "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/Never-Surrender-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/Never-Surrender-2026.webp",
-    "videoUrl": "https://player77hdfree.xyz/embed/zSd4z5V-0k_HE",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ เรื่อง Never Surrender (2026) สู้ไม่ถอย ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
-    "rating": 6.1,
-    "genres": [
-      "24HD.TODAY",
-      "พากย์ไทย",
-      "6.1⭐"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "24HD.TODAY",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://player77hdfree.xyz/embed/zSd4z5V-0k_HE"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdtoday-137064",
-    "postId": "137064",
-    "originalUrl": "https://www.24hd.today/never-surrender-2026"
-  },
-  {
-    "titleTh": "The Gospel Of Christmas (2026) ศรัทธาแห่งคริสต์มาส",
-    "titleEn": "The Gospel Of Christmas (2026) ศรัทธาแห่งคริสต์มาส",
-    "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/The-Gospel-of-Christmas-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/The-Gospel-of-Christmas-2026.webp",
-    "videoUrl": "https://player77hdfree.xyz/embed/kX5-w_pTR3VTs",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ เรื่อง The Gospel of Christmas (2026) ศรัทธาแห่งคริสต์มาส ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
-    "rating": 6.0,
-    "genres": [
-      "24HD.TODAY",
-      "พากย์ไทย",
-      "6.0⭐"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "24HD.TODAY",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://player77hdfree.xyz/embed/kX5-w_pTR3VTs"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdtoday-136916",
-    "postId": "136916",
-    "originalUrl": "https://www.24hd.today/the-gospel-of-christmas-2026"
-  },
-  {
-    "titleTh": "The Good Lawyer (2026) ทนายดีแตก",
-    "titleEn": "The Good Lawyer (2026) ทนายดีแตก",
-    "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/The-Good-Lawyer-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/The-Good-Lawyer-2026.webp",
-    "videoUrl": "https://player77hdfree.xyz/embed/nT7rUc-j_9KZD",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ เรื่อง The Good Lawyer (2026) ทนายดีแตก ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
-    "rating": 6.4,
-    "genres": [
-      "24HD.TODAY",
-      "พากย์ไทย",
-      "6.4⭐"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "24HD.TODAY",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://player77hdfree.xyz/embed/nT7rUc-j_9KZD"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdtoday-136740",
-    "postId": "136740",
-    "originalUrl": "https://www.24hd.today/the-good-lawyer-2026"
-  },
-  {
-    "titleTh": "Possible Love (2026) รักเป็นไปได้",
-    "titleEn": "Possible Love (2026) รักเป็นไปได้",
-    "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/Possible-Love-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/Possible-Love-2026.webp",
-    "videoUrl": "https://player77hdfree.xyz/embed/Jn7f_kDL-Ij4h",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ เรื่อง Possible Love (2026) รักเป็นไปได้ ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
-    "rating": 7.9,
-    "genres": [
-      "24HD.TODAY",
-      "พากย์ไทย",
-      "7.9⭐"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "24HD.TODAY",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://player77hdfree.xyz/embed/Jn7f_kDL-Ij4h"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdtoday-136645",
-    "postId": "136645",
-    "originalUrl": "https://www.24hd.today/possible-love-2026"
-  },
-  {
-    "titleTh": "Ninho Fame Ain T Worth It (2026) ดังเท่าไหร่ก็ไม่คุ้ม",
-    "titleEn": "Ninho Fame Ain T Worth It (2026) ดังเท่าไหร่ก็ไม่คุ้ม",
-    "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/Ninho-Fame-Ain-t-Worth-It-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/Ninho-Fame-Ain-t-Worth-It-2026.webp",
-    "videoUrl": "https://player77hdfree.xyz/embed/Vmh-g_aWMTWAv",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ เรื่อง Ninho Fame Ain t Worth It (2026) ดังเท่าไหร่ก็ไม่คุ้ม ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
-    "rating": 7.0,
-    "genres": [
-      "24HD.TODAY",
-      "พากย์ไทย",
-      "7.0⭐"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "24HD.TODAY",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://player77hdfree.xyz/embed/Vmh-g_aWMTWAv"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdtoday-136646",
-    "postId": "136646",
-    "originalUrl": "https://www.24hd.today/ninho-fame-ain-t-worth-it-2026"
-  },
-  {
-    "titleTh": "A Dog S Perfect Christmas (2026) คริสต์มาสไร้ที่ติของเจ้าตูบ",
-    "titleEn": "A Dog S Perfect Christmas (2026) คริสต์มาสไร้ที่ติของเจ้าตูบ",
-    "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/A-Dog-s-Perfect-Christmas-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/A-Dog-s-Perfect-Christmas-2026.webp",
-    "videoUrl": "https://player77hdfree.xyz/embed/i-u_84InOidLG",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ เรื่อง A Dog s Perfect Christmas (2026) คริสต์มาสไร้ที่ติของเจ้าตูบ ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
-    "rating": 6.2,
-    "genres": [
-      "24HD.TODAY",
-      "พากย์ไทย",
-      "6.2⭐"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "24HD.TODAY",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://player77hdfree.xyz/embed/i-u_84InOidLG"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdtoday-136501",
-    "postId": "136501",
-    "originalUrl": "https://www.24hd.today/a-dog-s-perfect-christmas-2026"
-  },
-  {
-    "titleTh": "My Best Friend (2026) เพื่อนรัก",
-    "titleEn": "My Best Friend (2026) เพื่อนรัก",
-    "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/My-Best-Friend-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/My-Best-Friend-2026.webp",
-    "videoUrl": "https://player77hdfree.xyz/embed/nil_kJtbap-HZ",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ เรื่อง My Best Friend (2026) เพื่อนรัก ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
-    "rating": 6.6,
-    "genres": [
-      "24HD.TODAY",
-      "พากย์ไทย",
-      "6.6⭐"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "24HD.TODAY",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://player77hdfree.xyz/embed/nil_kJtbap-HZ"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdtoday-136506",
-    "postId": "136506",
-    "originalUrl": "https://www.24hd.today/my-best-friend-2026"
-  },
-  {
-    "titleTh": "The Disciple A Wu Tang Fable (2026) สาวก เรื่องราวของวู แทงแคลน",
-    "titleEn": "The Disciple A Wu-Tang Fable (2026) สาวก เรื่องราวของวู-แทงแคลน",
-    "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/10/The-Disciple-A-Wu-Tang-Fable-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/10/The-Disciple-A-Wu-Tang-Fable-2026.webp",
-    "videoUrl": "https://player77hdfree.xyz/embed/d_NMMbNU-5C93",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ เรื่อง The Disciple A Wu-Tang Fable (2026) สาวก เรื่องราวของวู-แทงแคลน ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
-    "rating": 6.0,
-    "genres": [
-      "24HD.TODAY",
-      "พากย์ไทย",
-      "6.0⭐"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "24HD.TODAY",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://player77hdfree.xyz/embed/d_NMMbNU-5C93"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdtoday-135883",
-    "postId": "135883",
-    "originalUrl": "https://www.24hd.today/the-disciple-a-wu-tang-fable-2026"
-  },
-  {
-    "titleTh": "Twilight Zone The Movie (1983) แดนสนธยา",
-    "titleEn": "Twilight Zone The Movie (1983) แดนสนธยา",
-    "year": 1983,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/Twilight-Zone-The-Movie-1983.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/Twilight-Zone-The-Movie-1983.webp",
-    "videoUrl": "https://player77hdfree.xyz/embed/vQs_EW-XthOiX",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ เรื่อง Twilight Zone The Movie (1983) แดนสนธยา ปีที่ฉาย 1983 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
-    "rating": 6.4,
-    "genres": [
-      "24HD.TODAY",
-      "พากย์ไทย",
-      "6.4⭐"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "24HD.TODAY",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://player77hdfree.xyz/embed/vQs_EW-XthOiX"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdtoday-138201",
-    "postId": "138201",
-    "originalUrl": "https://www.24hd.today/twilight-zone-the-movie-1983"
-  },
-  {
-    "titleTh": "Der Tiger (2025) รถถังเจ้าพยัคฆ์",
-    "titleEn": "Der Tiger (2025) รถถังเจ้าพยัคฆ์",
-    "year": 2025,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/Der-Tiger-2025.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/Der-Tiger-2025.webp",
-    "videoUrl": "https://player77hdfree.xyz/embed/CY-wU25U2_9m8",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ เรื่อง Der Tiger (2025) รถถังเจ้าพยัคฆ์ ปีที่ฉาย 2025 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
-    "rating": 6.5,
-    "genres": [
-      "24HD.TODAY",
-      "พากย์ไทย",
-      "6.5⭐"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "24HD.TODAY",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://player77hdfree.xyz/embed/CY-wU25U2_9m8"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdtoday-137628",
-    "postId": "137628",
-    "originalUrl": "https://www.24hd.today/der-tiger-2025"
-  },
-  {
-    "titleTh": "Killer Toon (2013) คลั่ง เขียน ฆ่า",
-    "titleEn": "Killer Toon (2013) คลั่ง เขียน ฆ่า",
-    "year": 2013,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/Killer-Toon-2013.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/Killer-Toon-2013.webp",
-    "videoUrl": "https://player77hdfree.xyz/embed/9M_ubQ-eU9EGC",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ เรื่อง Killer Toon (2013) คลั่ง เขียน ฆ่า ปีที่ฉาย 2013 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
-    "rating": 6.2,
-    "genres": [
-      "24HD.TODAY",
-      "พากย์ไทย",
-      "6.2⭐"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "24HD.TODAY",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://player77hdfree.xyz/embed/9M_ubQ-eU9EGC"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdtoday-138132",
-    "postId": "138132",
-    "originalUrl": "https://www.24hd.today/killer-toon-2013"
-  },
-  {
-    "titleTh": "Midnight Sun (2006) 24 ชม. ขอรักเธอทุกวัน",
-    "titleEn": "Midnight Sun (2006) 24 ชม. ขอรักเธอทุกวัน",
-    "year": 2006,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/Midnight-Sun-2006.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/Midnight-Sun-2006.webp",
-    "videoUrl": "https://player77hdfree.xyz/embed/J_hy7dvy-p7i1",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ เรื่อง Midnight Sun (2006) 24 ชม. ขอรักเธอทุกวัน ปีที่ฉาย 2006 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
-    "rating": 7.1,
-    "genres": [
-      "24HD.TODAY",
-      "พากย์ไทย",
-      "7.1⭐"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "24HD.TODAY",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://player77hdfree.xyz/embed/J_hy7dvy-p7i1"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdtoday-137294",
-    "postId": "137294",
-    "originalUrl": "https://www.24hd.today/midnight-sun-2006"
-  },
-  {
-    "titleTh": "Yunchu’s Vengeance เมฆาบัญชารัก (2026)",
-    "titleEn": "Yunchu’s Vengeance เมฆาบัญชารัก (2026)พากย์ไทยEP.1-24",
-    "year": 2026,
-    "poster": "images/clean_posters/gs-136707.jpg",
-    "backdrop": "images/clean_posters/gs-136707.jpg",
-    "videoUrl": "https://torbo007.com/embed/8fbec3360a3c04a7537623d6b996f338",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ-เมฆาบัญชารัก Yunchu's Vengeance\r\n สำหรับใครที่กำลังมองหาซีรี่ย์ที่มาในแนว โรแมนติก/ดราม่า/แก้แค้น พร้อมการบอกเล่าเรื่องราวการแก้แค้นและความรักที่มาในช่วงเวลาเดียวกัน บอกเล่าเรื่องราวของ หยุนชู บุตรสาวจากตระกูลแม่ทัพผู้สูงศักดิ์ แม่ว่าที่ผ่านมาของเธอกลับเป็นการแต่งงานเข้าไปในตระกูลเซี่ย เมื่อความทุ่งเทของเธอเพื่อการช่วยชีวิตสามี กับสนับสนุนให้เขาประสบความสำเร็จ รวมไปถึงการปกป้อง และการดูแลสมาชิกในครอบครัวของเขาอย่างเต็มกำลัง แต่สิ่งที่เธอได้รับกลับเป็นการทรยศอย่างเลือดเย็น เมื่อคนที่เธอเคยรักและเลี้ยงดูลงมือวางยาพิษ จนทำให้เธอเสียชีวิตไปอย่างปริศนา ขณะเดียวกันนั้นเธอก็ถูกสังหารจนแทบชีวิตนี้ไม่เหลือใคร แต่แล้วโชคชะตากลับทำให้เธอได้กลับมาเกิดใหม่อีกครั้ง ในช่วงวัยยี่สิบปีพร้อมความทรงจำจากอดีตที่ยังคงชัดเจน ครานนี้เธอจะไม่ยอมเป็นหญิงสาวที่ถูกหลอกใช้หรือยอมเสียสละเพื่อคนอื่นอีกต่อไป ทุกการเดินทางของเธอที่เต็มไปด้วยกสนวางแผน และทุกอย่างกลับทำให้เธอเริ่มต้นการทวงคืนความยุติธรรมจากผู้ที่เคยทำลายชีวิตเธอ เพื่อการเปิดโปงความลับและจัดการศัตรูที่ซ่อนตัวอยุ่ภานในตระกูล ในระหว่างเส้นทางการเดินทางการแก้แค้น หยุนชู ได้เข้ามาพัวพันกับ ฉู่อี้ องคืชายผู้มีภาพลักษณ์เหมือนคนไม่เอาไหน แต่แท้จริงแล้วเขากลับเป้นผู้มำอำนาจและทหารทรงอยู่ในมือ ทั้งสองเริ่มต้นจากความไม่ไว้วางจ ก่อนค่อยๆกลายเป็นพันธมิตรที่ร่วมมือกันรับมือกับเกมการเมืองภายในราชสำนัก รวมถึงแผนการก่อกบฎที่กำลังคุกคามบ้านเมืองในช่วงเวลานี้ สุดท้ายแล้วจุดจบของซีรี่ย์เรื่องนี้จะจบลงอย่างไรเราไปรับชมกันต่อได้ที่ ดูซีรี่ย์G4 \r\n",
-    "rating": 8.8,
-    "genres": [
-      "ดูซีรี่ย์พากย์ไทย",
-      "ซีรีส์แนะนำใหม่ 2026",
-      "พากย์ไทย"
-    ],
-    "duration": "ซีรีส์ 5 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "GOSERIES4K",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5"
-    ],
-    "episodeUrls": {
-      "1": "https://torbo007.com/embed/8fbec3360a3c04a7537623d6b996f338",
-      "2": "https://torbo007.com/embed/35009252df356b406fdc2c4dab7f0c5d",
-      "3": "https://torbo007.com/embed/026846670b073a5f54c02d7967928baa",
-      "4": "https://torbo007.com/embed/94db340a59a0e4078df9a4963f1df0b3",
-      "5": "https://torbo007.com/embed/541c26e90a0924737a000695cb4a0188"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "gs-136707",
-    "postId": "136707",
-    "originalUrl": "https://goseries4k.com/yunchus-vengeance/"
-  },
-  {
-    "titleTh": "The Forgotten Concubine's Revenge แค้นเลือดล้างบัลลังก์",
-    "titleEn": "The Forgotten Concubine's Revenge แค้นเลือดล้างบัลลังก์",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-111119.jpg",
-    "backdrop": "images/clean_posters/wow-111119.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/be49950d603199fee022237e35c3fbae",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ The Forgotten Concubine&#039;s Revenge (2026) แค้นเลือดล้างบัลลังก์ นางเอกนางกำนัลที่ต้องเผชิญกับความสูญเสียครั้งใหญ่หลังลูกสาวผู้",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ซีรีส์จีน",
-      "ซีรีส์จีน พากย์ไทย",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 7 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7"
-    ],
-    "episodeUrls": {
-      "1": "https://torbo007.com/embed/9bd1824fe1cc23e48cd40cae9c299a91",
-      "2": "https://torbo007.com/embed/5ed970bccaf63ad5cc3f476a387f8827",
-      "3": "https://torbo007.com/embed/798989cf47d5a281f0d0163ab2f64154",
-      "4": "https://torbo007.com/embed/10b5579d5b11e3fb47dda27a571a4add",
-      "5": "https://torbo007.com/embed/c10ec1b7dd7e29ae85ed8b4f328a64b8",
-      "6": "https://torbo007.com/embed/e728bbb7ad835ff39536a24ce6faf5b2",
-      "7": "https://torbo007.com/embed/d91cbd924e82d9c42cdf47879e3e9e1e"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-111119",
-    "postId": "111119",
-    "originalUrl": "https://wow-drama.com/the-forgotten-concubines-revenge-2026/"
-  },
-  {
-    "titleTh": "Vow of Autumn ฝากรักปลายฤดูใบไม้ร่วง",
-    "titleEn": "Vow of Autumn ฝากรักปลายฤดูใบไม้ร่วง",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-112245.jpg",
-    "backdrop": "images/clean_posters/wow-112245.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/702218cfd5e4bf176b62e6d1c78d2da0",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ Vow of Autumn ฝากรักปลายฤดูใบไม้ร่วง นางเอกตัดสินใจที่จะเปิดใจอีกครั้งหลังได้มีโอกาสมารู้จักกับพระเอกในฐานะน้องชายเพื่อนสนิท",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ซีรีส์จีน",
-      "ซีรีส์จีน พากย์ไทย",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 22 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8",
-      "ตอนที่ 9",
-      "ตอนที่ 10",
-      "ตอนที่ 11",
-      "ตอนที่ 12",
-      "ตอนที่ 13",
-      "ตอนที่ 14",
-      "ตอนที่ 15",
-      "ตอนที่ 16",
-      "ตอนที่ 17",
-      "ตอนที่ 18",
-      "ตอนที่ 19",
-      "ตอนที่ 20",
-      "ตอนที่ 21",
-      "ตอนที่ 22"
-    ],
-    "episodeUrls": {
-      "1": "https://torbo007.com/embed/f933def6aff000c782e9a751d8ac5d5e",
-      "2": "https://torbo007.com/embed/84059bc8b1a7fb12112e59e62a7d97a9",
-      "3": "https://torbo007.com/embed/b463dc33567eeb037554467effaa23c5",
-      "4": "https://torbo007.com/embed/227ab054b656f98ba0dbc86f5b2e68da",
-      "5": "https://torbo007.com/embed/bec9ecd0068c2ba3defdde7dc09d0825",
-      "6": "https://torbo007.com/embed/9c4e5e0b32493ede08ce92c5444428c7",
-      "7": "https://torbo007.com/embed/0d09fa40047b90a713a403bdb5c8079b",
-      "8": "https://torbo007.com/embed/397c2c3479b8b2a227003597687d8eef",
-      "9": "https://torbo007.com/embed/4670d2b455a36015d8d8da53205da2d4",
-      "10": "https://torbo007.com/embed/c865d1cbb5016c44d418538c09b440e3",
-      "11": "https://torbo007.com/embed/8c72593a6d86ea57ca29c871ea39c7e5",
-      "12": "https://torbo007.com/embed/57f2ef7dd56d346f49cde3eb0be91796",
-      "13": "https://torbo007.com/embed/bda10e89aee508afa8c6e90b45608c6c",
-      "14": "https://torbo007.com/embed/6ab82b9f9cb2137f29a26a7224050d86",
-      "15": "https://torbo007.com/embed/1b59dea234702a07bef181ec2188a3d2",
-      "16": "https://torbo007.com/embed/80dd8220d55bb0d8031e0847e7b0c52c",
-      "17": "https://torbo007.com/embed/0a74b72ead61826a0e50234ee51395da",
-      "18": "https://torbo007.com/embed/40e1b2fa028f4fbc08068f7705d9b0f7",
-      "19": "https://torbo007.com/embed/e8cccd96a651f04547cb34af82f6c420",
-      "20": "https://torbo007.com/embed/39e0c03e3a0ec8c2994f5cc414b5e587",
-      "21": "https://torbo007.com/embed/e109a09190f3a4893c97fbb93eb9666a",
-      "22": "https://torbo007.com/embed/f08ff9676b2b068f61732c1d003b8315"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-112245",
-    "postId": "112245",
-    "originalUrl": "https://wow-drama.com/vow-of-autumn-2026/"
-  },
-  {
-    "titleTh": "Too Young To Love ชายกระโปรงในวันวาน",
-    "titleEn": "Too Young To Love ชายกระโปรงในวันวาน",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-91132.jpg",
-    "backdrop": "images/clean_posters/wow-91132.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/a33a23b5351376239ddd3ef5c6e1d4d9",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์จีน Too Young To Love (2026) ชายกระโปรงในวันวาน นางเอกพยายามที่จะชวนให้พระเอกนั้นตั้งวงดนตรีด้วยกันและจะสำเร็จหรือไม่ต้องชม",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ซีรีส์จีน",
-      "ซีรีส์จีน พากย์ไทย",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 24 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8",
-      "ตอนที่ 9",
-      "ตอนที่ 10",
-      "ตอนที่ 11",
-      "ตอนที่ 12",
-      "ตอนที่ 13",
-      "ตอนที่ 14",
-      "ตอนที่ 15",
-      "ตอนที่ 16",
-      "ตอนที่ 17",
-      "ตอนที่ 18",
-      "ตอนที่ 19",
-      "ตอนที่ 20",
-      "ตอนที่ 21",
-      "ตอนที่ 22",
-      "ตอนที่ 23",
-      "ตอนที่ 24"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/a33a23b5351376239ddd3ef5c6e1d4d9",
-      "2": "https://getplay-cdn.com/embed/0e969e60287c997bc8a19055b008f4a9",
-      "3": "https://getplay-cdn.com/embed/73af8dd02b26775956539e09e09260b5",
-      "4": "https://getplay-cdn.com/embed/6f7cddc8e8633946bcffc05b2581adf7",
-      "5": "https://getplay-cdn.com/embed/5498dc019c59d6f39523cf70fedc9c3f",
-      "6": "https://getplay-cdn.com/embed/e4fe3a41bb64d23507f4e7efb295b757",
-      "7": "https://getplay-cdn.com/embed/b357643109477418691b4eafb4b56ed7",
-      "8": "https://getplay-cdn.com/embed/76d90f3f6b6f05e73b4adefebe53801f",
-      "9": "https://getplay-cdn.com/embed/9dd5276d3ba43aae326413a351f840e9",
-      "10": "https://getplay-cdn.com/embed/1317ae388b5df2d4e6b49fb2b62b1db8",
-      "11": "https://getplay-cdn.com/embed/9dfec34d8e2c4eb7d4cba54c4ed97764",
-      "12": "https://getplay-cdn.com/embed/9f82449f12aa753608fa01c84e83553c",
-      "13": "https://getplay-cdn.com/embed/d5a129950108e5cb5937d357d73386a9",
-      "14": "https://getplay-cdn.com/embed/0a5902386715d7aa2aa96bf5223fbd33",
-      "15": "https://getplay-cdn.com/embed/4ab1ebf9bd0d19326fc8052a356be6f4",
-      "16": "https://getplay-cdn.com/embed/4e53af4b6c83829af3b320ff2056572d",
-      "17": "https://getplay-cdn.com/embed/3a0f4722507f89b2ad817a2447ff86fe",
-      "18": "https://getplay-cdn.com/embed/0cb3209db5ff1537c91cdb92b1142e42",
-      "19": "https://getplay-cdn.com/embed/0fb8b6646d08420c6ef98050e5b2f9da",
-      "20": "https://getplay-cdn.com/embed/700fcdab34b65de4542f95b5a81f21af",
-      "21": "https://getplay-cdn.com/embed/a82e246a917554f3771198e3fffce4de",
-      "22": "https://getplay-cdn.com/embed/ff8e9147fc97fb68932b36e79813bd03",
-      "23": "https://getplay-cdn.com/embed/715c2f7036211d3a5562947d4ec583fb",
-      "24": "https://getplay-cdn.com/embed/3f6823d07b2ec8f9cf775d8ccb924026"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-91132",
-    "postId": "91132",
-    "originalUrl": "https://wow-drama.com/too-young-to-love-2026/"
+    "id": "gs-135484",
+    "postId": "135484",
+    "originalUrl": "https://goseries4k.com/murder-in-galicia/"
   },
   {
     "titleTh": "Hidden Marriage อุบายร้ายพ่ายรัก (2023)",
@@ -6093,6 +1993,97 @@ window.movies = [
     "originalUrl": "https://goseries4k.com/lost-track-of-time-2022-%e0%b8%a5%e0%b8%b7%e0%b8%a1%e0%b9%80%e0%b8%a5%e0%b8%b7%e0%b8%ad%e0%b8%99%e0%b9%80%e0%b8%a7%e0%b8%a5%e0%b8%b2-2/"
   },
   {
+    "titleTh": "Where the Mask Ends (2026) ปลดหน้ากาก",
+    "titleEn": "Where the Mask Ends (2026) ปลดหน้ากาก",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-109607.jpg",
+    "backdrop": "images/clean_posters/wow-109607.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/e5a1232e0273d7039c4fe2b00ccc4a3a",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ Where the Mask Ends (2026) ปลดหน้ากาก นางเอกในตอนนี้นั้นพยายามเอาตัวเองให้รอดจากจวนตระกูลพระเอกเพราะทุกอย่างเต็มไปด้วยการแข่งขัน",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ซีรีส์จีน",
+      "ซีรีส์จีน พากย์ไทย",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 30 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8",
+      "ตอนที่ 9",
+      "ตอนที่ 10",
+      "ตอนที่ 11",
+      "ตอนที่ 12",
+      "ตอนที่ 13",
+      "ตอนที่ 14",
+      "ตอนที่ 15",
+      "ตอนที่ 16",
+      "ตอนที่ 17",
+      "ตอนที่ 18",
+      "ตอนที่ 19",
+      "ตอนที่ 20",
+      "ตอนที่ 21",
+      "ตอนที่ 22",
+      "ตอนที่ 23",
+      "ตอนที่ 24",
+      "ตอนที่ 25",
+      "ตอนที่ 26",
+      "ตอนที่ 27",
+      "ตอนที่ 28",
+      "ตอนที่ 29",
+      "ตอนที่ 30"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/e5a1232e0273d7039c4fe2b00ccc4a3a",
+      "2": "https://getplay-cdn.com/embed/3185bfbd2130c2092857bc03a2782a4f",
+      "3": "https://getplay-cdn.com/embed/bd754969b8604447ef257fa17723034e",
+      "4": "https://getplay-cdn.com/embed/80d242ffaad76b891d4f3863741356b6",
+      "5": "https://getplay-cdn.com/embed/93fa0c6100bdc6595a402b2f5f61c76f",
+      "6": "https://getplay-cdn.com/embed/b9ae3e0471a5abbbcebfaefbc076571b",
+      "7": "https://getplay-cdn.com/embed/e75de7ca2550c3fa4c7319fef5ef2b8d",
+      "8": "https://getplay-cdn.com/embed/b196a658858ef66198dc0058a66214e4",
+      "9": "https://getplay-cdn.com/embed/c1822c7f7d8ee9a81136902084a6593d",
+      "10": "https://getplay-cdn.com/embed/8ffffa0d5e259904170dbc820fb6cf1a",
+      "11": "https://getplay-cdn.com/embed/34353c4efaae3ff67411e6dbfde5516a",
+      "12": "https://getplay-cdn.com/embed/9b7d975010392e73dcfa804adb810a61",
+      "13": "https://getplay-cdn.com/embed/424ff0db3c30a4bdd315069645f86994",
+      "14": "https://getplay-cdn.com/embed/0d8c0fc05e14c84c6596679be959ba30",
+      "15": "https://getplay-cdn.com/embed/f2688aa5f24254ca0f60753a70d8d3f5",
+      "16": "https://getplay-cdn.com/embed/32d80277735c89cf37cb81c769051a10",
+      "17": "https://getplay-cdn.com/embed/c6a16413993c76531baa854320c5ba1a",
+      "18": "https://getplay-cdn.com/embed/1d0928d3927a44d5e1915a618e720b61",
+      "19": "https://getplay-cdn.com/embed/555e98da02c7a66f0b125452f8bf07d4",
+      "20": "https://getplay-cdn.com/embed/80182ed680bd91c9814284925fe04f5b",
+      "21": "https://getplay-cdn.com/embed/bfb68fc6b05ecd2b8808568937991d02",
+      "22": "https://getplay-cdn.com/embed/7eaf90eb6c6d8f7d159bde9e0ac759d1",
+      "23": "https://getplay-cdn.com/embed/b1eb9642e555d2805796a2191cc95752",
+      "24": "https://getplay-cdn.com/embed/b4082816b8765bdd98fba708af02e6f6",
+      "25": "https://getplay-cdn.com/embed/630e4ae4b58ddfb2366cc56e577aa404",
+      "26": "https://getplay-cdn.com/embed/29a44355227fe4b308270bc788ea0e3d",
+      "27": "https://getplay-cdn.com/embed/0e6c4b0d27581bebcf19277f344be9ba",
+      "28": "https://getplay-cdn.com/embed/26e7a399d7ecabc7b66622ac21ffb5b0",
+      "29": "https://getplay-cdn.com/embed/37b43a228417f9b8132ad0bca76d6aa5",
+      "30": "https://getplay-cdn.com/embed/7d4f854735cce7c66429053132b95358"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-109607",
+    "postId": "109607",
+    "originalUrl": "https://wow-drama.com/where-the-mask-ends-2026/"
+  },
+  {
     "titleTh": "Legend of The Phoenix ประกาศิตหงสา (2019)",
     "titleEn": "Legend of The Phoenix ประกาศิตหงสา (2019) EP.1-41",
     "year": 2026,
@@ -6353,6 +2344,183 @@ window.movies = [
     "id": "gs-11268",
     "postId": "11268",
     "originalUrl": "https://goseries4k.com/oh-my-general-%e0%b9%81%e0%b8%a1%e0%b9%88%e0%b8%97%e0%b8%b1%e0%b8%9a%e0%b8%ad%e0%b8%a2%e0%b8%b9%e0%b9%88%e0%b8%9a%e0%b8%99-%e0%b8%82%e0%b9%89%e0%b8%b2%e0%b8%ad%e0%b8%a2%e0%b8%b9%e0%b9%88%e0%b8%a5/"
+  },
+  {
+    "titleTh": "The Story of Minglan ตำนานหมิงหลัน",
+    "titleEn": "The Story of Minglan - ตำนานหมิงหลัน",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-111434.jpg",
+    "backdrop": "images/clean_posters/wow-111434.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/09827e5869a94856788256108ee08924",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ The Story of Minglan (2019) ตำนานหมิงหลัน นางเอกในตอนนี้นั้นได้มีโอกาสมารู้จักกับพระเอกซึ่งเป็นลูกขุนนางผู้ที่เต็มไปด้วยความสามารถ",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ซีรีส์จีน",
+      "ซีรีส์จีน พากย์ไทย",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 73 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8",
+      "ตอนที่ 9",
+      "ตอนที่ 10",
+      "ตอนที่ 11",
+      "ตอนที่ 12",
+      "ตอนที่ 13",
+      "ตอนที่ 14",
+      "ตอนที่ 15",
+      "ตอนที่ 16",
+      "ตอนที่ 17",
+      "ตอนที่ 18",
+      "ตอนที่ 19",
+      "ตอนที่ 20",
+      "ตอนที่ 21",
+      "ตอนที่ 22",
+      "ตอนที่ 23",
+      "ตอนที่ 24",
+      "ตอนที่ 25",
+      "ตอนที่ 26",
+      "ตอนที่ 27",
+      "ตอนที่ 28",
+      "ตอนที่ 29",
+      "ตอนที่ 30",
+      "ตอนที่ 31",
+      "ตอนที่ 32",
+      "ตอนที่ 33",
+      "ตอนที่ 34",
+      "ตอนที่ 35",
+      "ตอนที่ 36",
+      "ตอนที่ 37",
+      "ตอนที่ 38",
+      "ตอนที่ 39",
+      "ตอนที่ 40",
+      "ตอนที่ 41",
+      "ตอนที่ 42",
+      "ตอนที่ 43",
+      "ตอนที่ 44",
+      "ตอนที่ 45",
+      "ตอนที่ 46",
+      "ตอนที่ 47",
+      "ตอนที่ 48",
+      "ตอนที่ 49",
+      "ตอนที่ 50",
+      "ตอนที่ 51",
+      "ตอนที่ 52",
+      "ตอนที่ 53",
+      "ตอนที่ 54",
+      "ตอนที่ 55",
+      "ตอนที่ 56",
+      "ตอนที่ 57",
+      "ตอนที่ 58",
+      "ตอนที่ 59",
+      "ตอนที่ 60",
+      "ตอนที่ 61",
+      "ตอนที่ 62",
+      "ตอนที่ 63",
+      "ตอนที่ 64",
+      "ตอนที่ 65",
+      "ตอนที่ 66",
+      "ตอนที่ 67",
+      "ตอนที่ 68",
+      "ตอนที่ 69",
+      "ตอนที่ 70",
+      "ตอนที่ 71",
+      "ตอนที่ 72",
+      "ตอนที่ 73"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/09827e5869a94856788256108ee08924",
+      "2": "https://getplay-cdn.com/embed/2d96449c542b2f8c392ea2e3fecc5771",
+      "3": "https://getplay-cdn.com/embed/36141d8361709c413115da4c586e51b0",
+      "4": "https://getplay-cdn.com/embed/74dcea38a3e4bf167f963fdb69b73e66",
+      "5": "https://getplay-cdn.com/embed/ea75e299524580a844e8c623d543f45a",
+      "6": "https://getplay-cdn.com/embed/3d4349c0a2ad48d97928220519de67fe",
+      "7": "https://getplay-cdn.com/embed/52055cca05c8a9df2cfb34ce7a1231f0",
+      "8": "https://getplay-cdn.com/embed/205bf8067db6358dc655145c9d58c63e",
+      "9": "https://getplay-cdn.com/embed/01ecbe992aefb0022073db601a875e6d",
+      "10": "https://getplay-cdn.com/embed/0a65acd495303f61799ecd4e7b7c0116",
+      "11": "https://getplay-cdn.com/embed/30e8432360be1b58d663d3e4056060ab",
+      "12": "https://getplay-cdn.com/embed/7b6de782f305b0c21cc78323261ffc2f",
+      "13": "https://getplay-cdn.com/embed/347e08801af694150d74a0a875698f00",
+      "14": "https://getplay-cdn.com/embed/202cb80d93e6b66d79890d72bcdb8e4d",
+      "15": "https://getplay-cdn.com/embed/517b0cff95723bd7c24f88acca719ed4",
+      "16": "https://getplay-cdn.com/embed/2eecb248424096b7def7fe19950326d8",
+      "17": "https://getplay-cdn.com/embed/5abbf41f358cdb622952b4df1ad26516",
+      "18": "https://getplay-cdn.com/embed/bee2b22f45fcb58cf2062e35d37b6e8d",
+      "19": "https://getplay-cdn.com/embed/3a12b3a318bd0d8465a392827de01813",
+      "20": "https://getplay-cdn.com/embed/052a8679afab2bdc9a57607b46cebb78",
+      "21": "https://getplay-cdn.com/embed/082f1a7bb082c1338e846acfa32b63d7",
+      "22": "https://getplay-cdn.com/embed/4f04c3cb88451fbc6173ef4895d1e6ef",
+      "23": "https://getplay-cdn.com/embed/f6443da0a59501a1e7eb4a6d2424192b",
+      "24": "https://getplay-cdn.com/embed/af1bdceb63c6bbc0565ad332651fbf32",
+      "25": "https://getplay-cdn.com/embed/a2f9065452fad6bd4498a5885a1b148f",
+      "26": "https://getplay-cdn.com/embed/3a8f3618c5598c6756ee118c1358bf94",
+      "27": "https://getplay-cdn.com/embed/9290f3becf0493d7bbfc354be70c1c32",
+      "28": "https://getplay-cdn.com/embed/507aa87aa274c9714720e5f5293167de",
+      "29": "https://getplay-cdn.com/embed/e4e9c0e295836d8c1b8347e6e8b9ea3d",
+      "30": "https://getplay-cdn.com/embed/e1c0779838162d1c665c2a43aca82dda",
+      "31": "https://getplay-cdn.com/embed/f31f67d380645d540cccae138f1a89bf",
+      "32": "https://getplay-cdn.com/embed/0a47ece7e32e80590cfdfb5e6c40c57d",
+      "33": "https://getplay-cdn.com/embed/0795d00ca2fe9daf4b16591ce55ce6f8",
+      "34": "https://getplay-cdn.com/embed/8960d25eb85de47d734fa3850d61d250",
+      "35": "https://getplay-cdn.com/embed/8a92941b2bd532d2e8d878237a8fbab4",
+      "36": "https://getplay-cdn.com/embed/974e92a21ddfc293f10ab4e85af616db",
+      "37": "https://getplay-cdn.com/embed/4109df76e31a7360899487add7e2e514",
+      "38": "https://getplay-cdn.com/embed/14047c6461904e93701f4c3721785985",
+      "39": "https://getplay-cdn.com/embed/f1c700903a3c56a81afcf46fd1dfc363",
+      "40": "https://getplay-cdn.com/embed/cfbf74dc0052b84ddc6905b82beb51e8",
+      "41": "https://getplay-cdn.com/embed/0e6be483286191aa6a5b25044c054aec",
+      "42": "https://getplay-cdn.com/embed/e5111ff3f6fc2d974fc2eeba5f975ffe",
+      "43": "https://getplay-cdn.com/embed/ad4b50467a252e0314466771255f795c",
+      "44": "https://getplay-cdn.com/embed/b6d8b1f47a7238ca17cf5285e3c82258",
+      "45": "https://getplay-cdn.com/embed/a003a663157b15083307753e3db250de",
+      "46": "https://getplay-cdn.com/embed/256f2d8c7d2406f96bcb056f4cdceaed",
+      "47": "https://getplay-cdn.com/embed/1f9cbeeaaec5865c8e526d8caa1e7288",
+      "48": "https://getplay-cdn.com/embed/275fe8a185aea1545efb9170ffcda948",
+      "49": "https://getplay-cdn.com/embed/9a3984b1b27447c9c9cbe64033ca75a0",
+      "50": "https://getplay-cdn.com/embed/c7e7c12a0af77e8cf96a86ccca09c110",
+      "51": "https://getplay-cdn.com/embed/dd30d62817daca47fc10804cbf1a9abc",
+      "52": "https://getplay-cdn.com/embed/d58df3933602e4e7b18b0e6b7323dc64",
+      "53": "https://getplay-cdn.com/embed/98fb6d383264662e5818f999b91aca94",
+      "54": "https://getplay-cdn.com/embed/37f5310113c991ee24ec454fdf91220d",
+      "55": "https://getplay-cdn.com/embed/8ed55c6ef257558624d42bca2f1dd2f8",
+      "56": "https://getplay-cdn.com/embed/e4909651c9ca9b10b05cce6494706077",
+      "57": "https://getplay-cdn.com/embed/2650115a607f1bb107c6abad77f9ff83",
+      "58": "https://getplay-cdn.com/embed/7930555874f9f0ebb8f3ee070b1c773e",
+      "59": "https://getplay-cdn.com/embed/f586a72791a6a122153515c94fd7fc85",
+      "60": "https://getplay-cdn.com/embed/9ff1a3e8a746cbb49dd4d8a27d046f17",
+      "61": "https://getplay-cdn.com/embed/31407333595360c0bf5faeda9e62a5f3",
+      "62": "https://getplay-cdn.com/embed/829c994468937bcf4603813ce0785776",
+      "63": "https://getplay-cdn.com/embed/7e82388a1e98f01aa31513bea24356b6",
+      "64": "https://getplay-cdn.com/embed/b62a0be4bb2495d3dae5a669f256756a",
+      "65": "https://getplay-cdn.com/embed/0a464e260ab432ecc10ff1fdc2f91670",
+      "66": "https://getplay-cdn.com/embed/90744b9b896d765541c5dae7f10a2a36",
+      "67": "https://getplay-cdn.com/embed/d2654bd52a7e61e604ad42fe1ebbe315",
+      "68": "https://getplay-cdn.com/embed/a9dfb82e2bb6d814f4935b04089b9a1b",
+      "69": "https://getplay-cdn.com/embed/30265d5529fa8f6dd0db1551e3540262",
+      "70": "https://getplay-cdn.com/embed/e46be8e6c2b5bd470284f981cdd4b1e8",
+      "71": "https://getplay-cdn.com/embed/938f0d6a27bf9ff19efa3248ae5a33f8",
+      "72": "https://getplay-cdn.com/embed/d28906787c534a5fb7fd4cd303a6e602",
+      "73": "https://getplay-cdn.com/embed/8725470bb70c24a805c4e1dc07c3f1df"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-111434",
+    "postId": "111434",
+    "originalUrl": "https://wow-drama.com/the-story-of-minglan-2019/"
   },
   {
     "titleTh": "Royal Betrothal ฝ่าบาททรงพระเจริญหมื่นปี &)",
@@ -9583,134 +5751,6 @@ window.movies = [
     "originalUrl": "https://goseries4k.com/love-in-the-edge-of-divorce/"
   },
   {
-    "titleTh": "คมดาบพลิกแผ่นดิน Sword & Silence (2026)",
-    "titleEn": "คมดาบพลิกแผ่นดิน Sword & Silence (2026)",
-    "year": 2026,
-    "poster": "images/clean_posters/gs-135552.jpg",
-    "backdrop": "images/clean_posters/gs-135552.jpg",
-    "videoUrl": "https://torbo007.com/embed/af7c2d4bba6cf16ea63d63ac623edac0",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ-Sword & Silence\r\n เมื่อเรื่องราวจากประวัติศาตรืที่เกิดขึ้นในช่วงปลายศตวรรษ์ช่วยที่ 7 อันวุ่นวาย ที่พร้อมเล่าถึงการสร้างสงครามอันดุเดือดของอาณาจักรโกกูรยอ/ชิลลา/แพ็กเจ และราชวงศ์ถัง ที่พร้อมปะทะกันในทุกช่วงเวลาเพียงเพราะความขัดแย้งมาจาก คิม บ็อบมิน เจ้าชายผู้แสนเย้นชาแต่กลับมีนิสัยมองการไกลที่แตกแยกจากผู้อื่น เมื่ออำนาจจากกำมือ คิมชุนชู กษัตริย์องค์ที่ 29 แห่งชิลลา ผู้ที่กำลังเตฺบดตมาจากท่ามกลางเรื่องราวการสร้างสงครามการเมืองจากบิดา และการเรียนรู้ทั้งด้านการเมืองและกองทหารของบิดาผู้เป็นแม่ทัพ คิมยูชิน เพื่อก้าวขึ้นแท่นแห่งการเป็นกษัตริย์องค์คนใหม่องค์ที่ 30 แห่งชิลลา ซึ่งต่างเป็นสานสัมพันธ์จากอาณาจักรธุระกิจแห่งนี้ สุดเรื่องราวและจุดจบบทสุดท้ายแล้วซีรี่ย์เรื่องนี้จะจบลงอย่างไรเราไปรับชมกันต่อได้ที่ดูซีรี่ย์ออนไลน์G4 พร้อมเสิร์ฟความสุกให้แฟนๆได้รับชมกันแล้วในวันที่ 14 พฤศจิกายน 2026 นี้ Ka>>\r\n",
-    "rating": 8.8,
-    "genres": [
-      "ดูซีรี่ย์พากย์ไทย",
-      "ซีรีส์แนะนำใหม่ 2026",
-      "พากย์ไทย"
-    ],
-    "duration": "ซีรีส์ 8 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "GOSERIES4K",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8"
-    ],
-    "episodeUrls": {
-      "1": "https://torbo007.com/embed/af7c2d4bba6cf16ea63d63ac623edac0",
-      "2": "https://torbo007.com/embed/e896bca7d047e13c060d1af465867434",
-      "3": "https://torbo007.com/embed/1a9dde23e399609cd21d92bd39792329",
-      "4": "https://torbo007.com/embed/6f24063b7b7dcc9ac17e9ac273d0faf3",
-      "5": "https://torbo007.com/embed/70ec50dcb4240fd2d051405e6f95d00f",
-      "6": "https://torbo007.com/embed/f3e2733438496cf5eef77b93e0a5095b",
-      "7": "https://torbo007.com/embed/90995ed1c5f5daa52dd49a10d7dd1061",
-      "8": "https://torbo007.com/embed/8f5093022d1ff80579836ef5c7f10fff"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "gs-135552",
-    "postId": "135552",
-    "originalUrl": "https://goseries4k.com/sword-silence/"
-  },
-  {
-    "titleTh": "GIFT ของขวัญ (2026)",
-    "titleEn": "เกาหลี GIFT ของขวัญ (2026)พากย์ไทยEP.1-12",
-    "year": 2026,
-    "poster": "images/clean_posters/gs-136568.jpg",
-    "backdrop": "images/clean_posters/gs-136568.jpg",
-    "videoUrl": "https://torbo007.com/embed/5294fe12bd94f998764eb5b9844fd66e",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ-ของขวัญ GIFT (2026)\r\n บอกเล่าเรื่องราวของ จองมินยอง อดีตโค้ชเบสบอลที่ชีวิตกำลังเดินมาถึงจุดตกต่ำ หลังต้องเผชิญกับเหตุการณ์ไม่คาดฝันที่เปลี่ยนชีวิตเขาไปตลอดกาล แต่แล้วเขากลับได้รับความสามารถพิเศษที่ทำให้มองเห็นพรสวรรค์และศักยภาพที่ซ่อนอยู่ในตัวนักกีฬาได้อย่างน่าเหลือเชื่อ โอกาสครั้งใหม่ทำให้เขาได้รับหน้าที่เป็นหัวหน้าโค้ชทีมเบสบอลของโรงเรียนมัธยมด็อกชอน ทีมที่เต็มไปด้วยผู้เล่นฝีมือธรรมดาและมีผลงานย่ำแย่จนแทบไม่มีใครคาดหวัง แม้จะต้องเริ่มต้นจากทีมที่ดูไร้ความหวัง แต่มินยองกลับมองเห็นแววความสามารถของนักกีฬาแต่ละคน โดยเฉพาะนักขว้างลูกที่มีพรสวรรค์ซ่อนอยู่ เขาจึงตั้งใจปลุกศักยภาพของลูกทีมและพาพวกเขาก้าวข้ามขีดจำกัดของตัวเอง ทว่าการเปลี่ยนทีมที่อ่อนแอให้กลายเป็นทีมที่แข็งแกร่งไม่ใช่เรื่องง่าย เพราะนอกจากการแข่งขันในสนามแล้ว เขายังต้องรับมือกับความคิด ความขัดแย้ง และความฝันที่แตกต่างกันของเหล่านักกีฬา ภารกิจครั้งนี้จึงกลายเป็นบทพิสูจน์ครั้งสำคัญที่ทุกคนต้องร่วมมือกัน เพื่อไล่ตามชัยชนะและพิสูจน์ว่าพวกเขาก็มีดีไม่แพ้ใ\r\n",
-    "rating": 8.8,
-    "genres": [
-      "ดูซีรี่ย์พากย์ไทย",
-      "ซีรีส์แนะนำใหม่ 2026",
-      "พากย์ไทย"
-    ],
-    "duration": "ซีรีส์ 2 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "GOSERIES4K",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2"
-    ],
-    "episodeUrls": {
-      "1": "https://torbo007.com/embed/5294fe12bd94f998764eb5b9844fd66e",
-      "2": "https://torbo007.com/embed/53a5b90e746dd042b15c2632108527d8"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "gs-136568",
-    "postId": "136568",
-    "originalUrl": "https://goseries4k.com/gift/"
-  },
-  {
-    "titleTh": "Merry Berry Love (2026)",
-    "titleEn": "Merry Berry Love (2026)พากย์ไทยEP.1-10",
-    "year": 2026,
-    "poster": "images/clean_posters/gs-133399.jpg",
-    "backdrop": "images/clean_posters/gs-133399.jpg",
-    "videoUrl": "https://torbo007.com/embed/8d5002ae882a379006e8082423be9277",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ- Merry Berry Love เมื่อชีวิตที่เคยรุ่งโรจน์ต้องพังทลายลงในชั่วข้ามคืน อี ยูบิน นักออกแบบพื้นที่ชาวเกาหลีใต้ผู้ประสบความสำเร็จ จึงตัดสินใจเดินทางมายังเกาะเล็ก ๆ อันเงียบสงบในประเทศญี่ปุ่น เพื่อเริ่มต้นชีวิตใหม่อีกครั้ง ที่นั่นเขาได้พบกับ ชิราฮามะ คาริน หญิงสาวชาวสวนผู้มุ่งมั่นทุ่มเทให้กับการปลูกสตรอว์เบอร์รี แม้ต้องเผชิญกับโรคลึกลับที่คอยบั่นทอนร่างกายของเธอ แต่แล้วเมื่อทั้งสองได้มาพบกันอีกครั้ง ต่างได้เติบโตมาจากวัฒนธรรมกลับเริ่มต้นมาด้วยความเข้าใจผิด จนนำไปสู่เรื่องราวความวุ่นวาย ที่ค่อยๆเปลี่ยนเป็นความสัมพันธ์ของทั้งคู่ จากคนแปลกหน้าที่เจอหน้ากับทีไรต้องมีเรื่องทุกครั้ง ทุกอย่างจึงเริ่มกลายเป็นคนที่เริ่มเข้ามาเติมเต็มความรู้สึกของกันและในท่ามกลางบรรยากาศอันแสนงดงาม พร้อมการปลูกไร่สตรอว์เบอร์รีที่เต็มไปด้วยความหวัง แต่ในขณะเดียวกันนั้น ปาร์ค คูนัม ชายหนุ่มที่เดินทางเข้ามาอยู่ในเกาะแห่งนี้ ต่างได้ตัดสินใจเข้ามาปักหลักอยู่ต่อพร้อมตกหลุมรัก มิซึโนะ มาริ สามผู้รักในการอ่านไพ่ทาโรต์ที่สามารถ เข้ามาทำนายเรื่องราวความรักแก่ผู้อื่นได้ แต่กลับไม่สามารถคาดเดาเส้นทางชีวิตของจนเองได้อย่างเช่นเดี่ยวกัน แต่สุดท้ายแล้วชีวิตของคนทั้งสองจะลงเองกันอย่างไปเราไปรับชมกันต่อได้ที่ ดูซีรี่ย์G4",
-    "rating": 8.8,
-    "genres": [
-      "ดูซีรี่ย์พากย์ไทย",
-      "ซีรีส์แนะนำใหม่ 2026",
-      "พากย์ไทย"
-    ],
-    "duration": "ซีรีส์ 9 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "GOSERIES4K",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8",
-      "ตอนที่ 9"
-    ],
-    "episodeUrls": {
-      "1": "https://torbo007.com/embed/8837bb6ead41eab1173aa817057f189a",
-      "2": "https://torbo007.com/embed/d5b3ef7bdec36faaf5cb4bda3db22bb7",
-      "3": "https://torbo007.com/embed/6673ee9ddcc467527c30fc8cd9b1cbe3",
-      "4": "https://torbo007.com/embed/eb3a3bc07c3cbfb97f4286e88c115c56",
-      "5": "https://torbo007.com/embed/5b752d735d49b79eff1096f705266033",
-      "6": "https://torbo007.com/embed/f2238ab3a14f286678311cb49ff737b7",
-      "7": "https://torbo007.com/embed/6fa6678e05b3c071405a2ba07380e185",
-      "8": "https://torbo007.com/embed/d8842a6ce7c0bcff4932ae89755e6652",
-      "9": "https://torbo007.com/embed/bccccda236567d7e4488dab6cdaa14b4"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "gs-133399",
-    "postId": "133399",
-    "originalUrl": "https://goseries4k.com/merry-berry-love/"
-  },
-  {
     "titleTh": "The temperature of love อุ่ณหภูมิหัวใจ อุ่นไอความรัก (2017)",
     "titleEn": "The temperature of love  อุ่ณหภูมิหัวใจ อุ่นไอความรัก (2017) พากย์ไทย EP.1-20",
     "year": 2026,
@@ -9947,6 +5987,52 @@ window.movies = [
     "id": "wow-109450",
     "postId": "109450",
     "originalUrl": "https://wow-drama.com/make-me-tingle-2026/"
+  },
+  {
+    "titleTh": "Dead Job งานสนุก จะตาย (2026)",
+    "titleEn": "Dead-End Job งานสนุก จะตาย (2026) พากย์ไทย EP.1-8",
+    "year": 2026,
+    "poster": "images/clean_posters/gs-134824.jpg",
+    "backdrop": "images/clean_posters/gs-134824.jpg",
+    "videoUrl": "https://torbo007.com/embed/800d941c479fdaf9113b7cbf25b8adf3",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ-งานสนุก จะตาย\r\n เรื่องราวของ บยอนฮยอกจุน ชายหนุ่มที่กำลังเผชิญกับปัญหาหนี้สินอย่างหนัก จนแทบมองไม่เห็นหนทางที่จะหลุดพ้นจากความทุกข์ยาก กระทั่งวันหนึ่งเขาได้พบกับประกาศรับสมัครงานจากสำนักงานจัดหางานลึกลับที่ชื่อว่า Spider Staffing Agency ซึ่งเสนอค่าตอบแทนสูงถึง 50 เท่าของค่าแรงขั้นต่ำต่อชั่วโมง ข้อเสนอนี้ทำให้เขาตัดสินใจก้าวเข้าสู่โลกของการทำงานที่ไม่เหมือนใคร โดยหารู้ไม่ว่ารายได้ก้อนโตที่รออยู่ต้องแลกมาด้วยความเสี่ยงถึงชีวิต เมื่อเริ่มงาน ฮยอกจุนกลับต้องเผชิญกับเหตุการณ์เหนือธรรมชาติสุดสยองในสถานที่ทำงานที่ดูเหมือนธรรมดา ไม่ว่าจะเป็นกะกลางคืนในร้านสะดวกซื้อที่กลายเป็นสนามเอาชีวิตรอด หรือภารกิจอื่น ๆ ที่เต็มไปด้วยสิ่งลี้ลับและความน่าสะพรึงกลัว ยิ่งเขาพยายามหาเงินมากเท่าไร ก็ยิ่งต้องเข้าไปพัวพันกับอันตรายมากขึ้นเท่านั้น ขณะเดียวกัน ยอนจู เจ้าหน้าที่สืบสวนคดีอุบัติเหตุจากการทำงาน ก็เริ่มขุดคุ้ยความผิดปกติที่เกิดขึ้นภายในสำนักงานจัดหางานแห่งนี้ ส่วน จียุน น้องสาวของฮยอกจุน แม้จะเป็นคนที่เชื่อว่าความยากจนน่ากลัวกว่าผี แต่เมื่อเห็นพี่ชายมีพฤติกรรมเปลี่ยนไป เธอจึงเริ่มสงสัยและพยายามค้นหาความจริงเช่นกัน\r\n",
+    "rating": 8.8,
+    "genres": [
+      "ดูซีรี่ย์พากย์ไทย",
+      "ซีรีส์แนะนำใหม่ 2026",
+      "พากย์ไทย"
+    ],
+    "duration": "ซีรีส์ 8 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "GOSERIES4K",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8"
+    ],
+    "episodeUrls": {
+      "1": "https://torbo007.com/embed/800d941c479fdaf9113b7cbf25b8adf3",
+      "2": "https://torbo007.com/embed/be4c79af86ffa8cd9c424d4990433c3d",
+      "3": "https://torbo007.com/embed/3a9f74f01e8b7fc5cdf86026a495a31c",
+      "4": "https://torbo007.com/embed/836cec93de1f37a6bc0e10c7d12abb0f",
+      "5": "https://torbo007.com/embed/6640822cd6a3392600952b32eb98d1d2",
+      "6": "https://torbo007.com/embed/49491507dc0fe7f94efb4cd587a7125a",
+      "7": "https://torbo007.com/embed/eac58649d7ae329f2347bb2292032bde",
+      "8": "https://torbo007.com/embed/949ef6b72b0f87d8ffeab93b1491b4d7"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "gs-134824",
+    "postId": "134824",
+    "originalUrl": "https://goseries4k.com/dead-end-job/"
   },
   {
     "titleTh": "Take Charge of My Heart (2026) ชาร์จรัก สปาร์กเลิฟ",
@@ -12103,14 +8189,14 @@ window.movies = [
     "originalUrl": "https://goseries4k.com/bloodhounds-season-2/"
   },
   {
-    "titleTh": "The Soulmate Rings (2026) แหวนรักข้ามเวลา",
-    "titleEn": "The Soulmate Rings (2026) แหวนรักข้ามเวลา",
+    "titleTh": "Love Bound (2026) รักนี้ตีตรา",
+    "titleEn": "Love Bound (2026) รักนี้ตีตรา ตอนที่ 1-8",
     "year": 2026,
-    "poster": "images/clean_posters/wow-108709.jpg",
-    "backdrop": "images/clean_posters/wow-108709.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/0345e8b76e251fbdae68a4f01922cba4",
+    "poster": "images/clean_posters/wow-111916.jpg",
+    "backdrop": "images/clean_posters/wow-111916.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/a0f9f3108181015f1cf8918bdd322701",
     "sourceType": "embed",
-    "description": "ละครไทย The Soulmate Rings (2026) แหวนรักข้ามเวลา พระเอกในตอนนี้นั้นได้ยันเวลากลับไปในช่วงสมัยสงครามโลกครั้งที่สองเช่นเดียวกันกับนางเอก",
+    "description": "ซีรี่ส์ไทย Love Bound (2026) รักนี้ตีตรา นางเอกในตอนนี้นั้นกำลังรู้สึกสับสนกับตัวเองเป็นอย่างมากหลังจากที่สูญเสียคนรักแถมยังโดนหักหลังอีกด้วย",
     "rating": 8.7,
     "genres": [
       "พากย์ไทย",
@@ -12118,7 +8204,101 @@ window.movies = [
       "ละครไทย ย้อนหลัง",
       "ซีรีส์ใหม่ 2026"
     ],
-    "duration": "ซีรีส์ 19 ตอนจบ",
+    "duration": "ซีรีส์ 6 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/a0f9f3108181015f1cf8918bdd322701",
+      "2": "https://getplay-cdn.com/embed/929ce3e26f1ed1e534d0021ef9c8d555",
+      "3": "https://getplay-cdn.com/embed/d98f4a5343c830cd63e8f8790d0627f0",
+      "4": "https://getplay-cdn.com/embed/fe9e16071813bc98320d8c1d1355581f",
+      "5": "https://getplay-cdn.com/embed/1b19b415f55baaeb46e62c3e33110059",
+      "6": "https://getplay-cdn.com/embed/8d01f3bcca8fa2ecd1d2bec8a383d6dd"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-111916",
+    "postId": "111916",
+    "originalUrl": "https://wow-drama.com/love-bound-2026/"
+  },
+  {
+    "titleTh": "Good Boy Series (2026) จิรภัทรจะเป็นเด็กดี",
+    "titleEn": "Good Boy Series (2026) จิรภัทรจะเป็นเด็กดี",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-109159.jpg",
+    "backdrop": "images/clean_posters/wow-109159.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/64f0d3d03b47c58b612401ad40687d68",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ไทย Good Boy Series (2026) จิรภัทรจะเป็นเด็กดี นายเอกย้อนเวลากลับมาช่วงอายุ 17 อีกครั้งและต้องการที่จะแก้ไขชีวิตตัวเองให้ดีขึ้น",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ละครไทย",
+      "ละครไทย ย้อนหลัง",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 10 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8",
+      "ตอนที่ 9",
+      "ตอนที่ 10"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/64f0d3d03b47c58b612401ad40687d68",
+      "2": "https://getplay-cdn.com/embed/b1237d4d86c24b906910d15deb5191af",
+      "3": "https://getplay-cdn.com/embed/8881665f2b358e705fd18f1c825c03aa",
+      "4": "https://getplay-cdn.com/embed/9fbbd35836a08d970e96688a4c489138",
+      "5": "https://getplay-cdn.com/embed/be79c540476c950d15b553b2496d13c5",
+      "6": "https://getplay-cdn.com/embed/4a984a9dee8bfdd8b65cd932de8d4a04",
+      "7": "https://getplay-cdn.com/embed/30637c61f5b6a8303a745510959f29a5",
+      "8": "https://getplay-cdn.com/embed/daafd50e34ad9abe6ef0365217b5f903",
+      "9": "https://getplay-cdn.com/embed/248e0af4dcb7b7bed5ebd2f77df07a1a",
+      "10": "https://getplay-cdn.com/embed/3c097f4f5be5c7442a1e15e6bf6f281e"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-109159",
+    "postId": "109159",
+    "originalUrl": "https://wow-drama.com/good-boy-series-2026/"
+  },
+  {
+    "titleTh": "Fool in Love (2026) คนโง่รักเข(ล)า (Uncut) จบ",
+    "titleEn": "Fool in Love (2026) คนโง่รักเข(ล)า (Uncut) ตอนที่ 1-20 จบ",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-108726.jpg",
+    "backdrop": "images/clean_posters/wow-108726.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/f703234890f7c58249957eb0fc520bae",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ไทย Fool in Love (2026) คนโง่รักเข(ล)า พระเอกในตอนนี้นั้นเข้าหานายเอกด้วยความไม่จริงใจเมื่อความลับถูกเปิดเผยจะทำอย่างไรต้องติดตามชม",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ละครไทย",
+      "ละครไทย ย้อนหลัง",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 20 ตอนจบ",
     "trailerUrl": "",
     "cast": [],
     "source": "WOW-DRAMA",
@@ -12141,7 +8321,833 @@ window.movies = [
       "ตอนที่ 16",
       "ตอนที่ 17",
       "ตอนที่ 18",
-      "ตอนที่ 19"
+      "ตอนที่ 19",
+      "ตอนที่ 20"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/f703234890f7c58249957eb0fc520bae",
+      "2": "https://getplay-cdn.com/embed/7e542eac0e8854b75b9e0d21416c892d",
+      "3": "https://getplay-cdn.com/embed/72e69a75ac9d28cce5811f4d2a67a17c",
+      "4": "https://getplay-cdn.com/embed/8773528ac22dfd39f04ba4f9beaed198",
+      "5": "https://getplay-cdn.com/embed/14f74c53088a39bdb1e8431eb945cf97",
+      "6": "https://getplay-cdn.com/embed/ef038d7616e60873d7ecac64680e6bba",
+      "7": "https://getplay-cdn.com/embed/08ff517c5cfe8e116327f49ac6fafff2",
+      "8": "https://getplay-cdn.com/embed/0ca8f2739907ed2e077a6d9fa5a2ed9c",
+      "9": "https://getplay-cdn.com/embed/f8fa9972883cacae13b2d34ecef3a405",
+      "10": "https://getplay-cdn.com/embed/3b7a39d6b31c54e244626a5b5b60110d",
+      "11": "https://getplay-cdn.com/embed/f4a0506e18b2a4e8403e920cdea5f505",
+      "12": "https://getplay-cdn.com/embed/99d0be46509b5cda1e7c0ff63222acee",
+      "13": "https://getplay-cdn.com/embed/c1d918f63f5990822994233e7deaf705",
+      "14": "https://getplay-cdn.com/embed/d9914aefb6d630457db70bf74bc2a3a2",
+      "15": "https://getplay-cdn.com/embed/d291e49649510af5dae657b668d65598",
+      "16": "https://getplay-cdn.com/embed/bf78aa70db907588203d856eee61f862",
+      "17": "https://getplay-cdn.com/embed/41c10e2b8f411b464ba5083644672c5d",
+      "18": "https://getplay-cdn.com/embed/7364bb6b368f29590ed732952d5145cf",
+      "19": "https://getplay-cdn.com/embed/4faf8f90f3e5d37f448086493a69b815",
+      "20": "https://getplay-cdn.com/embed/3c4bfbaffc000656ee383842846f14ef"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-108726",
+    "postId": "108726",
+    "originalUrl": "https://wow-drama.com/fool-in-love-2026/"
+  },
+  {
+    "titleTh": "The Grim Lover (2026) รักลืมตาย",
+    "titleEn": "The Grim Lover (2026) รักลืมตาย ตอนที่ 1-13",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-113653.jpg",
+    "backdrop": "images/clean_posters/wow-113653.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/cb0ceb7eeb99654ba3ac2f19493ec91e",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ไทย The Grim Lover (2026) รักลืมตาย นายเอกชีวิตต้องพลิกผันอย่างสิ้นเชิงเมื่อพระเอกที่เป็นคนรักประสบอุบัติเหตุเสียชีวิตก่อนถึงวันแต่ง",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ละครไทย",
+      "ละครไทย ย้อนหลัง",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 3 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/cb0ceb7eeb99654ba3ac2f19493ec91e",
+      "2": "https://getplay-cdn.com/embed/75a2075f75d8b34f02b9e3d188deb184",
+      "3": "https://getplay-cdn.com/embed/b7451aee46ee4e4f64f8d0e6ca1e3de4"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-113653",
+    "postId": "113653",
+    "originalUrl": "https://wow-drama.com/the-grim-lover-2026/"
+  },
+  {
+    "titleTh": "Oxytoxin (2026) จุนใจไอดาว ( )",
+    "titleEn": "Oxytoxin (2026) จุนใจไอดาว ตอนที่ 1-10 (เต็มเรื่อง)",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-111926.jpg",
+    "backdrop": "images/clean_posters/wow-111926.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/7604f1ba21f20acfe8275d2cf542cf51",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ไทย Oxytoxin (2026) จุนใจไอดาว นางเอกในตอนนี้นั้นกำลังพยายามดึงผู้หญิงคนหนึ่งเข้ามาอยู่ในกลุ่มตัวเองเพราะมีใบหน้าถูกสเป็กต้องติดตามชม",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ละครไทย",
+      "ละครไทย ย้อนหลัง",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 6 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/7604f1ba21f20acfe8275d2cf542cf51",
+      "2": "https://getplay-cdn.com/embed/d6f17a0746e743b9fab9af84dd2b8dec",
+      "3": "https://getplay-cdn.com/embed/3c998b0240b38aa07fa2e39b1a566b35",
+      "4": "https://getplay-cdn.com/embed/b690ab96f3b0751f9e8b97b8012436f3",
+      "5": "https://getplay-cdn.com/embed/a5b163f234385838b6ff9fc0c7ae0dc0",
+      "6": "https://getplay-cdn.com/embed/5ccda8f9a2edf0ca216260518d34d8cf"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-111926",
+    "postId": "111926",
+    "originalUrl": "https://wow-drama.com/oxytoxin-2026/"
+  },
+  {
+    "titleTh": "Under Her Rules ใต้เงาจันทรา (2026)",
+    "titleEn": "Under Her Rules ใต้เงาจันทรา (2026)",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-111921.jpg",
+    "backdrop": "images/clean_posters/wow-111921.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/4dfcf5c26eb7de420842d6b7cd6e6872",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ Under Her Rules ใต้เงาจันทรา (2026) นางเอกในตอนนี้นั้นเพิ่งได้งานมาใหม่แต่ดันมาเจอกับบุคคลที่คาดไม่ถึงซึ่งเคยพบเจอกันเมื่อสองปีก่อน",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ละครไทย",
+      "ละครไทย ย้อนหลัง",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 6 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/4dfcf5c26eb7de420842d6b7cd6e6872",
+      "2": "https://getplay-cdn.com/embed/1ee39862960c53eee68bfa2ecd085833",
+      "3": "https://getplay-cdn.com/embed/b9bb06a41866c3cf9bf37c35140f232d",
+      "4": "https://getplay-cdn.com/embed/7b595b6aab6035d499918ea3d266139d",
+      "5": "https://getplay-cdn.com/embed/0543a3c7ee85f9c16d2551b2aa741345",
+      "6": "https://getplay-cdn.com/embed/5f4fb085d2956f23b78d3a40b9111e3a"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-111921",
+    "postId": "111921",
+    "originalUrl": "https://wow-drama.com/under-her-rules-2026/"
+  },
+  {
+    "titleTh": "อีกาสมาคม The Crow Club (2026)",
+    "titleEn": "อีกาสมาคม The Crow Club (2026) EP1-16",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-106969.jpg",
+    "backdrop": "images/clean_posters/wow-106969.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/6a7b9500679f86789d0dea3176393e2f",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ไทย อีกาสมาคม The Crow Club (2026) บาร์ลับที่เป็นแหล่งรวมตัวของกลุ่ม อีกา คนแปลกนอกคอกที่รับจ้างจัดการปัญหาทุกรูปแบบทำให้พวกเขา",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ละครไทย",
+      "ละครไทย ย้อนหลัง",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 13 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8",
+      "ตอนที่ 9",
+      "ตอนที่ 10",
+      "ตอนที่ 11",
+      "ตอนที่ 12",
+      "ตอนที่ 13"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/6a7b9500679f86789d0dea3176393e2f",
+      "2": "https://getplay-cdn.com/embed/174619e1cdbee0a3f16b476e4e790e59",
+      "3": "https://getplay-cdn.com/embed/56cbb46cfd5dfd2dcb5fbd25096328de",
+      "4": "https://getplay-cdn.com/embed/8f3f37d7e8e7e64296205b3d7a70c3bb",
+      "5": "https://getplay-cdn.com/embed/c8956cc6af4ff041b7277b4d812d93b6",
+      "6": "https://getplay-cdn.com/embed/d45b77844ae22643c273a573e8235b54",
+      "7": "https://getplay-cdn.com/embed/abf77cfc3a3cb971370cf3914bb999ac",
+      "8": "https://getplay-cdn.com/embed/ee75fa9397d1529e282723fdb190dc3d",
+      "9": "https://getplay-cdn.com/embed/fc06bfad3b5f509a1fdc27503234e312",
+      "10": "https://getplay-cdn.com/embed/ee450f96c20d989620cfd58fa5db130e",
+      "11": "https://getplay-cdn.com/embed/009ee12ec567d855bd2c36d427d17ab3",
+      "12": "https://getplay-cdn.com/embed/d9f4f4b3a1e8550b52a289d613f032a8",
+      "13": "https://getplay-cdn.com/embed/2e699aa677688ed866d73f13578b920b"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-106969",
+    "postId": "106969",
+    "originalUrl": "https://wow-drama.com/the-crow-club-2026/"
+  },
+  {
+    "titleTh": "Lovers Gangsters (2026) หงเสนคลุกฝุ่น",
+    "titleEn": "Lovers Gangsters (2026) หงเสนคลุกฝุ่น",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-111623.jpg",
+    "backdrop": "images/clean_posters/wow-111623.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/1f70e743d1717fca67f3213313b573b9",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ไทย Lovers Gangsters (2026) หงเสนคลุกฝุ่น พระเอกในตอนนี้นั้นกำลังรู้สึกสับสนในชีวิตหลังจากที่ได้มีโอกาสมาเจอกับน้องชายของศัตรู",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ละครไทย",
+      "ละครไทย ย้อนหลัง",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 7 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/1f70e743d1717fca67f3213313b573b9",
+      "2": "https://getplay-cdn.com/embed/b782cfcc5e26ee79cb674f4193940e17",
+      "3": "https://getplay-cdn.com/embed/191bd82fa8675eda773e6091a251cd5e",
+      "4": "https://getplay-cdn.com/embed/2750859ae4245565a58465031280d648",
+      "5": "https://getplay-cdn.com/embed/f79b6b03972245c75d8cf8bb6cd9b914",
+      "6": "https://getplay-cdn.com/embed/f61129bd162de6d01985ce53354cd841",
+      "7": "https://getplay-cdn.com/embed/26b5157dd11368801ad3593395822fca"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-111623",
+    "postId": "111623",
+    "originalUrl": "https://wow-drama.com/lovers-gangsters-2026/"
+  },
+  {
+    "titleTh": "The Hidden Shadows (2026) แรงเงา",
+    "titleEn": "The Hidden Shadows (2026) แรงเงา",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-110311.jpg",
+    "backdrop": "images/clean_posters/wow-110311.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/c9f6f48897638df3da1f14755fa39371",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ไทย The Hidden Shadows (2026) แรงเงา นางเอกในตอนนี้นั้นตัดสินใจสวมบทบาทมาเป็นน้องสาวฝาแฝดของตัวเองเพื่อทวงคืนความยุติธรรมให้ได้",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ละครไทย",
+      "ละครไทย ย้อนหลัง",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 15 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8",
+      "ตอนที่ 9",
+      "ตอนที่ 10",
+      "ตอนที่ 11",
+      "ตอนที่ 12",
+      "ตอนที่ 13",
+      "ตอนที่ 14",
+      "ตอนที่ 15"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/c9f6f48897638df3da1f14755fa39371",
+      "2": "https://getplay-cdn.com/embed/62cf31a761c80293aa7360beb06903a4",
+      "3": "https://getplay-cdn.com/embed/c6190887de211571dc14c622bdc9cc5c",
+      "4": "https://getplay-cdn.com/embed/08b7c089be5b048613576fa088cdd252",
+      "5": "https://getplay-cdn.com/embed/18194212304cac3004083307c715111a",
+      "6": "https://getplay-cdn.com/embed/88e8c75455e94a0797ac331da21cca5e",
+      "7": "https://getplay-cdn.com/embed/79cde8dcf9515127fe6b69e07a70a182",
+      "8": "https://getplay-cdn.com/embed/9721c807595fbeb17978089c9c91e49b",
+      "9": "https://getplay-cdn.com/embed/779c7fe1a14a8326d3e1ae9b6d825d94",
+      "10": "https://getplay-cdn.com/embed/d1357c4cf1e422bcf5898346809f0c59",
+      "11": "https://getplay-cdn.com/embed/529321c6da116ef54a7d6008e6a22bfc",
+      "12": "https://getplay-cdn.com/embed/ddad48f89d32de746850313e1daa2627",
+      "13": "https://getplay-cdn.com/embed/f9ffe39f99b60f66450356bed99a984e",
+      "14": "https://getplay-cdn.com/embed/023fa5a23d56529635a013a89b0684b7",
+      "15": "https://getplay-cdn.com/embed/85dcdf8b81bcc405ae966db0819590a6"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-110311",
+    "postId": "110311",
+    "originalUrl": "https://wow-drama.com/the-hidden-shadows-2026/"
+  },
+  {
+    "titleTh": "Love Me to Hurt Me (2026) รัก = ร้าย",
+    "titleEn": "Love Me to Hurt Me (2026) รัก = ร้าย ตอนที่ 1-8",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-111713.jpg",
+    "backdrop": "images/clean_posters/wow-111713.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/f315129b814a94461af86c8b470e9b1c",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ไทย Love Me to Hurt Me (2026) รัก = ร้าย นางเอกในตอนนี้นั้นได้มีโอกาสกลับมาเจอรักเก่าอีกครั้งจึงพยามที่จะแก้แค้นเขาให้ได้ต้องติดตาม",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ละครไทย",
+      "ละครไทย ย้อนหลัง",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 6 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/f315129b814a94461af86c8b470e9b1c",
+      "2": "https://getplay-cdn.com/embed/4a08309222852513d9286b383fcbcfc0",
+      "3": "https://getplay-cdn.com/embed/f9aaaca5c8165c50117b000a0b6551cd",
+      "4": "https://getplay-cdn.com/embed/3b3e339bca9170c0ccb6931d55080fdb",
+      "5": "https://getplay-cdn.com/embed/5080cf6197c312f71f1d8b395a5fc6dd",
+      "6": "https://getplay-cdn.com/embed/2234483378da7d9886c7298d85c6a03a"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-111713",
+    "postId": "111713",
+    "originalUrl": "https://wow-drama.com/love-me-to-hurt-me-2026/"
+  },
+  {
+    "titleTh": "Motherland (2026) เก็บแผ่นดิน ( )",
+    "titleEn": "Motherland (2026) เก็บแผ่นดิน EP.1-24 (เต็มเรื่อง)",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-110692.jpg",
+    "backdrop": "images/clean_posters/wow-110692.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/ca64539b8fe48abadf2e10262aef9db7",
+    "sourceType": "embed",
+    "description": "ละครไทย Motherland (2026) เก็บแผ่นดิน พระเอกในตอนนี้นั้นสูญเสียคนที่ตัวเองรักไปถึงสองคนทำให้เขานั้นปิดใจและเสียใจเป็นอย่างมากต้องติดตามชม",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ละครไทย",
+      "ละครไทย ย้อนหลัง",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 18 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8",
+      "ตอนที่ 9",
+      "ตอนที่ 10",
+      "ตอนที่ 11",
+      "ตอนที่ 12",
+      "ตอนที่ 13",
+      "ตอนที่ 14",
+      "ตอนที่ 15",
+      "ตอนที่ 16",
+      "ตอนที่ 17",
+      "ตอนที่ 18"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/ca64539b8fe48abadf2e10262aef9db7",
+      "2": "https://getplay-cdn.com/embed/28103df831855d2a00b1f087509eb330",
+      "3": "https://getplay-cdn.com/embed/9f9ab13e459e0e72e2a885a81c403a45",
+      "4": "https://getplay-cdn.com/embed/e88c50d24610c0821c5825e2f01756c4",
+      "5": "https://getplay-cdn.com/embed/be2f13e5943c37715325886e111ba119",
+      "6": "https://getplay-cdn.com/embed/3ca08e1d918c1dc8b7b5310523518777",
+      "7": "https://getplay-cdn.com/embed/afcfb980b6348a2d0cd9fd111ddab2f3",
+      "8": "https://getplay-cdn.com/embed/3ae642d7255f07c1f85fb165dac83901",
+      "9": "https://getplay-cdn.com/embed/8c4b679bfc5c8366762bb884f72fe20d",
+      "10": "https://getplay-cdn.com/embed/bcb3a83c7d21d9013d39f779e096573e",
+      "11": "https://getplay-cdn.com/embed/8be7bbbca8e77138dbb396a9909e4b28",
+      "12": "https://getplay-cdn.com/embed/8258e787d7be20f584a5d71885ecd6bc",
+      "13": "https://getplay-cdn.com/embed/01a4cfd22a0baf60fe3530ba12b0afa5",
+      "14": "https://getplay-cdn.com/embed/38dad4f30db69d0a8acc2af059d90130",
+      "15": "https://getplay-cdn.com/embed/0ed38200684d8804b58039bd156b6aef",
+      "16": "https://getplay-cdn.com/embed/4af584e4fb2b01b519010aa580a46515",
+      "17": "https://getplay-cdn.com/embed/3c9a3113df53759cd84a52cb4bd42f2c",
+      "18": "https://getplay-cdn.com/embed/ade200ebbc7a2bbb9a1897f3c7aaf0d7"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-110692",
+    "postId": "110692",
+    "originalUrl": "https://wow-drama.com/motherland-2026/"
+  },
+  {
+    "titleTh": "The Chemistry (2026) จ๊าบเจน",
+    "titleEn": "The Chemistry (2026) จ๊าบเจน",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-110708.jpg",
+    "backdrop": "images/clean_posters/wow-110708.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/e1685f43b5634a046347676bbd477088",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ไทย The Chemistry (2026) จ๊าบเจน พระเอกตกหลุมรักนางเอกตั้งแต่เราเห็นด้วยความที่มีนิสัยที่แตกต่างกันแต่ก็ดันเจอเรื่องเข้าต้องติดตามชม",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ละครไทย",
+      "ละครไทย ย้อนหลัง",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 7 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/e1685f43b5634a046347676bbd477088",
+      "2": "https://getplay-cdn.com/embed/1df1dd4ca82594a4fe9aaa46451eaa7e",
+      "3": "https://getplay-cdn.com/embed/759cbc46bf0dc425bfc661364f86115e",
+      "4": "https://getplay-cdn.com/embed/9eaf94cd2a65c04470497dfd84c907cc",
+      "5": "https://getplay-cdn.com/embed/b20016461d6d428a022395d478dd8ec8",
+      "6": "https://getplay-cdn.com/embed/0c0713fa58e6e5994f51b6f5da901a7b",
+      "7": "https://getplay-cdn.com/embed/0256fa3fbe7a8b51836a5fc10a865ebe"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-110708",
+    "postId": "110708",
+    "originalUrl": "https://wow-drama.com/the-chemistry-2026/"
+  },
+  {
+    "titleTh": "Scarlet Heart Ullavee (2026) ปาฏิหาริย์ข้ามกาลเวลา",
+    "titleEn": "Scarlet Heart Ullavee (2026) ปาฏิหาริย์ข้ามกาลเวลา",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-111150.jpg",
+    "backdrop": "images/clean_posters/wow-111150.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/1d69ec3d5d06d5c0c2ac96d457b95301",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ Scarlet Heart Ullavee ปาฏิหาริย์ข้ามกาลเวลา นางเอกในตอนนี้นั้นพยายามที่จะเอาตัวรอดจากเมืองแห่งนี้ไปให้ได้แม้ว่าจะเป็นเรื่องที่ยากก็ตาม",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ละครไทย",
+      "ละครไทย ย้อนหลัง",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 12 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8",
+      "ตอนที่ 9",
+      "ตอนที่ 10",
+      "ตอนที่ 11",
+      "ตอนที่ 12"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/1d69ec3d5d06d5c0c2ac96d457b95301",
+      "2": "https://getplay-cdn.com/embed/5731f221891b5784559433788122b9d8",
+      "3": "https://getplay-cdn.com/embed/89bfe705f5d5500f94f9250195b5c257",
+      "4": "https://getplay-cdn.com/embed/2f514c8393f2fe814badfba86b3cd97d",
+      "5": "https://getplay-cdn.com/embed/36bb33513111449619bedaf323c2dfbf",
+      "6": "https://getplay-cdn.com/embed/20521c9d533e0f011908271fff6abc2e",
+      "7": "https://getplay-cdn.com/embed/85716a2026f05b084eea0e5ec4c51dfa",
+      "8": "https://getplay-cdn.com/embed/24762ccdb360048ae9f3f42e4a01c9d2",
+      "9": "https://getplay-cdn.com/embed/b5a7b8545ebd97e12059c74afbc4b97d",
+      "10": "https://getplay-cdn.com/embed/f54b8585206db0576d1f5efec84e41ce",
+      "11": "https://getplay-cdn.com/embed/668fc0f54277702faa5eadc2c1aaf572",
+      "12": "https://getplay-cdn.com/embed/d2bcf221392de3dda99a9d6d31e552d6"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-111150",
+    "postId": "111150",
+    "originalUrl": "https://wow-drama.com/scarlet-heart-ullavee-2026/"
+  },
+  {
+    "titleTh": "Loveless Heroine (2026) วันทองไร้ใจ จบ",
+    "titleEn": "Loveless Heroine (2026) วันทองไร้ใจ ตอนที่ 1-10 จบ",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-113742.jpg",
+    "backdrop": "images/clean_posters/wow-113742.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/2386b3da1b6eb4725d84e23bfbf91f14",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ไทย Loveless Heroine (2026) วันทองไร้ใจ นางเอกที่จู่ๆก็ต้องมาใช้ชีวิตอยู่ในร่างของวันทองตัวละครจากวรรณคดีชื่อดังที่มีจุดจบอันน่าเศร้า",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ละครไทย",
+      "ละครไทย ย้อนหลัง",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 4 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/2386b3da1b6eb4725d84e23bfbf91f14",
+      "2": "https://getplay-cdn.com/embed/91aa2dbd006290c3e61226be9a846cbb",
+      "3": "https://getplay-cdn.com/embed/8b7cac62d1d976a942ccd00b36ad30f3",
+      "4": "https://getplay-cdn.com/embed/aaa4ab59e323dd48db7c6388e864f1ca"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-113742",
+    "postId": "113742",
+    "originalUrl": "https://wow-drama.com/loveless-heroine-2026/"
+  },
+  {
+    "titleTh": "Love on Hire (2026) รับจ้างเลิกรัก",
+    "titleEn": "Love on Hire (2026) รับจ้างเลิกรัก",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-110225.jpg",
+    "backdrop": "images/clean_posters/wow-110225.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/635b3e839e15b3cbb0f82ca8bacc82cd",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ไทย Love on Hire (2026) รับจ้างเลิกรัก นางเอกในตอนนี้นั้นพยายามอย่างมากในการจับตาดูผู้หญิงคนหนึ่งที่พังงานแต่งของตัวเองต้องติดตามชม",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ละครไทย",
+      "ละครไทย ย้อนหลัง",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 9 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8",
+      "ตอนที่ 9"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/635b3e839e15b3cbb0f82ca8bacc82cd",
+      "2": "https://getplay-cdn.com/embed/f60e55b09f8e7b3991dac6692576ad92",
+      "3": "https://getplay-cdn.com/embed/98b80fdd31c924d7cef4d38a1a812d4e",
+      "4": "https://getplay-cdn.com/embed/459922d48a4f52239bf09239a22e98a4",
+      "5": "https://getplay-cdn.com/embed/58c0e4bb3965582a4b1a905ed06684e5",
+      "6": "https://getplay-cdn.com/embed/7988633e7aa1b1930d42718f1fa8d476",
+      "7": "https://getplay-cdn.com/embed/5c61b0c994086729d43e9034a3a8d2f6",
+      "8": "https://getplay-cdn.com/embed/dec004466e3ad3dd70ce3b93fb5f88ad",
+      "9": "https://getplay-cdn.com/embed/9592836ccfca22ecd3371f9e258be6d4"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-110225",
+    "postId": "110225",
+    "originalUrl": "https://wow-drama.com/love-on-hire-2026/"
+  },
+  {
+    "titleTh": "Hook Your Heart (2026) ศึกวันชิงใจ",
+    "titleEn": "Hook Your Heart (2026) ศึกวันชิงใจ",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-114180.jpg",
+    "backdrop": "images/clean_posters/wow-114180.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/ad928ef41161e59ae5847c3cecf71154",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ไทย Hook Your Heart (2026) ศึกวันชิงใจ นายเอกในตอนนี้นั้นพยายามอย่างมากในการเอาชีวิตรอดจากการเป็นพ่อเลี้ยงเดี่ยวได้และทำงานอย่างหนัก",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ละครไทย",
+      "ละครไทย ย้อนหลัง",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/ad928ef41161e59ae5847c3cecf71154"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-114180",
+    "postId": "114180",
+    "originalUrl": "https://wow-drama.com/hook-your-heart-2026/"
+  },
+  {
+    "titleTh": "The Rules (2026) กฎหลังเที่ยงคืน",
+    "titleEn": "The Rules (2026) กฎหลังเที่ยงคืน",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-110779.jpg",
+    "backdrop": "images/clean_posters/wow-110779.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/9d1c37ffda3e911cb17738fdfd606e5f",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ไทย The Rules (2026) กฎหลังเที่ยงคืน นางเอกในตอนนี้นั้นพยายามทำทุกอย่างเพื่อออกตามหาพี่ชายตัวเองที่ตอนนี้นั้นหายตัวไปอย่างไร้ร่องรอย",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ละครไทย",
+      "ละครไทย ย้อนหลัง",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 8 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/9d1c37ffda3e911cb17738fdfd606e5f",
+      "2": "https://getplay-cdn.com/embed/14af26373ef376d9964a8295cf726926",
+      "3": "https://getplay-cdn.com/embed/02fd7111ceaf96618152af0d00f44df1",
+      "4": "https://getplay-cdn.com/embed/6d7eb59b3174d3d1caa88ef54fe5cd4d",
+      "5": "https://getplay-cdn.com/embed/9c7f12e87359cfa1b9928d69a0ddbb7c",
+      "6": "https://getplay-cdn.com/embed/1fd1eb5e5983e128df520613241e017a",
+      "7": "https://getplay-cdn.com/embed/0503351217efa1311c06fe3e14d2061b",
+      "8": "https://getplay-cdn.com/embed/5a2a8b1641fe09378f51e59ee89a0076"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-110779",
+    "postId": "110779",
+    "originalUrl": "https://wow-drama.com/the-rules-2026/"
+  },
+  {
+    "titleTh": "Built in Love (2026) ก่อร่างสร้างเลิฟ",
+    "titleEn": "Built in Love (2026) ก่อร่างสร้างเลิฟ ตอนที่ 1-10",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-110219.jpg",
+    "backdrop": "images/clean_posters/wow-110219.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/69bb385393caf736f9c8607f99d08d46",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ Built in Love ก่อร่างสร้างเลิฟ เมื่อหญิงสาวที่ไม่ถูกชะตากันต้องมาทำงานร่วมกันพวกเขาจะเจอกับอุปสรรคอย่างไรในการ ทำโปรเจกต์ร่วมกัน",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ละครไทย",
+      "ละครไทย ย้อนหลัง",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 9 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8",
+      "ตอนที่ 9"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/69bb385393caf736f9c8607f99d08d46",
+      "2": "https://getplay-cdn.com/embed/68d57e5696667141a695321886829149",
+      "3": "https://getplay-cdn.com/embed/0a0130404b8070be13d737767dcad6af",
+      "4": "https://getplay-cdn.com/embed/52bcb0caab5b7cc9c471b6f07410bf73",
+      "5": "https://getplay-cdn.com/embed/9ab3ba0867a9d02aca32a21ad6331664",
+      "6": "https://getplay-cdn.com/embed/079a3f0144bfc4808f9e724bf52fb090",
+      "7": "https://getplay-cdn.com/embed/26c616a9f9c9a4d6d9a396ac5227bc17",
+      "8": "https://getplay-cdn.com/embed/8822216238d340eca22f72e989bc6b72",
+      "9": "https://getplay-cdn.com/embed/550614ce835f443983b8e98971633d7e"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-110219",
+    "postId": "110219",
+    "originalUrl": "https://wow-drama.com/built-in-love-2026/"
+  },
+  {
+    "titleTh": "My Secret Boyfriends (2026) แฟนลับครับผม",
+    "titleEn": "My Secret Boyfriends (2026) แฟนลับครับผม",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-112068.jpg",
+    "backdrop": "images/clean_posters/wow-112068.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/cb1e2ed97489203768453b4abea28adf",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ไทย My Secret Boyfriends (2026) แฟนลับครับผม แดนเจอความวุ่นวายเป็นอย่างมากหลังจากที่เขานั้นต้องมามายุ่งเกี่ยวกับผู้ชายสามคนที่ชอบตน",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ละครไทย",
+      "ละครไทย ย้อนหลัง",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 5 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/cb1e2ed97489203768453b4abea28adf",
+      "2": "https://getplay-cdn.com/embed/6843cdbaad04e6049c1e18952139c7dc",
+      "3": "https://getplay-cdn.com/embed/3dbf8ec2836c8a03914d4312d8e20a13",
+      "4": "https://getplay-cdn.com/embed/3ebb3e390fab9550485df72384d2c977",
+      "5": "https://getplay-cdn.com/embed/af2c805e1c9c5dafd2468b3586f6c378"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-112068",
+    "postId": "112068",
+    "originalUrl": "https://wow-drama.com/my-secret-boyfriends-2026/"
+  },
+  {
+    "titleTh": "The Soulmate Rings (2026) แหวนรักข้ามเวลา",
+    "titleEn": "The Soulmate Rings (2026) แหวนรักข้ามเวลา",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-108709.jpg",
+    "backdrop": "images/clean_posters/wow-108709.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/0345e8b76e251fbdae68a4f01922cba4",
+    "sourceType": "embed",
+    "description": "ละครไทย The Soulmate Rings (2026) แหวนรักข้ามเวลา พระเอกในตอนนี้นั้นได้ยันเวลากลับไปในช่วงสมัยสงครามโลกครั้งที่สองเช่นเดียวกันกับนางเอก",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ละครไทย",
+      "ละครไทย ย้อนหลัง",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 20 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8",
+      "ตอนที่ 9",
+      "ตอนที่ 10",
+      "ตอนที่ 11",
+      "ตอนที่ 12",
+      "ตอนที่ 13",
+      "ตอนที่ 14",
+      "ตอนที่ 15",
+      "ตอนที่ 16",
+      "ตอนที่ 17",
+      "ตอนที่ 18",
+      "ตอนที่ 19",
+      "ตอนที่ 20"
     ],
     "episodeUrls": {
       "1": "https://getplay-cdn.com/embed/0345e8b76e251fbdae68a4f01922cba4",
@@ -12162,7 +9168,8 @@ window.movies = [
       "16": "https://getplay-cdn.com/embed/e30e214022bd0d705e49b1a2b652fff3",
       "17": "https://getplay-cdn.com/embed/5f831e9cecafa057ff25b125bd21cced",
       "18": "https://getplay-cdn.com/embed/2175e9c63a7d0955384147596bd582c4",
-      "19": "https://getplay-cdn.com/embed/afb897b839219aad4cc1bf3f8865bc85"
+      "19": "https://getplay-cdn.com/embed/afb897b839219aad4cc1bf3f8865bc85",
+      "20": "https://getplay-cdn.com/embed/563e8110fcb339f51681fd4d29e7a931"
     },
     "languages": [
       "Thai (พากย์ไทย)"
@@ -12209,14 +9216,14 @@ window.movies = [
     "originalUrl": "https://wow-drama.com/gunshot-2026/"
   },
   {
-    "titleTh": "Lovers Gangsters (2026) หงเสนคลุกฝุ่น",
-    "titleEn": "Lovers Gangsters (2026) หงเสนคลุกฝุ่น",
+    "titleTh": "Empress of Flames (2026) เพลิงพระนาง",
+    "titleEn": "Empress of Flames (2026) เพลิงพระนาง ตอนที่ 1-6",
     "year": 2026,
-    "poster": "images/clean_posters/wow-111623.jpg",
-    "backdrop": "images/clean_posters/wow-111623.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/1f70e743d1717fca67f3213313b573b9",
+    "poster": "images/clean_posters/wow-113771.jpg",
+    "backdrop": "images/clean_posters/wow-113771.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/21e7f60f58af48e4d634633be89cf7e5",
     "sourceType": "embed",
-    "description": "ซีรี่ส์ไทย Lovers Gangsters (2026) หงเสนคลุกฝุ่น พระเอกในตอนนี้นั้นกำลังรู้สึกสับสนในชีวิตหลังจากที่ได้มีโอกาสมาเจอกับน้องชายของศัตรู",
+    "description": "ซีรี่ส์ไทย Empress of Flames (2026) เพลิงพระนาง การต่อสู้เพื่ออำนาจและการทวงคืนบัลลังก์แห่งเมืองทิพย์หลังราชวงศ์ทิพยวงศ์ที่เคยถูกโค่นล้มเมื่อ",
     "rating": 8.7,
     "genres": [
       "พากย์ไทย",
@@ -12237,19 +9244,19 @@ window.movies = [
       "ตอนที่ 6"
     ],
     "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/1f70e743d1717fca67f3213313b573b9",
-      "2": "https://getplay-cdn.com/embed/b782cfcc5e26ee79cb674f4193940e17",
-      "3": "https://getplay-cdn.com/embed/191bd82fa8675eda773e6091a251cd5e",
-      "4": "https://getplay-cdn.com/embed/2750859ae4245565a58465031280d648",
-      "5": "https://getplay-cdn.com/embed/f79b6b03972245c75d8cf8bb6cd9b914",
-      "6": "https://getplay-cdn.com/embed/f61129bd162de6d01985ce53354cd841"
+      "1": "https://getplay-cdn.com/embed/21e7f60f58af48e4d634633be89cf7e5",
+      "2": "https://getplay-cdn.com/embed/33cabcfeb22b2b4e20ed3b38b3193c0f",
+      "3": "https://getplay-cdn.com/embed/6475daf76920a539d7fcfac494e1bf89",
+      "4": "https://getplay-cdn.com/embed/960c5277e33fca8052eca691045accb4",
+      "5": "https://getplay-cdn.com/embed/7d012a5dfcea08ecd4ca649fc892224a",
+      "6": "https://getplay-cdn.com/embed/a16b29a8fc60388d9b8aa4c1cf0c43af"
     },
     "languages": [
       "Thai (พากย์ไทย)"
     ],
-    "id": "wow-111623",
-    "postId": "111623",
-    "originalUrl": "https://wow-drama.com/lovers-gangsters-2026/"
+    "id": "wow-113771",
+    "postId": "113771",
+    "originalUrl": "https://wow-drama.com/empress-of-flames-2026/"
   },
   {
     "titleTh": "หอตัวดี The D Dorm (2026) ( )",
@@ -12305,554 +9312,6 @@ window.movies = [
     "id": "wow-106974",
     "postId": "106974",
     "originalUrl": "https://wow-drama.com/the-d-dorm-2026/"
-  },
-  {
-    "titleTh": "Fool in Love (2026) คนโง่รักเข(ล)า (Uncut) จบ",
-    "titleEn": "Fool in Love (2026) คนโง่รักเข(ล)า (Uncut) ตอนที่ 1-20 จบ",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-108726.jpg",
-    "backdrop": "images/clean_posters/wow-108726.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/f703234890f7c58249957eb0fc520bae",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ไทย Fool in Love (2026) คนโง่รักเข(ล)า พระเอกในตอนนี้นั้นเข้าหานายเอกด้วยความไม่จริงใจเมื่อความลับถูกเปิดเผยจะทำอย่างไรต้องติดตามชม",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ละครไทย",
-      "ละครไทย ย้อนหลัง",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 17 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8",
-      "ตอนที่ 9",
-      "ตอนที่ 10",
-      "ตอนที่ 11",
-      "ตอนที่ 12",
-      "ตอนที่ 13",
-      "ตอนที่ 14",
-      "ตอนที่ 15",
-      "ตอนที่ 16",
-      "ตอนที่ 17"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/f703234890f7c58249957eb0fc520bae",
-      "2": "https://getplay-cdn.com/embed/7e542eac0e8854b75b9e0d21416c892d",
-      "3": "https://getplay-cdn.com/embed/72e69a75ac9d28cce5811f4d2a67a17c",
-      "4": "https://getplay-cdn.com/embed/8773528ac22dfd39f04ba4f9beaed198",
-      "5": "https://getplay-cdn.com/embed/14f74c53088a39bdb1e8431eb945cf97",
-      "6": "https://getplay-cdn.com/embed/ef038d7616e60873d7ecac64680e6bba",
-      "7": "https://getplay-cdn.com/embed/08ff517c5cfe8e116327f49ac6fafff2",
-      "9": "https://getplay-cdn.com/embed/f8fa9972883cacae13b2d34ecef3a405",
-      "10": "https://getplay-cdn.com/embed/3b7a39d6b31c54e244626a5b5b60110d",
-      "11": "https://getplay-cdn.com/embed/f4a0506e18b2a4e8403e920cdea5f505",
-      "12": "https://getplay-cdn.com/embed/99d0be46509b5cda1e7c0ff63222acee",
-      "13": "https://getplay-cdn.com/embed/c1d918f63f5990822994233e7deaf705",
-      "14": "https://getplay-cdn.com/embed/d9914aefb6d630457db70bf74bc2a3a2",
-      "15": "https://getplay-cdn.com/embed/d291e49649510af5dae657b668d65598",
-      "16": "https://getplay-cdn.com/embed/bf78aa70db907588203d856eee61f862",
-      "17": "https://getplay-cdn.com/embed/41c10e2b8f411b464ba5083644672c5d",
-      "18": "https://getplay-cdn.com/embed/7364bb6b368f29590ed732952d5145cf"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-108726",
-    "postId": "108726",
-    "originalUrl": "https://wow-drama.com/fool-in-love-2026/"
-  },
-  {
-    "titleTh": "Good Boy Series (2026) จิรภัทรจะเป็นเด็กดี",
-    "titleEn": "Good Boy Series (2026) จิรภัทรจะเป็นเด็กดี",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-109159.jpg",
-    "backdrop": "images/clean_posters/wow-109159.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/64f0d3d03b47c58b612401ad40687d68",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ไทย Good Boy Series (2026) จิรภัทรจะเป็นเด็กดี นายเอกย้อนเวลากลับมาช่วงอายุ 17 อีกครั้งและต้องการที่จะแก้ไขชีวิตตัวเองให้ดีขึ้น",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ละครไทย",
-      "ละครไทย ย้อนหลัง",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 9 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8",
-      "ตอนที่ 9"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/64f0d3d03b47c58b612401ad40687d68",
-      "2": "https://getplay-cdn.com/embed/b1237d4d86c24b906910d15deb5191af",
-      "3": "https://getplay-cdn.com/embed/8881665f2b358e705fd18f1c825c03aa",
-      "4": "https://getplay-cdn.com/embed/9fbbd35836a08d970e96688a4c489138",
-      "5": "https://getplay-cdn.com/embed/be79c540476c950d15b553b2496d13c5",
-      "6": "https://getplay-cdn.com/embed/4a984a9dee8bfdd8b65cd932de8d4a04",
-      "7": "https://getplay-cdn.com/embed/30637c61f5b6a8303a745510959f29a5",
-      "8": "https://getplay-cdn.com/embed/daafd50e34ad9abe6ef0365217b5f903",
-      "9": "https://getplay-cdn.com/embed/248e0af4dcb7b7bed5ebd2f77df07a1a"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-109159",
-    "postId": "109159",
-    "originalUrl": "https://wow-drama.com/good-boy-series-2026/"
-  },
-  {
-    "titleTh": "Love Bound (2026) รักนี้ตีตรา",
-    "titleEn": "Love Bound (2026) รักนี้ตีตรา ตอนที่ 1-8",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-111916.jpg",
-    "backdrop": "images/clean_posters/wow-111916.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/a0f9f3108181015f1cf8918bdd322701",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ไทย Love Bound (2026) รักนี้ตีตรา นางเอกในตอนนี้นั้นกำลังรู้สึกสับสนกับตัวเองเป็นอย่างมากหลังจากที่สูญเสียคนรักแถมยังโดนหักหลังอีกด้วย",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ละครไทย",
-      "ละครไทย ย้อนหลัง",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 5 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/a0f9f3108181015f1cf8918bdd322701",
-      "2": "https://getplay-cdn.com/embed/929ce3e26f1ed1e534d0021ef9c8d555",
-      "3": "https://getplay-cdn.com/embed/d98f4a5343c830cd63e8f8790d0627f0",
-      "4": "https://getplay-cdn.com/embed/fe9e16071813bc98320d8c1d1355581f",
-      "5": "https://getplay-cdn.com/embed/1b19b415f55baaeb46e62c3e33110059"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-111916",
-    "postId": "111916",
-    "originalUrl": "https://wow-drama.com/love-bound-2026/"
-  },
-  {
-    "titleTh": "The Grim Lover (2026) รักลืมตาย",
-    "titleEn": "The Grim Lover (2026) รักลืมตาย ตอนที่ 1-13",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-113653.jpg",
-    "backdrop": "images/clean_posters/wow-113653.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/cb0ceb7eeb99654ba3ac2f19493ec91e",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ไทย The Grim Lover (2026) รักลืมตาย นายเอกชีวิตต้องพลิกผันอย่างสิ้นเชิงเมื่อพระเอกที่เป็นคนรักประสบอุบัติเหตุเสียชีวิตก่อนถึงวันแต่ง",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ละครไทย",
-      "ละครไทย ย้อนหลัง",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 2 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/cb0ceb7eeb99654ba3ac2f19493ec91e",
-      "2": "https://getplay-cdn.com/embed/75a2075f75d8b34f02b9e3d188deb184"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-113653",
-    "postId": "113653",
-    "originalUrl": "https://wow-drama.com/the-grim-lover-2026/"
-  },
-  {
-    "titleTh": "Oxytoxin (2026) จุนใจไอดาว ( )",
-    "titleEn": "Oxytoxin (2026) จุนใจไอดาว ตอนที่ 1-10 (เต็มเรื่อง)",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-111926.jpg",
-    "backdrop": "images/clean_posters/wow-111926.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/7604f1ba21f20acfe8275d2cf542cf51",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ไทย Oxytoxin (2026) จุนใจไอดาว นางเอกในตอนนี้นั้นกำลังพยายามดึงผู้หญิงคนหนึ่งเข้ามาอยู่ในกลุ่มตัวเองเพราะมีใบหน้าถูกสเป็กต้องติดตามชม",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ละครไทย",
-      "ละครไทย ย้อนหลัง",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 5 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/7604f1ba21f20acfe8275d2cf542cf51",
-      "2": "https://getplay-cdn.com/embed/d6f17a0746e743b9fab9af84dd2b8dec",
-      "3": "https://getplay-cdn.com/embed/3c998b0240b38aa07fa2e39b1a566b35",
-      "4": "https://getplay-cdn.com/embed/b690ab96f3b0751f9e8b97b8012436f3",
-      "5": "https://getplay-cdn.com/embed/a5b163f234385838b6ff9fc0c7ae0dc0"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-111926",
-    "postId": "111926",
-    "originalUrl": "https://wow-drama.com/oxytoxin-2026/"
-  },
-  {
-    "titleTh": "The Chemistry (2026) จ๊าบเจน",
-    "titleEn": "The Chemistry (2026) จ๊าบเจน",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-110708.jpg",
-    "backdrop": "images/clean_posters/wow-110708.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/e1685f43b5634a046347676bbd477088",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ไทย The Chemistry (2026) จ๊าบเจน พระเอกตกหลุมรักนางเอกตั้งแต่เราเห็นด้วยความที่มีนิสัยที่แตกต่างกันแต่ก็ดันเจอเรื่องเข้าต้องติดตามชม",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ละครไทย",
-      "ละครไทย ย้อนหลัง",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 6 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/e1685f43b5634a046347676bbd477088",
-      "2": "https://getplay-cdn.com/embed/1df1dd4ca82594a4fe9aaa46451eaa7e",
-      "3": "https://getplay-cdn.com/embed/759cbc46bf0dc425bfc661364f86115e",
-      "4": "https://getplay-cdn.com/embed/9eaf94cd2a65c04470497dfd84c907cc",
-      "5": "https://getplay-cdn.com/embed/b20016461d6d428a022395d478dd8ec8",
-      "6": "https://getplay-cdn.com/embed/0c0713fa58e6e5994f51b6f5da901a7b"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-110708",
-    "postId": "110708",
-    "originalUrl": "https://wow-drama.com/the-chemistry-2026/"
-  },
-  {
-    "titleTh": "Loveless Heroine (2026) วันทองไร้ใจ จบ",
-    "titleEn": "Loveless Heroine (2026) วันทองไร้ใจ ตอนที่ 1-10 จบ",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-113742.jpg",
-    "backdrop": "images/clean_posters/wow-113742.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/2386b3da1b6eb4725d84e23bfbf91f14",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ไทย Loveless Heroine (2026) วันทองไร้ใจ นางเอกที่จู่ๆก็ต้องมาใช้ชีวิตอยู่ในร่างของวันทองตัวละครจากวรรณคดีชื่อดังที่มีจุดจบอันน่าเศร้า",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ละครไทย",
-      "ละครไทย ย้อนหลัง",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 2 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/2386b3da1b6eb4725d84e23bfbf91f14",
-      "2": "https://getplay-cdn.com/embed/91aa2dbd006290c3e61226be9a846cbb"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-113742",
-    "postId": "113742",
-    "originalUrl": "https://wow-drama.com/loveless-heroine-2026/"
-  },
-  {
-    "titleTh": "Scarlet Heart Ullavee (2026) ปาฏิหาริย์ข้ามกาลเวลา",
-    "titleEn": "Scarlet Heart Ullavee (2026) ปาฏิหาริย์ข้ามกาลเวลา",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-111150.jpg",
-    "backdrop": "images/clean_posters/wow-111150.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/1d69ec3d5d06d5c0c2ac96d457b95301",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ Scarlet Heart Ullavee ปาฏิหาริย์ข้ามกาลเวลา นางเอกในตอนนี้นั้นพยายามที่จะเอาตัวรอดจากเมืองแห่งนี้ไปให้ได้แม้ว่าจะเป็นเรื่องที่ยากก็ตาม",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ละครไทย",
-      "ละครไทย ย้อนหลัง",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 10 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8",
-      "ตอนที่ 9",
-      "ตอนที่ 10"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/1d69ec3d5d06d5c0c2ac96d457b95301",
-      "2": "https://getplay-cdn.com/embed/5731f221891b5784559433788122b9d8",
-      "3": "https://getplay-cdn.com/embed/89bfe705f5d5500f94f9250195b5c257",
-      "4": "https://getplay-cdn.com/embed/2f514c8393f2fe814badfba86b3cd97d",
-      "5": "https://getplay-cdn.com/embed/36bb33513111449619bedaf323c2dfbf",
-      "6": "https://getplay-cdn.com/embed/20521c9d533e0f011908271fff6abc2e",
-      "7": "https://getplay-cdn.com/embed/85716a2026f05b084eea0e5ec4c51dfa",
-      "8": "https://getplay-cdn.com/embed/24762ccdb360048ae9f3f42e4a01c9d2",
-      "9": "https://getplay-cdn.com/embed/b5a7b8545ebd97e12059c74afbc4b97d",
-      "10": "https://getplay-cdn.com/embed/f54b8585206db0576d1f5efec84e41ce"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-111150",
-    "postId": "111150",
-    "originalUrl": "https://wow-drama.com/scarlet-heart-ullavee-2026/"
-  },
-  {
-    "titleTh": "Love on Hire (2026) รับจ้างเลิกรัก",
-    "titleEn": "Love on Hire (2026) รับจ้างเลิกรัก",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-110225.jpg",
-    "backdrop": "images/clean_posters/wow-110225.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/635b3e839e15b3cbb0f82ca8bacc82cd",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ไทย Love on Hire (2026) รับจ้างเลิกรัก นางเอกในตอนนี้นั้นพยายามอย่างมากในการจับตาดูผู้หญิงคนหนึ่งที่พังงานแต่งของตัวเองต้องติดตามชม",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ละครไทย",
-      "ละครไทย ย้อนหลัง",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 8 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/635b3e839e15b3cbb0f82ca8bacc82cd",
-      "2": "https://getplay-cdn.com/embed/f60e55b09f8e7b3991dac6692576ad92",
-      "3": "https://getplay-cdn.com/embed/98b80fdd31c924d7cef4d38a1a812d4e",
-      "4": "https://getplay-cdn.com/embed/459922d48a4f52239bf09239a22e98a4",
-      "5": "https://getplay-cdn.com/embed/58c0e4bb3965582a4b1a905ed06684e5",
-      "6": "https://getplay-cdn.com/embed/7988633e7aa1b1930d42718f1fa8d476",
-      "7": "https://getplay-cdn.com/embed/5c61b0c994086729d43e9034a3a8d2f6",
-      "8": "https://getplay-cdn.com/embed/dec004466e3ad3dd70ce3b93fb5f88ad"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-110225",
-    "postId": "110225",
-    "originalUrl": "https://wow-drama.com/love-on-hire-2026/"
-  },
-  {
-    "titleTh": "Built in Love (2026) ก่อร่างสร้างเลิฟ",
-    "titleEn": "Built in Love (2026) ก่อร่างสร้างเลิฟ ตอนที่ 1-10",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-110219.jpg",
-    "backdrop": "images/clean_posters/wow-110219.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/69bb385393caf736f9c8607f99d08d46",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ Built in Love ก่อร่างสร้างเลิฟ เมื่อหญิงสาวที่ไม่ถูกชะตากันต้องมาทำงานร่วมกันพวกเขาจะเจอกับอุปสรรคอย่างไรในการ ทำโปรเจกต์ร่วมกัน",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ละครไทย",
-      "ละครไทย ย้อนหลัง",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 8 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/69bb385393caf736f9c8607f99d08d46",
-      "2": "https://getplay-cdn.com/embed/68d57e5696667141a695321886829149",
-      "3": "https://getplay-cdn.com/embed/0a0130404b8070be13d737767dcad6af",
-      "4": "https://getplay-cdn.com/embed/52bcb0caab5b7cc9c471b6f07410bf73",
-      "5": "https://getplay-cdn.com/embed/9ab3ba0867a9d02aca32a21ad6331664",
-      "6": "https://getplay-cdn.com/embed/079a3f0144bfc4808f9e724bf52fb090",
-      "7": "https://getplay-cdn.com/embed/26c616a9f9c9a4d6d9a396ac5227bc17",
-      "8": "https://getplay-cdn.com/embed/8822216238d340eca22f72e989bc6b72"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-110219",
-    "postId": "110219",
-    "originalUrl": "https://wow-drama.com/built-in-love-2026/"
-  },
-  {
-    "titleTh": "My Secret Boyfriends (2026) แฟนลับครับผม",
-    "titleEn": "My Secret Boyfriends (2026) แฟนลับครับผม",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-112068.jpg",
-    "backdrop": "images/clean_posters/wow-112068.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/cb1e2ed97489203768453b4abea28adf",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ไทย My Secret Boyfriends (2026) แฟนลับครับผม แดนเจอความวุ่นวายเป็นอย่างมากหลังจากที่เขานั้นต้องมามายุ่งเกี่ยวกับผู้ชายสามคนที่ชอบตน",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ละครไทย",
-      "ละครไทย ย้อนหลัง",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 4 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/cb1e2ed97489203768453b4abea28adf",
-      "2": "https://getplay-cdn.com/embed/6843cdbaad04e6049c1e18952139c7dc",
-      "3": "https://getplay-cdn.com/embed/3dbf8ec2836c8a03914d4312d8e20a13",
-      "4": "https://getplay-cdn.com/embed/3ebb3e390fab9550485df72384d2c977"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-112068",
-    "postId": "112068",
-    "originalUrl": "https://wow-drama.com/my-secret-boyfriends-2026/"
-  },
-  {
-    "titleTh": "Motherland (2026) เก็บแผ่นดิน ( )",
-    "titleEn": "Motherland (2026) เก็บแผ่นดิน EP.1-24 (เต็มเรื่อง)",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-110692.jpg",
-    "backdrop": "images/clean_posters/wow-110692.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/ca64539b8fe48abadf2e10262aef9db7",
-    "sourceType": "embed",
-    "description": "ละครไทย Motherland (2026) เก็บแผ่นดิน พระเอกในตอนนี้นั้นสูญเสียคนที่ตัวเองรักไปถึงสองคนทำให้เขานั้นปิดใจและเสียใจเป็นอย่างมากต้องติดตามชม",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ละครไทย",
-      "ละครไทย ย้อนหลัง",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 12 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8",
-      "ตอนที่ 9",
-      "ตอนที่ 10",
-      "ตอนที่ 11",
-      "ตอนที่ 12"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/ca64539b8fe48abadf2e10262aef9db7",
-      "2": "https://getplay-cdn.com/embed/28103df831855d2a00b1f087509eb330",
-      "3": "https://getplay-cdn.com/embed/9f9ab13e459e0e72e2a885a81c403a45",
-      "4": "https://getplay-cdn.com/embed/e88c50d24610c0821c5825e2f01756c4",
-      "5": "https://getplay-cdn.com/embed/be2f13e5943c37715325886e111ba119",
-      "6": "https://getplay-cdn.com/embed/3ca08e1d918c1dc8b7b5310523518777",
-      "7": "https://getplay-cdn.com/embed/afcfb980b6348a2d0cd9fd111ddab2f3",
-      "8": "https://getplay-cdn.com/embed/3ae642d7255f07c1f85fb165dac83901",
-      "9": "https://getplay-cdn.com/embed/8c4b679bfc5c8366762bb884f72fe20d",
-      "10": "https://getplay-cdn.com/embed/bcb3a83c7d21d9013d39f779e096573e",
-      "11": "https://getplay-cdn.com/embed/8be7bbbca8e77138dbb396a9909e4b28",
-      "12": "https://getplay-cdn.com/embed/8258e787d7be20f584a5d71885ecd6bc"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-110692",
-    "postId": "110692",
-    "originalUrl": "https://wow-drama.com/motherland-2026/"
   },
   {
     "titleTh": "Police in Love (2026) ที่รักสารวัตรเธียร์ จบ",
@@ -12971,59 +9430,6 @@ window.movies = [
     "id": "wow-108704",
     "postId": "108704",
     "originalUrl": "https://wow-drama.com/beneath-the-lies-2026/"
-  },
-  {
-    "titleTh": "อีกาสมาคม The Crow Club (2026)",
-    "titleEn": "อีกาสมาคม The Crow Club (2026) EP1-16",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-106969.jpg",
-    "backdrop": "images/clean_posters/wow-106969.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/6a7b9500679f86789d0dea3176393e2f",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ไทย อีกาสมาคม The Crow Club (2026) บาร์ลับที่เป็นแหล่งรวมตัวของกลุ่ม อีกา คนแปลกนอกคอกที่รับจ้างจัดการปัญหาทุกรูปแบบทำให้พวกเขา",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ละครไทย",
-      "ละครไทย ย้อนหลัง",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 11 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8",
-      "ตอนที่ 9",
-      "ตอนที่ 10",
-      "ตอนที่ 11"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/6a7b9500679f86789d0dea3176393e2f",
-      "2": "https://getplay-cdn.com/embed/174619e1cdbee0a3f16b476e4e790e59",
-      "3": "https://getplay-cdn.com/embed/56cbb46cfd5dfd2dcb5fbd25096328de",
-      "4": "https://getplay-cdn.com/embed/8f3f37d7e8e7e64296205b3d7a70c3bb",
-      "5": "https://getplay-cdn.com/embed/c8956cc6af4ff041b7277b4d812d93b6",
-      "6": "https://getplay-cdn.com/embed/d45b77844ae22643c273a573e8235b54",
-      "7": "https://getplay-cdn.com/embed/abf77cfc3a3cb971370cf3914bb999ac",
-      "8": "https://getplay-cdn.com/embed/ee75fa9397d1529e282723fdb190dc3d",
-      "9": "https://getplay-cdn.com/embed/fc06bfad3b5f509a1fdc27503234e312",
-      "10": "https://getplay-cdn.com/embed/ee450f96c20d989620cfd58fa5db130e",
-      "11": "https://getplay-cdn.com/embed/009ee12ec567d855bd2c36d427d17ab3"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-106969",
-    "postId": "106969",
-    "originalUrl": "https://wow-drama.com/the-crow-club-2026/"
   },
   {
     "titleTh": "เลิฟรัก ฮักข้าวซอย Love @ Fifty First Bite (2026)",
@@ -13353,65 +9759,14 @@ window.movies = [
     "originalUrl": "https://wow-drama.com/oops-mysterious-sounds-2026/"
   },
   {
-    "titleTh": "สำรับฆาตกร Murder in The Kitchen (2026)",
-    "titleEn": "สำรับฆาตกร Murder in The Kitchen (2026) EP1-10",
+    "titleTh": "Not Yours (2026) เมื่อผมไม่ใช่ ( )",
+    "titleEn": "Not Yours (2026) เมื่อผมไม่ใช่พากย์ไทย(ครบทุกตอน)",
     "year": 2026,
-    "poster": "images/clean_posters/wow-107872.jpg",
-    "backdrop": "images/clean_posters/wow-107872.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/00693ff92e379599f7f1944e9b968c95",
+    "poster": "images/clean_posters/wow-107470.jpg",
+    "backdrop": "images/clean_posters/wow-107470.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/80b7059f8a42d1c6bc42c309dee2a318",
     "sourceType": "embed",
-    "description": "ซีรี่ส์ไทย สำรับฆาตกร Murder in The Kitchen (2026) นางเอกหญิงสาวผู้สูงศักดิ์ผู้มีพรสวรรค์ด้านการทำอาหารเธอใช้ชีวิตในการตามหาความจริงเกี่ยวกับ",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ละครไทย",
-      "ละครไทย ย้อนหลัง",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 10 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8",
-      "ตอนที่ 9",
-      "ตอนที่ 10"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/00693ff92e379599f7f1944e9b968c95",
-      "2": "https://getplay-cdn.com/embed/9bf31562f22f7a53d9c8cdc91b366603",
-      "3": "https://getplay-cdn.com/embed/081bb1cf0667f88dfa319e00efae6e23",
-      "4": "https://getplay-cdn.com/embed/d09090d10d71d699566f7e33ed263d2f",
-      "5": "https://getplay-cdn.com/embed/d5357a5777c88c9d9e13cd335c63a326",
-      "6": "https://getplay-cdn.com/embed/d017e43127f36dd78d25cf03502d4f19",
-      "7": "https://getplay-cdn.com/embed/62221a0a082d66ba83d4e2a34532a249",
-      "8": "https://getplay-cdn.com/embed/5a8a94882904c855511d5de4cc6fe44c",
-      "9": "https://getplay-cdn.com/embed/ca7c461a19ad81e2f981c7ee355d3b8f",
-      "10": "https://getplay-cdn.com/embed/1b5df169a8e39ac333f23f27276cff02"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-107872",
-    "postId": "107872",
-    "originalUrl": "https://wow-drama.com/murder-in-the-kitchen-2026/"
-  },
-  {
-    "titleTh": "Her Willing Subject สยบรักใต้ชายกระโปรง (2026)",
-    "titleEn": "Her Willing Subject สยบรักใต้ชายกระโปรง (2026)",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-112790.jpg",
-    "backdrop": "images/clean_posters/wow-112790.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/e94f2a39e66a22f336b92a101dd6bcea",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ Her Willing Subject สยบรักใต้ชายกระโปรงพากย์ไทยนางเอกและพระเอกไม่สามารถอยู่ร่วมกันได้จนกระทั่งเกิดเหตุการณ์ไม่คาดฝันขึ้น",
+    "description": "ซีรี่ส์ Not Yours (2026) เมื่อผมไม่ใช่ พากย์ไทย ในตอนนี้นั้นในเอกตัดสินใจมาอยู่ข้างกายพระเอกเพื่อชดใช้หนี้ที่แม่ตัวเองก่อขึ้นมาต้องติดตาม",
     "rating": 8.7,
     "genres": [
       "พากย์ไทย",
@@ -13419,159 +9774,26 @@ window.movies = [
       "ซีรีส์จีน พากย์ไทย",
       "ซีรีส์ใหม่ 2026"
     ],
-    "duration": "ซีรีส์ 24 ตอนจบ",
+    "duration": "ซีรีส์ 3 ตอนจบ",
     "trailerUrl": "",
     "cast": [],
     "source": "WOW-DRAMA",
     "episodes": [
       "ตอนที่ 1",
       "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8",
-      "ตอนที่ 9",
-      "ตอนที่ 10",
-      "ตอนที่ 11",
-      "ตอนที่ 12",
-      "ตอนที่ 13",
-      "ตอนที่ 14",
-      "ตอนที่ 15",
-      "ตอนที่ 16",
-      "ตอนที่ 17",
-      "ตอนที่ 18",
-      "ตอนที่ 19",
-      "ตอนที่ 20",
-      "ตอนที่ 21",
-      "ตอนที่ 22",
-      "ตอนที่ 23",
-      "ตอนที่ 24"
+      "ตอนที่ 3"
     ],
     "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/e94f2a39e66a22f336b92a101dd6bcea",
-      "2": "https://getplay-cdn.com/embed/d51fae8f36bcddb7a8147e365a1ea3f8",
-      "3": "https://getplay-cdn.com/embed/9071086657ce2f78207bfb0c906802d5",
-      "4": "https://getplay-cdn.com/embed/8311c0fbcec1c49a807429854e1e5aa4",
-      "5": "https://getplay-cdn.com/embed/700d014c0f5a322128f3bb5e49d8b4ff",
-      "6": "https://getplay-cdn.com/embed/ce6572a85624541b15ca57fc63e266be",
-      "7": "https://getplay-cdn.com/embed/6fe2ee2365f8ad67a4880fe04f550bc0",
-      "8": "https://getplay-cdn.com/embed/b1dc68663ebeefe5666e04d9ea68711f",
-      "9": "https://getplay-cdn.com/embed/14dcb950829b3990a7159308edc983ed",
-      "10": "https://getplay-cdn.com/embed/920c537200bfe63d86a0688094904596",
-      "11": "https://getplay-cdn.com/embed/f52e590eabf815ec70f099747695b55a",
-      "12": "https://getplay-cdn.com/embed/691664e963d21c853ad02137451e4f48",
-      "13": "https://getplay-cdn.com/embed/7a46bacedf99a5baebedbcea93870d2b",
-      "14": "https://getplay-cdn.com/embed/8bb4a326d31fe6651caaee59bd674c8b",
-      "15": "https://getplay-cdn.com/embed/3a7aa0dc7fd5cd13fd55526d0721579c",
-      "16": "https://getplay-cdn.com/embed/b713a868b7cee20055f604feac5e6521",
-      "17": "https://getplay-cdn.com/embed/014f9a0178c838669552b8ffa51cc42e",
-      "18": "https://getplay-cdn.com/embed/84b2175cfae8041a9345a18796cd14b9",
-      "19": "https://getplay-cdn.com/embed/286899b3e178c1ccf5fabea0092f762c",
-      "20": "https://getplay-cdn.com/embed/55bd8e5a4486b91f178d7e0cf16b03e8",
-      "21": "https://getplay-cdn.com/embed/a32ed50c68b70a576ec9920b2c8bb970",
-      "22": "https://getplay-cdn.com/embed/0e78197c26eb3cbebdd43dabc66ee074",
-      "23": "https://getplay-cdn.com/embed/38b0b765dab1cdf78ea64ac0dd6f54b6",
-      "24": "https://getplay-cdn.com/embed/e77fcddaefe1e5d468a6ff030b2f20ee"
+      "1": "https://getplay-cdn.com/embed/80b7059f8a42d1c6bc42c309dee2a318",
+      "2": "https://getplay-cdn.com/embed/5d4c03ef7c0d8dd04ee6e6fe9383588c",
+      "3": "https://getplay-cdn.com/embed/f34ae29a22610bb0c12e6728dab160f1"
     },
     "languages": [
       "Thai (พากย์ไทย)"
     ],
-    "id": "wow-112790",
-    "postId": "112790",
-    "originalUrl": "https://wow-drama.com/her-willing-subject-2026/"
-  },
-  {
-    "titleTh": "Blossom in Darkness (2026) บุปผาในห้วงฝัน",
-    "titleEn": "Blossom in Darkness (2026) บุปผาในห้วงฝัน",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-112461.jpg",
-    "backdrop": "images/clean_posters/wow-112461.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/9b925c7f2cb59f156eed86d142b71d7a",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ Blossom in Darkness (2026) บุปผาในห้วงฝัน พระเอกในตอนนี้นั้นถูกผู้คนเข้าใจผิดว่าเป็นจอมมารที่ชั่วร้ายและถูกปิดผนึกเอาไว้ต้องติดตาม",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ซีรีส์จีน",
-      "ซีรีส์จีน พากย์ไทย",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 30 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8",
-      "ตอนที่ 9",
-      "ตอนที่ 10",
-      "ตอนที่ 11",
-      "ตอนที่ 12",
-      "ตอนที่ 13",
-      "ตอนที่ 14",
-      "ตอนที่ 15",
-      "ตอนที่ 16",
-      "ตอนที่ 17",
-      "ตอนที่ 18",
-      "ตอนที่ 19",
-      "ตอนที่ 20",
-      "ตอนที่ 21",
-      "ตอนที่ 22",
-      "ตอนที่ 23",
-      "ตอนที่ 24",
-      "ตอนที่ 25",
-      "ตอนที่ 26",
-      "ตอนที่ 27",
-      "ตอนที่ 28",
-      "ตอนที่ 29",
-      "ตอนที่ 30"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/9b925c7f2cb59f156eed86d142b71d7a",
-      "2": "https://getplay-cdn.com/embed/8eb7fb4057f30189602850db3318f097",
-      "3": "https://getplay-cdn.com/embed/8d78246b4c5ce5c71c023a1f82bbb432",
-      "4": "https://getplay-cdn.com/embed/87331c711381865a500706a2c7d7a9a7",
-      "5": "https://getplay-cdn.com/embed/69a839053cc07d9842048e58170b34b4",
-      "6": "https://getplay-cdn.com/embed/ed880e016b40eed2b5b7f1cfb2d08c6c",
-      "7": "https://getplay-cdn.com/embed/f65d89d5a19b4ce592d50c5ce05343bd",
-      "8": "https://getplay-cdn.com/embed/162ef2da616ceeb76c1b2d5fe51276c4",
-      "9": "https://getplay-cdn.com/embed/30951578bb6128ffa29c4c209ef48849",
-      "10": "https://getplay-cdn.com/embed/53f82427e0c76e83bbd257dc0a9959a3",
-      "11": "https://getplay-cdn.com/embed/0336347771fbb5c60f6b96b1330f5952",
-      "12": "https://getplay-cdn.com/embed/01e292240580f503c297e071d2acbba0",
-      "13": "https://getplay-cdn.com/embed/c80e249939e7dac2f2c80607429092b6",
-      "14": "https://getplay-cdn.com/embed/f7cfa67bf3cdeb8036d24c7f0013e1d4",
-      "15": "https://getplay-cdn.com/embed/c96957643b0e5cf8f28d5d9c3d80c6f4",
-      "16": "https://getplay-cdn.com/embed/841dfde28005d616f2007dd0af5c9860",
-      "17": "https://getplay-cdn.com/embed/a4ff5d6b37ea0039f6ec924cf9cc94a7",
-      "18": "https://getplay-cdn.com/embed/d07993f6c5998f819a5448405f048346",
-      "19": "https://getplay-cdn.com/embed/c9f14e3531f68955af2c72c4491ce324",
-      "20": "https://getplay-cdn.com/embed/d49339a86ca545ced6eda7cb056162fe",
-      "21": "https://getplay-cdn.com/media/files/9b4df2aed060",
-      "22": "https://getplay-cdn.com/embed/1924fb95e6685cbfc369ce2751af31f2",
-      "23": "https://getplay-cdn.com/embed/619efa544938f19024ad0d5465e61698",
-      "24": "https://getplay-cdn.com/embed/8423a7b32660f151d21d7a6da5ff9607",
-      "25": "https://getplay-cdn.com/embed/c45fba7321b8a192484a5a9b910623a8",
-      "26": "https://getplay-cdn.com/embed/d1ace5cd58b707a8ab9ac183d65bca54",
-      "27": "https://getplay-cdn.com/embed/af711f0bbe1271a660dac74b0ed45823",
-      "28": "https://getplay-cdn.com/embed/c60ee710d188234674ca11dc58fe1f08",
-      "29": "https://getplay-cdn.com/embed/de5d0ff22f3a2c01f9c9e5413ecbd9df",
-      "30": "https://getplay-cdn.com/embed/9daac9cb2d8420f92ce345c767662954"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-112461",
-    "postId": "112461",
-    "originalUrl": "https://wow-drama.com/blossom-in-darkness-2026/"
+    "id": "wow-107470",
+    "postId": "107470",
+    "originalUrl": "https://wow-drama.com/not-yours-2026/"
   },
   {
     "titleTh": "River of No Return (2026) สองนครสิบห้าวัน",
@@ -13655,320 +9877,6 @@ window.movies = [
     "id": "wow-112875",
     "postId": "112875",
     "originalUrl": "https://wow-drama.com/river-of-no-return-2026/"
-  },
-  {
-    "titleTh": "My Loong (2026) คำสาปรักมังกร",
-    "titleEn": "My Loong (2026) คำสาปรักมังกร",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-110062.jpg",
-    "backdrop": "images/clean_posters/wow-110062.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/41d897ba7b16aca242552577c58b1264",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์จีน My Loong (2026) คำสาปรักมังกร ชะตาชีวิตของนางเอกเปลี่ยนไปหลังถูกส่งไปสังเวยที่หุบเหวมังกรและบังเอิญปลดผนึกพระเอกเจ้ามังกร",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ซีรีส์จีน",
-      "ซีรีส์จีน พากย์ไทย",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 24 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8",
-      "ตอนที่ 9",
-      "ตอนที่ 10",
-      "ตอนที่ 11",
-      "ตอนที่ 12",
-      "ตอนที่ 13",
-      "ตอนที่ 14",
-      "ตอนที่ 15",
-      "ตอนที่ 16",
-      "ตอนที่ 17",
-      "ตอนที่ 18",
-      "ตอนที่ 19",
-      "ตอนที่ 20",
-      "ตอนที่ 21",
-      "ตอนที่ 22",
-      "ตอนที่ 23",
-      "ตอนที่ 24"
-    ],
-    "episodeUrls": {
-      "1": "https://ok-hd.com/play/ff4a2b9ae436036c47f5f62443484e73",
-      "2": "https://ok-hd.com/play/436e7cf85b858513488250057762bf07",
-      "3": "https://ok-hd.com/play/cd7e73e7e56ad024d5b025d6e00c99be",
-      "4": "https://ok-hd.com/play/057f91a2f3db97b0158e5fa0193e1512",
-      "5": "https://ok-hd.com/play/7d7fd70dbf4f4b4437f523d408e42e37",
-      "6": "https://ok-hd.com/play/97c143e92d555b9bc615134b79f18387",
-      "7": "https://ok-hd.com/play/296373f95fc10371ba1a65e1da153d4c",
-      "8": "https://ok-hd.com/play/6ea1104a3f7440c05c7f90814e259b70",
-      "9": "https://ok-hd.com/play/205492e24b1a84dfe06197bd4317d419",
-      "10": "https://ok-hd.com/play/6edf8ae3f16c83dbd7b5aee0c63ba221",
-      "11": "https://ok-hd.com/play/f29aa79681ac718e7b017f6b59ec813e",
-      "12": "https://ok-hd.com/play/3a13b44acb704e32c1d37ef928778c09",
-      "13": "https://ok-hd.com/play/baf1a2249d6e63ba64add74fddde8f07",
-      "14": "https://ok-hd.com/play/b5945688c567cb9314d24694fea011dc",
-      "15": "https://ok-hd.com/play/16819b0fb15abad44d434bd7a6bf1265",
-      "16": "https://ok-hd.com/play/b7c67db8023a85650deddac785807e52",
-      "17": "https://ok-hd.com/play/531e007cc8a0b1a7abc6b7056a1dea06",
-      "18": "https://ok-hd.com/play/748dcdf2db7f055d3d1262ed4c359805",
-      "19": "https://ok-hd.com/play/6d90b78c2b7dc3f2ca9ec3728cdf8a0c",
-      "20": "https://ok-hd.com/play/0acad1037692a73c1d90e783ff98a718",
-      "21": "https://ok-hd.com/play/929c180178c6df93a2b7da9a262bb69b",
-      "22": "https://ok-hd.com/play/7227e29be0084d9b1ba9269ba212a159",
-      "23": "https://ok-hd.com/play/bf547fb372e16ba277715e608636e3c0",
-      "24": "https://ok-hd.com/play/02449c0e22800fb8c948299e364af754"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-110062",
-    "postId": "110062",
-    "originalUrl": "https://wow-drama.com/my-loong-2026/"
-  },
-  {
-    "titleTh": "Tigers Sniff the Rose (2026) พยัคฆ์หลงกลิ่นบุปผา จบ",
-    "titleEn": "Tigers Sniff the Rose (2026) พยัคฆ์หลงกลิ่นบุปผา จบ",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-110135.jpg",
-    "backdrop": "images/clean_posters/wow-110135.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/5a53912efe2ce00179e10a65a1be204f",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์จีน Tigers Sniff the Rose (2026) พยัคฆ์หลงกลิ่นบุปผา นางเอกในตอนนี้นั้นกำลังใช้พระเอกเป็นหมากในเกมของตัวเองด้วยเหตุผลบางอย่าง",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ซีรีส์จีน",
-      "ซีรีส์จีน พากย์ไทย",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 40 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8",
-      "ตอนที่ 9",
-      "ตอนที่ 10",
-      "ตอนที่ 11",
-      "ตอนที่ 12",
-      "ตอนที่ 13",
-      "ตอนที่ 14",
-      "ตอนที่ 15",
-      "ตอนที่ 16",
-      "ตอนที่ 17",
-      "ตอนที่ 18",
-      "ตอนที่ 19",
-      "ตอนที่ 20",
-      "ตอนที่ 21",
-      "ตอนที่ 22",
-      "ตอนที่ 23",
-      "ตอนที่ 24",
-      "ตอนที่ 25",
-      "ตอนที่ 26",
-      "ตอนที่ 27",
-      "ตอนที่ 28",
-      "ตอนที่ 29",
-      "ตอนที่ 30",
-      "ตอนที่ 31",
-      "ตอนที่ 32",
-      "ตอนที่ 33",
-      "ตอนที่ 34",
-      "ตอนที่ 35",
-      "ตอนที่ 36",
-      "ตอนที่ 37",
-      "ตอนที่ 38",
-      "ตอนที่ 39",
-      "ตอนที่ 40"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/5a53912efe2ce00179e10a65a1be204f",
-      "2": "https://getplay-cdn.com/embed/37abfb8d718661c9dddf07f07a34c7da",
-      "3": "https://getplay-cdn.com/embed/d470cbd33407257c98051a01410c1b12",
-      "4": "https://getplay-cdn.com/embed/4dc6a5aef3028e4a129b467e6c40dbd4",
-      "5": "https://getplay-cdn.com/embed/52332bc7e8eb38a0f1d6d94dcc30a609",
-      "6": "https://getplay-cdn.com/embed/c6759e9123532588c10e24833485d29e",
-      "7": "https://getplay-cdn.com/embed/e367ae824aeb050b280caa6fa202a5b6",
-      "8": "https://getplay-cdn.com/embed/9a20a1fce5f90321656f1efc637db15a",
-      "9": "https://getplay-cdn.com/embed/9f2aa4524c059e81653c0c8fb9b74de6",
-      "10": "https://getplay-cdn.com/embed/7ad813cfdab6b0c3a6e1cf9fe9cd7335",
-      "11": "https://getplay-cdn.com/embed/140d6d83f9c32f82f9c4f6e27f9315c9",
-      "12": "https://getplay-cdn.com/embed/950b0ab9a32f6a920666a476627ede35",
-      "13": "https://getplay-cdn.com/embed/cf96ef06795206be58e37622a6740d1d",
-      "14": "https://getplay-cdn.com/embed/4aa334f888794557ba6d5154b81c7bf7",
-      "15": "https://getplay-cdn.com/embed/10c9e7ca676d7b936d74f7842f01443e",
-      "16": "https://getplay-cdn.com/embed/b231d1e9ac73ee37e43e6c5a57662b4d",
-      "17": "https://getplay-cdn.com/embed/dd66cebd0d619d911f74c39bc4fde345",
-      "18": "https://getplay-cdn.com/embed/b4376a7b6fe52104b07cee6cc2d2ac38",
-      "19": "https://getplay-cdn.com/embed/bd81b4374d5307e318790fdad76e353f",
-      "20": "https://getplay-cdn.com/embed/f83c4a71ba16a13eea2488c6b0b40e8b",
-      "21": "https://getplay-cdn.com/embed/3e88ce4ea2f613edc441b2129477d858",
-      "22": "https://getplay-cdn.com/embed/3226c7d3a79d09522243a8ba855fad05",
-      "23": "https://getplay-cdn.com/embed/2477d7a8defaa97e8222c015acff7f6b",
-      "24": "https://getplay-cdn.com/embed/02b38c8e837fea3e9479f96c528c466c",
-      "25": "https://getplay-cdn.com/embed/1151d9d2325ab02f72c4163537af8a63",
-      "26": "https://getplay-cdn.com/embed/e97de8ce5fe0b96e970771c1c97ffcc2",
-      "27": "https://getplay-cdn.com/embed/cc6947685ecef8ce6112421a01bb401f",
-      "28": "https://getplay-cdn.com/embed/a5742d583b520dad087b4ffa5b1390a9",
-      "29": "https://getplay-cdn.com/embed/8f94e9d12263312d85dfbc428c3eb48c",
-      "30": "https://getplay-cdn.com/embed/e49956771619c105163c8987281b47ad",
-      "31": "https://getplay-cdn.com/embed/1ccbcc2dd8bee3499e6cb41da858e966",
-      "32": "https://getplay-cdn.com/embed/e3053bed0b7062f7997e3a07e687a1a0",
-      "33": "https://getplay-cdn.com/embed/e9b1819c03b170c1b56ea757a8589e22",
-      "34": "https://getplay-cdn.com/embed/bfc60d40c59c96d0fbe556f8f4e2f2b8",
-      "35": "https://getplay-cdn.com/embed/1f0947c1d4830663893622d10c61ccb8",
-      "36": "https://getplay-cdn.com/embed/3e60511f9ab68959d1032d2d4442bd7c",
-      "37": "https://getplay-cdn.com/embed/b8898bbc44919c045f0ad815d4700f8c",
-      "38": "https://getplay-cdn.com/embed/709c83bb99006306798103737ecbc773",
-      "39": "https://getplay-cdn.com/embed/75a7a553811205be0f19a92de23ecaad",
-      "40": "https://getplay-cdn.com/embed/4aaa5e38957c787038531a60aa74ea5b"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-110135",
-    "postId": "110135",
-    "originalUrl": "https://wow-drama.com/tigers-sniff-the-rose-2026/"
-  },
-  {
-    "titleTh": "Not Yours (2026) เมื่อผมไม่ใช่ ( )",
-    "titleEn": "Not Yours (2026) เมื่อผมไม่ใช่พากย์ไทย(ครบทุกตอน)",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-107470.jpg",
-    "backdrop": "images/clean_posters/wow-107470.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/80b7059f8a42d1c6bc42c309dee2a318",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ Not Yours (2026) เมื่อผมไม่ใช่ พากย์ไทย ในตอนนี้นั้นในเอกตัดสินใจมาอยู่ข้างกายพระเอกเพื่อชดใช้หนี้ที่แม่ตัวเองก่อขึ้นมาต้องติดตาม",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ซีรีส์จีน",
-      "ซีรีส์จีน พากย์ไทย",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 3 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/80b7059f8a42d1c6bc42c309dee2a318",
-      "2": "https://getplay-cdn.com/embed/5d4c03ef7c0d8dd04ee6e6fe9383588c",
-      "3": "https://getplay-cdn.com/embed/f34ae29a22610bb0c12e6728dab160f1"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-107470",
-    "postId": "107470",
-    "originalUrl": "https://wow-drama.com/not-yours-2026/"
-  },
-  {
-    "titleTh": "The Vanishing Beauty (2026) เมื่อชีวิตไม่เหมือนฝัน",
-    "titleEn": "The Vanishing Beauty (2026) เมื่อชีวิตไม่เหมือนฝัน",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-108793.jpg",
-    "backdrop": "images/clean_posters/wow-108793.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/9ece0ba521b9bf28e9ae21b3e362badb",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ The Vanishing Beauty 2026 เมื่อชีวิตไม่เหมือนฝัน นางเอกในตอนนี้นั้นกำลังเผชิญกับปัญหาในชีวิตคู่อย่างมากและเธอจะแก้ปัญหาอย่างไร",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ซีรีส์จีน",
-      "ซีรีส์จีน พากย์ไทย",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 28 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8",
-      "ตอนที่ 9",
-      "ตอนที่ 10",
-      "ตอนที่ 11",
-      "ตอนที่ 12",
-      "ตอนที่ 13",
-      "ตอนที่ 14",
-      "ตอนที่ 15",
-      "ตอนที่ 16",
-      "ตอนที่ 17",
-      "ตอนที่ 18",
-      "ตอนที่ 19",
-      "ตอนที่ 20",
-      "ตอนที่ 21",
-      "ตอนที่ 22",
-      "ตอนที่ 23",
-      "ตอนที่ 24",
-      "ตอนที่ 25",
-      "ตอนที่ 26",
-      "ตอนที่ 27",
-      "ตอนที่ 28"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/9ece0ba521b9bf28e9ae21b3e362badb",
-      "2": "https://getplay-cdn.com/embed/e4c850c46dc1f064bfc79e765144bd45",
-      "3": "https://getplay-cdn.com/embed/5fcce8938198dae0b8ba7337ed2387e2",
-      "4": "https://getplay-cdn.com/embed/b153784a876a057fe1b7cf52510bcaca",
-      "5": "https://getplay-cdn.com/embed/48653614089be7b0dfd60a92841c8e46",
-      "6": "https://getplay-cdn.com/embed/3dc0a1f5264c113fbab53183d3662ca4",
-      "7": "https://getplay-cdn.com/embed/dcdda6c280ca8e382296c392aa9b6dc6",
-      "8": "https://getplay-cdn.com/embed/f7745cc7c468277272e4cdf733c37da7",
-      "9": "https://getplay-cdn.com/embed/85f8f4dd536f691b919f0aceda2d7e10",
-      "10": "https://getplay-cdn.com/embed/de770a071bd31349b43ced97d272d13f",
-      "11": "https://getplay-cdn.com/embed/1bc4f280e451a47f784205245eab234f",
-      "12": "https://getplay-cdn.com/embed/5e0f04fa72830aba93efab34ef72a6da",
-      "13": "https://getplay-cdn.com/embed/5f278d3f2726f35756c6fd1f7de5bb95",
-      "14": "https://getplay-cdn.com/embed/ccb568fe508b6fe225f121ea69f1c4f6",
-      "15": "https://getplay-cdn.com/embed/5823f237c2dedfdec16e2c07c3f7f81d",
-      "16": "https://getplay-cdn.com/embed/7470448de1d2086ca3aeb808efbce3b4",
-      "17": "https://getplay-cdn.com/embed/a51851f8a087d0c2c4f6094abc1cab3c",
-      "18": "https://getplay-cdn.com/embed/319c8facd259d39d5c645e3414f25265",
-      "19": "https://getplay-cdn.com/embed/6c8f07a97e13d015ba65389e6c24b671",
-      "20": "https://getplay-cdn.com/embed/90cfa7a044847ffabed5f3facc885015",
-      "21": "https://getplay-cdn.com/embed/0840bc975117dbb30f785db86f6352af",
-      "22": "https://getplay-cdn.com/embed/c746cba78b7a09177efc60a0f84e1730",
-      "23": "https://getplay-cdn.com/embed/0be915e2eae9eaed7d6b3e3f24ad8330",
-      "24": "https://getplay-cdn.com/embed/e99f331d4878047c9dbc5d50a38007c8",
-      "25": "https://getplay-cdn.com/embed/b207d697660fc35f18334662c1b399b4",
-      "26": "https://getplay-cdn.com/embed/06728347ea67dcbb9b051516538dbb39",
-      "27": "https://getplay-cdn.com/embed/7903b7debac158e778b4aa6ce534b34d",
-      "28": "https://getplay-cdn.com/embed/66d081733d680cd167b6168894f9664d"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-108793",
-    "postId": "108793",
-    "originalUrl": "https://wow-drama.com/the-vanishing-beauty-2026/"
   },
   {
     "titleTh": "Small Town Remedy (2026) วอร์ดรักฮีลใจ",
@@ -14691,6 +10599,53 @@ window.movies = [
     "originalUrl": "https://wow-drama.com/the-fixers-2026/"
   },
   {
+    "titleTh": "Tantara (2026) คนบันเทิงเริงฝัน",
+    "titleEn": "Tantara (2026) คนบันเทิงเริงฝันพากย์ไทย",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-114335.jpg",
+    "backdrop": "images/clean_posters/wow-114335.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/785038046e72fa0c82b3dc23d8c9b3bb",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ Tantara (2026) คนบันเทิงเริงฝัน นางเอกหญิงสาวผู้เติบโตจากครอบครัวยากจนแต่ไม่ยอมให้โชคชะตามาขวางกั้นความฝันในการก้าวเข้าสู่วง",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ซีรีส์เกาหลี",
+      "ซีรีส์เกาหลี พากย์ไทย",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 8 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/785038046e72fa0c82b3dc23d8c9b3bb",
+      "2": "https://getplay-cdn.com/embed/c827329e29dd7b5e49e986c41695db9a",
+      "3": "https://getplay-cdn.com/embed/41d4f4d88004520a8e5b7d24781d8c72",
+      "4": "https://getplay-cdn.com/embed/e567a2b7935b4d4d709f2631ea998236",
+      "5": "https://getplay-cdn.com/embed/581a7dfd5060487d8589bac9e1a2de5b",
+      "6": "https://getplay-cdn.com/embed/f327c3d7c42aea560baf606371bde01f",
+      "7": "https://getplay-cdn.com/embed/1b629056ccaf9ed21a0380b51383c7b0",
+      "8": "https://getplay-cdn.com/embed/d6475ecd8eb13843074c7d5c1e0915d2"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-114335",
+    "postId": "114335",
+    "originalUrl": "https://wow-drama.com/tantara-2026/"
+  },
+  {
     "titleTh": "Nine to Six (2026) เมื่อหัวใจเริ่มทำงาน",
     "titleEn": "Nine to Six (2026) เมื่อหัวใจเริ่มทำงาน",
     "year": 2026,
@@ -14706,7 +10661,7 @@ window.movies = [
       "ซีรีส์เกาหลี พากย์ไทย",
       "ซีรีส์ใหม่ 2026"
     ],
-    "duration": "ซีรีส์ 4 ตอนจบ",
+    "duration": "ซีรีส์ 6 ตอนจบ",
     "trailerUrl": "",
     "cast": [],
     "source": "WOW-DRAMA",
@@ -14714,13 +10669,17 @@ window.movies = [
       "ตอนที่ 1",
       "ตอนที่ 2",
       "ตอนที่ 3",
-      "ตอนที่ 4"
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6"
     ],
     "episodeUrls": {
       "1": "https://getplay-cdn.com/embed/deb905b68b3a97d55a7f546df06ed6df",
       "2": "https://getplay-cdn.com/embed/300f7e896c0fe1810945847b1a93dca1",
       "3": "https://getplay-cdn.com/embed/1c979f4038229cb7393843fc6a8c9911",
-      "4": "https://getplay-cdn.com/embed/8a70c438715edd48df56030efb7aed70"
+      "4": "https://getplay-cdn.com/embed/8a70c438715edd48df56030efb7aed70",
+      "5": "https://getplay-cdn.com/embed/ef0868dc73f8ce05950c3eba9a9c26c6",
+      "6": "https://getplay-cdn.com/embed/23e3d3ac45157f5760f1e14cbbcf3e2b"
     },
     "languages": [
       "Thai (พากย์ไทย)"
@@ -14765,116 +10724,6 @@ window.movies = [
     "id": "wow-113994",
     "postId": "113994",
     "originalUrl": "https://wow-drama.com/signal-2-2026/"
-  },
-  {
-    "titleTh": "The Perfect Lie (2026) รักซ่อนลวง",
-    "titleEn": "The Perfect Lie (2026) รักซ่อนลวงพากย์ไทย",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-110770.jpg",
-    "backdrop": "images/clean_posters/wow-110770.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/82799988f1be213ff49da2e0a86dcd49",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ The Perfect Lie รักซ่อนลวงพากย์ไทยพระเอกตอนนี้ระแวงนางเอกไม่เหมือนแรกเจอเพราะว่าทั้งคู่นั้นดันมีความทรงจำที่ไม่เหมือนกัน",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ซีรีส์เกาหลี",
-      "ซีรีส์เกาหลี พากย์ไทย",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 12 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8",
-      "ตอนที่ 9",
-      "ตอนที่ 10",
-      "ตอนที่ 11",
-      "ตอนที่ 12"
-    ],
-    "episodeUrls": {
-      "1": "https://torbo007.com/embed/08d40aab85c7fcd7ef0d1a9245e7da84",
-      "2": "https://torbo007.com/embed/692ba4deb5e2d2372b74a0cbb2b4d718",
-      "3": "https://torbo007.com/embed/c35bfe44ecd3f96ab74d15d65ebd6953",
-      "4": "https://torbo007.com/embed/72b4344e4a99d046cf6c6249add144a3",
-      "5": "https://torbo007.com/embed/90199fc734c4830268bdc1bc9ffcaaa0",
-      "6": "https://torbo007.com/embed/c7889b5d9ffdfa3edb61f59277a49491",
-      "7": "https://torbo007.com/embed/042f51e77d267e5647a743244e58ea57",
-      "8": "https://torbo007.com/embed/d6aef997e849f3b8146575e42ee4de7d",
-      "9": "https://torbo007.com/embed/b477bcda84c34b84161eb094689ea04a",
-      "10": "https://torbo007.com/embed/36e3501e65462c6f36554963bf44de55",
-      "11": "https://torbo007.com/embed/8d30191569976ea4702e8735ed8cdb34",
-      "12": "https://torbo007.com/embed/b4cd3a3bf618b3dc92f9ad1dac155838"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-110770",
-    "postId": "110770",
-    "originalUrl": "https://wow-drama.com/the-perfect-lie-2026/"
-  },
-  {
-    "titleTh": "Final Table (2026) สงครามนักปรุง",
-    "titleEn": "Final Table (2026) สงครามนักปรุงพากย์ไทย",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-110258.jpg",
-    "backdrop": "images/clean_posters/wow-110258.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/c021c4e45cbe21eebf7daf6021a4a100",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ Final Table สงครามนักปรุงพากย์ไทยพระเอกในตอนนี้นั้นกลับมาที่เกาหลีเพื่อเข้าร่วมการแข่งขันทำอาหารและกอบกู้ชื่อเสียงของร้าน",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ซีรีส์เกาหลี",
-      "ซีรีส์เกาหลี พากย์ไทย",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 12 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8",
-      "ตอนที่ 9",
-      "ตอนที่ 10",
-      "ตอนที่ 11",
-      "ตอนที่ 12"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/c021c4e45cbe21eebf7daf6021a4a100",
-      "2": "https://getplay-cdn.com/embed/cae43cf32c22373b8b096a725c6eb4e3",
-      "3": "https://getplay-cdn.com/embed/2bf4feb9ed46690f53cd499fa2a5bb3f",
-      "4": "https://getplay-cdn.com/embed/d5a1d8b8d80c2982bbfeefa15fa3361e",
-      "5": "https://getplay-cdn.com/embed/da5b5842d30f98aea9e826bd62edf5db",
-      "6": "https://getplay-cdn.com/embed/bce444b90b9fe34f98d9acf7336f87f4",
-      "7": "https://getplay-cdn.com/embed/8b8b780c1ca30fb4db7ffeb6bf64f68d",
-      "8": "https://getplay-cdn.com/embed/2ea1dd5a4d0983526c44e2fc3993d1b6",
-      "9": "https://getplay-cdn.com/embed/a24c8ca1500ee6381e61416ccb0fb508",
-      "10": "https://getplay-cdn.com/embed/94e07ed70726e4ce3f21564d6e975c23",
-      "11": "https://getplay-cdn.com/embed/4a62cf8c0da11684227d1146d589e8be",
-      "12": "https://getplay-cdn.com/embed/a5ea4ce3207baf09c3f7b61fe9a128fd"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-110258",
-    "postId": "110258",
-    "originalUrl": "https://wow-drama.com/final-table-2026/"
   },
   {
     "titleTh": "การแต่งงานครั้งใหม่ของจักรพรรดินี (2026)",
@@ -14926,61 +10775,6 @@ window.movies = [
     "id": "wow-111073",
     "postId": "111073",
     "originalUrl": "https://wow-drama.com/the-remarried-empress-2026/"
-  },
-  {
-    "titleTh": "Love in Disguise (2026) รักต้องสงสัย",
-    "titleEn": "Love in Disguise (2026) รักต้องสงสัย",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-109915.jpg",
-    "backdrop": "images/clean_posters/wow-109915.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/39be734ff8584a5ba00bcf81bde06b4f",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ Love in Disguise รักต้องสงสัยพากย์ไทยนางเอกตอนนี้ได้สอบสวนเกี่ยวกับคดีการตายของเลขาพระเอกโดยมีพระเอกเป็นผู้ต้องสงสัย",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ซีรีส์เกาหลี",
-      "ซีรีส์เกาหลี พากย์ไทย",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 12 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8",
-      "ตอนที่ 9",
-      "ตอนที่ 10",
-      "ตอนที่ 11",
-      "ตอนที่ 12"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/39be734ff8584a5ba00bcf81bde06b4f",
-      "2": "https://getplay-cdn.com/embed/a884035e90d4ef57992efb12abbe83c5",
-      "3": "https://getplay-cdn.com/embed/0999978df655be9a50c2f34ab89d05ef",
-      "4": "https://getplay-cdn.com/embed/17f7b09e5d8e64d38e2716517b3b8e20",
-      "5": "https://getplay-cdn.com/embed/22937b59b15d2f8c02b6e58645b98d9c",
-      "6": "https://getplay-cdn.com/embed/74f34d92aa9e51d0bf68fe80e380d767",
-      "7": "https://getplay-cdn.com/embed/435d49800d17545c80069adbbaaba284",
-      "8": "https://getplay-cdn.com/embed/0fc99a48ef5ea95608c23b51c27207cd",
-      "9": "https://getplay-cdn.com/embed/9658c93a7e29d132ac835c4b3290d68f",
-      "10": "https://getplay-cdn.com/embed/0afe9b6f76ef9c131caf4415bc7fe06a",
-      "11": "https://getplay-cdn.com/embed/d3c690a0930793cf2b2b49f3292804a4",
-      "12": "https://getplay-cdn.com/embed/45c5161d2b78a5016f718320c0b89e92"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-109915",
-    "postId": "109915",
-    "originalUrl": "https://wow-drama.com/love-in-disguise-2026/"
   },
   {
     "titleTh": "Recipe for Love (2026) สูตรรัก...สั่งใจให้รัก",
@@ -15671,110 +11465,6 @@ window.movies = [
     "originalUrl": "https://wow-drama.com/now-we-are-breaking-up-2021/"
   },
   {
-    "titleTh": "LOVE CLASS 3 (2026) เลิฟคลาส ภาค 3",
-    "titleEn": "LOVE CLASS 3 (2026) เลิฟคลาส ภาค 3 พากย์ไทย",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-102064.jpg",
-    "backdrop": "images/clean_posters/wow-102064.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/d954a696ea029d80c0b11be08ebc77cf",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ LOVE CLASS 3 เลิฟคลาส ภาค 3 พากย์ไทย ความสัมพันธ์ของพวกเขาได้เริ่มต้นขึ้นอีกครั้งหลังจากที่ห่างหายและเลือกใช้ตามเส้นทางชีวิตของตัวเอง",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ซีรีส์เกาหลี",
-      "ซีรีส์เกาหลี พากย์ไทย",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 16 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8",
-      "ตอนที่ 9",
-      "ตอนที่ 10",
-      "ตอนที่ 11",
-      "ตอนที่ 12",
-      "ตอนที่ 13",
-      "ตอนที่ 14",
-      "ตอนที่ 15",
-      "ตอนที่ 16"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/d954a696ea029d80c0b11be08ebc77cf",
-      "2": "https://getplay-cdn.com/embed/3cc7f58c5474ba5442cf4559d40635d5",
-      "3": "https://getplay-cdn.com/embed/7240ed7e2d3468007c6fb750a8d71a20",
-      "4": "https://getplay-cdn.com/embed/f85d5d13263ced71482b7320f4f163bb",
-      "5": "https://getplay-cdn.com/embed/c792f1852537ba5bc42bd8cea4047f61",
-      "6": "https://getplay-cdn.com/embed/1bc187b5e76a578e70a62f677665a8be",
-      "7": "https://getplay-cdn.com/embed/c1217902a99f4056846ee54380ff5a0a",
-      "8": "https://getplay-cdn.com/embed/cada57f3ba65eac62fe3af9c7d9457c4",
-      "9": "https://getplay-cdn.com/embed/11cc1553596bd76b1e672ac4a05516d3",
-      "10": "https://getplay-cdn.com/embed/bda51aa462bdd3e36ac385b1f66f50b6",
-      "11": "https://getplay-cdn.com/embed/ac088dd9811541a7ebdeda330842218a",
-      "12": "https://getplay-cdn.com/embed/960bbdc7bd4d1556df7ed2e6c80b9c0b",
-      "13": "https://getplay-cdn.com/embed/4d28444dcaa96820e7b3cea8d77106ea",
-      "14": "https://getplay-cdn.com/embed/11c229d3923668edf40c6efaa27e1e37",
-      "15": "https://getplay-cdn.com/embed/cc85336803a4f4239acb91c640590440",
-      "16": "https://getplay-cdn.com/embed/952299756c771ee8b4a547faaad4df04"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-102064",
-    "postId": "102064",
-    "originalUrl": "https://wow-drama.com/love-class-3-%e0%b8%9e%e0%b8%b2%e0%b8%81%e0%b8%a2%e0%b9%8c%e0%b9%84%e0%b8%97%e0%b8%a2/"
-  },
-  {
-    "titleTh": "Kidnap Game (2026) เกมลักพาตัว",
-    "titleEn": "Kidnap Game (2026) เกมลักพาตัว",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-108505.jpg",
-    "backdrop": "images/clean_posters/wow-108505.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/015b662d5ae8efdc674d81357be1384e",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ญี่ปุ่น Kidnap Game (2026) เกมลักพาตัว คน 7 คนจาก 7 เมืองทั่วเอเชียต้องตกเป็นผู้เล่นในเกมลักพาตัวที่ไม่มีใครรู้จุดประสงค์พวกเขา",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ซีรีส์ญี่ปุ่น",
-      "ซีรีส์ญี่ปุ่น พากย์ไทย",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 5 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/015b662d5ae8efdc674d81357be1384e",
-      "2": "https://getplay-cdn.com/embed/9c5c99e3d04ef46cd422ea470615a803",
-      "3": "https://getplay-cdn.com/embed/d2cd70823742a283e775641229fc905c",
-      "4": "https://getplay-cdn.com/embed/203d276cff9e40a91a14fca858a2a24d",
-      "5": "https://getplay-cdn.com/embed/665de9cdf3f8ec63e2d3c17b79fd69e5"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-108505",
-    "postId": "108505",
-    "originalUrl": "https://wow-drama.com/kidnap-game-2026/"
-  },
-  {
     "titleTh": "Political Lupin (ลูแปงสาว ล้วงเกมการเมือง)",
     "titleEn": "Political Lupin (ลูแปงสาว ล้วงเกมการเมือง)",
     "year": 2026,
@@ -15873,6 +11563,47 @@ window.movies = [
     "id": "wow-103645",
     "postId": "103645",
     "originalUrl": "https://wow-drama.com/vivant-s2-%e0%b8%9e%e0%b8%b2%e0%b8%81%e0%b8%a2%e0%b9%8c%e0%b9%84%e0%b8%97%e0%b8%a2/"
+  },
+  {
+    "titleTh": "Red Light Elegy (2026)",
+    "titleEn": "Red Light Elegy (2026)พากย์ไทย",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-108855.jpg",
+    "backdrop": "images/clean_posters/wow-108855.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/5634fedcbc9e9e99d8a9abd5f3957a91",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ Red Light Elegy (2026)พากย์ไทยนางเอกตัดสินใจที่จะย้ายมาอยู่กับพระเอกแต่แล้วก็ดันมีแฟนแฟนเก่าของเธอกลับมาใหม่อีกครั้ง",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ซีรีส์ญี่ปุ่น",
+      "ซีรีส์ญี่ปุ่น พากย์ไทย",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 5 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/5634fedcbc9e9e99d8a9abd5f3957a91",
+      "2": "https://getplay-cdn.com/embed/fc01ec6c0f3a6a18218d17b41c534d12",
+      "3": "https://getplay-cdn.com/embed/b8b01ce5b32571b1c50d6dfed9ee2f1b",
+      "4": "https://getplay-cdn.com/embed/b15fa86e17f318ed46aca5bbcdfc9d6a",
+      "5": "https://getplay-cdn.com/embed/e457f25c632c6e9c8089d90cc1c5b331"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-108855",
+    "postId": "108855",
+    "originalUrl": "https://wow-drama.com/red-light-elegy-2026/"
   },
   {
     "titleTh": "Did Someone Happen to Mention Me?",
@@ -17213,6 +12944,69 @@ window.movies = [
     "originalUrl": "https://wow-drama.com/spring-over-phoenix-pond-2026/"
   },
   {
+    "titleTh": "LOVE CLASS 3 (2026) เลิฟคลาส ภาค 3",
+    "titleEn": "LOVE CLASS 3 (2026) เลิฟคลาส ภาค 3 พากย์ไทย",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-102064.jpg",
+    "backdrop": "images/clean_posters/wow-102064.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/d954a696ea029d80c0b11be08ebc77cf",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ LOVE CLASS 3 เลิฟคลาส ภาค 3 พากย์ไทย ความสัมพันธ์ของพวกเขาได้เริ่มต้นขึ้นอีกครั้งหลังจากที่ห่างหายและเลือกใช้ตามเส้นทางชีวิตของตัวเอง",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ซีรีส์เกาหลี",
+      "ซีรีส์เกาหลี พากย์ไทย",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 16 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8",
+      "ตอนที่ 9",
+      "ตอนที่ 10",
+      "ตอนที่ 11",
+      "ตอนที่ 12",
+      "ตอนที่ 13",
+      "ตอนที่ 14",
+      "ตอนที่ 15",
+      "ตอนที่ 16"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/d954a696ea029d80c0b11be08ebc77cf",
+      "2": "https://getplay-cdn.com/embed/3cc7f58c5474ba5442cf4559d40635d5",
+      "3": "https://getplay-cdn.com/embed/7240ed7e2d3468007c6fb750a8d71a20",
+      "4": "https://getplay-cdn.com/embed/f85d5d13263ced71482b7320f4f163bb",
+      "5": "https://getplay-cdn.com/embed/c792f1852537ba5bc42bd8cea4047f61",
+      "6": "https://getplay-cdn.com/embed/1bc187b5e76a578e70a62f677665a8be",
+      "7": "https://getplay-cdn.com/embed/c1217902a99f4056846ee54380ff5a0a",
+      "8": "https://getplay-cdn.com/embed/cada57f3ba65eac62fe3af9c7d9457c4",
+      "9": "https://getplay-cdn.com/embed/11cc1553596bd76b1e672ac4a05516d3",
+      "10": "https://getplay-cdn.com/embed/bda51aa462bdd3e36ac385b1f66f50b6",
+      "11": "https://getplay-cdn.com/embed/ac088dd9811541a7ebdeda330842218a",
+      "12": "https://getplay-cdn.com/embed/960bbdc7bd4d1556df7ed2e6c80b9c0b",
+      "13": "https://getplay-cdn.com/embed/4d28444dcaa96820e7b3cea8d77106ea",
+      "14": "https://getplay-cdn.com/embed/11c229d3923668edf40c6efaa27e1e37",
+      "15": "https://getplay-cdn.com/embed/cc85336803a4f4239acb91c640590440",
+      "16": "https://getplay-cdn.com/embed/952299756c771ee8b4a547faaad4df04"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-102064",
+    "postId": "102064",
+    "originalUrl": "https://wow-drama.com/love-class-3-%e0%b8%9e%e0%b8%b2%e0%b8%81%e0%b8%a2%e0%b9%8c%e0%b9%84%e0%b8%97%e0%b8%a2/"
+  },
+  {
     "titleTh": "Reborn Rookie (2026) มือใหม่หัดแค้น",
     "titleEn": "Reborn Rookie (2026) มือใหม่หัดแค้น พากย์ไทย",
     "year": 2026,
@@ -17376,6 +13170,4630 @@ window.movies = [
     "id": "wow-99054",
     "postId": "99054",
     "originalUrl": "https://wow-drama.com/doctor-on-the-edge-%e0%b8%9e%e0%b8%b2%e0%b8%81%e0%b8%a2%e0%b9%8c%e0%b9%84%e0%b8%97%e0%b8%a2/"
+  },
+  {
+    "titleTh": "The Mosquito Bowl (2026) เกมเดิมพันชีวิต",
+    "titleEn": "The Mosquito Bowl (2026) เกมเดิมพันชีวิต",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/11/The-Mosquito-Bowl-2026-%E0%B9%80%E0%B8%81%E0%B8%A1%E0%B9%80%E0%B8%94%E0%B8%B4%E0%B8%A1%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%8A%E0%B8%B5%E0%B8%A7%E0%B8%B4%E0%B8%95-e1795758611544.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/11/The-Mosquito-Bowl-2026-%E0%B9%80%E0%B8%81%E0%B8%A1%E0%B9%80%E0%B8%94%E0%B8%B4%E0%B8%A1%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%8A%E0%B8%B5%E0%B8%A7%E0%B8%B4%E0%B8%95-e1795758611544.png",
+    "videoUrl": "https://weplayhls.xyz/embed/XtzUd-E_ctRGl",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ The Mosquito Bowl (2026) เกมเดิมพันชีวิต หลังเหตุการณ์เพิร์ลฮาร์เบอร์ นักฟุตบอลดาวเด่นจากวิทยาลัย 4 คนเข้าร่วมกองทัพนาวิกโยธิน",
+    "rating": 7.0,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.0⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/CPFkLjHfKoc",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/XtzUd-E_ctRGl"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103692",
+    "postId": "103692",
+    "originalUrl": "https://24-hdx.net/the-mosquito-bowl-2026/"
+  },
+  {
+    "titleTh": "Her in Frame (2026) เธอในภาพนั้น",
+    "titleEn": "Her in Frame (2026) เธอในภาพนั้น",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/11/Her-in-Frame-2026-%E0%B9%80%E0%B8%98%E0%B8%AD%E0%B9%83%E0%B8%99%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%99%E0%B8%B1%E0%B9%89%E0%B8%99-e1794369652465.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/11/Her-in-Frame-2026-%E0%B9%80%E0%B8%98%E0%B8%AD%E0%B9%83%E0%B8%99%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%99%E0%B8%B1%E0%B9%89%E0%B8%99-e1794369652465.png",
+    "videoUrl": "https://weplayhls.xyz/embed/h_2C5wJW-BhKK",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Her in Frame (2026) เธอในภาพนั้น ภาพถ่ายเก่าแก่ภาพหนึ่งเชื่อมโยงชีวิตในอดีตและความเป็นจริง",
+    "rating": 7.7,
+    "genres": [
+      "ยอดนิยม 2026",
+      "24HDX",
+      "พากย์ไทย",
+      "7.7⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/fp3DWGXeTjQ",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/h_2C5wJW-BhKK"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103606",
+    "postId": "103606",
+    "originalUrl": "https://24-hdx.net/her-in-frame-2026/"
+  },
+  {
+    "titleTh": "รามายานา Ramayana Rise of a Legend (2026)",
+    "titleEn": "รามายานา Ramayana Rise of a Legend (2026)",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/11/%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B8%B2-Ramayana-Rise-of-a-Legend-2026-e1795758635202.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/11/%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B8%B2-Ramayana-Rise-of-a-Legend-2026-e1795758635202.png",
+    "videoUrl": "https://weplayhls.xyz/embed/8-7dWLsC_bseg",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ รามายานา Ramayana Rise of a Legend",
+    "rating": 8.4,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "8.4⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/1mcWaOQAc1s",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/8-7dWLsC_bseg"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103690",
+    "postId": "103690",
+    "originalUrl": "https://24-hdx.net/ramayana-rise-of-a-legend-2026/"
+  },
+  {
+    "titleTh": "High End The Watch Theft Ring (2026) เจาะขบวนการโจรกรรมนาฬิกาหรู",
+    "titleEn": "High End The Watch Theft Ring (2026) เจาะขบวนการโจรกรรมนาฬิกาหรู",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/11/High-End-The-Watch-Theft-Ring-2026-%E0%B9%80%E0%B8%88%E0%B8%B2%E0%B8%B0%E0%B8%82%E0%B8%9A%E0%B8%A7%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%82%E0%B8%88%E0%B8%A3%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%99%E0%B8%B2%E0%B8%AC%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%AB%E0%B8%A3%E0%B8%B9-e1794369624581.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/11/High-End-The-Watch-Theft-Ring-2026-%E0%B9%80%E0%B8%88%E0%B8%B2%E0%B8%B0%E0%B8%82%E0%B8%9A%E0%B8%A7%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%82%E0%B8%88%E0%B8%A3%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%99%E0%B8%B2%E0%B8%AC%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%AB%E0%B8%A3%E0%B8%B9-e1794369624581.png",
+    "videoUrl": "https://weplayhls.xyz/embed/2QS_ylwf06-e1",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ High End The Watch Theft Ring (2026) เจาะขบวนการโจรกรรมนาฬิกาหรู ตรวจสอบคดีอื้อฉาว &quot;Caso Relojes&quot; (&quot;กระเป๋าใส่นาฬิกา&quot;) ที่โด่งดังในชิลี",
+    "rating": 4.4,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "4.4⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/2InihTUI880",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/2QS_ylwf06-e1"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103630",
+    "postId": "103630",
+    "originalUrl": "https://24-hdx.net/high-end-the-watch-theft-ring-2026/"
+  },
+  {
+    "titleTh": "Drive The Pretenders (2026) แกล้งรัก หักพวงมาลัย",
+    "titleEn": "Drive The Pretenders (2026) แกล้งรัก หักพวงมาลัย",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/11/Drive-The-Pretenders-2026-%E0%B9%81%E0%B8%81%E0%B8%A5%E0%B9%89%E0%B8%87%E0%B8%A3%E0%B8%B1%E0%B8%81-%E0%B8%AB%E0%B8%B1%E0%B8%81%E0%B8%9E%E0%B8%A7%E0%B8%87%E0%B8%A1%E0%B8%B2%E0%B8%A5%E0%B8%B1%E0%B8%A2-e1794369585192.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/11/Drive-The-Pretenders-2026-%E0%B9%81%E0%B8%81%E0%B8%A5%E0%B9%89%E0%B8%87%E0%B8%A3%E0%B8%B1%E0%B8%81-%E0%B8%AB%E0%B8%B1%E0%B8%81%E0%B8%9E%E0%B8%A7%E0%B8%87%E0%B8%A1%E0%B8%B2%E0%B8%A5%E0%B8%B1%E0%B8%A2-e1794369585192.png",
+    "videoUrl": "https://weplayhls.xyz/embed/EE_Dy3IF3O-eB",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Drive The Pretenders (2026) แกล้งรัก หักพวงมาลัย ช่างซ่อมรถแข่งสาวคนหนึ่งแสร้งทำเป็นว่าหมั้นหมายกับนักแข่งรถชื่อดังที่ฉาวโฉ่ที่สุดในวงการ",
+    "rating": 5.6,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "5.6⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/sV69CJwUwU",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/EE_Dy3IF3O-eB"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103628",
+    "postId": "103628",
+    "originalUrl": "https://24-hdx.net/drive-the-pretenders-2026/"
+  },
+  {
+    "titleTh": "ไร้ผู้ปกป้อง ฆาตกรรมในกาลิเซีย Unprotected Murder in Galicia (2026)",
+    "titleEn": "ไร้ผู้ปกป้อง ฆาตกรรมในกาลิเซีย Unprotected Murder in Galicia (2026)",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/11/Unprotected-Murder-in-Galicia-2026-%E0%B9%84%E0%B8%A3%E0%B9%89%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%9B%E0%B8%81%E0%B8%9B%E0%B9%89%E0%B8%AD%E0%B8%87-%E0%B8%86%E0%B8%B2%E0%B8%95%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B9%83%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A5%E0%B8%B4%E0%B9%80%E0%B8%8B%E0%B8%B5%E0%B8%A2-e1794369540794.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/11/Unprotected-Murder-in-Galicia-2026-%E0%B9%84%E0%B8%A3%E0%B9%89%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%9B%E0%B8%81%E0%B8%9B%E0%B9%89%E0%B8%AD%E0%B8%87-%E0%B8%86%E0%B8%B2%E0%B8%95%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B9%83%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A5%E0%B8%B4%E0%B9%80%E0%B8%8B%E0%B8%B5%E0%B8%A2-e1794369540794.png",
+    "videoUrl": "https://weplayhls.xyz/embed/fou-SBl_ZnJCV",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ ไร้ผู้ปกป้อง ฆาตกรรมในกาลิเซีย Unprotected Murder in Galicia  ในปี 2015 กลุ่มโจรได้ทำร้ายอิซาเบล ฟูเอนเตสจนเกือบเสียชีวิตในบ้านของเธอเอง",
+    "rating": 6.2,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "6.2⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/V7qdKH-USL8",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/fou-SBl_ZnJCV"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103611",
+    "postId": "103611",
+    "originalUrl": "https://24-hdx.net/unprotected-murder-in-galicia-2026/"
+  },
+  {
+    "titleTh": "One Year to Live Buy a Man (2026) ซื้อผู้ชาย เพราะอยู่ได้อีกปี",
+    "titleEn": "One Year to Live Buy a Man (2026) ซื้อผู้ชาย เพราะอยู่ได้อีกปี",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/11/One-Year-to-Live-Buy-a-Man-2026-%E0%B8%8B%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%8A%E0%B8%B2%E0%B8%A2-%E0%B9%80%E0%B8%9E%E0%B8%A3%E0%B8%B2%E0%B8%B0%E0%B8%AD%E0%B8%A2%E0%B8%B9%E0%B9%88%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%AD%E0%B8%B5%E0%B8%81%E0%B8%9B%E0%B8%B5-e1793945636759.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/11/One-Year-to-Live-Buy-a-Man-2026-%E0%B8%8B%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%8A%E0%B8%B2%E0%B8%A2-%E0%B9%80%E0%B8%9E%E0%B8%A3%E0%B8%B2%E0%B8%B0%E0%B8%AD%E0%B8%A2%E0%B8%B9%E0%B9%88%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%AD%E0%B8%B5%E0%B8%81%E0%B8%9B%E0%B8%B5-e1793945636759.png",
+    "videoUrl": "https://weplayhls.xyz/embed/pOlW_mc-AD6ut",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ One Year to Live Buy a Man (2026) ซื้อผู้ชาย เพราะอยู่ได้อีกปี ยูอิ คาตาคุระ หญิงสาววัย 40 ปีผู้ระมัดระวังตัว",
+    "rating": 6.7,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "6.7⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/WH-RRKQGdJ8",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/pOlW_mc-AD6ut"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103570",
+    "postId": "103570",
+    "originalUrl": "https://24-hdx.net/one-year-to-live-buy-a-man-2026/"
+  },
+  {
+    "titleTh": "Possessed (2026) ผีเข้า",
+    "titleEn": "Possessed (2026) ผีเข้า",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/11/%E0%B8%9C%E0%B8%B5%E0%B9%80%E0%B8%82%E0%B9%89%E0%B8%B2-e1793768423200.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/11/%E0%B8%9C%E0%B8%B5%E0%B9%80%E0%B8%82%E0%B9%89%E0%B8%B2-e1793768423200.png",
+    "videoUrl": "https://weplayhls.xyz/embed/J-qCfm_UDn4ZE",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Possessed (2026) ผีเข้า นัท พยาบาลสาว กลับไปยังบ้านเกิดเพื่อดูแลแม่ที่กำลังพักฟื้น แต่เธอกลับต้องเผชิญกับคดีสุดสยองที่เกี่ยวข้องกับแม็ค",
+    "rating": 6.5,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "6.5⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/f24b_1Jrgm8",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/J-qCfm_UDn4ZE"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103495",
+    "postId": "103495",
+    "originalUrl": "https://24-hdx.net/possessed-2026/"
+  },
+  {
+    "titleTh": "Apocalypse Z New World อะโพคาลิปซิส เซต้า โลกใหม่ (2026)",
+    "titleEn": "ฝรั่ง Apocalypse Z: New World อะโพคาลิปซิส เซต้า: โลกใหม่ (2026)",
+    "year": 2026,
+    "poster": "https://myserieshd.com/wp-content/uploads/2026/11/%E0%B8%AD%E0%B8%B0%E0%B9%82%E0%B8%9E%E0%B8%84%E0%B8%B2%E0%B8%A5%E0%B8%B4%E0%B8%9B%E0%B8%8B%E0%B8%B4%E0%B8%AA-%E0%B9%80%E0%B8%8B%E0%B8%95%E0%B9%89%E0%B8%B2-%E0%B9%82%E0%B8%A5%E0%B8%81%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88-11.jpg",
+    "backdrop": "https://myserieshd.com/wp-content/uploads/2026/11/%E0%B8%AD%E0%B8%B0%E0%B9%82%E0%B8%9E%E0%B8%84%E0%B8%B2%E0%B8%A5%E0%B8%B4%E0%B8%9B%E0%B8%8B%E0%B8%B4%E0%B8%AA-%E0%B9%80%E0%B8%8B%E0%B8%95%E0%B9%89%E0%B8%B2-%E0%B9%82%E0%B8%A5%E0%B8%81%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88-11.jpg",
+    "videoUrl": "https://ok-hd.com/play/041f964752bdb5cb8dbbb65ce58937a4",
+    "sourceType": "embed",
+    "description": "ดูหนังฝรั่ง Apocalypse Z: New World อะโพคาลิปซิส เซต้า: โลกใหม่ (2026) พากย์ไทย เมื่อโลกถูกฝูงซอมบี้เข้ายึดครอง พระเอกและกลุ่มเพื่อนต้องร่วมกันปกป้องผู้รอดชีวิต แต่เมื่อเสบียงอาหารเริ่มขาดแคลน พวกเขาจ...",
+    "rating": 8.8,
+    "genres": [
+      "ดูซีรี่ย์พากย์ไทย",
+      "ซีรีส์ใหม่ 2026",
+      "พากย์ไทย",
+      "ซีรีส์จีน",
+      "ซีรีส์จีน พากย์ไทย"
+    ],
+    "duration": "ภาพยนตร์เต็มเรื่อง",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "MYSERIESHD",
+    "episodes": [
+      "ตอนที่ 1"
+    ],
+    "episodeUrls": {
+      "1": "https://ok-hd.com/play/041f964752bdb5cb8dbbb65ce58937a4"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "mshd-19880",
+    "postId": "19880",
+    "originalUrl": "https://myserieshd.com/apocalypse-z-new-world-2026/"
+  },
+  {
+    "titleTh": "Collision Course (2026) ดับเครื่องชน เกมปล้นลวง",
+    "titleEn": "Collision Course (2026) ดับเครื่องชน เกมปล้นลวง",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/11/Collision-Course-2026-%E0%B8%94%E0%B8%B1%E0%B8%9A%E0%B9%80%E0%B8%84%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%8A%E0%B8%99-%E0%B9%80%E0%B8%81%E0%B8%A1%E0%B8%9B%E0%B8%A5%E0%B9%89%E0%B8%99%E0%B8%A5%E0%B8%A7%E0%B8%87-e1793671928794.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/11/Collision-Course-2026-%E0%B8%94%E0%B8%B1%E0%B8%9A%E0%B9%80%E0%B8%84%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%8A%E0%B8%99-%E0%B9%80%E0%B8%81%E0%B8%A1%E0%B8%9B%E0%B8%A5%E0%B9%89%E0%B8%99%E0%B8%A5%E0%B8%A7%E0%B8%87-e1793671928794.png",
+    "videoUrl": "https://weplayhls.xyz/embed/PdB7uV-b_iV4C",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Collision Course (2026) ดับเครื่องชน เกมปล้นลวง ในช่วงวิกฤตเศรษฐกิจ โจรกลุ่มหนึ่งบุกโจมตีธนาคารในกรุงมาดริด",
+    "rating": 5.8,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "5.8⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/8hVLhaK619k",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/PdB7uV-b_iV4C"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103448",
+    "postId": "103448",
+    "originalUrl": "https://24-hdx.net/collision-course-2026/"
+  },
+  {
+    "titleTh": "โทนี่ Tony (2026)",
+    "titleEn": "โทนี่ Tony (2026)",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/11/%E0%B9%82%E0%B8%97%E0%B8%99%E0%B8%B5%E0%B9%88-Tony-2026-e1793671894289.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/11/%E0%B9%82%E0%B8%97%E0%B8%99%E0%B8%B5%E0%B9%88-Tony-2026-e1793671894289.png",
+    "videoUrl": "https://weplayhls.xyz/embed/uoow_xC-ApPMm",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Tony (2026) แอนโทนี บอร์เดน วัย 19 ปี เดินทางไปยังเมืองโพรวินซ์ทาวน์ และบังเอิญเข้าไปพัวพันกับโลกที่วุ่นวายของห้องครัวร้านอาหาร",
+    "rating": 7.5,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.5⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/k1MVnzd2aVc",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/uoow_xC-ApPMm"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103442",
+    "postId": "103442",
+    "originalUrl": "https://24-hdx.net/tony-2026/"
+  },
+  {
+    "titleTh": "Chiikawa the Movie The Secret of Mermaid Island (2026) จิคาวะ เดอะมูฟวี่ ความลับของเกาะนางเงือก",
+    "titleEn": "Chiikawa the Movie The Secret of Mermaid Island (2026) จิคาวะ เดอะมูฟวี่ ความลับของเกาะนางเงือก",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/11/Chiikawa-the-Movie-The-Secret-of-Mermaid-Island-2026-%E0%B8%88%E0%B8%B4%E0%B8%84%E0%B8%B2%E0%B8%A7%E0%B8%B0-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88-%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%A5%E0%B8%B1%E0%B8%9A%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%81%E0%B8%B2%E0%B8%B0%E0%B8%99%E0%B8%B2%E0%B8%87%E0%B9%80%E0%B8%87%E0%B8%B7%E0%B8%AD%E0%B8%81-e1793671820394.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/11/Chiikawa-the-Movie-The-Secret-of-Mermaid-Island-2026-%E0%B8%88%E0%B8%B4%E0%B8%84%E0%B8%B2%E0%B8%A7%E0%B8%B0-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88-%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%A5%E0%B8%B1%E0%B8%9A%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%81%E0%B8%B2%E0%B8%B0%E0%B8%99%E0%B8%B2%E0%B8%87%E0%B9%80%E0%B8%87%E0%B8%B7%E0%B8%AD%E0%B8%81-e1793671820394.png",
+    "videoUrl": "https://weplayhls.xyz/embed/74-DqNvEkr_Nd",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Chiikawa the Movie The Secret of Mermaid Island (2026) จิคาวะ เดอะมูฟวี่ ความลับของเกาะนางเงือก ชิอิคาวะและผองเพื่อนพบคำเชิญไปยัง &quot;เกาะพิเศษ&quot;",
+    "rating": 7.6,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.6⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/bqN9wLOsKdM",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/74-DqNvEkr_Nd"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103447",
+    "postId": "103447",
+    "originalUrl": "https://24-hdx.net/chiikawa-the-movie-the-secret-of-mermaid-island-2026/"
+  },
+  {
+    "titleTh": "The Birthday Gift (2026) สุขสันต์วันป่วน",
+    "titleEn": "The Birthday Gift (2026) สุขสันต์วันป่วน",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/11/The-Birthday-Gift-2026-%E0%B8%AA%E0%B8%B8%E0%B8%82%E0%B8%AA%E0%B8%B1%E0%B8%99%E0%B8%95%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%9B%E0%B9%88%E0%B8%A7%E0%B8%99-e1793671725819.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/11/The-Birthday-Gift-2026-%E0%B8%AA%E0%B8%B8%E0%B8%82%E0%B8%AA%E0%B8%B1%E0%B8%99%E0%B8%95%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%9B%E0%B9%88%E0%B8%A7%E0%B8%99-e1793671725819.png",
+    "videoUrl": "https://weplayhls.xyz/embed/1ThPv-A35t_48",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ The Birthday Gift (2026) สุขสันต์วันป่วน งานเลี้ยงวันเกิดเด็กที่จัดเตรียมไว้อย่างดีกลับกลายเป็นเรื่องวุ่นวาย",
+    "rating": 5.4,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "5.4⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/1Gl0_XDd78M",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/1ThPv-A35t_48"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103446",
+    "postId": "103446",
+    "originalUrl": "https://24-hdx.net/the-birthday-gift-2026/"
+  },
+  {
+    "titleTh": "มืดค่ำ อย่า! ย่างกราย Never After Dark (2026)",
+    "titleEn": "มืดค่ำ อย่า! ย่างกราย Never After Dark (2026)",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/11/%E0%B8%A1%E0%B8%B7%E0%B8%94%E0%B8%84%E0%B9%88%E0%B8%B3-%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2-%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%A3%E0%B8%B2%E0%B8%A2-Never-After-Dark-2026-e1793671649944.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/11/%E0%B8%A1%E0%B8%B7%E0%B8%94%E0%B8%84%E0%B9%88%E0%B8%B3-%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2-%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%A3%E0%B8%B2%E0%B8%A2-Never-After-Dark-2026-e1793671649944.png",
+    "videoUrl": "https://weplayhls.xyz/embed/ipnp0_zLS-HeC",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Never After Dark (2026) มืดค่ำ อย่า! ย่างกราย หมอดูเร่ร่อนที่ช่วยเหลือวิญญาณที่หลงทางให้ข้ามภพภูมิอื่น",
+    "rating": 6.8,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "6.8⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/fu33xTw654A",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/ipnp0_zLS-HeC"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103444",
+    "postId": "103444",
+    "originalUrl": "https://24-hdx.net/never-after-dark-2026/"
+  },
+  {
+    "titleTh": "ClayFace (2026) เคลย์เฟซ",
+    "titleEn": "ClayFace (2026) เคลย์เฟซ",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/ClayFace-2026-%E0%B9%80%E0%B8%84%E0%B8%A5%E0%B8%A2%E0%B9%8C%E0%B9%80%E0%B8%9F%E0%B8%8B-e1793412473731.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/ClayFace-2026-%E0%B9%80%E0%B8%84%E0%B8%A5%E0%B8%A2%E0%B9%8C%E0%B9%80%E0%B8%9F%E0%B8%8B-e1793412473731.png",
+    "videoUrl": "https://weplayhls.xyz/embed/LeTCP_wvG-v4B",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ ClayFace (2026) เคลย์เฟซ แมตต์ ฮาเกน ดาวรุ่งแห่งฮอลลีวูด กลายร่างเป็นปีศาจร้ายที่เต็มไปด้วยความแค้น",
+    "rating": 7.8,
+    "genres": [
+      "ยอดนิยม 2026",
+      "24HDX",
+      "พากย์ไทย",
+      "7.8⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/XbARXxtAXds",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/LeTCP_wvG-v4B"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103431",
+    "postId": "103431",
+    "originalUrl": "https://24-hdx.net/clayface-2026/"
+  },
+  {
+    "titleTh": "Ali G Who Iz I. (2026) อาลี จี นี่ใครอะ",
+    "titleEn": "Ali G Who Iz I. (2026) อาลี จี นี่ใครอะ",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Ali-G-Who-Iz-I.-2026-%E0%B8%AD%E0%B8%B2%E0%B8%A5%E0%B8%B5-%E0%B8%88%E0%B8%B5-%E0%B8%99%E0%B8%B5%E0%B9%88%E0%B9%83%E0%B8%84%E0%B8%A3%E0%B8%AD%E0%B8%B0-e1793412301525.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Ali-G-Who-Iz-I.-2026-%E0%B8%AD%E0%B8%B2%E0%B8%A5%E0%B8%B5-%E0%B8%88%E0%B8%B5-%E0%B8%99%E0%B8%B5%E0%B9%88%E0%B9%83%E0%B8%84%E0%B8%A3%E0%B8%AD%E0%B8%B0-e1793412301525.png",
+    "videoUrl": "https://weplayhls.xyz/embed/b-Bvo7_DIhVdv",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Ali G Who Iz I. (2026) อาลี จี นี่ใครอะ เมื่ออาลี จี รู้ว่าแฟนสาวที่คบกันมานานตั้งครรภ์ได้ 8 เดือน เขาจึงตัดสินใจยุติการพักผ่อน 20 ปี",
+    "rating": 5.5,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "5.5⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/6t7C4qaHihE",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/b-Bvo7_DIhVdv"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103432",
+    "postId": "103432",
+    "originalUrl": "https://24-hdx.net/ali-g-who-iz-i-2026/"
+  },
+  {
+    "titleTh": "สุกดุแลน Sukdulan (2026)",
+    "titleEn": "สุกดุแลน Sukdulan (2026)",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%AA%E0%B8%B8%E0%B8%81%E0%B8%94%E0%B8%B8%E0%B9%81%E0%B8%A5%E0%B8%99-Sukdulan-2026-e1793158464412.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%AA%E0%B8%B8%E0%B8%81%E0%B8%94%E0%B8%B8%E0%B9%81%E0%B8%A5%E0%B8%99-Sukdulan-2026-e1793158464412.png",
+    "videoUrl": "https://weplayhls.xyz/embed/M0Uc_hwFB-dvL",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ สุกดุแลน Sukdulan  เอเลนซึ่งติดอยู่ในชีวิตทางเพศที่ไม่ราบรื่นกับออร์ลี ค้นพบความตื่นเต้นในความสัมพันธ์ลับๆ กับมิเกลหนุ่มเจ้าชู้",
+    "rating": 6.6,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "6.6⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/B-yGDMsYsRo",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/M0Uc_hwFB-dvL"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103394",
+    "postId": "103394",
+    "originalUrl": "https://24-hdx.net/sukdulan-2026/"
+  },
+  {
+    "titleTh": "เดอะ ด็อก สตาร์ The Dog Stars (2026)",
+    "titleEn": "เดอะ ด็อก สตาร์ The Dog Stars (2026)",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%94%E0%B9%87%E0%B8%AD%E0%B8%81-%E0%B8%AA%E0%B8%95%E0%B8%B2%E0%B8%A3%E0%B9%8C-The-Dog-Stars-2026-e1793158424448.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%94%E0%B9%87%E0%B8%AD%E0%B8%81-%E0%B8%AA%E0%B8%95%E0%B8%B2%E0%B8%A3%E0%B9%8C-The-Dog-Stars-2026-e1793158424448.png",
+    "videoUrl": "https://weplayhls.xyz/embed/n9-Jjal_xY2vo",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ เดอะ ด็อก สตาร์ The Dog Stars ในโลกหลังวันสิ้นโลก ไวรัสได้เขียนชีวิตในสมัยโบราณไปจนหมดสิ้นผู้มีอำนาจต้องอาศัยความนักล่าซากดึกดำบรรพ์และรีเปอร์",
+    "rating": 6.5,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "6.5⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/-xSxaE1ClEE",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/n9-Jjal_xY2vo"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103393",
+    "postId": "103393",
+    "originalUrl": "https://24-hdx.net/the-dog-stars-2026/"
+  },
+  {
+    "titleTh": "เดอะ พาราไดซ์ The Paradise (2026)",
+    "titleEn": "เดอะ พาราไดซ์ The Paradise (2026)",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%9E%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B9%84%E0%B8%94%E0%B8%8B%E0%B9%8C-The-Paradise-2026-e1793158395936.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%9E%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B9%84%E0%B8%94%E0%B8%8B%E0%B9%8C-The-Paradise-2026-e1793158395936.png",
+    "videoUrl": "https://weplayhls.xyz/embed/t-dkCiLyq_Gfn",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ เดอะ พาราไดซ์ The Paradise  ในเซคันเดอราบาดช่วงทศวรรษ 1980",
+    "rating": 6.0,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "6.0⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/YyUOobkX4QU",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/t-dkCiLyq_Gfn"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103392",
+    "postId": "103392",
+    "originalUrl": "https://24-hdx.net/the-paradise-2026/"
+  },
+  {
+    "titleTh": "Schumacher 94 The Birth of a Legend ชูมัคเกอร์ 1994 กำเนิดตำนาน (2026)",
+    "titleEn": "Schumacher 94 The Birth of a Legend ชูมัคเกอร์ 1994 กำเนิดตำนาน (2026)",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Schumacher-94-The-Birth-of-a-Legend-2026-%E0%B8%8A%E0%B8%B9%E0%B8%A1%E0%B8%B1%E0%B8%84%E0%B9%80%E0%B8%81%E0%B8%AD%E0%B8%A3%E0%B9%8C-1994-%E0%B8%81%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B8%B3%E0%B8%99%E0%B8%B2%E0%B8%99-e1793158363205.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Schumacher-94-The-Birth-of-a-Legend-2026-%E0%B8%8A%E0%B8%B9%E0%B8%A1%E0%B8%B1%E0%B8%84%E0%B9%80%E0%B8%81%E0%B8%AD%E0%B8%A3%E0%B9%8C-1994-%E0%B8%81%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B8%B3%E0%B8%99%E0%B8%B2%E0%B8%99-e1793158363205.png",
+    "videoUrl": "https://weplayhls.xyz/embed/1rx3SI-k_9fud",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Schumacher 94 The Birth of a Legend ชูมัคเกอร์ 1994 กำเนิดตำนาน เรื่องราวติดตามฤดูกาลแจ้งเกิดของไมเคิล ชูมาเคอร์ในวัย 25 ปีในปี 1994",
+    "rating": 7.5,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.5⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/7fDrlNje1iU",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/1rx3SI-k_9fud"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103391",
+    "postId": "103391",
+    "originalUrl": "https://24-hdx.net/schumacher-94-the-birth-of-a-legend-2026/"
+  },
+  {
+    "titleTh": "Detective Conan The Counterfeit Case of Ultra 30 (2026) ยอดนักสืบจิ๋วโคนัน คดีฆาตกรรมหมายเลข 30",
+    "titleEn": "Detective Conan The Counterfeit Case of Ultra 30 (2026) ยอดนักสืบจิ๋วโคนัน คดีฆาตกรรมหมายเลข 30",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Detective-Conan-The-Counterfeit-Case-of-Ultra-30-2026-%E0%B8%A2%E0%B8%AD%E0%B8%94%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%AA%E0%B8%B7%E0%B8%9A%E0%B8%88%E0%B8%B4%E0%B9%8B%E0%B8%A7%E0%B9%82%E0%B8%84%E0%B8%99%E0%B8%B1%E0%B8%99-%E0%B8%84%E0%B8%94%E0%B8%B5%E0%B8%86%E0%B8%B2%E0%B8%95%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%A5%E0%B8%82-30-e1793158333111.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Detective-Conan-The-Counterfeit-Case-of-Ultra-30-2026-%E0%B8%A2%E0%B8%AD%E0%B8%94%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%AA%E0%B8%B7%E0%B8%9A%E0%B8%88%E0%B8%B4%E0%B9%8B%E0%B8%A7%E0%B9%82%E0%B8%84%E0%B8%99%E0%B8%B1%E0%B8%99-%E0%B8%84%E0%B8%94%E0%B8%B5%E0%B8%86%E0%B8%B2%E0%B8%95%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%A5%E0%B8%82-30-e1793158333111.png",
+    "videoUrl": "https://weplayhls.xyz/embed/v-A8y_dbNKQRj",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ ยอดนักสืบจิ๋วโคนัน คดีฆาตกรรมหมายเลข 30 โคนัน กลุ่มเด็กนักสืบ และผองเพื่อน เดินทางไปเยี่ยมชมโรงงานผลิตธนบัตรที่นากาโนะ ในช่วงที่มีการเปิดตัวธนบัตร",
+    "rating": 7.8,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.8⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/WWNZGCffhj4",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/v-A8y_dbNKQRj"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103390",
+    "postId": "103390",
+    "originalUrl": "https://24-hdx.net/detective-conan-the-counterfeit-case-of-ultra-30-2026/"
+  },
+  {
+    "titleTh": "Night Patrol (2026) ไนท์เพอโทรว",
+    "titleEn": "Night Patrol (2026) ไนท์เพอโทรว",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Night-Patrol-2026-%E0%B9%84%E0%B8%99%E0%B8%97%E0%B9%8C%E0%B9%80%E0%B8%9E%E0%B8%AD%E0%B9%82%E0%B8%97%E0%B8%A3%E0%B8%A7-e1792967854426.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Night-Patrol-2026-%E0%B9%84%E0%B8%99%E0%B8%97%E0%B9%8C%E0%B9%80%E0%B8%9E%E0%B8%AD%E0%B9%82%E0%B8%97%E0%B8%A3%E0%B8%A7-e1792967854426.png",
+    "videoUrl": "https://weplayhls.xyz/embed/sU-iPzLO_b4xH",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Night Patrol (2026) ไนท์เพอโทรว",
+    "rating": 4.5,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "4.5⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/8J_pMGZScB8",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/sU-iPzLO_b4xH"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103327",
+    "postId": "103327",
+    "originalUrl": "https://24-hdx.net/night-patrol-2026/"
+  },
+  {
+    "titleTh": "Gajab Raat (2026) คืนพลิกชะตา",
+    "titleEn": "Gajab Raat (2026) คืนพลิกชะตา",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Gajab-Raat-2026-%E0%B8%84%E0%B8%B7%E0%B8%99%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%81%E0%B8%8A%E0%B8%B0%E0%B8%95%E0%B8%B2-e1792967827384.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Gajab-Raat-2026-%E0%B8%84%E0%B8%B7%E0%B8%99%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%81%E0%B8%8A%E0%B8%B0%E0%B8%95%E0%B8%B2-e1792967827384.png",
+    "videoUrl": "https://weplayhls.xyz/embed/k-KM9jO_jd1Uv",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Gajab Raat (2026) คืนพลิกชะตา แผนการหาเงินในคืนนั้นของตำรวจฉ้อฉลคนหนึ่งต้องหยุดชะงักลง",
+    "rating": 6.5,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "6.5⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/BwFuJbHNE4o",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/k-KM9jO_jd1Uv"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103325",
+    "postId": "103325",
+    "originalUrl": "https://24-hdx.net/gajab-raat-2026/"
+  },
+  {
+    "titleTh": "ผู้หลบหนีตัวจิ๋ว Tiny Fugitives (2026)",
+    "titleEn": "ผู้หลบหนีตัวจิ๋ว Tiny Fugitives (2026)",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%AB%E0%B8%A5%E0%B8%9A%E0%B8%AB%E0%B8%99%E0%B8%B5%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B8%88%E0%B8%B4%E0%B9%8B%E0%B8%A7-Tiny-Fugitives-2026-e1792967798442.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%AB%E0%B8%A5%E0%B8%9A%E0%B8%AB%E0%B8%99%E0%B8%B5%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B8%88%E0%B8%B4%E0%B9%8B%E0%B8%A7-Tiny-Fugitives-2026-e1792967798442.png",
+    "videoUrl": "https://weplayhls.xyz/embed/B_MMQTyp-ILwg",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ ผู้หลบหนีตัวจิ๋ว Tiny Fugitives กลุ่มเด็กอายุสิบสองขวบสุดบ้าบิ่นออกเดินทางไปเข้าค่ายพักแรมเพื่อใช้ชีวิตที่เหลืออยู่ พวกเขาจะต้องเอาชนะบ็อบ",
+    "rating": 5.4,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "5.4⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/QICrtSs26c0",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/B_MMQTyp-ILwg"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103323",
+    "postId": "103323",
+    "originalUrl": "https://24-hdx.net/tiny-fugitives-2026/"
+  },
+  {
+    "titleTh": "ไฟล์พลังจิต The Psychic Files (2026)",
+    "titleEn": "ไฟล์พลังจิต The Psychic Files (2026)",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%84%E0%B8%9F%E0%B8%A5%E0%B9%8C%E0%B8%9E%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%88%E0%B8%B4%E0%B8%95-The-Psychic-Files-2026-e1792967689266.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%84%E0%B8%9F%E0%B8%A5%E0%B9%8C%E0%B8%9E%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%88%E0%B8%B4%E0%B8%95-The-Psychic-Files-2026-e1792967689266.png",
+    "videoUrl": "https://weplayhls.xyz/embed/QD-jziUWg_i4X",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ ไฟล์พลังจิต The Psychic Files  สตรีมเมอร์สองคนที่ชอบความตื่นเต้นบุกเข้าไปในบ้านของหมอดูระดับตำนานเพื่อสร้างชื่อเสียง",
+    "rating": 3.0,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "3.0⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/FbRgWT1jJnk",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/QD-jziUWg_i4X"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103309",
+    "postId": "103309",
+    "originalUrl": "https://24-hdx.net/the-psychic-files-2026/"
+  },
+  {
+    "titleTh": "เรื่องราวลิลา Cerita Lila (2026)",
+    "titleEn": "เรื่องราวลิลา Cerita Lila (2026)",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%A3%E0%B8%B2%E0%B8%A7%E0%B8%A5%E0%B8%B4%E0%B8%A5%E0%B8%B2-Cerita-Lila-2026-e1792967761998.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%A3%E0%B8%B2%E0%B8%A7%E0%B8%A5%E0%B8%B4%E0%B8%A5%E0%B8%B2-Cerita-Lila-2026-e1792967761998.png",
+    "videoUrl": "https://weplayhls.xyz/embed/zV_lrt41vM-xO",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ เรื่องราวลิลา Cerita Lila เมื่อเนียและแม่ย้ายเข้าไปอยู่ในบ้านหลังใหม่ เนียได้ผูกมิตรกับไลลา วิญญาณที่กำลังตามหาฝาแฝดที่หายไป",
+    "rating": 7.1,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.1⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/kY2XUULjXPo",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/zV_lrt41vM-xO"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103315",
+    "postId": "103315",
+    "originalUrl": "https://24-hdx.net/cerita-lila-2026/"
+  },
+  {
+    "titleTh": "The Terminal List 2 เดอะ เทอร์มินอล ลิสต์ ดับมือสังหาร 2 (2026)",
+    "titleEn": "The Terminal List 2 เดอะ เทอร์มินอล ลิสต์: ดับมือสังหาร 2 (2026) พากย์ไทย",
+    "year": 2026,
+    "poster": "images/clean_posters/gs-134403.jpg",
+    "backdrop": "images/clean_posters/gs-134403.jpg",
+    "videoUrl": "https://torbo007.com/embed/baa4888648827ab79080526df1bb247e",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ-เดอะ เทอร์มินอล ลิสต์: ดับมือสังหาร 2💥\r\n บอกเล่าเรื่องราวของ เจมส์ รีช ผู้บังคับบัญชาหน่วย ที่ต้องพยายามเอาตัวรอดจากการตายในครั้งก่อน จากแผนการปฏิบัติการลับในครั้งก่อน แต่แล้วเขาต้องจับลูกทีมขึ้นมาอีกครั้ง เมื่อการเดินทางกลับย้านเกิด รีช ต้องเริ่มเจาะตัวเองขึ้นมาแบบลึกลับ จนกระทั่งทุกอย่างเริ่มเผยหลักฐานมากขึ้นเรื่อยและเบื้องหลังแผนสมคบคิดระดับชาติ ที่พร้อมเชื่อมโยงถึงแก๊งอาชญากรรมข้ามชาติ และทหารช้นสูงในกระทรวง ต่างกันนั้นกลับมีศัตรูในเงามืดได้ออกมาตามฆ่าล้างครอบครัว พร้อมเอาตัวเขาเองเป็นประกันครั้งใหญ่อีกครั้ง เมื่อการตัดสินใจที่เขาจึงเขียนรายชื่อคนที่มีส่วนเกี่ยวข้องทั้งหมดลงในหลังรูปภาพของลูกสาว จนกระทั่งเรื่องราวทุกอย่างคือการออกตามล่าฆ่าล้างแค้นทุกคน พร้อมการจดร้ายชื่อออกมาอย่างโหดเหี้ยม และนี่เองจึงเป็นความสนุกของซีซั่นสองที่จะมาถึง\r\n",
+    "rating": 8.8,
+    "genres": [
+      "ดูซีรี่ย์พากย์ไทย",
+      "ซีรีส์แนะนำใหม่ 2026",
+      "พากย์ไทย"
+    ],
+    "duration": "ซีรีส์ 8 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "GOSERIES4K",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8"
+    ],
+    "episodeUrls": {
+      "1": "https://torbo007.com/embed/baa4888648827ab79080526df1bb247e",
+      "2": "https://torbo007.com/embed/5764d7b485c8260ac27719d43672ac35",
+      "3": "https://torbo007.com/embed/9b407e0873ae642a84d00aabb9cbe89b",
+      "4": "https://torbo007.com/embed/1111418e0dc1a2a3393e8e98e37d00ff",
+      "5": "https://torbo007.com/embed/6665aa49b5ad50cd2115586ccb228e50",
+      "6": "https://torbo007.com/embed/28813be57f520253c07e3984b692daf3",
+      "7": "https://torbo007.com/embed/84b06e4a232950585be381fbc25e3054",
+      "8": "https://torbo007.com/embed/4d456608cc0d9fd4a1e951e9a387c55c"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "gs-134403",
+    "postId": "134403",
+    "originalUrl": "https://goseries4k.com/the-terminal-list/"
+  },
+  {
+    "titleTh": "Surviving Hurricane Otis (2026) ฝ่าเฮอร์ริเคนคลั่ง กลางทะเล",
+    "titleEn": "Surviving Hurricane Otis (2026) ฝ่าเฮอร์ริเคนคลั่ง กลางทะเล",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Surviving-Hurricane-Otis-2026-%E0%B8%9D%E0%B9%88%E0%B8%B2%E0%B9%80%E0%B8%AE%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A3%E0%B8%B4%E0%B9%80%E0%B8%84%E0%B8%99%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B9%88%E0%B8%87-%E0%B8%81%E0%B8%A5%E0%B8%B2%E0%B8%87%E0%B8%97%E0%B8%B0%E0%B9%80%E0%B8%A5-e1792766060435.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Surviving-Hurricane-Otis-2026-%E0%B8%9D%E0%B9%88%E0%B8%B2%E0%B9%80%E0%B8%AE%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A3%E0%B8%B4%E0%B9%80%E0%B8%84%E0%B8%99%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B9%88%E0%B8%87-%E0%B8%81%E0%B8%A5%E0%B8%B2%E0%B8%87%E0%B8%97%E0%B8%B0%E0%B9%80%E0%B8%A5-e1792766060435.png",
+    "videoUrl": "https://weplayhls.xyz/embed/Q_cxHf-PCJEzn",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Surviving Hurricane Otis (2026) ฝ่าเฮอร์ริเคนคลั่ง กลางทะเล กลางทะเล วอร์ลพูลและแคนดี้ น้องชายต่างแม่ของเขา ต้องดิ้นรนเพื่อเอาชีวิตรอด",
+    "rating": 7.2,
+    "genres": [
+      "ยอดนิยม 2026",
+      "24HDX",
+      "พากย์ไทย",
+      "7.2⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/l8_2puoMa-Q",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/Q_cxHf-PCJEzn"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103271",
+    "postId": "103271",
+    "originalUrl": "https://24-hdx.net/surviving-hurricane-otis-2026/"
+  },
+  {
+    "titleTh": "เดอะ ฟลอลิส The Florist (2026)",
+    "titleEn": "เดอะ ฟลอลิส The Florist (2026)",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%9F%E0%B8%A5%E0%B8%AD%E0%B8%A5%E0%B8%B4%E0%B8%AA-The-Florist-2026-e1792698890402.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%9F%E0%B8%A5%E0%B8%AD%E0%B8%A5%E0%B8%B4%E0%B8%AA-The-Florist-2026-e1792698890402.png",
+    "videoUrl": "https://weplayhls.xyz/embed/WwuNo_HV-yxIv",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ เดอะ ฟลอลิส The Florist นักจัดสวนผู้เงียบขรึมซึ่งซ่อนชีวิตลับในฐานะมือที่อาจเป็นอันตรายสุด",
+    "rating": 4.8,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "4.8⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/yCVm-eftbos",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/WwuNo_HV-yxIv"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103237",
+    "postId": "103237",
+    "originalUrl": "https://24-hdx.net/the-florist-2026/"
+  },
+  {
+    "titleTh": "Thai Fighters (2026) สิงห์เหนือ เสือใต้",
+    "titleEn": "Thai Fighters (2026) สิงห์เหนือ เสือใต้",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Thai-Fighters-2026-%E0%B8%AA%E0%B8%B4%E0%B8%87%E0%B8%AB%E0%B9%8C%E0%B9%80%E0%B8%AB%E0%B8%99%E0%B8%B7%E0%B8%AD-%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B8%AD%E0%B9%83%E0%B8%95%E0%B9%89-e1792698752425.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Thai-Fighters-2026-%E0%B8%AA%E0%B8%B4%E0%B8%87%E0%B8%AB%E0%B9%8C%E0%B9%80%E0%B8%AB%E0%B8%99%E0%B8%B7%E0%B8%AD-%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B8%AD%E0%B9%83%E0%B8%95%E0%B9%89-e1792698752425.png",
+    "videoUrl": "https://weplayhls.xyz/embed/mhHEjdy_K-meL",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Thai Fighters (2026) สิงห์เหนือ เสือใต้ ภาพยนตร์แอ็คชั่นสุดมันส์เรื่องนี้มีฉากหลังอยู่ในภาคกลางของประเทศไทย",
+    "rating": 4.5,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "4.5⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/gnJPdwvNY3U",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/mhHEjdy_K-meL"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103233",
+    "postId": "103233",
+    "originalUrl": "https://24-hdx.net/thai-fighters-2026/"
+  },
+  {
+    "titleTh": "Bad Apples (2025) แอปเปิ้ลเน่า",
+    "titleEn": "Bad Apples (2025) แอปเปิ้ลเน่า",
+    "year": 2025,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Bad-Apples-2025-%E0%B9%81%E0%B8%AD%E0%B8%9B%E0%B9%80%E0%B8%9B%E0%B8%B4%E0%B9%89%E0%B8%A5%E0%B9%80%E0%B8%99%E0%B9%88%E0%B8%B2-e1792698788746.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Bad-Apples-2025-%E0%B9%81%E0%B8%AD%E0%B8%9B%E0%B9%80%E0%B8%9B%E0%B8%B4%E0%B9%89%E0%B8%A5%E0%B9%80%E0%B8%99%E0%B9%88%E0%B8%B2-e1792698788746.png",
+    "videoUrl": "https://weplayhls.xyz/embed/5V-KHqCmb_BDa",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ ภาพยนตร์เรื่อง Bad Apples (2025) เล่าเรื่องราวของมาเรีย สเปนเซอร์ (รับบทโดย เซอร์ชา โรแนน) ครูประถมที่เหนื่อยล้า ซึ่งบังเอิญลักพาตัวและขังแดนนี่",
+    "rating": 5.5,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "5.5⭐",
+      "หนังปี 2025"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/4nhu80EmVQE",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/5V-KHqCmb_BDa"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103234",
+    "postId": "103234",
+    "originalUrl": "https://24-hdx.net/bad-apples-2025/"
+  },
+  {
+    "titleTh": "The Don’s Hired Muscle Stepmom (2026) แม่เลี้ยงจอมพลังมัดใจเจ้าพ่อ",
+    "titleEn": "The Don’s Hired Muscle Stepmom (2026) แม่เลี้ยงจอมพลังมัดใจเจ้าพ่อ",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/The-Dons-Hired-Muscle-Stepmom-2026-%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B9%80%E0%B8%A5%E0%B8%B5%E0%B9%89%E0%B8%A2%E0%B8%87%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%9E%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%A1%E0%B8%B1%E0%B8%94%E0%B9%83%E0%B8%88%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%9E%E0%B9%88%E0%B8%AD-e1792698857742.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/The-Dons-Hired-Muscle-Stepmom-2026-%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B9%80%E0%B8%A5%E0%B8%B5%E0%B9%89%E0%B8%A2%E0%B8%87%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%9E%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%A1%E0%B8%B1%E0%B8%94%E0%B9%83%E0%B8%88%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%9E%E0%B9%88%E0%B8%AD-e1792698857742.png",
+    "videoUrl": "https://weplayhls.xyz/embed/mjCJ_rIs-3RUK",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ The Don’s Hired Muscle Stepmom (2026) แม่เลี้ยงจอมพลังมัดใจเจ้าพ่อ ข้อตกลง: มีอาเซ็นสัญญาหนึ่งปีกับซามูเอล หัวหน้าแก๊งอาชญากรผู้ทรงอิทธิพล",
+    "rating": 7.1,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.1⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/zFuEFj-EzQ8",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/mjCJ_rIs-3RUK"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103236",
+    "postId": "103236",
+    "originalUrl": "https://24-hdx.net/the-dons-hired-muscle-stepmom-2026/"
+  },
+  {
+    "titleTh": "Household Waste Disposal Expert (2026) นักกำจัดขยะครัวเรือน",
+    "titleEn": "Household Waste Disposal Expert (2026) นักกำจัดขยะครัวเรือน",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Household-Waste-Disposal-Expert-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%81%E0%B8%B3%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%82%E0%B8%A2%E0%B8%B0%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B8%A7%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B8%99-e1792698830391.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Household-Waste-Disposal-Expert-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%81%E0%B8%B3%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%82%E0%B8%A2%E0%B8%B0%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B8%A7%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B8%99-e1792698830391.png",
+    "videoUrl": "https://weplayhls.xyz/embed/n_ufdbosr-j7t",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Household Waste Disposal Expert (2026) นักกำจัดขยะครัวเรือน เรื่องย่อ: ภายนอกแล้ว เอเลน่าดูเหมือนจะเป็นแม่บ้านธรรมดาๆ ที่เรียบร้อย แต่เบื้องหลัง",
+    "rating": 6.2,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "6.2⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/n_ufdbosr-j7t"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103235",
+    "postId": "103235",
+    "originalUrl": "https://24-hdx.net/household-waste-disposal-expert-2026/"
+  },
+  {
+    "titleTh": "Time Traveling Stylist (2026) ดีไซเนอร์ย้อนเวลา",
+    "titleEn": "Time Traveling Stylist (2026) ดีไซเนอร์ย้อนเวลา",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Time-Traveling-Stylist-2026-%E0%B8%94%E0%B8%B5%E0%B9%84%E0%B8%8B%E0%B9%80%E0%B8%99%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A2%E0%B9%89%E0%B8%AD%E0%B8%99%E0%B9%80%E0%B8%A7%E0%B8%A5%E0%B8%B2-e1792698928971.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Time-Traveling-Stylist-2026-%E0%B8%94%E0%B8%B5%E0%B9%84%E0%B8%8B%E0%B9%80%E0%B8%99%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A2%E0%B9%89%E0%B8%AD%E0%B8%99%E0%B9%80%E0%B8%A7%E0%B8%A5%E0%B8%B2-e1792698928971.png",
+    "videoUrl": "https://weplayhls.xyz/embed/9Dte-vCWR_Ywy",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Time Traveling Stylist (2026) ดีไซเนอร์ย้อนเวลา เป็นหนังสั้นแนวโรแมนติกเกี่ยวกับการเดินทางข้ามเวลา",
+    "rating": 3.8,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "3.8⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/Rj8gs8qu2Dg",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/9Dte-vCWR_Ywy"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103238",
+    "postId": "103238",
+    "originalUrl": "https://24-hdx.net/time-traveling-stylist-2026/"
+  },
+  {
+    "titleTh": "Therapy Done Right (2026) นักบำบัดนอกตำรา",
+    "titleEn": "Therapy Done Right (2026) นักบำบัดนอกตำรา",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Therapy-Done-Right-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%9A%E0%B8%B3%E0%B8%9A%E0%B8%B1%E0%B8%94%E0%B8%99%E0%B8%AD%E0%B8%81%E0%B8%95%E0%B8%B3%E0%B8%A3%E0%B8%B2-e1792595590271.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Therapy-Done-Right-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%9A%E0%B8%B3%E0%B8%9A%E0%B8%B1%E0%B8%94%E0%B8%99%E0%B8%AD%E0%B8%81%E0%B8%95%E0%B8%B3%E0%B8%A3%E0%B8%B2-e1792595590271.png",
+    "videoUrl": "https://weplayhls.xyz/embed/QCxU-NWJ8k_w1",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Therapy Done Right (2026) นักบำบัดนอกตำรา นักจิตวิเคราะห์ชื่อดังผู้ผิดหวังกับการบำบัดแบบดั้งเดิม เริ่มเข้าไปแทรกแซงชีวิตของคนไข้โดยไม่ให้ใครรู้",
+    "rating": 6.2,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "6.2⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/vZN90Dx2Ctk",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/QCxU-NWJ8k_w1"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103116",
+    "postId": "103116",
+    "originalUrl": "https://24-hdx.net/therapy-done-right-2026/"
+  },
+  {
+    "titleTh": "Seriously Single Too (2026) สาวโสดสนิทเหมือนกัน",
+    "titleEn": "Seriously Single Too (2026) สาวโสดสนิทเหมือนกัน",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Seriously-Single-Too-2026-%E0%B8%AA%E0%B8%B2%E0%B8%A7%E0%B9%82%E0%B8%AA%E0%B8%94%E0%B8%AA%E0%B8%99%E0%B8%B4%E0%B8%97%E0%B9%80%E0%B8%AB%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%99%E0%B8%81%E0%B8%B1%E0%B8%99-e1792595636362.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Seriously-Single-Too-2026-%E0%B8%AA%E0%B8%B2%E0%B8%A7%E0%B9%82%E0%B8%AA%E0%B8%94%E0%B8%AA%E0%B8%99%E0%B8%B4%E0%B8%97%E0%B9%80%E0%B8%AB%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%99%E0%B8%81%E0%B8%B1%E0%B8%99-e1792595636362.png",
+    "videoUrl": "https://weplayhls.xyz/embed/hqhaHP-7_uu8Z",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Seriously Single Too (2026) สาวโสดสนิทเหมือนกัน ดีเนโอและโนนี เพื่อนสนิทวางแผนที่จะไปปาร์ตี้ด้วยกัน",
+    "rating": 3.4,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "3.4⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/YnsY_9q7m6U",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/hqhaHP-7_uu8Z"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103114",
+    "postId": "103114",
+    "originalUrl": "https://24-hdx.net/seriously-single-too-2026/"
+  },
+  {
+    "titleTh": "The Silent Shock (2026) ขอโง่ต่อไม่ได้หรือไง",
+    "titleEn": "The Silent Shock (2026) ขอโง่ต่อไม่ได้หรือไง",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/The-Silent-Shock-2026-%E0%B8%82%E0%B8%AD%E0%B9%82%E0%B8%87%E0%B9%88%E0%B8%95%E0%B9%88%E0%B8%AD%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%AB%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B9%84%E0%B8%87-e1792595567596.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/The-Silent-Shock-2026-%E0%B8%82%E0%B8%AD%E0%B9%82%E0%B8%87%E0%B9%88%E0%B8%95%E0%B9%88%E0%B8%AD%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%AB%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B9%84%E0%B8%87-e1792595567596.png",
+    "videoUrl": "https://weplayhls.xyz/embed/4-sjpQI1UA_8y",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ The Silent Shock (2026) ขอโง่ต่อไม่ได้หรือไง นักจิตวิเคราะห์ชื่อดังผู้ผิดหวังกับการบำบัดแบบดั้งเดิม เริ่มเข้าไปแทรกแซงชีวิตของคนไข้โดยไม่ให้ใครรู้",
+    "rating": 7.2,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.2⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/wV62CYRfPCA",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/4-sjpQI1UA_8y"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103117",
+    "postId": "103117",
+    "originalUrl": "https://24-hdx.net/the-silent-shock-2026/"
+  },
+  {
+    "titleTh": "เดอะ เวท The Weight (2026)",
+    "titleEn": "เดอะ เวท The Weight (2026)",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B9%80%E0%B8%A7%E0%B8%97-The-Weight-2026-e1792595613493.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B9%80%E0%B8%A7%E0%B8%97-The-Weight-2026-e1792595613493.png",
+    "videoUrl": "https://weplayhls.xyz/embed/yhoT1-9i2_qTX",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ เดอะ เวท The Weight",
+    "rating": 6.9,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "6.9⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/7YpuMymmiJ8",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/yhoT1-9i2_qTX"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103115",
+    "postId": "103115",
+    "originalUrl": "https://24-hdx.net/the-weight-2026/"
+  },
+  {
+    "titleTh": "Love of Your Life (2026) ให้หัวใจได้รักอีกครั้ง",
+    "titleEn": "Love of Your Life (2026) ให้หัวใจได้รักอีกครั้ง",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Love-of-Your-Life-2026-%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B9%83%E0%B8%88%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%AD%E0%B8%B5%E0%B8%81%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B9%89%E0%B8%87-e1792595657542.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Love-of-Your-Life-2026-%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B9%83%E0%B8%88%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%AD%E0%B8%B5%E0%B8%81%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B9%89%E0%B8%87-e1792595657542.png",
+    "videoUrl": "https://weplayhls.xyz/embed/KlUyFI-nRF_Sf",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Love of Your Life (2026) ให้หัวใจได้รักอีกครั้ง มายา พยาบาลสาวฉลาดและมีอารมณ์ขัน ถูกดึงดูดเข้าสู่ความรักที่ลึกซึ้ง",
+    "rating": 6.9,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "6.9⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/3CfrxV2GyZ0",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/KlUyFI-nRF_Sf"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103113",
+    "postId": "103113",
+    "originalUrl": "https://24-hdx.net/love-of-your-life-2026/"
+  },
+  {
+    "titleTh": "ล้างมือให้สะอาด Clean Hands (2026)",
+    "titleEn": "ล้างมือให้สะอาด Clean Hands (2026)",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%A5%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%AA%E0%B8%B0%E0%B8%AD%E0%B8%B2%E0%B8%94-Clean-Hands-2026-e1792595677600.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%A5%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%AA%E0%B8%B0%E0%B8%AD%E0%B8%B2%E0%B8%94-Clean-Hands-2026-e1792595677600.png",
+    "videoUrl": "https://weplayhls.xyz/embed/J5_y-fMBbx18t",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ ล้างมือให้สะอาด Clean Hands เรื่องนี้บอกเล่าเรื่องราวที่เกิดขึ้นในชีวิตจริงของเควิน",
+    "rating": 6.0,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "6.0⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/ym6pyc4r3xc",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/J5_y-fMBbx18t"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103112",
+    "postId": "103112",
+    "originalUrl": "https://24-hdx.net/clean-hands-2026/"
+  },
+  {
+    "titleTh": "Hot Wheels Let’s Race Attack of the T Rex (2026) ซิ่งสุดใจให้ถึงฝัน!",
+    "titleEn": "Hot Wheels Let’s Race Attack of the T-Rex (2026) ซิ่งสุดใจให้ถึงฝัน!",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Hot-Wheels-Lets-Race-Attack-of-the-T-Rex-2026-%E0%B8%8B%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B9%83%E0%B8%88%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%96%E0%B8%B6%E0%B8%87%E0%B8%9D%E0%B8%B1%E0%B8%99-e1792595699364.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Hot-Wheels-Lets-Race-Attack-of-the-T-Rex-2026-%E0%B8%8B%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B9%83%E0%B8%88%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%96%E0%B8%B6%E0%B8%87%E0%B8%9D%E0%B8%B1%E0%B8%99-e1792595699364.png",
+    "videoUrl": "https://weplayhls.xyz/embed/2Tl-oIJ7_sQkp",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Hot Wheels Let’s Race Attack of the T-Rex (2026) ซิ่งสุดใจให้ถึงฝัน! ทีเร็กซ์ยักษ์เริ่มตื่นขึ้นมาใต้โรงจอดรถ Ultimate Garage และคุกคามเมือง Hot",
+    "rating": 7.5,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.5⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/EnDez_YpcHY",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/2Tl-oIJ7_sQkp"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103111",
+    "postId": "103111",
+    "originalUrl": "https://24-hdx.net/hot-wheels-lets-race-attack-of-the-t-rex-2026/"
+  },
+  {
+    "titleTh": "Lego Friends Heartlake the Musical (2026) เลโก้ เฟรนส์ ฮาร์ทเลค เดอะมิวสิคัล",
+    "titleEn": "Lego Friends Heartlake the Musical (2026) เลโก้ เฟรนส์ ฮาร์ทเลค เดอะมิวสิคัล",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Lego-Friends-Heartlake-the-Musical-2026-%E0%B9%80%E0%B8%A5%E0%B9%82%E0%B8%81%E0%B9%89-%E0%B9%80%E0%B8%9F%E0%B8%A3%E0%B8%99%E0%B8%AA%E0%B9%8C-%E0%B8%AE%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%97%E0%B9%80%E0%B8%A5%E0%B8%84-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%B4%E0%B8%A7%E0%B8%AA%E0%B8%B4%E0%B8%84%E0%B8%B1%E0%B8%A5-e1792512464496.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Lego-Friends-Heartlake-the-Musical-2026-%E0%B9%80%E0%B8%A5%E0%B9%82%E0%B8%81%E0%B9%89-%E0%B9%80%E0%B8%9F%E0%B8%A3%E0%B8%99%E0%B8%AA%E0%B9%8C-%E0%B8%AE%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%97%E0%B9%80%E0%B8%A5%E0%B8%84-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%B4%E0%B8%A7%E0%B8%AA%E0%B8%B4%E0%B8%84%E0%B8%B1%E0%B8%A5-e1792512464496.png",
+    "videoUrl": "https://weplayhls.xyz/embed/T-vTDOT5A_DUn",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Lego Friends Heartlake the Musical (2026) เลโก้ เฟรนส์ ฮาร์ทเลค เดอะมิวสิคัล เรื่องราวเล่าถึงเด็กหญิงคนหนึ่งที่สร้างโลกขึ้นมาจากตัวต่อเลโก้",
+    "rating": 8.2,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "8.2⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/sHOPsEww7yg",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/T-vTDOT5A_DUn"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103036",
+    "postId": "103036",
+    "originalUrl": "https://24-hdx.net/lego-friends-heartlake-the-musical-2026/"
+  },
+  {
+    "titleTh": "Runner (2026) พี่บึ้ก…โคตรคน ชนนรก",
+    "titleEn": "Runner (2026) พี่บึ้ก…โคตรคน ชนนรก",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Runner-2026-%E0%B8%9E%E0%B8%B5%E0%B9%88%E0%B8%9A%E0%B8%B6%E0%B9%89%E0%B8%81%E2%80%A6%E0%B9%82%E0%B8%84%E0%B8%95%E0%B8%A3%E0%B8%84%E0%B8%99-%E0%B8%8A%E0%B8%99%E0%B8%99%E0%B8%A3%E0%B8%81-e1792512498137.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Runner-2026-%E0%B8%9E%E0%B8%B5%E0%B9%88%E0%B8%9A%E0%B8%B6%E0%B9%89%E0%B8%81%E2%80%A6%E0%B9%82%E0%B8%84%E0%B8%95%E0%B8%A3%E0%B8%84%E0%B8%99-%E0%B8%8A%E0%B8%99%E0%B8%99%E0%B8%A3%E0%B8%81-e1792512498137.png",
+    "videoUrl": "https://weplayhls.xyz/embed/qT1-FwH_u0ADD",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Runner (2026) พี่บึ้ก…โคตรคน ชนนรก ที่กองทหารและคู่หูที่เล่าเรื่องราวของเขาที่มาถึงเป้าหมายของแก๊งค้ายาสีแดงมีการเร่งดำเนินการดำเนินการต่างๆ",
+    "rating": 6.5,
+    "genres": [
+      "ยอดนิยม 2026",
+      "24HDX",
+      "พากย์ไทย",
+      "6.5⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/NYRmqfxTS7E",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/qT1-FwH_u0ADD"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103038",
+    "postId": "103038",
+    "originalUrl": "https://24-hdx.net/runner-2026/"
+  },
+  {
+    "titleTh": "เดอะ สตรอม The Storm (2026)",
+    "titleEn": "เดอะ สตรอม The Storm (2026)",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%AA%E0%B8%95%E0%B8%A3%E0%B8%AD%E0%B8%A1-The-Storm-2026-e1792512534896.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%AA%E0%B8%95%E0%B8%A3%E0%B8%AD%E0%B8%A1-The-Storm-2026-e1792512534896.png",
+    "videoUrl": "https://weplayhls.xyz/embed/Hn_1OY-nOZOT5",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ เดอะ สตรอม The Storm เมื่อพายุพัดกระหน่ำจนทำให้เพื่อนเก่าสมัยมหาวิทยาลัยติดอยู่ที่รีสอร์ตหรู",
+    "rating": 5.2,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "5.2⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/Zfb-62tjT_Y",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/Hn_1OY-nOZOT5"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103040",
+    "postId": "103040",
+    "originalUrl": "https://24-hdx.net/the-storm-2026/"
+  },
+  {
+    "titleTh": "Norm The Tale of Norm MacDonald (2026) นอร์ม เรื่องเล่าของนอร์ม แม็คโดนัลด์",
+    "titleEn": "Norm The Tale of Norm MacDonald (2026) นอร์ม เรื่องเล่าของนอร์ม แม็คโดนัลด์",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Norm-The-Tale-of-Norm-MacDonald-2026-%E0%B8%99%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A1-%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A5%E0%B9%88%E0%B8%B2%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%99%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A1-%E0%B9%81%E0%B8%A1%E0%B9%87%E0%B8%84%E0%B9%82%E0%B8%94%E0%B8%99%E0%B8%B1%E0%B8%A5%E0%B8%94%E0%B9%8C-e1792512652124.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Norm-The-Tale-of-Norm-MacDonald-2026-%E0%B8%99%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A1-%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A5%E0%B9%88%E0%B8%B2%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%99%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A1-%E0%B9%81%E0%B8%A1%E0%B9%87%E0%B8%84%E0%B9%82%E0%B8%94%E0%B8%99%E0%B8%B1%E0%B8%A5%E0%B8%94%E0%B9%8C-e1792512652124.png",
+    "videoUrl": "https://weplayhls.xyz/embed/mV3_vvG0n-Ixj",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Norm The Tale of Norm MacDonald (2026) นอร์ม เรื่องเล่าของนอร์ม แม็คโดนัลด์ สารคดีของ Judd Apatow เกี่ยวกับ Norm Macdonald ใช้ฟุตเทจจากคลังภาพ",
+    "rating": 8.0,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "8.0⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/dIBNCBAzBos",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/mV3_vvG0n-Ixj"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103042",
+    "postId": "103042",
+    "originalUrl": "https://24-hdx.net/norm-the-tale-of-norm-macdonald-2026/"
+  },
+  {
+    "titleTh": "ดัท ดอท Dutdot (2026)",
+    "titleEn": "ดัท ดอท Dutdot (2026)",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%94%E0%B8%B1%E0%B8%97-%E0%B8%94%E0%B8%AD%E0%B8%97-Dutdot-2026-e1792512617308.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%94%E0%B8%B1%E0%B8%97-%E0%B8%94%E0%B8%AD%E0%B8%97-Dutdot-2026-e1792512617308.png",
+    "videoUrl": "https://weplayhls.xyz/embed/6y-CygJ1_3dtX",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Dutdot รักแรกพบและความหลงใหล: เธอตกหลุมรักช่างสักของเธออย่างรวดเร็ว นำพาเธอไปสู่การเดินทางอันน่าตื่นเต้นของความรักครั้งแรก ความใกล้ชิด",
+    "rating": 4.0,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "4.0⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/v6feiF3iEZA",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/6y-CygJ1_3dtX"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103043",
+    "postId": "103043",
+    "originalUrl": "https://24-hdx.net/dutdot-2026/"
+  },
+  {
+    "titleTh": "เทนซิง Tenzing (2026)",
+    "titleEn": "เทนซิง Tenzing (2026)",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%97%E0%B8%99%E0%B8%8B%E0%B8%B4%E0%B8%87-Tenzing-2026-e1792416129885.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%97%E0%B8%99%E0%B8%8B%E0%B8%B4%E0%B8%87-Tenzing-2026-e1792416129885.png",
+    "videoUrl": "https://weplayhls.xyz/embed/YN_JPntJfX-NB",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ เทนซิง Tenzing “เทนซิง” สร้างจากเรื่องจริง เล่าเรื่องราวที่ไม่ค่อยมีใครรู้จักของเทนซิง นอร์เกย์ นักปีนเขาชาวหิมาลัยผู้มากความสามารถ",
+    "rating": 7.7,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.7⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/KkYCY5YR12U",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/YN_JPntJfX-NB"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102961",
+    "postId": "102961",
+    "originalUrl": "https://24-hdx.net/tenzing-2026/"
+  },
+  {
+    "titleTh": "Digger (2026) ดิกเกอร์",
+    "titleEn": "Digger (2026) ดิกเกอร์",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Digger-2026-%E0%B8%94%E0%B8%B4%E0%B8%81%E0%B9%80%E0%B8%81%E0%B8%AD%E0%B8%A3%E0%B9%8C-e1792418346454.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Digger-2026-%E0%B8%94%E0%B8%B4%E0%B8%81%E0%B9%80%E0%B8%81%E0%B8%AD%E0%B8%A3%E0%B9%8C-e1792418346454.png",
+    "videoUrl": "https://weplayhls.xyz/embed/G-1yYG_TRWsnX",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Digger (2026) ดิกเกอร์ ชายผู้ทรงอำนาจที่สุดในโลกเริ่มภารกิจสุดกำลังเพื่อพิสูจน์ว่าตนเองคือผู้กอบกู้มวลมนุษยชาติ",
+    "rating": 7.7,
+    "genres": [
+      "ยอดนิยม 2026",
+      "24HDX",
+      "พากย์ไทย",
+      "7.7⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/job8V254NAE",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/G-1yYG_TRWsnX"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102957",
+    "postId": "102957",
+    "originalUrl": "https://24-hdx.net/digger-2026/"
+  },
+  {
+    "titleTh": "The Last Mecha Tempest (2026) เทมเพสต์ หุ่นรบสุดท้าย",
+    "titleEn": "The Last Mecha Tempest (2026) เทมเพสต์ หุ่นรบสุดท้าย",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/The-Last-Mecha-Tempest-2026-%E0%B9%80%E0%B8%97%E0%B8%A1%E0%B9%80%E0%B8%9E%E0%B8%AA%E0%B8%95%E0%B9%8C-%E0%B8%AB%E0%B8%B8%E0%B9%88%E0%B8%99%E0%B8%A3%E0%B8%9A%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B8%97%E0%B9%89%E0%B8%B2%E0%B8%A2-e1792418521387.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/The-Last-Mecha-Tempest-2026-%E0%B9%80%E0%B8%97%E0%B8%A1%E0%B9%80%E0%B8%9E%E0%B8%AA%E0%B8%95%E0%B9%8C-%E0%B8%AB%E0%B8%B8%E0%B9%88%E0%B8%99%E0%B8%A3%E0%B8%9A%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B8%97%E0%B9%89%E0%B8%B2%E0%B8%A2-e1792418521387.png",
+    "videoUrl": "https://weplayhls.xyz/embed/YzX_1hq-Jxnoy",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ The Last Mecha Tempest (2026) เทมเพสต์ หุ่นรบสุดท้าย เป็นภาพยนตร์ดราม่าไซไฟสุดเข้มข้นที่เล่าเรื่องราวของโคลท์ ธอร์น",
+    "rating": 6.8,
+    "genres": [
+      "ยอดนิยม 2026",
+      "24HDX",
+      "พากย์ไทย",
+      "6.8⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/aAqTsAFZeL0",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/YzX_1hq-Jxnoy"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102955",
+    "postId": "102955",
+    "originalUrl": "https://24-hdx.net/the-last-mecha-tempest-2026/"
+  },
+  {
+    "titleTh": "Definitely Not The Dragon God (2026) ปริศนาสายเลือดมังกร",
+    "titleEn": "Definitely Not The Dragon God (2026) ปริศนาสายเลือดมังกร",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Definitely-Not-The-Dragon-God-2026-%E0%B8%9B%E0%B8%A3%E0%B8%B4%E0%B8%A8%E0%B8%99%E0%B8%B2%E0%B8%AA%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%A5%E0%B8%B7%E0%B8%AD%E0%B8%94%E0%B8%A1%E0%B8%B1%E0%B8%87%E0%B8%81%E0%B8%A3-e1792418586311.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Definitely-Not-The-Dragon-God-2026-%E0%B8%9B%E0%B8%A3%E0%B8%B4%E0%B8%A8%E0%B8%99%E0%B8%B2%E0%B8%AA%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%A5%E0%B8%B7%E0%B8%AD%E0%B8%94%E0%B8%A1%E0%B8%B1%E0%B8%87%E0%B8%81%E0%B8%A3-e1792418586311.png",
+    "videoUrl": "https://weplayhls.xyz/embed/vR-z7_Za2k6Rl",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Definitely Not The Dragon God (2026) ปริศนาสายเลือดมังกร อาริสใช้ชีวิตเป็นผู้รับใช้ที่ต่ำต้อยที่สุดของสถาบัน",
+    "rating": 7.1,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.1⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/LuPcqhNQQnQ",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/vR-z7_Za2k6Rl"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102959",
+    "postId": "102959",
+    "originalUrl": "https://24-hdx.net/definitely-not-the-dragon-god-2026/"
+  },
+  {
+    "titleTh": "The Weak Ice Wolf Girl Who Became Dragon Queen (2026) ราชินีหมาป่าน้ำแข็ง",
+    "titleEn": "The Weak Ice Wolf Girl Who Became Dragon Queen (2026) ราชินีหมาป่าน้ำแข็ง",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/The-Weak-Ice-Wolf-Girl-Who-Became-Dragon-Queen-2026-%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%B4%E0%B8%99%E0%B8%B5%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%9B%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B9%81%E0%B8%82%E0%B9%87%E0%B8%87-e1792418622218.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/The-Weak-Ice-Wolf-Girl-Who-Became-Dragon-Queen-2026-%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%B4%E0%B8%99%E0%B8%B5%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%9B%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B9%81%E0%B8%82%E0%B9%87%E0%B8%87-e1792418622218.png",
+    "videoUrl": "https://weplayhls.xyz/embed/l_w-f1A64O3Rv",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ The Weak Ice Wolf Girl Who Became Dragon Queen (2026) ราชินีหมาป่าน้ำแข็ง หลังจากที่เผ่าหมาป่ากำจัดเผ่ามังกรและเข้ายึดครองอาณาจักรได้แล้ว",
+    "rating": 7.5,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.5⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/dAuCWhqe0cg",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/l_w-f1A64O3Rv"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102965",
+    "postId": "102965",
+    "originalUrl": "https://24-hdx.net/the-weak-ice-wolf-girl-who-became-dragon-queen-2026/"
+  },
+  {
+    "titleTh": "The Boss Who Lost His Shield (2026) วันที่เขา เสียเธอไป",
+    "titleEn": "The Boss Who Lost His Shield (2026) วันที่เขา เสียเธอไป",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/The-Boss-Who-Lost-His-Shield-2026-%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%80%E0%B8%82%E0%B8%B2-%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B8%A2%E0%B9%80%E0%B8%98%E0%B8%AD%E0%B9%84%E0%B8%9B-e1792418661933.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/The-Boss-Who-Lost-His-Shield-2026-%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%80%E0%B8%82%E0%B8%B2-%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B8%A2%E0%B9%80%E0%B8%98%E0%B8%AD%E0%B9%84%E0%B8%9B-e1792418661933.png",
+    "videoUrl": "https://weplayhls.xyz/embed/iHa-u2A0a_9Us",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ The Boss Who Lost His Shield (2026) วันที่เขา เสียเธอไป",
+    "rating": 7.4,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.4⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/yCJe876yimM",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/iHa-u2A0a_9Us"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102967",
+    "postId": "102967",
+    "originalUrl": "https://24-hdx.net/the-boss-who-lost-his-shield-2026/"
+  },
+  {
+    "titleTh": "The Mortal I Married Made Heaven Bow (2026) สามีมนุษย์ ผู้ทำสวรรค์สยบ",
+    "titleEn": "The Mortal I Married Made Heaven Bow (2026) สามีมนุษย์ ผู้ทำสวรรค์สยบ",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/The-Mortal-I-Married-Made-Heaven-Bow-2026-%E0%B8%AA%E0%B8%B2%E0%B8%A1%E0%B8%B5%E0%B8%A1%E0%B8%99%E0%B8%B8%E0%B8%A9%E0%B8%A2%E0%B9%8C-%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%97%E0%B8%B3%E0%B8%AA%E0%B8%A7%E0%B8%A3%E0%B8%A3%E0%B8%84%E0%B9%8C%E0%B8%AA%E0%B8%A2%E0%B8%9A-e1792418698292.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/The-Mortal-I-Married-Made-Heaven-Bow-2026-%E0%B8%AA%E0%B8%B2%E0%B8%A1%E0%B8%B5%E0%B8%A1%E0%B8%99%E0%B8%B8%E0%B8%A9%E0%B8%A2%E0%B9%8C-%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%97%E0%B8%B3%E0%B8%AA%E0%B8%A7%E0%B8%A3%E0%B8%A3%E0%B8%84%E0%B9%8C%E0%B8%AA%E0%B8%A2%E0%B8%9A-e1792418698292.png",
+    "videoUrl": "https://weplayhls.xyz/embed/X-2OXv_WHh3YY",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ The Mortal I Married Made Heaven Bow (2026) สามีมนุษย์ ผู้ทำสวรรค์สยบ",
+    "rating": 7.3,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.3⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/08wDLfYznbc",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/X-2OXv_WHh3YY"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102969",
+    "postId": "102969",
+    "originalUrl": "https://24-hdx.net/the-mortal-i-married-made-heaven-bow-2026/"
+  },
+  {
+    "titleTh": "I Am the Hidden Boss (2026) นักสู้กู้สังเวียน",
+    "titleEn": "I Am the Hidden Boss (2026) นักสู้กู้สังเวียน",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/I-Am-the-Hidden-Boss-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%AA%E0%B8%B9%E0%B9%89%E0%B8%81%E0%B8%B9%E0%B9%89%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%A7%E0%B8%B5%E0%B8%A2%E0%B8%99-e1792418738755.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/I-Am-the-Hidden-Boss-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%AA%E0%B8%B9%E0%B9%89%E0%B8%81%E0%B8%B9%E0%B9%89%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%A7%E0%B8%B5%E0%B8%A2%E0%B8%99-e1792418738755.png",
+    "videoUrl": "https://weplayhls.xyz/embed/B-B84sC_cUT7i",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ I Am the Hidden Boss (2026) นักสู้กู้สังเวียน การเปิดเผยและการแก้แค้น: เพ็กกี้ปล่อยให้ตัวร้ายเผยความโหดร้ายและความเย่อหยิ่งของตนเองออกมาอย่างเงียบๆ",
+    "rating": 7.2,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.2⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/OtGOXyqh4L4",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/B-B84sC_cUT7i"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102971",
+    "postId": "102971",
+    "originalUrl": "https://24-hdx.net/i-am-the-hidden-boss-2026/"
+  },
+  {
+    "titleTh": "street fighter 2026 สตรีทไฟท์เตอร์",
+    "titleEn": "street fighter 2026 สตรีทไฟท์เตอร์",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/street-fighter-2026-%E0%B8%AA%E0%B8%95%E0%B8%A3%E0%B8%B5%E0%B8%97%E0%B9%84%E0%B8%9F%E0%B8%97%E0%B9%8C%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C-e1792420026234.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/street-fighter-2026-%E0%B8%AA%E0%B8%95%E0%B8%A3%E0%B8%B5%E0%B8%97%E0%B9%84%E0%B8%9F%E0%B8%97%E0%B9%8C%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C-e1792420026234.png",
+    "videoUrl": "https://weplayhls.xyz/embed/X1bKg_O-afrtI",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ street fighter 2026 สตรีทไฟท์เตอร์ ริวและเคน สองนักสู้จาก Street Fighter กลับมาพบกันอีกครั้งเมื่อชุนลี่ชักชวนพวกเขาเข้าร่วมการแข่งขัน World Warrior",
+    "rating": 6.0,
+    "genres": [
+      "ยอดนิยม 2026",
+      "24HDX",
+      "พากย์ไทย",
+      "6.0⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/U6sbm1OaJb8",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/X1bKg_O-afrtI"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103010",
+    "postId": "103010",
+    "originalUrl": "https://24-hdx.net/street-fighter-2026/"
+  },
+  {
+    "titleTh": "Madam Commander The Captain Surrenders (2026) ผู้การหญิง กัปตันขอยอมแพ้",
+    "titleEn": "Madam Commander The Captain Surrenders (2026) ผู้การหญิง กัปตันขอยอมแพ้",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Madam-Commander-The-Captain-Surrenders-2026-%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AB%E0%B8%8D%E0%B8%B4%E0%B8%87-%E0%B8%81%E0%B8%B1%E0%B8%9B%E0%B8%95%E0%B8%B1%E0%B8%99%E0%B8%82%E0%B8%AD%E0%B8%A2%E0%B8%AD%E0%B8%A1%E0%B9%81%E0%B8%9E%E0%B9%89-e1792418779804.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Madam-Commander-The-Captain-Surrenders-2026-%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AB%E0%B8%8D%E0%B8%B4%E0%B8%87-%E0%B8%81%E0%B8%B1%E0%B8%9B%E0%B8%95%E0%B8%B1%E0%B8%99%E0%B8%82%E0%B8%AD%E0%B8%A2%E0%B8%AD%E0%B8%A1%E0%B9%81%E0%B8%9E%E0%B9%89-e1792418779804.png",
+    "videoUrl": "https://weplayhls.xyz/embed/n5-tDI_2UQjhO",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Madam Commander The Captain Surrenders (2026) ผู้การหญิง กัปตันขอยอมแพ้ เฟลลา อดีตนักบินกองทัพอากาศ",
+    "rating": 7.2,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.2⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/kJ4gqou6NZo",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/n5-tDI_2UQjhO"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102973",
+    "postId": "102973",
+    "originalUrl": "https://24-hdx.net/madam-commander-the-captain-surrenders-2026/"
+  },
+  {
+    "titleTh": "Our Linked Senses (2026) สัมผัสเชื่อมสองเรา",
+    "titleEn": "Our Linked Senses (2026) สัมผัสเชื่อมสองเรา",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Our-Linked-Senses-2026-%E0%B8%AA%E0%B8%B1%E0%B8%A1%E0%B8%9C%E0%B8%B1%E0%B8%AA%E0%B9%80%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A1%E0%B8%AA%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B2-e1792418812219.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Our-Linked-Senses-2026-%E0%B8%AA%E0%B8%B1%E0%B8%A1%E0%B8%9C%E0%B8%B1%E0%B8%AA%E0%B9%80%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A1%E0%B8%AA%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B2-e1792418812219.png",
+    "videoUrl": "https://weplayhls.xyz/embed/jOmUlZ_P-JUyi",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Our Linked Senses (2026) สัมผัสเชื่อมสองเรา จาก Focus Features และ Working Title สู่ภาพยนตร์ที่น่าหลงใหลซึ่งดัดแปลงมาจากนวนิยายเรื่อง Sense and",
+    "rating": 7.1,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.1⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/e3VCRfsbjDM",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/jOmUlZ_P-JUyi"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102975",
+    "postId": "102975",
+    "originalUrl": "https://24-hdx.net/our-linked-senses-2026/"
+  },
+  {
+    "titleTh": "The Zero Talent Nanny Raised Beast Kings (2026) สู้สุดใจเพื่ออสูรน้อยทั้งห้า",
+    "titleEn": "The Zero Talent Nanny Raised Beast Kings (2026) สู้สุดใจเพื่ออสูรน้อยทั้งห้า",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/The-Zero-Talent-Nanny-Raised-Beast-Kings-2026-%E0%B8%AA%E0%B8%B9%E0%B9%89%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B9%83%E0%B8%88%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%AD%E0%B8%AA%E0%B8%B9%E0%B8%A3%E0%B8%99%E0%B9%89%E0%B8%AD%E0%B8%A2%E0%B8%97%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B8%AB%E0%B9%89%E0%B8%B2-e1792170831863.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/The-Zero-Talent-Nanny-Raised-Beast-Kings-2026-%E0%B8%AA%E0%B8%B9%E0%B9%89%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B9%83%E0%B8%88%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%AD%E0%B8%AA%E0%B8%B9%E0%B8%A3%E0%B8%99%E0%B9%89%E0%B8%AD%E0%B8%A2%E0%B8%97%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B8%AB%E0%B9%89%E0%B8%B2-e1792170831863.png",
+    "videoUrl": "https://weplayhls.xyz/embed/D-g_aT3NhIF7n",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ The Zero Talent Nanny Raised Beast Kings สู้สุดใจเพื่ออสูรน้อยทั้งห้า เรื่องย่อ: เรื่องราวติดตามชีวิตของมีอา ฮาร์เปอร์",
+    "rating": 7.5,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.5⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/dNw0owVJOcI",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/D-g_aT3NhIF7n"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102925",
+    "postId": "102925",
+    "originalUrl": "https://24-hdx.net/the-zero-talent-nanny-raised-beast-kings/"
+  },
+  {
+    "titleTh": "The Charming Beast Tamer (2026) นักฝึกอสูรเสน่ห์ล้น",
+    "titleEn": "The Charming Beast Tamer (2026) นักฝึกอสูรเสน่ห์ล้น",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/The-Charming-Beast-Tamer-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%9D%E0%B8%B6%E0%B8%81%E0%B8%AD%E0%B8%AA%E0%B8%B9%E0%B8%A3%E0%B9%80%E0%B8%AA%E0%B8%99%E0%B9%88%E0%B8%AB%E0%B9%8C%E0%B8%A5%E0%B9%89%E0%B8%99-e1792170773297.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/The-Charming-Beast-Tamer-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%9D%E0%B8%B6%E0%B8%81%E0%B8%AD%E0%B8%AA%E0%B8%B9%E0%B8%A3%E0%B9%80%E0%B8%AA%E0%B8%99%E0%B9%88%E0%B8%AB%E0%B9%8C%E0%B8%A5%E0%B9%89%E0%B8%99-e1792170773297.png",
+    "videoUrl": "https://weplayhls.xyz/embed/nbOpR_DI1-P2d",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ The Charming Beast Tamer นักฝึกอสูรเสน่ห์ล้น เรื่องย่อ: เรน นักฝึกสัตว์อสูร ถูกขับออกจากกลุ่มของเหล่าฮีโร่ เพราะพวกเขาเห็นว่าทักษะของเขาอ่อนแอ",
+    "rating": 7.4,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.4⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/hPmO5vPMC8M",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/nbOpR_DI1-P2d"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102924",
+    "postId": "102924",
+    "originalUrl": "https://24-hdx.net/the-charming-beast-tamer-2026/"
+  },
+  {
+    "titleTh": "บัดดี้ Buddy (2026)",
+    "titleEn": "บัดดี้ Buddy (2026)",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%9A%E0%B8%B1%E0%B8%94%E0%B8%94%E0%B8%B5%E0%B9%89-Buddy-2026-e1792170716717.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%9A%E0%B8%B1%E0%B8%94%E0%B8%94%E0%B8%B5%E0%B9%89-Buddy-2026-e1792170716717.png",
+    "videoUrl": "https://weplayhls.xyz/embed/XDVqN_eJIx-hs",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ บัดดี้ Buddy เด็กหญิงผู้กล้าหาญและเพื่อนๆ ของเธอต้องหนีออกจากรายการโทรทัศน์สำหรับเด็กรายการหนึ่ง",
+    "rating": 7.2,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.2⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/i4wFMteQwWY",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/XDVqN_eJIx-hs"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102923",
+    "postId": "102923",
+    "originalUrl": "https://24-hdx.net/buddy-2026/"
+  },
+  {
+    "titleTh": "Khlung (2026) คลึง ( )",
+    "titleEn": "Khlung (2026) คลึง ตอนที่ 1-8 (เต็มเรื่อง)",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-107718.jpg",
+    "backdrop": "images/clean_posters/wow-107718.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/1d531eb762dee09ce7afd8f29b787c28",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ไทย Khlung (2026) คลึง นางเอกหญิงสาวที่พยายามใช้ชีวิตต่อหลังสูญเสียครอบครัวต้องกลับมาเผชิญหน้ากับตงหยางชายผู้เชื่อมโยงกับเหตุการณ์ใน",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ละครไทย",
+      "ละครไทย ย้อนหลัง",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 8 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/1d531eb762dee09ce7afd8f29b787c28",
+      "2": "https://getplay-cdn.com/embed/b428d6f61bcf78075d6fca14731536ac",
+      "3": "https://getplay-cdn.com/embed/7fc8eb73ea2ec1e5eb52e889a9a3d225",
+      "4": "https://getplay-cdn.com/embed/8afa5b015e911bbc50e557b02a0a8221",
+      "5": "https://getplay-cdn.com/embed/783da2aef0303687ac66a0934810d17b",
+      "6": "https://getplay-cdn.com/embed/d45732288b9e1f0d62c21d2feb697d7b",
+      "7": "https://getplay-cdn.com/embed/cb451a1cdbda0944f006e087ea82d69f",
+      "8": "https://getplay-cdn.com/embed/9eccbe4288281fce9fc5dd0f81acbc85"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-107718",
+    "postId": "107718",
+    "originalUrl": "https://wow-drama.com/khlung-2026/"
+  },
+  {
+    "titleTh": "VisionQuest วิกฤตวิชั่น (2026)",
+    "titleEn": "VisionQuest วิกฤตวิชั่น (2026) พากย์ไทย EP.1-8",
+    "year": 2026,
+    "poster": "images/clean_posters/gs-134058.jpg",
+    "backdrop": "images/clean_posters/gs-134058.jpg",
+    "videoUrl": "https://torbo007.com/embed/ca1d6ee9488c56827c7d4f17b7027dcd",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ-วิกฤตวิชั่น👥🖤\r\n เรื่องราวหลังจากได้รับการประกอบร่างขึ้นมาใหม่ วิชั่น หรือ ไวต์วิชั่น (White Vision) ต้องใช้ชีวิตหลบซ่อนจากผู้ที่ต้องการจับตัวเขาไปเป็นอาวุธ ท่ามกลางความทรงจำที่ยังหลงเหลืออยู่ เขาพยายามค้นหาคำตอบว่าตัวเองเป็นใคร และควรมีชีวิตอยู่ต่อไปเพื่อจุดประสงค์ใด วิชั่นจึงหันไปสำรวจระบบปัญญาประดิษฐ์ที่ฝังอยู่ภายในตัวเอง ไม่ว่าจะเป็น F.R.I.D.A.Y., E.D.I.T.H. และ J.A.R.V.I.S. รวมถึงอัลตรอน (Ultron) ศัตรูเก่าที่เต็มไปด้วยความอันตราย แต่ชีวิตที่เคยสงบกลับพังทลาย เมื่อมีค่าหัวถูกตั้งขึ้นเพื่อตามล่าตัวเขา วิชั่นจึงต้องหลบหนีไปพร้อมกับโทมัส เชพเพิร์ด (Thomas Shepherd) เด็กหนุ่มปริศนาที่อาจเกี่ยวข้องกับทอมมี่ ลูกชายของเขาในอดีต ระหว่างการเดินทาง วิชั่นต้องเผชิญหน้ากับความจริงเกี่ยวกับตัวตนของตัวเอง พร้อมต่อสู้กับอิทธิพลของอัลตรอนที่อาจเปลี่ยนแปลงความคิดและการตัดสินใจของเขาไปตลอดกาล การเดินทางครั้งนี้จึงไม่ใช่เพียงการเอาชีวิตรอดจากผู้ไล่ล่า แต่เป็นการค้นหาความหมายของการมีชีวิต ความทรงจำ และความเป็นมนุษย์ ท่ามกลางปริศนาที่อาจเชื่อมโยงเขากับครอบครัวที่สูญเสียไป วิชั่นจะสามารถค้นพบตัวตนที่แท้จริงของตัวเองได้หรือไม่ ต้องติดตามในซีรี่ย์ซูเปอร์ฮีโร่จาก Marvel\r\n",
+    "rating": 8.8,
+    "genres": [
+      "ดูซีรี่ย์พากย์ไทย",
+      "ซีรีส์แนะนำใหม่ 2026",
+      "พากย์ไทย"
+    ],
+    "duration": "ซีรีส์ 8 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "GOSERIES4K",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8"
+    ],
+    "episodeUrls": {
+      "1": "https://torbo007.com/embed/ca1d6ee9488c56827c7d4f17b7027dcd",
+      "2": "https://torbo007.com/embed/9cb1ebdb19e7c18c02645aad26bad93d",
+      "3": "https://torbo007.com/embed/2005d31f5ab5a0efd0f16a2c5869b7ae",
+      "4": "https://torbo007.com/embed/b8a34314c9efbc8a5acab5f9ac5eba73",
+      "5": "https://torbo007.com/embed/079ef5d998ac182f648e42f30a96948c",
+      "6": "https://torbo007.com/embed/7cf7550bca4b2b7325e0b97b1ec4a49d",
+      "7": "https://torbo007.com/embed/0a1a8042fef0dd7a3cc6af8c6e2d0ac3",
+      "8": "https://torbo007.com/embed/11bc7540cfc9e3dc1d892c902c558e28"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "gs-134058",
+    "postId": "134058",
+    "originalUrl": "https://goseries4k.com/visionquest/"
+  },
+  {
+    "titleTh": "Onslaught แม่คลั่ง ล้างหน่วยนรก (2026)",
+    "titleEn": "Onslaught แม่คลั่ง ล้างหน่วยนรก (2026)",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Onslaught-%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B9%88%E0%B8%87-%E0%B8%A5%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%AB%E0%B8%99%E0%B9%88%E0%B8%A7%E0%B8%A2%E0%B8%99%E0%B8%A3%E0%B8%81-2026-e1792091985902.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Onslaught-%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B9%88%E0%B8%87-%E0%B8%A5%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%AB%E0%B8%99%E0%B9%88%E0%B8%A7%E0%B8%A2%E0%B8%99%E0%B8%A3%E0%B8%81-2026-e1792091985902.png",
+    "videoUrl": "https://weplayhls.xyz/embed/Zi-8kTnX8J_h3",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Onslaught แม่คลั่ง ล้างหน่วยนรก เมื่อหน่วยทหารสุดยอดที่ได้รับการดัดแปลงพันธุกรรมหลุดออกมาอาละวาดในทะเลทราย",
+    "rating": 5.4,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "5.4⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/L24CYVpQ-LI",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/Zi-8kTnX8J_h3"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102871",
+    "postId": "102871",
+    "originalUrl": "https://24-hdx.net/onslaught-2026/"
+  },
+  {
+    "titleTh": "แฟนสาวเฮนไทของฉัน My Hentai Girlfriend (2026)",
+    "titleEn": "แฟนสาวเฮนไทของฉัน My Hentai Girlfriend (2026)",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%81%E0%B8%9F%E0%B8%99%E0%B8%AA%E0%B8%B2%E0%B8%A7%E0%B9%80%E0%B8%AE%E0%B8%99%E0%B9%84%E0%B8%97%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%89%E0%B8%B1%E0%B8%99-My-Hentai-Girlfriend-2026-e1792092170140.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%81%E0%B8%9F%E0%B8%99%E0%B8%AA%E0%B8%B2%E0%B8%A7%E0%B9%80%E0%B8%AE%E0%B8%99%E0%B9%84%E0%B8%97%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%89%E0%B8%B1%E0%B8%99-My-Hentai-Girlfriend-2026-e1792092170140.png",
+    "videoUrl": "https://weplayhls.xyz/embed/xHY-LO_ZzeFG1",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ แฟนสาวเฮนไทของฉัน My Hentai Girlfriend  อากิระ ทาคามูระ คือคอสเพลเยอร์สาวสุดเย้ายวนที่เข้ามาแทรกกลางระหว่างพวกเขา",
+    "rating": 4.3,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "4.3⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/H1UC2_MHXl0",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/xHY-LO_ZzeFG1"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102870",
+    "postId": "102870",
+    "originalUrl": "https://24-hdx.net/my-hentai-girlfriend-2026/"
+  },
+  {
+    "titleTh": "Renegade Immortal Slaying the Blood Progenitor (2026) ฝืนลิขิตฟ้าข้าขอเป็นเซียน เดอะมูฟวี่ ศึกสังหารเซียน",
+    "titleEn": "Renegade Immortal Slaying the Blood Progenitor (2026) ฝืนลิขิตฟ้าข้าขอเป็นเซียน เดอะมูฟวี่ ศึกสังหารเซียน",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Renegade-Immortal-Slaying-the-Blood-Progenitor-2026-%E0%B8%9D%E0%B8%B7%E0%B8%99%E0%B8%A5%E0%B8%B4%E0%B8%82%E0%B8%B4%E0%B8%95%E0%B8%9F%E0%B9%89%E0%B8%B2%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%82%E0%B8%AD%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B9%80%E0%B8%8B%E0%B8%B5%E0%B8%A2%E0%B8%99-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88-%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%8B%E0%B8%B5%E0%B8%A2%E0%B8%99-e1792092140212.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Renegade-Immortal-Slaying-the-Blood-Progenitor-2026-%E0%B8%9D%E0%B8%B7%E0%B8%99%E0%B8%A5%E0%B8%B4%E0%B8%82%E0%B8%B4%E0%B8%95%E0%B8%9F%E0%B9%89%E0%B8%B2%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%82%E0%B8%AD%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B9%80%E0%B8%8B%E0%B8%B5%E0%B8%A2%E0%B8%99-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88-%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%8B%E0%B8%B5%E0%B8%A2%E0%B8%99-e1792092140212.png",
+    "videoUrl": "https://weplayhls.xyz/embed/FXqs-4jy_xO8F",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Renegade Immortal Slaying the Blood Progenitor (2026) ฝืนลิขิตฟ้าข้าขอเป็นเซียน เดอะมูฟวี่ ศึกสังหารเซียน ความขัดแย้ง: หวังหลิน ตัวเอกของเรื่อง",
+    "rating": 7.2,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.2⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/HM2gbOnFNfw",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/FXqs-4jy_xO8F"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102839",
+    "postId": "102839",
+    "originalUrl": "https://24-hdx.net/renegade-immortal-slaying-the-blood-progenitor-2026/"
+  },
+  {
+    "titleTh": "Infinite Mana The Peerless Rank F (2026) แรงก์เอฟไร้เทียมทาน",
+    "titleEn": "Infinite Mana The Peerless Rank F (2026) แรงก์เอฟไร้เทียมทาน",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Infinite-Mana-The-Peerless-Rank-F-2026-%E0%B9%81%E0%B8%A3%E0%B8%87%E0%B8%81%E0%B9%8C%E0%B9%80%E0%B8%AD%E0%B8%9F%E0%B9%84%E0%B8%A3%E0%B9%89%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B8%A2%E0%B8%A1%E0%B8%97%E0%B8%B2%E0%B8%99-e1792092107841.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Infinite-Mana-The-Peerless-Rank-F-2026-%E0%B9%81%E0%B8%A3%E0%B8%87%E0%B8%81%E0%B9%8C%E0%B9%80%E0%B8%AD%E0%B8%9F%E0%B9%84%E0%B8%A3%E0%B9%89%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B8%A2%E0%B8%A1%E0%B8%97%E0%B8%B2%E0%B8%99-e1792092107841.png",
+    "videoUrl": "https://weplayhls.xyz/embed/gi1_uvpDI-0MQ",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Infinite Mana The Peerless Rank F (2026) แรงก์เอฟไร้เทียมทาน ในบริบทของซีรีส์อย่าง Infinite Mana in the Apocalypse",
+    "rating": 6.7,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "6.7⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/420csZu8A_8",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/gi1_uvpDI-0MQ"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102838",
+    "postId": "102838",
+    "originalUrl": "https://24-hdx.net/infinite-mana-the-peerless-rank-f-2026/"
+  },
+  {
+    "titleTh": "Werewolf Fantasy (2026) หมาป่าน้อย พลิกชะตาฝูง",
+    "titleEn": "Werewolf Fantasy (2026) หมาป่าน้อย พลิกชะตาฝูง",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Werewolf-Fantasy-2026-%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%9B%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B9%89%E0%B8%AD%E0%B8%A2-%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%81%E0%B8%8A%E0%B8%B0%E0%B8%95%E0%B8%B2%E0%B8%9D%E0%B8%B9%E0%B8%87-e1792092066698.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Werewolf-Fantasy-2026-%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%9B%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B9%89%E0%B8%AD%E0%B8%A2-%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%81%E0%B8%8A%E0%B8%B0%E0%B8%95%E0%B8%B2%E0%B8%9D%E0%B8%B9%E0%B8%87-e1792092066698.png",
+    "videoUrl": "https://weplayhls.xyz/embed/V8rR_Sa-Yi5Rz",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Werewolf Fantasy (2026) หมาป่าน้อย พลิกชะตาฝูง มนุษย์หมาป่า (ภาพยนตร์): เรื่องราวเกิดขึ้นในบริเตนยุคกลางปี ​​1305",
+    "rating": 7.1,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.1⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/3j_F09Ml4SI",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/V8rR_Sa-Yi5Rz"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102837",
+    "postId": "102837",
+    "originalUrl": "https://24-hdx.net/werewolf-fantasy-2026/"
+  },
+  {
+    "titleTh": "Get Out of My Bugatti (2026) รถหรูเป็นเหตุ สังเกตได้",
+    "titleEn": "Get Out of My Bugatti (2026) รถหรูเป็นเหตุ สังเกตได้",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Get-Out-of-My-Bugatti-2026-%E0%B8%A3%E0%B8%96%E0%B8%AB%E0%B8%A3%E0%B8%B9%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B9%80%E0%B8%AB%E0%B8%95%E0%B8%B8-%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%81%E0%B8%95%E0%B9%84%E0%B8%94%E0%B9%89-e1792092035963.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Get-Out-of-My-Bugatti-2026-%E0%B8%A3%E0%B8%96%E0%B8%AB%E0%B8%A3%E0%B8%B9%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B9%80%E0%B8%AB%E0%B8%95%E0%B8%B8-%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%81%E0%B8%95%E0%B9%84%E0%B8%94%E0%B9%89-e1792092035963.png",
+    "videoUrl": "https://weplayhls.xyz/embed/RCn_mQCoQg-6I",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Get Out of My Bugatti (2026) รถหรูเป็นเหตุ สังเกตได้ เรื่องราวเริ่มต้น: ไรอัน คาร์เตอร์ มหาเศรษฐีผู้ก่อตั้งบริษัท",
+    "rating": 6.8,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "6.8⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/tFTyhIJUHpA",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/RCn_mQCoQg-6I"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102836",
+    "postId": "102836",
+    "originalUrl": "https://24-hdx.net/get-out-of-my-bugatti-2026/"
+  },
+  {
+    "titleTh": "Doing Life (2026) ชั่วชีวิต",
+    "titleEn": "Doing Life (2026) ชั่วชีวิต",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Doing-Life-2026-%E0%B8%8A%E0%B8%B1%E0%B9%88%E0%B8%A7%E0%B8%8A%E0%B8%B5%E0%B8%A7%E0%B8%B4%E0%B8%95-e1792001874593.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Doing-Life-2026-%E0%B8%8A%E0%B8%B1%E0%B9%88%E0%B8%A7%E0%B8%8A%E0%B8%B5%E0%B8%A7%E0%B8%B4%E0%B8%95-e1792001874593.png",
+    "videoUrl": "https://weplayhls.xyz/embed/X1D-m72j_sp6h",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Doing Life (2026) ชั่วชีวิต",
+    "rating": 6.8,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "6.8⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/zrOtmDQawas",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/X1D-m72j_sp6h"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102833",
+    "postId": "102833",
+    "originalUrl": "https://24-hdx.net/doing-life-2026/"
+  },
+  {
+    "titleTh": "ปาโศก Unang pasok (2026)",
+    "titleEn": "ปาโศก Unang pasok (2026)",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%9B%E0%B8%B2%E0%B9%82%E0%B8%A8%E0%B8%81-Unang-pasok-2026-e1792001696120.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%9B%E0%B8%B2%E0%B9%82%E0%B8%A8%E0%B8%81-Unang-pasok-2026-e1792001696120.png",
+    "videoUrl": "https://weplayhls.xyz/embed/jofM-EC_AaVDh",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ ปาโศก Unang pasok คิม ยาชิ และ มายูมิ เดอ เวรา สร้างเคมีที่เข้ากันอย่างลงตัวบนหน้าจอ พร้อมเผยประสบการณ์เปิดตัวสุดเร่าร้อนจากภาพยนตร์ VMX",
+    "rating": 4.0,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "4.0⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/SE4EXZ8Ljro",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/jofM-EC_AaVDh"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102835",
+    "postId": "102835",
+    "originalUrl": "https://24-hdx.net/unang-pasok-2026/"
+  },
+  {
+    "titleTh": "เดอะ อิน คัมเมอร์ The Incomer (2026)",
+    "titleEn": "เดอะ อิน คัมเมอร์ The Incomer (2026)",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%AD%E0%B8%B4%E0%B8%99-%E0%B8%84%E0%B8%B1%E0%B8%A1%E0%B9%80%E0%B8%A1%E0%B8%AD%E0%B8%A3%E0%B9%8C-The-Incomer-2026-e1792001404212.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%AD%E0%B8%B4%E0%B8%99-%E0%B8%84%E0%B8%B1%E0%B8%A1%E0%B9%80%E0%B8%A1%E0%B8%AD%E0%B8%A3%E0%B9%8C-The-Incomer-2026-e1792001404212.png",
+    "videoUrl": "https://weplayhls.xyz/embed/o_X7x-7JecgM3",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ เดอะ อิน คัมเมอร์ The Incomer (2026) บนเกาะห่างไกลแห่งหนึ่งในสกอตแลนด์ สองพี่น้อง อิสลาและแซนดี้",
+    "rating": 7.3,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.3⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/2zVY-1LGNO0",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/o_X7x-7JecgM3"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102834",
+    "postId": "102834",
+    "originalUrl": "https://24-hdx.net/the-incomer-2026/"
+  },
+  {
+    "titleTh": "เลดี้ กาก้า เมย์เฮม เรเควียม Lady Gaga MAYHEM Requiem 2026",
+    "titleEn": "เลดี้ กาก้า เมย์เฮม เรเควียม Lady Gaga MAYHEM Requiem 2026",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%A5%E0%B8%94%E0%B8%B5%E0%B9%89-%E0%B8%81%E0%B8%B2%E0%B8%81%E0%B9%89%E0%B8%B2-%E0%B9%80%E0%B8%A1%E0%B8%A2%E0%B9%8C%E0%B9%80%E0%B8%AE%E0%B8%A1-%E0%B9%80%E0%B8%A3%E0%B9%80%E0%B8%84%E0%B8%A7%E0%B8%B5%E0%B8%A2%E0%B8%A1-Lady-Gaga-MAYHEM-Requiem-2026-e1791920984339.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%A5%E0%B8%94%E0%B8%B5%E0%B9%89-%E0%B8%81%E0%B8%B2%E0%B8%81%E0%B9%89%E0%B8%B2-%E0%B9%80%E0%B8%A1%E0%B8%A2%E0%B9%8C%E0%B9%80%E0%B8%AE%E0%B8%A1-%E0%B9%80%E0%B8%A3%E0%B9%80%E0%B8%84%E0%B8%A7%E0%B8%B5%E0%B8%A2%E0%B8%A1-Lady-Gaga-MAYHEM-Requiem-2026-e1791920984339.png",
+    "videoUrl": "https://weplayhls.xyz/embed/fBtn_H-d2ITti",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ เลดี้ กาก้า เมย์เฮม เรเควียม Lady Gaga MAYHEM Requiem โรงละครโอเปร่าสำหรับทัวร์ MAYHEM Ball ของ Lady Gaga พังทลายลงจนเหลือซาก",
+    "rating": 7.7,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.7⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/lAbROEVxhZc",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/fBtn_H-d2ITti"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102748",
+    "postId": "102748",
+    "originalUrl": "https://24-hdx.net/lady-gaga-mayhem-requiem-2026/"
+  },
+  {
+    "titleTh": "ทองคำแห่งบ้านของเรา Maa Inti Bangaram (2026)",
+    "titleEn": "ทองคำแห่งบ้านของเรา Maa Inti Bangaram (2026)",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%97%E0%B8%AD%E0%B8%87%E0%B8%84%E0%B8%B3%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B2-Maa-Inti-Bangaram-2026-e1791920953293.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%97%E0%B8%AD%E0%B8%87%E0%B8%84%E0%B8%B3%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B2-Maa-Inti-Bangaram-2026-e1791920953293.png",
+    "videoUrl": "https://weplayhls.xyz/embed/LIrHunkj-q_zG",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ ทองคำแห่งบ้านของเรา Maa Inti Bangaram สวาร์นาและดร.อนิรุธกลับไปยังหมู่บ้านของครอบครัวเขา",
+    "rating": 7.5,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.5⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/B9d-wISnm8s",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/LIrHunkj-q_zG"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102530",
+    "postId": "102530",
+    "originalUrl": "https://24-hdx.net/maa-inti-bangaram-2026/"
+  },
+  {
+    "titleTh": "แบลค บ็อกซ์ Black Box (2026)",
+    "titleEn": "แบลค บ็อกซ์ Black Box (2026)",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%81%E0%B8%9A%E0%B8%A5%E0%B8%84-%E0%B8%9A%E0%B9%87%E0%B8%AD%E0%B8%81%E0%B8%8B%E0%B9%8C-Black-Box-2026-e1791920924512.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%81%E0%B8%9A%E0%B8%A5%E0%B8%84-%E0%B8%9A%E0%B9%87%E0%B8%AD%E0%B8%81%E0%B8%8B%E0%B9%8C-Black-Box-2026-e1791920924512.png",
+    "videoUrl": "https://weplayhls.xyz/embed/wi-IU_YVdQuUw",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ แบลค บ็อกซ์ Black Box เที่ยวบิน Vero Airlines หมายเลข 298 จากนิวออร์ลีนส์ไปยังซีแอตเติล กลายเป็นจุดศูนย์กลางของปริศนาเหนือธรรมชาติสุดสะพรึงกลัว",
+    "rating": 5.0,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "5.0⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/y-nf8hUFd98",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/wi-IU_YVdQuUw"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102522",
+    "postId": "102522",
+    "originalUrl": "https://24-hdx.net/black-box-2026/"
+  },
+  {
+    "titleTh": "ภัยคุกคามจากภายนอก The Outer Threat (2026)",
+    "titleEn": "ภัยคุกคามจากภายนอก The Outer Threat (2026)",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%A0%E0%B8%B1%E0%B8%A2%E0%B8%84%E0%B8%B8%E0%B8%81%E0%B8%84%E0%B8%B2%E0%B8%A1%E0%B8%88%E0%B8%B2%E0%B8%81%E0%B8%A0%E0%B8%B2%E0%B8%A2%E0%B8%99%E0%B8%AD%E0%B8%81-The-Outer-Threat-2026-e1791920897326.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%A0%E0%B8%B1%E0%B8%A2%E0%B8%84%E0%B8%B8%E0%B8%81%E0%B8%84%E0%B8%B2%E0%B8%A1%E0%B8%88%E0%B8%B2%E0%B8%81%E0%B8%A0%E0%B8%B2%E0%B8%A2%E0%B8%99%E0%B8%AD%E0%B8%81-The-Outer-Threat-2026-e1791920897326.png",
+    "videoUrl": "https://weplayhls.xyz/embed/h-C_LjykdD3ao",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ ภัยคุกคามจากภายนอก The Outer Threat การค้นพบสิ่งมีชีวิตต่างดาวของนักฟิสิกส์ดาราศาสตร์ทำให้เขาและครอบครัวต้องหนีออกจากบ้าน",
+    "rating": 4.3,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "4.3⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/ky6RqC2LBac",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/h-C_LjykdD3ao"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102523",
+    "postId": "102523",
+    "originalUrl": "https://24-hdx.net/the-outer-threat/"
+  },
+  {
+    "titleTh": "My Best Friend, His Girlfriend and Me เพื่อนรัก แฟนเพื่อน และตัวผม (2026)",
+    "titleEn": "My Best Friend, His Girlfriend and Me เพื่อนรัก แฟนเพื่อน และตัวผม (2026)",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/My-Best-Friend-His-Girlfriend-and-Me-%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%A3%E0%B8%B1%E0%B8%81-%E0%B9%81%E0%B8%9F%E0%B8%99%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99-%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B8%9C%E0%B8%A1-2026-e1791920867782.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/My-Best-Friend-His-Girlfriend-and-Me-%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%A3%E0%B8%B1%E0%B8%81-%E0%B9%81%E0%B8%9F%E0%B8%99%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99-%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B8%9C%E0%B8%A1-2026-e1791920867782.png",
+    "videoUrl": "https://weplayhls.xyz/embed/j-M2pe5l_vjF5",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ My Best Friend, His Girlfriend and Me เพื่อนรัก แฟนเพื่อน และตัวผม โอลลี่เชื่อว่าแมทเซ่ เพื่อนสนิทของเขาถูกแฟนสาวคนใหม่ล้างสมอง",
+    "rating": 5.2,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "5.2⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/Mv0MRQ-Gnb4",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/j-M2pe5l_vjF5"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102548",
+    "postId": "102548",
+    "originalUrl": "https://24-hdx.net/my-best-friend-his-girlfriend-and-me/"
+  },
+  {
+    "titleTh": "Below 2026 มันซ่อนอยู่ใต้น้ำลึก",
+    "titleEn": "Below 2026 มันซ่อนอยู่ใต้น้ำลึก",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Below-2026-%E0%B8%A1%E0%B8%B1%E0%B8%99%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%AD%E0%B8%A2%E0%B8%B9%E0%B9%88%E0%B9%83%E0%B8%95%E0%B9%89%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%A5%E0%B8%B6%E0%B8%81-e1791920684608.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Below-2026-%E0%B8%A1%E0%B8%B1%E0%B8%99%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%AD%E0%B8%A2%E0%B8%B9%E0%B9%88%E0%B9%83%E0%B8%95%E0%B9%89%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%A5%E0%B8%B6%E0%B8%81-e1791920684608.png",
+    "videoUrl": "https://weplayhls.xyz/embed/qp9-Mnz6_ME50",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Below 2026 มันซ่อนอยู่ใต้น้ำลึก เมื่อสัตว์ทะเลลึกลับคุกคามเมืองห่างไกล ชาวประมงต้องต่อสู้เพื่อปกป้องครอบครัว ชุมชน และวิถีชีวิตของเขา",
+    "rating": 6.3,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "6.3⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/U57CNxSgoss",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/qp9-Mnz6_ME50"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102750",
+    "postId": "102750",
+    "originalUrl": "https://24-hdx.net/below-2026/"
+  },
+  {
+    "titleTh": "Doctor X Mafia in White ด็อกเตอร์เอ็กซ์ (2026)",
+    "titleEn": "Doctor X: Mafia in White ด็อกเตอร์เอ็กซ์ (2026) EP.1-12",
+    "year": 2026,
+    "poster": "images/clean_posters/gs-133545.jpg",
+    "backdrop": "images/clean_posters/gs-133545.jpg",
+    "videoUrl": "https://torbo007.com/embed/7f1678aad7aa80bfc41a0f8f17c1061d",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ-ด็อกเตอร์เอ็กซ์ จากหมอฝีมือดี ที่เข้ามาเสาะหาเรื่องราวเบื้องหลังความลึกลับของโรงพยาบาลแห่งนี้ เมื่อมี คเยซูจอง แพทย์สาวผู้มีความสามารถและไม่เชื่อต่ออำนาจทางการเมือง หรือเคสVip ที่ผ่านการรักษาผ่านโรงพยาบาลแห่งนี้ แต่แล้วเมื่อเธอได้กลับเข้ามาเติบเต็มช่องว่างในการวางแผนสัลยกรรมที่เกี่ยวกับโรงพยาบาล (กูซอง) ภายใต้ฐานะหมอรับจ้าง ทว่าความเชื่อมั่นและทักษะความสามารถของเธอ ที่เชื่อมั่นในฝีมือการผ่าตัดที่หมอในโรงพยาบาลแห่งนี้ไม่สามารถมาแทนที่เธอได้ ด้วยฝีมือและความสามารถกลับทำให้เธอต้องพยายามหลบหลีกกับการต่อรอง แต่เพื่อการพิสูจนืตัวตนของเธอเอง จนทำให้ตนเองได้มองเห็นคุณค่าทางการแพทย์ เมื่อความไม่เป็นธรรมกลับทำให้เธอต้องเผชิญหน้ากับเหล่ามาเฟียข่าว ที่เป็นอีกหนึ่งกลุ่มเหล่าผู้มีอำนาจที่ฝังรากติดอยู่ในโรงพยสบาล ทุกอย่างกลับเต็มไปด้วยการทุจริตต่างๆ เพราะเหตุนี้เองกลับทำให้ คเยซูจอง ต้องลุกขึ้นสู้และพร้อมเปิดดปงผู้ผู้เบื้องหลังในเกมโกมินาจครั้งนี้ เพื่อการทวงคืนความยุติธรรมกลับคืนมาอีกครั้ง สุดท้ายจากชีวิตของหญิงสาวคนนี้จะสามารถต่อสู้เหล่าผู้มอำนาจได้หรือไม่ สำหรับวีรี่ย์เรื่องนี้ต้องบอกเลยว่าไม่ควรพลาดในการรับชมอย่างแน่นอน ทั้งการเล่าเรื่อง การแสดง โดยรวมแล้วซีรี่ย์เรื่องนี้ไม่ทำให้คนดูต้องผิดหวังอย่างแน่นอน สานต่อความสนุกของเรื่องไปพร้อมกันกับเราต่อได้ที่ดูซีรี่ยืออนไลน์G4",
+    "rating": 8.8,
+    "genres": [
+      "ดูซีรี่ย์พากย์ไทย",
+      "ซีรีส์แนะนำใหม่ 2026",
+      "พากย์ไทย"
+    ],
+    "duration": "ซีรีส์ 8 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "GOSERIES4K",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8"
+    ],
+    "episodeUrls": {
+      "1": "https://torbo007.com/embed/7f1678aad7aa80bfc41a0f8f17c1061d",
+      "2": "https://torbo007.com/embed/fae030b4eeb11958b58c9cb3ccec47cb",
+      "3": "https://torbo007.com/embed/5f02e4beef3905c314daabf22963803f",
+      "4": "https://torbo007.com/embed/7d95f5a7ddee6f8da9f842e5be3c5a9e",
+      "5": "https://torbo007.com/embed/6918663480d07ce5c778be8adbdfbb6e",
+      "6": "https://torbo007.com/embed/48c1b9acd83ff1616f0dbd43fe91350c",
+      "7": "https://torbo007.com/embed/51d0bddbbdabe8915605d570f7005fb1",
+      "8": "https://torbo007.com/embed/4dad19ac2fed4cebf4f59b1f40118fc4"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "gs-133545",
+    "postId": "133545",
+    "originalUrl": "https://goseries4k.com/doctor-x-mafia-in-white/"
+  },
+  {
+    "titleTh": "Mystery Arena กลเกมมรณะ (2026)",
+    "titleEn": "Mystery Arena กลเกมมรณะ (2026)",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Mystery-Arena-%E0%B8%81%E0%B8%A5%E0%B9%80%E0%B8%81%E0%B8%A1%E0%B8%A1%E0%B8%A3%E0%B8%93%E0%B8%B0-2026-e1791920448142.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Mystery-Arena-%E0%B8%81%E0%B8%A5%E0%B9%80%E0%B8%81%E0%B8%A1%E0%B8%A1%E0%B8%A3%E0%B8%93%E0%B8%B0-2026-e1791920448142.png",
+    "videoUrl": "https://weplayhls.xyz/embed/tg5aV-Y4Bq_HL",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Mystery Arena กลเกมมรณะ พิธีกรรายการเกมโชว์เสนอเงินรางวัลหนึ่งหมื่นล้านเยนให้แก่ใครก็ตามที่สามารถไขปริศนาที่ยังไม่คลี่คลายได้",
+    "rating": 5.5,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "5.5⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/6TjBHCyFuwY",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/tg5aV-Y4Bq_HL"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102551",
+    "postId": "102551",
+    "originalUrl": "https://24-hdx.net/mystery-arena/"
+  },
+  {
+    "titleTh": "Nothing to Lose เมื่อไม่มีอะไรจะเสีย (2026)",
+    "titleEn": "Nothing to Lose เมื่อไม่มีอะไรจะเสีย (2026)",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Nothing-to-Lose-%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B8%A1%E0%B8%B5%E0%B8%AD%E0%B8%B0%E0%B9%84%E0%B8%A3%E0%B8%88%E0%B8%B0%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B8%A2-2026-e1791920267101.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Nothing-to-Lose-%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B8%A1%E0%B8%B5%E0%B8%AD%E0%B8%B0%E0%B9%84%E0%B8%A3%E0%B8%88%E0%B8%B0%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B8%A2-2026-e1791920267101.png",
+    "videoUrl": "https://weplayhls.xyz/embed/XL_KuFVCG-2Yo",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Nothing to Lose เมื่อไม่มีอะไรจะเสีย จาดา คุณแม่ผู้ทุ่มเท",
+    "rating": 5.8,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "5.8⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/-ST6xtcXq7s",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/XL_KuFVCG-2Yo"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102554",
+    "postId": "102554",
+    "originalUrl": "https://24-hdx.net/nothing-to-lose/"
+  },
+  {
+    "titleTh": "Desire ปรารถนาต้องห้าม (2026)",
+    "titleEn": "Desire ปรารถนาต้องห้าม (2026)",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Desire-%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%A3%E0%B8%96%E0%B8%99%E0%B8%B2%E0%B8%95%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%AB%E0%B9%89%E0%B8%B2%E0%B8%A1-2026-e1791919387373.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Desire-%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%A3%E0%B8%96%E0%B8%99%E0%B8%B2%E0%B8%95%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%AB%E0%B9%89%E0%B8%B2%E0%B8%A1-2026-e1791919387373.png",
+    "videoUrl": "https://weplayhls.xyz/embed/z-hgsMPP_9RNp",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Desire ปรารถนาต้องห้าม หญิงที่แต่งงานแล้วตกหลุมรักโค้ชว่ายน้ำของลูกสาวและมีความสัมพันธ์ชู้สาว แต่ลูกสาวก็เริ่มรู้สึกชอบเขาเช่นกัน",
+    "rating": 4.2,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "4.2⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/GTV1Cs7zvLQ",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/z-hgsMPP_9RNp"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102555",
+    "postId": "102555",
+    "originalUrl": "https://24-hdx.net/desire-2026/"
+  },
+  {
+    "titleTh": "อ้าง Siping (2026)",
+    "titleEn": "อ้าง Siping (2026)",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%AD%E0%B9%89%E0%B8%B2%E0%B8%87-Siping-2026-e1791919331754.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%AD%E0%B9%89%E0%B8%B2%E0%B8%87-Siping-2026-e1791919331754.png",
+    "videoUrl": "https://weplayhls.xyz/embed/4JFE_4l9iv-B8",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Siping (2026) เรื่องราวสุดระทึกเกี่ยวกับหญิงสาวที่ถูกเดิมพันในเกมไพ่ที่มีเดิมพันสูง",
+    "rating": 5.7,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "5.7⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/rcbAAhow63M",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/4JFE_4l9iv-B8"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102556",
+    "postId": "102556",
+    "originalUrl": "https://24-hdx.net/siping-2026/"
+  },
+  {
+    "titleTh": "แก๊งโอเวอร์ GangOver 2026",
+    "titleEn": "แก๊งโอเวอร์ GangOver 2026",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%81%E0%B8%81%E0%B9%8A%E0%B8%87%E0%B9%82%E0%B8%AD%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B9%8C-GangOver-2026-e1791918989386.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%81%E0%B8%81%E0%B9%8A%E0%B8%87%E0%B9%82%E0%B8%AD%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B9%8C-GangOver-2026-e1791918989386.png",
+    "videoUrl": "https://weplayhls.xyz/embed/hqHa_D6p7z-on",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ แก๊งโอเวอร์ GangOver 2026 เมื่ออดีตตำรวจความจำเสื่อม ลาออกไปแล้วกลับมาคิดว่าตำเองยังเป็นตำรวจตื่นมาทำงานทุกวันจะเกิดอะไรขึ้นมาดูกัน",
+    "rating": 7.4,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.4⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/a28p9c4zTdI",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/hqHa_D6p7z-on"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102766",
+    "postId": "102766",
+    "originalUrl": "https://24-hdx.net/gangover-2026/"
+  },
+  {
+    "titleTh": "The Monkey Goes West (1966) ไซอิ๋ว ตอน กำเนิดเห้งเจีย",
+    "titleEn": "The Monkey Goes West (1966) ไซอิ๋ว ตอน กำเนิดเห้งเจีย",
+    "year": 1966,
+    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/The-Monkey-Goes-West-1966.webp",
+    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/The-Monkey-Goes-West-1966.webp",
+    "videoUrl": "https://player77hdfree.xyz/embed/9_6K-0QausLFj",
+    "sourceType": "embed",
+    "description": "ดูหนังออนไลน์ เรื่อง The Monkey Goes West (1966) ไซอิ๋ว ตอน กำเนิดเห้งเจีย ปีที่ฉาย 1966 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
+    "rating": 6.6,
+    "genres": [
+      "24HD.TODAY",
+      "พากย์ไทย",
+      "6.6⭐",
+      "ดูซีรี่ย์พากย์ไทย"
+    ],
+    "duration": "ซีรีส์",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "24HD.TODAY",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://player77hdfree.xyz/embed/9_6K-0QausLFj"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdtoday-138649",
+    "postId": "138649",
+    "originalUrl": "https://www.24hd.today/the-monkey-goes-west-1966"
+  },
+  {
+    "titleTh": "Head 2 Head (2025) ไหนใครว่าพวกมันไม่ถูกกัน",
+    "titleEn": "Head 2 Head (2025) ไหนใครว่าพวกมันไม่ถูกกัน",
+    "year": 2025,
+    "poster": "images/clean_posters/wow-109140.jpg",
+    "backdrop": "images/clean_posters/wow-109140.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/a7181408ed90c8d765a7b6cc4d7a13ae",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ Head 2 Head ไหนใครว่าพวกมันไม่ถูกกัน พระเอกเกิดอุบัติอุบัติเหตุซึ่งเรื่องนั้นเกิดมาจากนายเอกทำให้ทั้งคู่ต้องอยู่ที่เดียวกันตลอดเวลา",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ละครไทย",
+      "ละครไทย ย้อนหลัง"
+    ],
+    "duration": "ซีรีส์ 12 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8",
+      "ตอนที่ 9",
+      "ตอนที่ 10",
+      "ตอนที่ 11",
+      "ตอนที่ 12"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/a7181408ed90c8d765a7b6cc4d7a13ae",
+      "2": "https://getplay-cdn.com/embed/2a1440682937bf3df3aa35b88f4023c1",
+      "3": "https://getplay-cdn.com/embed/269f816500ad258af1a66eb12c18d3c5",
+      "4": "https://getplay-cdn.com/embed/e82b8f87e91c50f67703c9b7e207fbc9",
+      "5": "https://getplay-cdn.com/embed/e7a514a11e2a4e60064843a81e8e9753",
+      "6": "https://getplay-cdn.com/embed/2c6586a6f19935a0cb72d376f7b260c2",
+      "7": "https://getplay-cdn.com/embed/bb7078ade802baf0c5d7e3c06680a673",
+      "8": "https://getplay-cdn.com/embed/0d9901a5eaa875be82d90cb1816e5a0b",
+      "9": "https://getplay-cdn.com/embed/c55a7de2f15a531c3da94cdc10c98b24",
+      "10": "https://getplay-cdn.com/embed/285240b9555a9d3ab957161ff435ac88",
+      "11": "https://getplay-cdn.com/embed/420766c408fab6227429fafa895244cf",
+      "12": "https://getplay-cdn.com/embed/5e62ce0827a6931d987a8275d13601cb"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-109140",
+    "postId": "109140",
+    "originalUrl": "https://wow-drama.com/head-2-head-2025/"
+  },
+  {
+    "titleTh": "Miracles of the ER ปาฏิหาริย์ในห้องฉุกเฉิน (2026)",
+    "titleEn": "Miracles of the ER ปาฏิหาริย์ในห้องฉุกเฉิน (2026)พากย์ไทยEP.1-8",
+    "year": 2026,
+    "poster": "images/clean_posters/gs-135453.jpg",
+    "backdrop": "images/clean_posters/gs-135453.jpg",
+    "videoUrl": "https://torbo007.com/embed/49c0088d66da2ee7d581e307b838a1c4",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ-ปาฏิหาริย์ในห้องฉุกเฉิน\r\n เมื่อเรื่องราวความวุ่นวายที่กำลังจะเกิดขึ้นในช่วงเวลานี้เหล่านี้ พร้อมทุกอย่างกลับทำให้เหล่าทีมแพทย์ฉุกเฉิน ที่ต้องต้อนรับนักศุกษาแพทยคืคนใหม่เข้ามาโปรไฟล์ธรรมดาๆ คนหนึ่งเข้ามาสู่ทีมระดับอีลิทหลังจากการตัดสินใจอันเด็ดเดี่ยว แต่แล้วเมื่อพวกเขาได้ร่วมมือกับเศสคนไข้วิกฤสารพัดรูปแบบพร้อมการแข่งขันกับเวลา และการเผชิญหน้ากับจริยธรรมทางการแพทย์ การเติบโตของชีวิต และการแย้งชิงดีชิงเด่นในโรงพยาบาลแห่งนี้ สำหรับความสนุกของซีรี่ย์เรื่องนี้ที่ยังเป้นอีกหนึ่งการนำแสดงของเหล่านักแสดงชื่อดังของวงการบันเทิงเลยก็ว่าได้ พร้อมเสิร์ฟความสนุกให้แฟนๆได้รับชมกันแล้วในวันที่ 12 พฤศจิกายน 2026 เพียง 8 ตอนเท่านั้น พร้อมสาดความสนุกและความเข้มข้นของซีรี่ย์เรื่องนี้ไปพร้อมกันกับเราต่อได้ที่ดูซีรี่ย์ G4\r\n",
+    "rating": 8.8,
+    "genres": [
+      "ดูซีรี่ย์พากย์ไทย",
+      "ซีรีส์แนะนำใหม่ 2026",
+      "พากย์ไทย"
+    ],
+    "duration": "ซีรีส์ 8 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "GOSERIES4K",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8"
+    ],
+    "episodeUrls": {
+      "1": "https://torbo007.com/embed/49c0088d66da2ee7d581e307b838a1c4",
+      "2": "https://torbo007.com/embed/d1ebee338230427b91d04dbdf011bb73",
+      "3": "https://torbo007.com/embed/91ef34a06ecf8f59a28f3dbcbf71426b",
+      "4": "https://torbo007.com/embed/950208d1a26ed8c8962a215c450344c0",
+      "5": "https://torbo007.com/embed/e09ba0c08ab024428c91c1516d16aabf",
+      "6": "https://torbo007.com/embed/a2dbc442e2cd504d408c5ace8b435fc1",
+      "7": "https://torbo007.com/embed/dafe4ffb014ebd568762039a4332dd02",
+      "8": "https://torbo007.com/embed/bd803bb6af8a250b3b69550a6b9f8355"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "gs-135453",
+    "postId": "135453",
+    "originalUrl": "https://goseries4k.com/miracles-of-the-er/"
+  },
+  {
+    "titleTh": "Lupin จอมโจรลูแปง ซีซั่น 4 (2026)",
+    "titleEn": "Lupin จอมโจรลูแปง ซีซั่น 4 (2026) พากย์ไทย EP.1-8",
+    "year": 2026,
+    "poster": "images/clean_posters/gs-134644.jpg",
+    "backdrop": "images/clean_posters/gs-134644.jpg",
+    "videoUrl": "https://torbo007.com/embed/ba9606ab8c344ba308f8ce508dcc044a",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ-จอมโจรลูแปง ซีซั่น 4\r\n เป็นอีกหนึ่งเรื่องราวต่อซีซั่นแรก พร้อมการบอกเล่าเรื่องราวของ อัสซาน ดิออป ผู้มีชีวิตอยู่ในคุกมานานนับ 4 ปี จนกระทั่งมีการพ้นโทษ และการตั้งใจกลับมาเริ่มต้นชีวิตครั้งใหม่ อย่างสงบสุขพร้อมหน้ากับครอบครัว ในเมื่อการปรากฎตัวสของเขาเอง กลับเป็นการลอกเลียนแบบแผนการใชีชีวิตอย่างเงียบๆ แต่ต้องพังลงไปเมื่อกลุ่มคนที่ป้นอสชญกรลอกเลียนแบบ พร้อมการก่อเหตุปล้นโดยใช้สไตล์ และกลโกงถอกแบบมาจาก อาร์แซน ลูแปง จนทำให้ทุกอย่างกลางเป็นอัสซานถูกป้ายยาความผิดพลาดในครั้งนี้ กลับต้องตกเป็นเป้าหมายที่ต้องสงสัยอีกครั้ง และนี่เองกลับเป็นการกลับมาทวงคืนความยุติธรรมของเขาอีกครั้ง และพร้อมก้าวเข้ามาสู่วงการจอมโจรสุภาพบุรุษอีกครั้ง เพื่อการออกตามล่าและงัดเหลี่ยมกับตัวลอมที่กำลังลอยนวนอยู่ในตอนนี้ พร้อมทั้งการพิสูจน์ความบริสุทธิ์ของตังเองในกรุงปารีส เพราะเหตุนี้เองเรื่องราวทั้งหมดจึงเริ่มวุ่นวายมากขึ้นเรื่อยๆ \r\n",
+    "rating": 8.8,
+    "genres": [
+      "ดูซีรี่ย์พากย์ไทย",
+      "ซีรีส์แนะนำใหม่ 2026",
+      "พากย์ไทย"
+    ],
+    "duration": "ซีรีส์ 8 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "GOSERIES4K",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8"
+    ],
+    "episodeUrls": {
+      "1": "https://torbo007.com/embed/ba9606ab8c344ba308f8ce508dcc044a",
+      "2": "https://torbo007.com/embed/bc1c441cd10b32272d66b3f18ad78e81",
+      "3": "https://torbo007.com/embed/4de8664183452006e4beda083b903cf2",
+      "4": "https://torbo007.com/embed/46376c347632e57be58ab34cda9381f2",
+      "5": "https://torbo007.com/embed/dfa0786d8c749ae34bca5a85894072bf",
+      "6": "https://torbo007.com/embed/369dd4fdd2c7c38b34e57baca333cf31",
+      "7": "https://torbo007.com/embed/ffd24188a04becb5e5f9ef2a4f2d41d8",
+      "8": "https://torbo007.com/embed/ae67104d0ac4ec1d3ed43d4cbc645ca3"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "gs-134644",
+    "postId": "134644",
+    "originalUrl": "https://goseries4k.com/lupin-4/"
+  },
+  {
+    "titleTh": "You Maniac (2026) เดี๋ยวจะรักซะให้บ้า",
+    "titleEn": "You Maniac (2026) เดี๋ยวจะรักซะให้บ้า ตอนที่ 1-10",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-105045.jpg",
+    "backdrop": "images/clean_posters/wow-105045.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/09c306ebb22b3ee53a406744aa60315b",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ You Maniac เดี๋ยวจะรักซะให้บ้า พระเอกโดนท้าจากเพื่อนให้มาจีบนายเอกเพราะเป็นคนที่เข้าถึงได้ยากมากๆพระเอกจึงตอบรับเพราะคิดว่าทำได้",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ละครไทย",
+      "ละครไทย ย้อนหลัง",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 10 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8",
+      "ตอนที่ 9",
+      "ตอนที่ 10"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/09c306ebb22b3ee53a406744aa60315b",
+      "2": "https://getplay-cdn.com/embed/ad05bcc93866ec41e1bd773325e06372",
+      "3": "https://getplay-cdn.com/embed/480fb6f9c0a23813f01c5107a4a475c9",
+      "4": "https://getplay-cdn.com/embed/b8590a91483ba6dfcae0fa668e19f394",
+      "5": "https://getplay-cdn.com/embed/c4606ab07d5e08b563da4d7cfead4fe0",
+      "6": "https://getplay-cdn.com/embed/db4bccc6de827cd25db4183cecac3335",
+      "7": "https://getplay-cdn.com/embed/eae8be5221dd0832f7ee1653912e21e9",
+      "8": "https://getplay-cdn.com/embed/adecdbc500c16b60cad46e6d746d96c3",
+      "9": "https://getplay-cdn.com/embed/3b5ee21cab68512ac2fafca2ca3bc833",
+      "10": "https://getplay-cdn.com/embed/6fdc4d078744a6714f277aa4130347e0"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-105045",
+    "postId": "105045",
+    "originalUrl": "https://wow-drama.com/you-maniac-%e0%b8%9e%e0%b8%b2%e0%b8%81%e0%b8%a2%e0%b9%8c%e0%b9%84%e0%b8%97%e0%b8%a2/"
+  },
+  {
+    "titleTh": "The Mentalist Season 7 (2014) เจาะจิตผ่าปริศนา ซีซั่น 7",
+    "titleEn": "The Mentalist Season 7 (2014) เจาะจิตผ่าปริศนา ซีซั่น 7 EP.1-13",
+    "year": 2014,
+    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/The-Mentalist-Season-7-2014.webp",
+    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/The-Mentalist-Season-7-2014.webp",
+    "videoUrl": "https://player77hdfree.xyz/embed/HFLfEDk-Cc_Ez",
+    "sourceType": "embed",
+    "description": "ดูหนังออนไลน์ เรื่อง The Mentalist Season 7 (2014) เจาะจิตผ่าปริศนา ซีซั่น 7 EP.1-13 ปีที่ฉาย 2014 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
+    "rating": 8.1,
+    "genres": [
+      "24HD.TODAY",
+      "พากย์ไทย",
+      "8.1⭐",
+      "ดูซีรี่ย์พากย์ไทย"
+    ],
+    "duration": "ซีรีส์",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "24HD.TODAY",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://player77hdfree.xyz/embed/HFLfEDk-Cc_Ez"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdtoday-138460",
+    "postId": "138460",
+    "originalUrl": "https://www.24hd.today/the-mentalist-season-7-2014"
+  },
+  {
+    "titleTh": "V (2026) ปืนเปล่าท้าชะตา",
+    "titleEn": "V (2026) ปืนเปล่าท้าชะตา",
+    "year": 2026,
+    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/V-2026.webp",
+    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/V-2026.webp",
+    "videoUrl": "https://player77hdfree.xyz/embed/bbSy-hY_R3nNQ",
+    "sourceType": "embed",
+    "description": "ดูหนังออนไลน์ เรื่อง V (2026) ปืนเปล่าท้าชะตา ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
+    "rating": 6.9,
+    "genres": [
+      "24HD.TODAY",
+      "พากย์ไทย",
+      "6.9⭐"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "24HD.TODAY",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://player77hdfree.xyz/embed/bbSy-hY_R3nNQ"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdtoday-138478",
+    "postId": "138478",
+    "originalUrl": "https://www.24hd.today/v-2026"
+  },
+  {
+    "titleTh": "The Mentalist Season 6 (2013) เจาะจิตผ่าปริศนา ซีซั่น 6",
+    "titleEn": "The Mentalist Season 6 (2013) เจาะจิตผ่าปริศนา ซีซั่น 6 EP.1-22",
+    "year": 2013,
+    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/The-Mentalist-Season-6-2013.webp",
+    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/The-Mentalist-Season-6-2013.webp",
+    "videoUrl": "https://player77hdfree.xyz/embed/K-BAOR_3Cxr8M",
+    "sourceType": "embed",
+    "description": "ดูหนังออนไลน์ เรื่อง The Mentalist Season 6 (2013) เจาะจิตผ่าปริศนา ซีซั่น 6 EP.1-22 ปีที่ฉาย 2013 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
+    "rating": 8.2,
+    "genres": [
+      "24HD.TODAY",
+      "พากย์ไทย",
+      "8.2⭐",
+      "ดูซีรี่ย์พากย์ไทย"
+    ],
+    "duration": "ซีรีส์",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "24HD.TODAY",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://player77hdfree.xyz/embed/K-BAOR_3Cxr8M"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdtoday-138457",
+    "postId": "138457",
+    "originalUrl": "https://www.24hd.today/the-mentalist-season-6-2013"
+  },
+  {
+    "titleTh": "My Crazy Feminist Girlfriend (2026) เมื่อแฟนผมเป็นสาวเฟมินิสต์",
+    "titleEn": "My Crazy Feminist Girlfriend (2026) เมื่อแฟนผมเป็นสาวเฟมินิสต์",
+    "year": 2026,
+    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/My-Crazy-Feminist-Girlfriend-2026.webp",
+    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/My-Crazy-Feminist-Girlfriend-2026.webp",
+    "videoUrl": "https://player77hdfree.xyz/embed/6_X1d-A99DVmj",
+    "sourceType": "embed",
+    "description": "ดูหนังออนไลน์ เรื่อง My Crazy Feminist Girlfriend (2026) เมื่อแฟนผมเป็นสาวเฟมินิสต์ ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
+    "rating": 6.2,
+    "genres": [
+      "24HD.TODAY",
+      "พากย์ไทย",
+      "6.2⭐"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "24HD.TODAY",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://player77hdfree.xyz/embed/6_X1d-A99DVmj"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdtoday-138392",
+    "postId": "138392",
+    "originalUrl": "https://www.24hd.today/my-crazy-feminist-girlfriend-2026"
+  },
+  {
+    "titleTh": "The Mentalist Season 5 (2012) เจาะจิตผ่าปริศนา ซีซั่น 5",
+    "titleEn": "The Mentalist Season 5 (2012) เจาะจิตผ่าปริศนา ซีซั่น 5 EP.1-22",
+    "year": 2012,
+    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/The-Mentalist-Season-5-2012.webp",
+    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/The-Mentalist-Season-5-2012.webp",
+    "videoUrl": "https://player77hdfree.xyz/embed/Z-F4PrgWV_meE",
+    "sourceType": "embed",
+    "description": "ดูหนังออนไลน์ เรื่อง The Mentalist Season 5 (2012) เจาะจิตผ่าปริศนา ซีซั่น 5 EP.1-22 ปีที่ฉาย 2012 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
+    "rating": 8.0,
+    "genres": [
+      "24HD.TODAY",
+      "พากย์ไทย",
+      "8.0⭐",
+      "ดูซีรี่ย์พากย์ไทย"
+    ],
+    "duration": "ซีรีส์",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "24HD.TODAY",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://player77hdfree.xyz/embed/Z-F4PrgWV_meE"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdtoday-138350",
+    "postId": "138350",
+    "originalUrl": "https://www.24hd.today/the-mentalist-season-5-2012"
+  },
+  {
+    "titleTh": "An Open Field (2025) ทุ่งแห่งความอาลัย",
+    "titleEn": "An Open Field (2025) ทุ่งแห่งความอาลัย",
+    "year": 2025,
+    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/An-Open-Field-2025.webp",
+    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/An-Open-Field-2025.webp",
+    "videoUrl": "https://player77hdfree.xyz/embed/wjou-GKN_NYxR",
+    "sourceType": "embed",
+    "description": "ดูหนังออนไลน์ เรื่อง An Open Field (2025) ทุ่งแห่งความอาลัย ปีที่ฉาย 2025 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
+    "rating": 6.0,
+    "genres": [
+      "24HD.TODAY",
+      "พากย์ไทย",
+      "6.0⭐"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "24HD.TODAY",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://player77hdfree.xyz/embed/wjou-GKN_NYxR"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdtoday-138292",
+    "postId": "138292",
+    "originalUrl": "https://www.24hd.today/an-open-field-2025"
+  },
+  {
+    "titleTh": "Outlander Blood Of My Blood Season 2 (2026)",
+    "titleEn": "Outlander Blood Of My Blood Season 2 (2026) EP.1-10",
+    "year": 2026,
+    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/Outlander-Blood-of-My-Blood-Season-2-2026.webp",
+    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/Outlander-Blood-of-My-Blood-Season-2-2026.webp",
+    "videoUrl": "https://player77hdfree.xyz/embed/a_E5p-m64Bk78",
+    "sourceType": "embed",
+    "description": "ดูหนังออนไลน์ เรื่อง Outlander Blood of My Blood Season 2 (2026) EP.1-10 ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
+    "rating": 8.1,
+    "genres": [
+      "24HD.TODAY",
+      "พากย์ไทย",
+      "8.1⭐",
+      "ดูซีรี่ย์พากย์ไทย"
+    ],
+    "duration": "ซีรีส์",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "24HD.TODAY",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://player77hdfree.xyz/embed/a_E5p-m64Bk78"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdtoday-138271",
+    "postId": "138271",
+    "originalUrl": "https://www.24hd.today/outlander-blood-of-my-blood-season-2-2026"
+  },
+  {
+    "titleTh": "World War 2 Behind Enemy Lines (2026) สงครามโลกครั้งที่ 2 หลังแนวข้าศึก",
+    "titleEn": "World War 2 Behind Enemy Lines (2026) สงครามโลกครั้งที่ 2 หลังแนวข้าศึก EP.1-4",
+    "year": 2026,
+    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/World-War-2-Behind-Enemy-Lines-2026.webp",
+    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/World-War-2-Behind-Enemy-Lines-2026.webp",
+    "videoUrl": "https://player77hdfree.xyz/embed/z_ldsYIavE-bf",
+    "sourceType": "embed",
+    "description": "ดูหนังออนไลน์ เรื่อง World War 2 Behind Enemy Lines (2026) สงครามโลกครั้งที่ 2 หลังแนวข้าศึก EP.1-4 ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
+    "rating": 6.9,
+    "genres": [
+      "24HD.TODAY",
+      "พากย์ไทย",
+      "6.9⭐",
+      "ดูซีรี่ย์พากย์ไทย"
+    ],
+    "duration": "ซีรีส์",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "24HD.TODAY",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://player77hdfree.xyz/embed/z_ldsYIavE-bf"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdtoday-138270",
+    "postId": "138270",
+    "originalUrl": "https://www.24hd.today/world-war-2-behind-enemy-lines-2026"
+  },
+  {
+    "titleTh": "The Mentalist Season 4 (2011) เจาะจิตผ่าปริศนา ซีซั่น 4",
+    "titleEn": "The Mentalist Season 4 (2011) เจาะจิตผ่าปริศนา ซีซั่น 4 EP.1-24",
+    "year": 2011,
+    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/The-Mentalist-Season-4-2011.webp",
+    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/The-Mentalist-Season-4-2011.webp",
+    "videoUrl": "https://player77hdfree.xyz/embed/w3_1wWzPLt-ZI",
+    "sourceType": "embed",
+    "description": "ดูหนังออนไลน์ เรื่อง The Mentalist Season 4 (2011) เจาะจิตผ่าปริศนา ซีซั่น 4 EP.1-24 ปีที่ฉาย 2011 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
+    "rating": 7.9,
+    "genres": [
+      "24HD.TODAY",
+      "พากย์ไทย",
+      "7.9⭐",
+      "ดูซีรี่ย์พากย์ไทย"
+    ],
+    "duration": "ซีรีส์",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "24HD.TODAY",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://player77hdfree.xyz/embed/w3_1wWzPLt-ZI"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdtoday-138265",
+    "postId": "138265",
+    "originalUrl": "https://www.24hd.today/the-mentalist-season-4-2011"
+  },
+  {
+    "titleTh": "Haunted Universities 4 (2026) เทอม 4",
+    "titleEn": "Haunted Universities 4 (2026) เทอม 4",
+    "year": 2026,
+    "poster": "https://www.24-hda.com/wp-content/uploads/2026/07/Haunted-Universities-4-2026-%E0%B9%80%E0%B8%97%E0%B8%AD%E0%B8%A1-4.png",
+    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/07/Haunted-Universities-4-2026-%E0%B9%80%E0%B8%97%E0%B8%AD%E0%B8%A1-4.png",
+    "videoUrl": "https://main.24playerhd.com/index_th.php?id=0795a41ba3c27b1ab6916f7d&b=6860",
+    "sourceType": "embed",
+    "description": "ดูหนังออนไลน์ ฟรี Haunted Universities 4 (2026) เทอม 4 (2026) พากย์ไทย เต็มเรื่อง HD",
+    "rating": 6.2,
+    "genres": [
+      "ยอดนิยม 2026",
+      "พากย์ไทย",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/Vjj39G4E2qA",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-40152",
+    "postId": "40152",
+    "originalUrl": "https://www.24-hda.com/haunted-universities-4/"
+  },
+  {
+    "titleTh": "Tell The World I Love You (2022) บอกโลกให้รู้ว่า กูรักมึง",
+    "titleEn": "Tell The World I Love You (2022) บอกโลกให้รู้ว่า กูรักมึง",
+    "year": 2022,
+    "poster": "https://www.24hd.today/wp-content/uploads/2026/09/Tell-the-World-I-Love-You-2022-e1788402796490.webp",
+    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/09/Tell-the-World-I-Love-You-2022-e1788402796490.webp",
+    "videoUrl": "https://player77hdfree.xyz/embed/wf-E_BqJICDsU",
+    "sourceType": "embed",
+    "description": "ดูหนังออนไลน์ เรื่อง Tell the World I Love You (2022) บอกโลกให้รู้ว่า กูรักมึง ปีที่ฉาย 2022 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
+    "rating": 7.3,
+    "genres": [
+      "24HD.TODAY",
+      "พากย์ไทย",
+      "7.3⭐"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "24HD.TODAY",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://player77hdfree.xyz/embed/wf-E_BqJICDsU"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdtoday-132920",
+    "postId": "132920",
+    "originalUrl": "https://www.24hd.today/tell-the-world-i-love-you-2022"
+  },
+  {
+    "titleTh": "Gohan (2026) โกฮัง..หัวใจโกโฮม",
+    "titleEn": "Gohan (2026) โกฮัง..หัวใจโกโฮม",
+    "year": 2026,
+    "poster": "https://www.24-hda.com/wp-content/uploads/2026/08/Gohan-2026-%E0%B9%82%E0%B8%81%E0%B8%AE%E0%B8%B1%E0%B8%87.%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B9%83%E0%B8%88%E0%B9%82%E0%B8%81%E0%B9%82%E0%B8%AE%E0%B8%A1.png",
+    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/08/Gohan-2026-%E0%B9%82%E0%B8%81%E0%B8%AE%E0%B8%B1%E0%B8%87.%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B9%83%E0%B8%88%E0%B9%82%E0%B8%81%E0%B9%82%E0%B8%AE%E0%B8%A1.png",
+    "videoUrl": "https://main.24playerhd.com/index_th.php?id=095cb8755971f5e2bdc300d4&b=7762",
+    "sourceType": "embed",
+    "description": "ดูหนังออนไลน์ ฟรี Gohan (2026) โกฮัง..หัวใจโกโฮม (2026) พากย์ไทย เต็มเรื่อง HD",
+    "rating": 7.7,
+    "genres": [
+      "ยอดนิยม 2026",
+      "พากย์ไทย",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/upaQ2e1KHKU",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-40523",
+    "postId": "40523",
+    "originalUrl": "https://www.24-hda.com/gohan/"
+  },
+  {
+    "titleTh": "Happiness Of Kati (2009) ความสุขของกะทิ",
+    "titleEn": "Happiness Of Kati (2009) ความสุขของกะทิ",
+    "year": 2009,
+    "poster": "https://www.24hd.today/wp-content/uploads/2026/08/Happiness-of-kati-2009.webp",
+    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/08/Happiness-of-kati-2009.webp",
+    "videoUrl": "https://player77hdfree.xyz/embed/umKZk_Wfg-z7l",
+    "sourceType": "embed",
+    "description": "ดูหนังออนไลน์ เรื่อง Happiness of kati (2009) ความสุขของกะทิ ปีที่ฉาย 2009 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
+    "rating": 6.4,
+    "genres": [
+      "24HD.TODAY",
+      "พากย์ไทย",
+      "6.4⭐"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "24HD.TODAY",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://player77hdfree.xyz/embed/umKZk_Wfg-z7l"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdtoday-132173",
+    "postId": "132173",
+    "originalUrl": "https://www.24hd.today/happiness-of-kati-2009"
+  },
+  {
+    "titleTh": "Dangerous Years (1996) เด็กเสเพล",
+    "titleEn": "Dangerous Years (1996) เด็กเสเพล",
+    "year": 1996,
+    "poster": "https://www.24hd.today/wp-content/uploads/2026/07/Dangerous-Years-1996-e1785466534283.webp",
+    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/07/Dangerous-Years-1996-e1785466534283.webp",
+    "videoUrl": "https://player77hdfree.xyz/embed/LVXtf6k-d_qmT",
+    "sourceType": "embed",
+    "description": "ดูหนังออนไลน์ เรื่อง Dangerous Years (1996) เด็กเสเพล ปีที่ฉาย 1996 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
+    "rating": 6.8,
+    "genres": [
+      "24HD.TODAY",
+      "พากย์ไทย",
+      "6.8⭐"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "24HD.TODAY",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://player77hdfree.xyz/embed/LVXtf6k-d_qmT"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdtoday-130900",
+    "postId": "130900",
+    "originalUrl": "https://www.24hd.today/dangerous-years-1996"
+  },
+  {
+    "titleTh": "Ghost Board กล่องผีสุ่มวิญญาณ (2026)",
+    "titleEn": "Ghost Board กล่องผีสุ่มวิญญาณ (2026)",
+    "year": 2026,
+    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Ghost-Board-%E0%B8%81%E0%B8%A5%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%9C%E0%B8%B5%E0%B8%AA%E0%B8%B8%E0%B9%88%E0%B8%A1%E0%B8%A7%E0%B8%B4%E0%B8%8D%E0%B8%8D%E0%B8%B2%E0%B8%93-2026-e1791646093583.png",
+    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Ghost-Board-%E0%B8%81%E0%B8%A5%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%9C%E0%B8%B5%E0%B8%AA%E0%B8%B8%E0%B9%88%E0%B8%A1%E0%B8%A7%E0%B8%B4%E0%B8%8D%E0%B8%8D%E0%B8%B2%E0%B8%93-2026-e1791646093583.png",
+    "videoUrl": "https://weplayhls.xyz/embed/L2TX3_q-GxYWl",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Ghost Board กล่องผีสุ่มวิญญาณ เด็กๆ กลุ่มหนึ่งบังเอิญไปพบเกมกระดานโบราณที่ซ่อนอยู่ในวัดห่างไกล เมื่อทอยลูกเต๋า วิญญาณอาฆาตก็ถูกปลดปล่อยออกมา",
+    "rating": 5.1,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "5.1⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/vZRCxzpj6dw",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/L2TX3_q-GxYWl"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102524",
+    "postId": "102524",
+    "originalUrl": "https://24-hdx.net/ghost-board-2026/"
+  },
+  {
+    "titleTh": "The Undertaker 2 Afterlife (2026) สัปเหร่อ 2",
+    "titleEn": "The Undertaker 2 Afterlife (2026) สัปเหร่อ 2",
+    "year": 2026,
+    "poster": "https://www.24-hda.com/wp-content/uploads/2026/07/The-Undertaker-2-Afterlife-2026-%E0%B8%AA%E0%B8%B1%E0%B8%9B%E0%B9%80%E0%B8%AB%E0%B8%A3%E0%B9%88%E0%B8%AD-2.png",
+    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/07/The-Undertaker-2-Afterlife-2026-%E0%B8%AA%E0%B8%B1%E0%B8%9B%E0%B9%80%E0%B8%AB%E0%B8%A3%E0%B9%88%E0%B8%AD-2.png",
+    "videoUrl": "https://main.24playerhd.com/index_th.php?id=3bf54f6a1faad5ab77b6c114&b=7709",
+    "sourceType": "embed",
+    "description": "ดูหนังออนไลน์ ฟรี The Undertaker 2 Afterlife (2026) สัปเหร่อ 2 (2026) พากย์ไทย เต็มเรื่อง HD",
+    "rating": 7.9,
+    "genres": [
+      "ยอดนิยม 2026",
+      "พากย์ไทย",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/QQi14LNqYHk",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-40046",
+    "postId": "40046",
+    "originalUrl": "https://www.24-hda.com/the-undertaker-2-afterlife/"
+  },
+  {
+    "titleTh": "The Elephant Boy 2 (2004) ช้างเพื่อนแก้ว 2",
+    "titleEn": "The Elephant Boy 2 (2004) ช้างเพื่อนแก้ว 2",
+    "year": 2004,
+    "poster": "https://www.24hd.today/wp-content/uploads/2026/07/The-Elephant-Boy-2-2004-e1783655546882.webp",
+    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/07/The-Elephant-Boy-2-2004-e1783655546882.webp",
+    "videoUrl": "https://player77hdfree.xyz/embed/Qha-32_FPN3p6",
+    "sourceType": "embed",
+    "description": "ดูหนังออนไลน์ เรื่อง The Elephant Boy 2 (2004) ช้างเพื่อนแก้ว 2 ปีที่ฉาย 2004 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
+    "rating": 7.0,
+    "genres": [
+      "24HD.TODAY",
+      "พากย์ไทย",
+      "7.0⭐",
+      "ดูซีรี่ย์พากย์ไทย"
+    ],
+    "duration": "ซีรีส์",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "24HD.TODAY",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://player77hdfree.xyz/embed/Qha-32_FPN3p6"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdtoday-129694",
+    "postId": "129694",
+    "originalUrl": "https://www.24hd.today/the-elephant-boy-2-2004"
+  },
+  {
+    "titleTh": "The Debt Collector (2026) คนเดือดทวงแค้น",
+    "titleEn": "The Debt Collector (2026) คนเดือดทวงแค้น",
+    "year": 2026,
+    "poster": "https://www.24-hda.com/wp-content/uploads/2026/07/The-Debt-Collector-2026-%E0%B8%84%E0%B8%99%E0%B9%80%E0%B8%94%E0%B8%B7%E0%B8%AD%E0%B8%94%E0%B8%97%E0%B8%A7%E0%B8%87%E0%B9%81%E0%B8%84%E0%B9%89%E0%B8%99.png",
+    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/07/The-Debt-Collector-2026-%E0%B8%84%E0%B8%99%E0%B9%80%E0%B8%94%E0%B8%B7%E0%B8%AD%E0%B8%94%E0%B8%97%E0%B8%A7%E0%B8%87%E0%B9%81%E0%B8%84%E0%B9%89%E0%B8%99.png",
+    "videoUrl": "https://main.24playerhd.com/index_th.php?id=96a98ccc33777b8e9a6570ec&b=5791",
+    "sourceType": "embed",
+    "description": "ดูหนังออนไลน์ ฟรี The Debt Collector (2026) คนเดือดทวงแค้น (2026) พากย์ไทย เต็มเรื่อง HD",
+    "rating": 6.8,
+    "genres": [
+      "พากย์ไทย",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/U9vJ2Z4SFQI",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-40147",
+    "postId": "40147",
+    "originalUrl": "https://www.24-hda.com/the-debt-collector/"
+  },
+  {
+    "titleTh": "Stolen Love And Moo Deng (2025) ฟู้ดทรัค รักหมูเด้ง",
+    "titleEn": "Stolen Love And Moo Deng (2025) ฟู้ดทรัค รักหมูเด้ง",
+    "year": 2025,
+    "poster": "https://www.24hd.today/wp-content/uploads/2026/05/Stolen-Love-and-Moo-Deng-2025.webp",
+    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/05/Stolen-Love-and-Moo-Deng-2025.webp",
+    "videoUrl": "https://player77hdfree.xyz/embed/7-vRpeJ_ee1Ju",
+    "sourceType": "embed",
+    "description": "ดูหนังออนไลน์ เรื่อง Stolen Love and Moo Deng (2025) ฟู้ดทรัค รักหมูเด้ง ปีที่ฉาย 2025 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
+    "rating": 6.2,
+    "genres": [
+      "24HD.TODAY",
+      "พากย์ไทย",
+      "6.2⭐"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "24HD.TODAY",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://player77hdfree.xyz/embed/7-vRpeJ_ee1Ju"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdtoday-126987",
+    "postId": "126987",
+    "originalUrl": "https://www.24hd.today/stolen-love-and-moo-deng-2025"
+  },
+  {
+    "titleTh": "Art Of The Devil Rebirth (2026) พนอ 2",
+    "titleEn": "Art Of The Devil Rebirth (2026) พนอ 2",
+    "year": 2026,
+    "poster": "https://www.24hd.today/wp-content/uploads/2026/05/Art-of-the-Devil-Rebirth-2026.webp",
+    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/05/Art-of-the-Devil-Rebirth-2026.webp",
+    "videoUrl": "https://player77hdfree.xyz/embed/jDYiN_qtge-vI",
+    "sourceType": "embed",
+    "description": "ดูหนังออนไลน์ เรื่อง Art of the Devil Rebirth (2026) พนอ 2 ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
+    "rating": 7.9,
+    "genres": [
+      "24HD.TODAY",
+      "พากย์ไทย",
+      "7.9⭐"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "24HD.TODAY",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://player77hdfree.xyz/embed/jDYiN_qtge-vI"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdtoday-126555",
+    "postId": "126555",
+    "originalUrl": "https://www.24hd.today/art-of-the-devil-rebirth-2026"
+  },
+  {
+    "titleTh": "Omukade (2026) โอมุคาเดะ",
+    "titleEn": "Omukade (2026) โอมุคาเดะ",
+    "year": 2026,
+    "poster": "https://www.24hd.today/wp-content/uploads/2026/05/Omukade-2026.webp",
+    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/05/Omukade-2026.webp",
+    "videoUrl": "https://player77hdfree.xyz/embed/iNK_nNq-QEtKS",
+    "sourceType": "embed",
+    "description": "ดูหนังออนไลน์ เรื่อง Omukade (2026) โอมุคาเดะ ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
+    "rating": 6.1,
+    "genres": [
+      "24HD.TODAY",
+      "พากย์ไทย",
+      "6.1⭐"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "24HD.TODAY",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://player77hdfree.xyz/embed/iNK_nNq-QEtKS"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdtoday-126489",
+    "postId": "126489",
+    "originalUrl": "https://www.24hd.today/omukade-2026"
+  },
+  {
+    "titleTh": "Human Resource (2026) พนักงานใหม่ (โปรดรับไว้พิจารณา)",
+    "titleEn": "Human Resource (2026) พนักงานใหม่ (โปรดรับไว้พิจารณา)",
+    "year": 2026,
+    "poster": "https://www.24hd.today/wp-content/uploads/2026/05/Human-Resource-2026.webp",
+    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/05/Human-Resource-2026.webp",
+    "videoUrl": "https://player77hdfree.xyz/embed/OoQf-nnLyI_nh",
+    "sourceType": "embed",
+    "description": "ดูหนังออนไลน์ เรื่อง Human Resource (2026) พนักงานใหม่ (โปรดรับไว้พิจารณา) ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
+    "rating": 6.9,
+    "genres": [
+      "24HD.TODAY",
+      "พากย์ไทย",
+      "6.9⭐"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "24HD.TODAY",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://player77hdfree.xyz/embed/OoQf-nnLyI_nh"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdtoday-125766",
+    "postId": "125766",
+    "originalUrl": "https://www.24hd.today/human-resource-2026"
+  },
+  {
+    "titleTh": "My Dearest Assassin (2026) เลือดรักนักฆ่า",
+    "titleEn": "My Dearest Assassin (2026) เลือดรักนักฆ่า",
+    "year": 2026,
+    "poster": "https://www.24hd.today/wp-content/uploads/2026/05/My-Dearest-Assassin-2026.webp",
+    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/05/My-Dearest-Assassin-2026.webp",
+    "videoUrl": "https://player77hdfree.xyz/embed/XpU-lsn2_unrF",
+    "sourceType": "embed",
+    "description": "ดูหนังออนไลน์ เรื่อง My Dearest Assassin (2026) เลือดรักนักฆ่า ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
+    "rating": 6.1,
+    "genres": [
+      "24HD.TODAY",
+      "พากย์ไทย",
+      "6.1⭐"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "24HD.TODAY",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://player77hdfree.xyz/embed/XpU-lsn2_unrF"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdtoday-125669",
+    "postId": "125669",
+    "originalUrl": "https://www.24hd.today/my-dearest-assassin-2026"
+  },
+  {
+    "titleTh": "The Last Shot (2025) มือปืน",
+    "titleEn": "The Last Shot (2025) มือปืน",
+    "year": 2025,
+    "poster": "https://www.24hd.today/wp-content/uploads/2025/10/The-Last-Shot-2025.webp",
+    "backdrop": "https://www.24hd.today/wp-content/uploads/2025/10/The-Last-Shot-2025.webp",
+    "videoUrl": "https://player77hdfree.xyz/embed/A_BUy7n-TkOPS",
+    "sourceType": "embed",
+    "description": "ดูหนังออนไลน์ เรื่อง The Last Shot (2025) มือปืน ปีที่ฉาย 2025 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
+    "rating": 6.1,
+    "genres": [
+      "24HD.TODAY",
+      "พากย์ไทย",
+      "6.1⭐"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "24HD.TODAY",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://player77hdfree.xyz/embed/A_BUy7n-TkOPS"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdtoday-119815",
+    "postId": "119815",
+    "originalUrl": "https://www.24hd.today/the-last-shot-2025"
+  },
+  {
+    "titleTh": "The Cursed Mask (2025) ตาโขน",
+    "titleEn": "The Cursed Mask (2025) ตาโขน",
+    "year": 2025,
+    "poster": "https://www.24hd.today/wp-content/uploads/2026/04/The-Cursed-Mask-2025.webp",
+    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/04/The-Cursed-Mask-2025.webp",
+    "videoUrl": "https://player77hdfree.xyz/embed/HASC-DM_oSu8h",
+    "sourceType": "embed",
+    "description": "ดูหนังออนไลน์ เรื่อง The Cursed Mask (2025) ตาโขน ปีที่ฉาย 2025 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
+    "rating": 6.9,
+    "genres": [
+      "24HD.TODAY",
+      "พากย์ไทย",
+      "6.9⭐"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "24HD.TODAY",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://player77hdfree.xyz/embed/HASC-DM_oSu8h"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdtoday-124431",
+    "postId": "124431",
+    "originalUrl": "https://www.24hd.today/the-cursed-mask-2025"
+  },
+  {
+    "titleTh": "Diva La Vie (2025) ดีว่า..ราวี",
+    "titleEn": "Diva La Vie (2025) ดีว่า..ราวี",
+    "year": 2025,
+    "poster": "https://www.24hd.today/wp-content/uploads/2026/04/Diva-La-Vie-2025.webp",
+    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/04/Diva-La-Vie-2025.webp",
+    "videoUrl": "https://player77hdfree.xyz/embed/DLy-PFuetP_XB",
+    "sourceType": "embed",
+    "description": "ดูหนังออนไลน์ เรื่อง Diva La Vie (2025) ดีว่า..ราวี ปีที่ฉาย 2025 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
+    "rating": 8.1,
+    "genres": [
+      "24HD.TODAY",
+      "พากย์ไทย",
+      "8.1⭐"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "24HD.TODAY",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://player77hdfree.xyz/embed/DLy-PFuetP_XB"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdtoday-124226",
+    "postId": "124226",
+    "originalUrl": "https://www.24hd.today/diva-la-vie-2025"
+  },
+  {
+    "titleTh": "The Red Line (2026) เส้นตาย สายลวง",
+    "titleEn": "The Red Line (2026) เส้นตาย สายลวง",
+    "year": 2026,
+    "poster": "https://www.24hd.today/wp-content/uploads/2026/03/The-Red-Line-2026.webp",
+    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/03/The-Red-Line-2026.webp",
+    "videoUrl": "https://player77hdfree.xyz/embed/me4_Vu-xbxvNj",
+    "sourceType": "embed",
+    "description": "ดูหนังออนไลน์ เรื่อง The Red Line (2026) เส้นตาย สายลวง ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
+    "rating": 6.2,
+    "genres": [
+      "24HD.TODAY",
+      "พากย์ไทย",
+      "6.2⭐"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "24HD.TODAY",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://player77hdfree.xyz/embed/me4_Vu-xbxvNj"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdtoday-123118",
+    "postId": "123118",
+    "originalUrl": "https://www.24hd.today/the-red-line-2026"
+  },
+  {
+    "titleTh": "My Boo 2 (2025) อนงค์ สอง..สามสี่ชาติ",
+    "titleEn": "My Boo 2 (2025) อนงค์ สอง..สามสี่ชาติ",
+    "year": 2025,
+    "poster": "https://www.24hd.today/wp-content/uploads/2025/10/My-Boo-2-2025.webp",
+    "backdrop": "https://www.24hd.today/wp-content/uploads/2025/10/My-Boo-2-2025.webp",
+    "videoUrl": "https://player77hdfree.xyz/embed/M_UGVmTy6-zOs",
+    "sourceType": "embed",
+    "description": "ดูหนังออนไลน์ เรื่อง My Boo 2 (2025) อนงค์ สอง..สามสี่ชาติ ปีที่ฉาย 2025 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
+    "rating": 6.6,
+    "genres": [
+      "24HD.TODAY",
+      "พากย์ไทย",
+      "6.6⭐"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "24HD.TODAY",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://player77hdfree.xyz/embed/M_UGVmTy6-zOs"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdtoday-119593",
+    "postId": "119593",
+    "originalUrl": "https://www.24hd.today/my-boo-2-2025"
+  },
+  {
+    "titleTh": "Death Whisperer 3 (2025) ธี่หยด 3",
+    "titleEn": "Death Whisperer 3 (2025) ธี่หยด 3",
+    "year": 2026,
+    "poster": "https://www.24-hda.com/wp-content/uploads/2025/10/Death-Whisperer-3-2025-%E0%B8%98%E0%B8%B5%E0%B9%88%E0%B8%AB%E0%B8%A2%E0%B8%94-3.png",
+    "backdrop": "https://www.24-hda.com/wp-content/uploads/2025/10/Death-Whisperer-3-2025-%E0%B8%98%E0%B8%B5%E0%B9%88%E0%B8%AB%E0%B8%A2%E0%B8%94-3.png",
+    "videoUrl": "https://main.24playerhd.com/index_th.php?id=abd82a71ec04762c078c4432&typew=W",
+    "sourceType": "embed",
+    "description": "ดูหนังออนไลน์ Death Whisperer 3 (2025) ธี่หยด 3 (2026) พากย์ไทย ยอดนิยม เต็มเรื่อง HD",
+    "rating": 8.0,
+    "genres": [
+      "ยอดนิยม 2026",
+      "พากย์ไทย",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/DXV3x2Htbyg",
+    "cast": [],
+    "source": "24-HD",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "id": "24hdx-36746",
+    "postId": "36746",
+    "originalUrl": "https://www.24-hda.com/death-whisperer-%e0%b8%a0%e0%b8%b2%e0%b8%84-3/",
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ]
+  },
+  {
+    "titleTh": "Tyson Fury (2026) ฟิวรี่ เส้นทางชีวิตแชมป์โลกรุ่นเฮฟวีเวท",
+    "titleEn": "Tyson Fury (2026) ฟิวรี่ เส้นทางชีวิตแชมป์โลกรุ่นเฮฟวีเวท",
+    "year": 2026,
+    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/Tyson-Fury-2026-e1796007668495.webp",
+    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/Tyson-Fury-2026-e1796007668495.webp",
+    "videoUrl": "https://player77hdfree.xyz/embed/f3m1_EzZy8-iZ",
+    "sourceType": "embed",
+    "description": "ดูหนังออนไลน์ เรื่อง Tyson Fury (2026) ฟิวรี่ เส้นทางชีวิตแชมป์โลกรุ่นเฮฟวีเวท ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
+    "rating": 7.4,
+    "genres": [
+      "24HD.TODAY",
+      "พากย์ไทย",
+      "7.4⭐"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "24HD.TODAY",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://player77hdfree.xyz/embed/f3m1_EzZy8-iZ"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdtoday-138004",
+    "postId": "138004",
+    "originalUrl": "https://www.24hd.today/tyson-fury-2026"
+  },
+  {
+    "titleTh": "The Hunchback Soul Of Paris (2026) กาซีโมโด จิตวิญญาณแห่งปารีส",
+    "titleEn": "The Hunchback Soul Of Paris (2026) กาซีโมโด จิตวิญญาณแห่งปารีส",
+    "year": 2026,
+    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/The-Hunchback-Soul-of-Paris-2026.webp",
+    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/The-Hunchback-Soul-of-Paris-2026.webp",
+    "videoUrl": "https://player77hdfree.xyz/embed/LRhgqMt_AP-Ev",
+    "sourceType": "embed",
+    "description": "ดูหนังออนไลน์ เรื่อง The Hunchback Soul of Paris (2026) กาซีโมโด จิตวิญญาณแห่งปารีส ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
+    "rating": 6.1,
+    "genres": [
+      "24HD.TODAY",
+      "พากย์ไทย",
+      "6.1⭐"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "24HD.TODAY",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://player77hdfree.xyz/embed/LRhgqMt_AP-Ev"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdtoday-138005",
+    "postId": "138005",
+    "originalUrl": "https://www.24hd.today/the-hunchback-soul-of-paris-2026"
+  },
+  {
+    "titleTh": "One Last Order (2026) ออร์เดอร์สุดท้ายก่อนอำลา",
+    "titleEn": "One Last Order (2026) ออร์เดอร์สุดท้ายก่อนอำลา",
+    "year": 2026,
+    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/One-Last-Order-2026.webp",
+    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/One-Last-Order-2026.webp",
+    "videoUrl": "https://player77hdfree.xyz/embed/eQM7d-hQq_g8h",
+    "sourceType": "embed",
+    "description": "ดูหนังออนไลน์ เรื่อง One Last Order (2026) ออร์เดอร์สุดท้ายก่อนอำลา ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
+    "rating": 7.4,
+    "genres": [
+      "24HD.TODAY",
+      "พากย์ไทย",
+      "7.4⭐"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "24HD.TODAY",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://player77hdfree.xyz/embed/eQM7d-hQq_g8h"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdtoday-137764",
+    "postId": "137764",
+    "originalUrl": "https://www.24hd.today/one-last-order-2026"
+  },
+  {
+    "titleTh": "Rob Lowe The Outsider (2026) ร็อบ โลว์ คนนอก",
+    "titleEn": "Rob Lowe The Outsider (2026) ร็อบ โลว์ คนนอก",
+    "year": 2026,
+    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/Rob-Lowe-The-Outsider-2026.webp",
+    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/Rob-Lowe-The-Outsider-2026.webp",
+    "videoUrl": "https://player77hdfree.xyz/embed/E_ypq91cA-hBI",
+    "sourceType": "embed",
+    "description": "ดูหนังออนไลน์ เรื่อง Rob Lowe The Outsider (2026) ร็อบ โลว์ คนนอก ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
+    "rating": 7.1,
+    "genres": [
+      "24HD.TODAY",
+      "พากย์ไทย",
+      "7.1⭐"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "24HD.TODAY",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://player77hdfree.xyz/embed/E_ypq91cA-hBI"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdtoday-137772",
+    "postId": "137772",
+    "originalUrl": "https://www.24hd.today/rob-lowe-the-outsider-2026"
+  },
+  {
+    "titleTh": "Steps (2026) พี่น้องรองเท้าแก้ว",
+    "titleEn": "Steps (2026) พี่น้องรองเท้าแก้ว",
+    "year": 2026,
+    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/Steps-2026.webp",
+    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/Steps-2026.webp",
+    "videoUrl": "https://player77hdfree.xyz/embed/I90-dBi_9IaTs",
+    "sourceType": "embed",
+    "description": "ดูหนังออนไลน์ เรื่อง Steps (2026) พี่น้องรองเท้าแก้ว ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
+    "rating": 6.8,
+    "genres": [
+      "24HD.TODAY",
+      "พากย์ไทย",
+      "6.8⭐",
+      "ดูซีรี่ย์พากย์ไทย"
+    ],
+    "duration": "ซีรีส์",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "24HD.TODAY",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://player77hdfree.xyz/embed/I90-dBi_9IaTs"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdtoday-137457",
+    "postId": "137457",
+    "originalUrl": "https://www.24hd.today/steps-2026"
+  },
+  {
+    "titleTh": "Guarding Stars (2026) ภารกิจรัก พิทักษ์ซุปตาร์",
+    "titleEn": "Guarding Stars (2026) ภารกิจรัก พิทักษ์ซุปตาร์",
+    "year": 2026,
+    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/Guarding-Stars-2026.webp",
+    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/Guarding-Stars-2026.webp",
+    "videoUrl": "https://player77hdfree.xyz/embed/mu_jh4O7-KcAD",
+    "sourceType": "embed",
+    "description": "ดูหนังออนไลน์ เรื่อง Guarding Stars (2026) ภารกิจรัก พิทักษ์ซุปตาร์ ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
+    "rating": 6.3,
+    "genres": [
+      "24HD.TODAY",
+      "พากย์ไทย",
+      "6.3⭐"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "24HD.TODAY",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://player77hdfree.xyz/embed/mu_jh4O7-KcAD"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdtoday-137301",
+    "postId": "137301",
+    "originalUrl": "https://www.24hd.today/guarding-stars-2026"
+  },
+  {
+    "titleTh": "Never Surrender (2026) สู้ไม่ถอย",
+    "titleEn": "Never Surrender (2026) สู้ไม่ถอย",
+    "year": 2026,
+    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/Never-Surrender-2026.webp",
+    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/Never-Surrender-2026.webp",
+    "videoUrl": "https://player77hdfree.xyz/embed/zSd4z5V-0k_HE",
+    "sourceType": "embed",
+    "description": "ดูหนังออนไลน์ เรื่อง Never Surrender (2026) สู้ไม่ถอย ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
+    "rating": 6.1,
+    "genres": [
+      "24HD.TODAY",
+      "พากย์ไทย",
+      "6.1⭐"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "24HD.TODAY",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://player77hdfree.xyz/embed/zSd4z5V-0k_HE"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdtoday-137064",
+    "postId": "137064",
+    "originalUrl": "https://www.24hd.today/never-surrender-2026"
+  },
+  {
+    "titleTh": "The Gospel Of Christmas (2026) ศรัทธาแห่งคริสต์มาส",
+    "titleEn": "The Gospel Of Christmas (2026) ศรัทธาแห่งคริสต์มาส",
+    "year": 2026,
+    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/The-Gospel-of-Christmas-2026.webp",
+    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/The-Gospel-of-Christmas-2026.webp",
+    "videoUrl": "https://player77hdfree.xyz/embed/kX5-w_pTR3VTs",
+    "sourceType": "embed",
+    "description": "ดูหนังออนไลน์ เรื่อง The Gospel of Christmas (2026) ศรัทธาแห่งคริสต์มาส ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
+    "rating": 6.0,
+    "genres": [
+      "24HD.TODAY",
+      "พากย์ไทย",
+      "6.0⭐"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "24HD.TODAY",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://player77hdfree.xyz/embed/kX5-w_pTR3VTs"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdtoday-136916",
+    "postId": "136916",
+    "originalUrl": "https://www.24hd.today/the-gospel-of-christmas-2026"
+  },
+  {
+    "titleTh": "The Good Lawyer (2026) ทนายดีแตก",
+    "titleEn": "The Good Lawyer (2026) ทนายดีแตก",
+    "year": 2026,
+    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/The-Good-Lawyer-2026.webp",
+    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/The-Good-Lawyer-2026.webp",
+    "videoUrl": "https://player77hdfree.xyz/embed/nT7rUc-j_9KZD",
+    "sourceType": "embed",
+    "description": "ดูหนังออนไลน์ เรื่อง The Good Lawyer (2026) ทนายดีแตก ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
+    "rating": 6.4,
+    "genres": [
+      "24HD.TODAY",
+      "พากย์ไทย",
+      "6.4⭐"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "24HD.TODAY",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://player77hdfree.xyz/embed/nT7rUc-j_9KZD"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdtoday-136740",
+    "postId": "136740",
+    "originalUrl": "https://www.24hd.today/the-good-lawyer-2026"
+  },
+  {
+    "titleTh": "Possible Love (2026) รักเป็นไปได้",
+    "titleEn": "Possible Love (2026) รักเป็นไปได้",
+    "year": 2026,
+    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/Possible-Love-2026.webp",
+    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/Possible-Love-2026.webp",
+    "videoUrl": "https://player77hdfree.xyz/embed/Jn7f_kDL-Ij4h",
+    "sourceType": "embed",
+    "description": "ดูหนังออนไลน์ เรื่อง Possible Love (2026) รักเป็นไปได้ ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
+    "rating": 7.9,
+    "genres": [
+      "24HD.TODAY",
+      "พากย์ไทย",
+      "7.9⭐"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "24HD.TODAY",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://player77hdfree.xyz/embed/Jn7f_kDL-Ij4h"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdtoday-136645",
+    "postId": "136645",
+    "originalUrl": "https://www.24hd.today/possible-love-2026"
+  },
+  {
+    "titleTh": "Ninho Fame Ain T Worth It (2026) ดังเท่าไหร่ก็ไม่คุ้ม",
+    "titleEn": "Ninho Fame Ain T Worth It (2026) ดังเท่าไหร่ก็ไม่คุ้ม",
+    "year": 2026,
+    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/Ninho-Fame-Ain-t-Worth-It-2026.webp",
+    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/Ninho-Fame-Ain-t-Worth-It-2026.webp",
+    "videoUrl": "https://player77hdfree.xyz/embed/Vmh-g_aWMTWAv",
+    "sourceType": "embed",
+    "description": "ดูหนังออนไลน์ เรื่อง Ninho Fame Ain t Worth It (2026) ดังเท่าไหร่ก็ไม่คุ้ม ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
+    "rating": 7.0,
+    "genres": [
+      "24HD.TODAY",
+      "พากย์ไทย",
+      "7.0⭐"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "24HD.TODAY",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://player77hdfree.xyz/embed/Vmh-g_aWMTWAv"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdtoday-136646",
+    "postId": "136646",
+    "originalUrl": "https://www.24hd.today/ninho-fame-ain-t-worth-it-2026"
+  },
+  {
+    "titleTh": "A Dog S Perfect Christmas (2026) คริสต์มาสไร้ที่ติของเจ้าตูบ",
+    "titleEn": "A Dog S Perfect Christmas (2026) คริสต์มาสไร้ที่ติของเจ้าตูบ",
+    "year": 2026,
+    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/A-Dog-s-Perfect-Christmas-2026.webp",
+    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/A-Dog-s-Perfect-Christmas-2026.webp",
+    "videoUrl": "https://player77hdfree.xyz/embed/i-u_84InOidLG",
+    "sourceType": "embed",
+    "description": "ดูหนังออนไลน์ เรื่อง A Dog s Perfect Christmas (2026) คริสต์มาสไร้ที่ติของเจ้าตูบ ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
+    "rating": 6.2,
+    "genres": [
+      "24HD.TODAY",
+      "พากย์ไทย",
+      "6.2⭐"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "24HD.TODAY",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://player77hdfree.xyz/embed/i-u_84InOidLG"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdtoday-136501",
+    "postId": "136501",
+    "originalUrl": "https://www.24hd.today/a-dog-s-perfect-christmas-2026"
+  },
+  {
+    "titleTh": "My Best Friend (2026) เพื่อนรัก",
+    "titleEn": "My Best Friend (2026) เพื่อนรัก",
+    "year": 2026,
+    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/My-Best-Friend-2026.webp",
+    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/My-Best-Friend-2026.webp",
+    "videoUrl": "https://player77hdfree.xyz/embed/nil_kJtbap-HZ",
+    "sourceType": "embed",
+    "description": "ดูหนังออนไลน์ เรื่อง My Best Friend (2026) เพื่อนรัก ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
+    "rating": 6.6,
+    "genres": [
+      "24HD.TODAY",
+      "พากย์ไทย",
+      "6.6⭐"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "24HD.TODAY",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://player77hdfree.xyz/embed/nil_kJtbap-HZ"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdtoday-136506",
+    "postId": "136506",
+    "originalUrl": "https://www.24hd.today/my-best-friend-2026"
+  },
+  {
+    "titleTh": "The Disciple A Wu Tang Fable (2026) สาวก เรื่องราวของวู แทงแคลน",
+    "titleEn": "The Disciple A Wu-Tang Fable (2026) สาวก เรื่องราวของวู-แทงแคลน",
+    "year": 2026,
+    "poster": "https://www.24hd.today/wp-content/uploads/2026/10/The-Disciple-A-Wu-Tang-Fable-2026.webp",
+    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/10/The-Disciple-A-Wu-Tang-Fable-2026.webp",
+    "videoUrl": "https://player77hdfree.xyz/embed/d_NMMbNU-5C93",
+    "sourceType": "embed",
+    "description": "ดูหนังออนไลน์ เรื่อง The Disciple A Wu-Tang Fable (2026) สาวก เรื่องราวของวู-แทงแคลน ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
+    "rating": 6.0,
+    "genres": [
+      "24HD.TODAY",
+      "พากย์ไทย",
+      "6.0⭐"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "24HD.TODAY",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://player77hdfree.xyz/embed/d_NMMbNU-5C93"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdtoday-135883",
+    "postId": "135883",
+    "originalUrl": "https://www.24hd.today/the-disciple-a-wu-tang-fable-2026"
+  },
+  {
+    "titleTh": "Twilight Zone The Movie (1983) แดนสนธยา",
+    "titleEn": "Twilight Zone The Movie (1983) แดนสนธยา",
+    "year": 1983,
+    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/Twilight-Zone-The-Movie-1983.webp",
+    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/Twilight-Zone-The-Movie-1983.webp",
+    "videoUrl": "https://player77hdfree.xyz/embed/vQs_EW-XthOiX",
+    "sourceType": "embed",
+    "description": "ดูหนังออนไลน์ เรื่อง Twilight Zone The Movie (1983) แดนสนธยา ปีที่ฉาย 1983 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
+    "rating": 6.4,
+    "genres": [
+      "24HD.TODAY",
+      "พากย์ไทย",
+      "6.4⭐"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "24HD.TODAY",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://player77hdfree.xyz/embed/vQs_EW-XthOiX"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdtoday-138201",
+    "postId": "138201",
+    "originalUrl": "https://www.24hd.today/twilight-zone-the-movie-1983"
+  },
+  {
+    "titleTh": "Der Tiger (2025) รถถังเจ้าพยัคฆ์",
+    "titleEn": "Der Tiger (2025) รถถังเจ้าพยัคฆ์",
+    "year": 2025,
+    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/Der-Tiger-2025.webp",
+    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/Der-Tiger-2025.webp",
+    "videoUrl": "https://player77hdfree.xyz/embed/CY-wU25U2_9m8",
+    "sourceType": "embed",
+    "description": "ดูหนังออนไลน์ เรื่อง Der Tiger (2025) รถถังเจ้าพยัคฆ์ ปีที่ฉาย 2025 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
+    "rating": 6.5,
+    "genres": [
+      "24HD.TODAY",
+      "พากย์ไทย",
+      "6.5⭐"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "24HD.TODAY",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://player77hdfree.xyz/embed/CY-wU25U2_9m8"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdtoday-137628",
+    "postId": "137628",
+    "originalUrl": "https://www.24hd.today/der-tiger-2025"
+  },
+  {
+    "titleTh": "Killer Toon (2013) คลั่ง เขียน ฆ่า",
+    "titleEn": "Killer Toon (2013) คลั่ง เขียน ฆ่า",
+    "year": 2013,
+    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/Killer-Toon-2013.webp",
+    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/Killer-Toon-2013.webp",
+    "videoUrl": "https://player77hdfree.xyz/embed/9M_ubQ-eU9EGC",
+    "sourceType": "embed",
+    "description": "ดูหนังออนไลน์ เรื่อง Killer Toon (2013) คลั่ง เขียน ฆ่า ปีที่ฉาย 2013 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
+    "rating": 6.2,
+    "genres": [
+      "24HD.TODAY",
+      "พากย์ไทย",
+      "6.2⭐"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "24HD.TODAY",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://player77hdfree.xyz/embed/9M_ubQ-eU9EGC"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdtoday-138132",
+    "postId": "138132",
+    "originalUrl": "https://www.24hd.today/killer-toon-2013"
+  },
+  {
+    "titleTh": "Midnight Sun (2006) 24 ชม. ขอรักเธอทุกวัน",
+    "titleEn": "Midnight Sun (2006) 24 ชม. ขอรักเธอทุกวัน",
+    "year": 2006,
+    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/Midnight-Sun-2006.webp",
+    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/Midnight-Sun-2006.webp",
+    "videoUrl": "https://player77hdfree.xyz/embed/J_hy7dvy-p7i1",
+    "sourceType": "embed",
+    "description": "ดูหนังออนไลน์ เรื่อง Midnight Sun (2006) 24 ชม. ขอรักเธอทุกวัน ปีที่ฉาย 2006 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
+    "rating": 7.1,
+    "genres": [
+      "24HD.TODAY",
+      "พากย์ไทย",
+      "7.1⭐"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "24HD.TODAY",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://player77hdfree.xyz/embed/J_hy7dvy-p7i1"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdtoday-137294",
+    "postId": "137294",
+    "originalUrl": "https://www.24hd.today/midnight-sun-2006"
+  },
+  {
+    "titleTh": "คมดาบพลิกแผ่นดิน Sword & Silence (2026)",
+    "titleEn": "คมดาบพลิกแผ่นดิน Sword & Silence (2026)",
+    "year": 2026,
+    "poster": "images/clean_posters/gs-135552.jpg",
+    "backdrop": "images/clean_posters/gs-135552.jpg",
+    "videoUrl": "https://torbo007.com/embed/af7c2d4bba6cf16ea63d63ac623edac0",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ-Sword & Silence\r\n เมื่อเรื่องราวจากประวัติศาตรืที่เกิดขึ้นในช่วงปลายศตวรรษ์ช่วยที่ 7 อันวุ่นวาย ที่พร้อมเล่าถึงการสร้างสงครามอันดุเดือดของอาณาจักรโกกูรยอ/ชิลลา/แพ็กเจ และราชวงศ์ถัง ที่พร้อมปะทะกันในทุกช่วงเวลาเพียงเพราะความขัดแย้งมาจาก คิม บ็อบมิน เจ้าชายผู้แสนเย้นชาแต่กลับมีนิสัยมองการไกลที่แตกแยกจากผู้อื่น เมื่ออำนาจจากกำมือ คิมชุนชู กษัตริย์องค์ที่ 29 แห่งชิลลา ผู้ที่กำลังเตฺบดตมาจากท่ามกลางเรื่องราวการสร้างสงครามการเมืองจากบิดา และการเรียนรู้ทั้งด้านการเมืองและกองทหารของบิดาผู้เป็นแม่ทัพ คิมยูชิน เพื่อก้าวขึ้นแท่นแห่งการเป็นกษัตริย์องค์คนใหม่องค์ที่ 30 แห่งชิลลา ซึ่งต่างเป็นสานสัมพันธ์จากอาณาจักรธุระกิจแห่งนี้ สุดเรื่องราวและจุดจบบทสุดท้ายแล้วซีรี่ย์เรื่องนี้จะจบลงอย่างไรเราไปรับชมกันต่อได้ที่ดูซีรี่ย์ออนไลน์G4 พร้อมเสิร์ฟความสุกให้แฟนๆได้รับชมกันแล้วในวันที่ 14 พฤศจิกายน 2026 นี้ Ka>>\r\n",
+    "rating": 8.8,
+    "genres": [
+      "ดูซีรี่ย์พากย์ไทย",
+      "ซีรีส์แนะนำใหม่ 2026",
+      "พากย์ไทย"
+    ],
+    "duration": "ซีรีส์ 8 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "GOSERIES4K",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8"
+    ],
+    "episodeUrls": {
+      "1": "https://torbo007.com/embed/af7c2d4bba6cf16ea63d63ac623edac0",
+      "2": "https://torbo007.com/embed/e896bca7d047e13c060d1af465867434",
+      "3": "https://torbo007.com/embed/1a9dde23e399609cd21d92bd39792329",
+      "4": "https://torbo007.com/embed/6f24063b7b7dcc9ac17e9ac273d0faf3",
+      "5": "https://torbo007.com/embed/70ec50dcb4240fd2d051405e6f95d00f",
+      "6": "https://torbo007.com/embed/f3e2733438496cf5eef77b93e0a5095b",
+      "7": "https://torbo007.com/embed/90995ed1c5f5daa52dd49a10d7dd1061",
+      "8": "https://torbo007.com/embed/8f5093022d1ff80579836ef5c7f10fff"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "gs-135552",
+    "postId": "135552",
+    "originalUrl": "https://goseries4k.com/sword-silence/"
+  },
+  {
+    "titleTh": "สำรับฆาตกร Murder in The Kitchen (2026)",
+    "titleEn": "สำรับฆาตกร Murder in The Kitchen (2026) EP1-10",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-107872.jpg",
+    "backdrop": "images/clean_posters/wow-107872.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/00693ff92e379599f7f1944e9b968c95",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ไทย สำรับฆาตกร Murder in The Kitchen (2026) นางเอกหญิงสาวผู้สูงศักดิ์ผู้มีพรสวรรค์ด้านการทำอาหารเธอใช้ชีวิตในการตามหาความจริงเกี่ยวกับ",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ละครไทย",
+      "ละครไทย ย้อนหลัง",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 10 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8",
+      "ตอนที่ 9",
+      "ตอนที่ 10"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/00693ff92e379599f7f1944e9b968c95",
+      "2": "https://getplay-cdn.com/embed/9bf31562f22f7a53d9c8cdc91b366603",
+      "3": "https://getplay-cdn.com/embed/081bb1cf0667f88dfa319e00efae6e23",
+      "4": "https://getplay-cdn.com/embed/d09090d10d71d699566f7e33ed263d2f",
+      "5": "https://getplay-cdn.com/embed/d5357a5777c88c9d9e13cd335c63a326",
+      "6": "https://getplay-cdn.com/embed/d017e43127f36dd78d25cf03502d4f19",
+      "7": "https://getplay-cdn.com/embed/62221a0a082d66ba83d4e2a34532a249",
+      "8": "https://getplay-cdn.com/embed/5a8a94882904c855511d5de4cc6fe44c",
+      "9": "https://getplay-cdn.com/embed/ca7c461a19ad81e2f981c7ee355d3b8f",
+      "10": "https://getplay-cdn.com/embed/1b5df169a8e39ac333f23f27276cff02"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-107872",
+    "postId": "107872",
+    "originalUrl": "https://wow-drama.com/murder-in-the-kitchen-2026/"
   },
   {
     "titleTh": "ก็อดซิลล่า ลบศูนย์ Godzilla Minus Zero (2026)",
@@ -18047,209 +18465,6 @@ window.movies = [
     "id": "mshd-19690",
     "postId": "19690",
     "originalUrl": "https://myserieshd.com/reporting-live-2026/"
-  },
-  {
-    "titleTh": "Blade Runner 2099 (2026)",
-    "titleEn": "Blade Runner 2099 (2026) พากย์ไทย EP.1-8",
-    "year": 2026,
-    "poster": "images/clean_posters/gs-136599.jpg",
-    "backdrop": "images/clean_posters/gs-136599.jpg",
-    "videoUrl": "https://torbo007.com/embed/4c69f50f80b14c82480faeb46ad8b245",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ-Blade Runner 2099 (2026)\r\n เรื่องราวเริ่มต้นขึ้นกับ “โครา” หญิงสาวที่พยายามหลบหนีจากอดีตอันเลวร้ายและมองหาหนทางเริ่มต้นชีวิตใหม่อีกครั้ง เธอตัดสินใจรับตัวตนใหม่ในฐานะ “เบลดรันเนอร์” เจ้าหน้าที่ผู้มีหน้าที่ไล่ล่าเหล่า “เรพลิแคนต์” สิ่งมีชีวิตสังเคราะห์ที่หลบหนีออกจากระบบ ทว่าระหว่างปฏิบัติภารกิจ เธอกลับได้พบกับ “โอลเวน” เรพลิแคนต์ที่กำลังเผชิญหน้ากับช่วงเวลาสุดท้ายของชีวิต ทั้งสองต้องร่วมมือกันออกตามล่าเหล่าเรพลิแคนต์ที่หายตัวไปอย่างเป็นปริศนา แต่ยิ่งสืบค้นมากเท่าไหร่ ภารกิจที่ดูเหมือนเป็นเพียงการตามจับผู้หลบหนีกลับกลายเป็นจุดเริ่มต้นของการเปิดโปงความลับครั้งใหญ่ พวกเธอค่อย ๆ ค้นพบเบื้องหลังอันดำมืดของโลกที่เต็มไปด้วยการควบคุม การหลอกลวง และความทะเยอทะยานของผู้มีอำนาจ ซึ่งอาจส่งผลกระทบต่ออนาคตของผู้คนทั้งเมือง ท่ามกลางอันตรายที่รายล้อม ความจริงเกี่ยวกับอดีตและตัวตนของแต่ละคนเริ่มถูกเปิดเผย ขณะที่เส้นแบ่งระหว่างมนุษย์กับสิ่งประดิษฐ์ก็ค่อย ๆ เลือนหายไป เมื่อความไว้วางใจกลายเป็นสิ่งที่หาได้ยาก โคราและโอลเวนจะสามารถค้นพบความจริงที่ถูกปกปิดไว้ และเอาชีวิตรอดจากโลกที่เต็มไปด้วยความลับและอันตรายครั้งนี้ได้หรือไม่? \r\n",
-    "rating": 8.8,
-    "genres": [
-      "ดูซีรี่ย์พากย์ไทย",
-      "ซีรีส์แนะนำใหม่ 2026",
-      "พากย์ไทย"
-    ],
-    "duration": "ซีรีส์ 1 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "GOSERIES4K",
-    "episodes": [
-      "ตอนที่ 1"
-    ],
-    "episodeUrls": {
-      "1": "https://torbo007.com/embed/4c69f50f80b14c82480faeb46ad8b245"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "gs-136599",
-    "postId": "136599",
-    "originalUrl": "https://goseries4k.com/blade-runner-2099/"
-  },
-  {
-    "titleTh": "Percy Jackson and the Olympians 3 (2026)",
-    "titleEn": "Percy Jackson and the Olympians 3 (2026) พากย์ไทย EP.1-8",
-    "year": 2026,
-    "poster": "images/clean_posters/gs-136011.jpg",
-    "backdrop": "images/clean_posters/gs-136011.jpg",
-    "videoUrl": "https://torbo007.com/embed/7eebf32361bfa53b0208bac9154e736f",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ-Percy Jackson and the Olympians 3\r\n เรื่องราวและการเริ่มต้นของสองพี่น้องมนุษย์กึ่งเทพของ เพอร์ซีย์ แอนนาเบ็ธ และ ธาเลีย ที่กำลังเดินทางไปโรงเรียนประจำเวสต์โอเวอร์เพื่อการปรับตัวรับกับ เบียงกา และเพื่อนสนิทอย่างนิโค ดิ แองเจโล สองพี่น้องสายเดือดใหม่ที่ถูกค้นพบ ทว่าเมื่อการลักพาตัว แอนนาเบ็ธ กับระหว่าการต่อสู้กับอสูรร้ายจนทำให้ทุกคนต่างเสียสละพุ่งเข้าขวาง จนทำให้ทุกคนตกหน้าผไปพร้อมกับตัวร้ายทั้งหมด จนทำให้เธอหายตัวไปอย่างปริศนา จนทำให้เรื่องราวและจุดจบของซีรี่ย์เรื่องนี้จะจบลงอย่างไรเราไปรับชมกันต่อได้ที่ ดูซีรี่ย์G4 สามารถรับชมพร้อมกันได้บนช่องทาง 23 พฤศจิกายน 2026 เพียยง 8 ตอนเท่านั้น พร้อมพากย์ไทยให้แฟนๆได้รับชมกันแล้วพร้อมยังได้นักแสดงนำเรื่องอย่าง วอล์กเกอร์ สโคเบลล์, ลีอาห์ ซาวา เจฟฟรีส์, อาเรียน ซิมฮาดรี, ชาร์ลี บุชเนลล์, ทามารา สมาร์ท, ลีวาย คริสโซพูลอส พร้อมนักแสดงคนอื่นๆอีกมากมาย ที่ได้เข้ามาร่างรับบทบาทความสนุกให้กับซีรี่ย์เรื่องนี้แล้ว>>  \r\n",
-    "rating": 8.8,
-    "genres": [
-      "ดูซีรี่ย์พากย์ไทย",
-      "ซีรีส์แนะนำใหม่ 2026",
-      "พากย์ไทย"
-    ],
-    "duration": "ซีรีส์ 6 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "GOSERIES4K",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6"
-    ],
-    "episodeUrls": {
-      "1": "https://torbo007.com/embed/7eebf32361bfa53b0208bac9154e736f",
-      "2": "https://torbo007.com/embed/be3b68e280a76529fb62c35dd069abec",
-      "3": "https://torbo007.com/embed/a9ccdab94bf6c7103533a9c878b303e2",
-      "4": "https://torbo007.com/embed/b7d3f1ead24826db636866e622eddeaf",
-      "5": "https://torbo007.com/embed/7c07257e0f3c6d005afc6c155c7d26ae",
-      "6": "https://torbo007.com/embed/615d70201df9c472f5a997facab0b0bf"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "gs-136011",
-    "postId": "136011",
-    "originalUrl": "https://goseries4k.com/percy-jackson-and-the-olympians-3/"
-  },
-  {
-    "titleTh": "MobLand ม็อบแลนด์ (2026)",
-    "titleEn": "MobLand ม็อบแลนด์ (2026)",
-    "year": 2026,
-    "poster": "images/clean_posters/mobland____________2026.jpg",
-    "backdrop": "images/clean_posters/mobland____________2026.jpg",
-    "videoUrl": "https://torbo007.com/embed/bced97b63f9f325611752b80e88e8acb",
-    "sourceType": "embed",
-    "description": "ดูซีรีส์ MobLand ม็อบแลนด์ (2026) อัปเดตใหม่ล่าสุด พากย์ไทยคมชัดระดับ Full HD",
-    "rating": 8.9,
-    "genres": [
-      "ซีรีส์",
-      "ดราม่า",
-      "พากย์ไทย"
-    ],
-    "duration": "ซีรีส์ 10 ตอนจบ",
-    "trailerUrl": "https://www.youtube.com/embed/dQw4w9WgXcQ",
-    "cast": [
-      "นักแสดงนำคุณภาพ"
-    ],
-    "source": "GOSERIES4K",
-    "sourcePageUrl": "https://goseries4k.com/mobland/",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8",
-      "ตอนที่ 9",
-      "ตอนที่ 10"
-    ],
-    "episodeUrls": {
-      "1": "https://torbo007.com/embed/bced97b63f9f325611752b80e88e8acb",
-      "2": "https://torbo007.com/embed/3b1440d6a5e8640ac80b1ec080af934b",
-      "3": "https://torbo007.com/embed/e5b4f97fcd901606db7cb0b24a10cf22",
-      "4": "https://torbo007.com/embed/ef1fe87082a7f66f154867dc79e885aa",
-      "5": "https://torbo007.com/embed/e0a63001defd3ff552972a4beb1cbe5b",
-      "6": "https://torbo007.com/embed/9454265ef1d87f4e520d0f56948039c2",
-      "7": "https://torbo007.com/embed/798541b4c0f08c1f5d02d04bc359b7dd",
-      "8": "https://torbo007.com/embed/c6342beba40369f5f2e443a948a2b741",
-      "9": "https://torbo007.com/embed/0aa603029cdef115844f69d765c6e48b",
-      "10": "https://torbo007.com/embed/4ae8f653c083bd53d456c2bf3cbe472a"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "g4-548"
-  },
-  {
-    "titleTh": "PRIDE AND PREJUDICE สาวทรงเสน่ห์ (2026)",
-    "titleEn": "PRIDE AND PREJUDICE สาวทรงเสน่ห์ (2026) พากย์ไทย EP.1-6",
-    "year": 2026,
-    "poster": "images/clean_posters/gs-136499.jpg",
-    "backdrop": "images/clean_posters/gs-136499.jpg",
-    "videoUrl": "https://torbo007.com/embed/b42ff5f2920589fba258f0dfa3ebfec6",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ-สาวทรงเสน่ห์ PRIDE AND PREJUDICE (2026)\r\n บอกเล่าเรื่องราวของ เอลิซาเบธ เบนเน็ต หญิงสาวผู้มีความสามารถ และมีความคิดเป็นของตัวเอง เมื่อความแกร่งและไม่ยอมแพ้ให้ใครมากำหนดชีวิต กลับต้องมาพบกับ มิสเตอร์ดาร์ซี่ ชายหนุ่มผู้มั่งคั่งและดูเย่อหยิ่งตั้งแต่แรกเห็น ทั้งคู่เริ่มสานต่อความสัมพันธ์ด้วยความไม่ลงรอยกันตั้งแต่ต้น ต่างเริ่มอคติที่มีต่อกัน แต่เมื่อเวลาผ่านไปนานนับปี ทั้งสองเริ่มพบเจอกับเหตุการณ์ต่างๆ กลับทำให้ความรู้สึกของทั้งสองเริ่มเปลี่ยนแปลงมากขึ้นเรื่อยๆ ต่างกันนั้น เจน พี่สางเพียงคนเดรียวของเธอกลับตกหลุมรัก มิตเตอร์บิงลีย์ ในท่ามกลางความรัก และความแตกต่างจากฐานะ ข่างเรื่องราวไม่ดีต่อครอบครัว รวมไปถึงแรงกดดันจากสังคม ที่พยายามบีบบังคับให้เธอต้องเรียนรู้ที่จะมองเห็นความจริงใจ ของตัวเขาเองและทั้งสองกลับเริ่มสานต่อความสัมพันธ์ของเธอให้สมบูรณ์แบบมากยิ่งขึ้น \r\n",
-    "rating": 8.8,
-    "genres": [
-      "ดูซีรี่ย์พากย์ไทย",
-      "ซีรีส์แนะนำใหม่ 2026",
-      "พากย์ไทย"
-    ],
-    "duration": "ซีรีส์ 6 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "GOSERIES4K",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6"
-    ],
-    "episodeUrls": {
-      "1": "https://torbo007.com/embed/b42ff5f2920589fba258f0dfa3ebfec6",
-      "2": "https://torbo007.com/embed/2ea4a288c153e6f668232c344b19640a",
-      "3": "https://torbo007.com/embed/fe178e5b1e0d80c4535b6dfc630f48eb",
-      "4": "https://torbo007.com/embed/2c04a95abc09009ef64c0d1b19a8be98",
-      "5": "https://torbo007.com/embed/3244c0243fc2c46e02f62dbe51ec87da",
-      "6": "https://torbo007.com/embed/7b015b3523765106f0edd04f382b3bf5"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "gs-136499",
-    "postId": "136499",
-    "originalUrl": "https://goseries4k.com/pride-and-prejudice/"
-  },
-  {
-    "titleTh": "Murder in Galicia ฆาตกรรมในกาลิเซีย (2026)",
-    "titleEn": "Murder in Galicia ฆาตกรรมในกาลิเซีย (2026) พากย์ไทย EP.1-3",
-    "year": 2026,
-    "poster": "images/clean_posters/gs-135484.jpg",
-    "backdrop": "images/clean_posters/gs-135484.jpg",
-    "videoUrl": "https://torbo007.com/embed/f1878d9a174ea2586f91de6cff4a56a8",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ-ฆาตกรรมในกาลิเซีย\r\n  บอกเล่าเรื่องราวความวุ่นวของเมืองปาโซส ซึ่งเป็นหมู่บ้านอันเงียบสงบในแคว้นกาลินเซียของประเทศสเปน ซึ่งกำลังเผชิยหน้ากับคลื่นคดีงัดแงะปล้มบ้านที่สร้างความหงาดกลัวให้กับคนในพื้นที่ แต่แล้วเหตุการณ์กับเริ่มทวีความรุนแรงมากขึ้นเรื่อยๆ แต่แล้ว ไอรีน ซึ่งเป็นชาวเมืองได้รับการบาดเจ็บสาหัว จาการลอบสังหารคนในหมู่บ้าน ในขณะเดียวกันนั้นการพักรักษาตัวของเธอ และการต่อสู้เพื่อการมีชีวิตรอดอยู่โรงพยาบาล ทุกคนต่างปักใจเชื่อว่าเป็นฝีมือของโจรขึ้นบ้านตามกระแสข่าวก่อนหน้า ทว่า เอเลียส นายสิบแห่งหน่วยพิทักษ์พลเรือน กลับสังเกตเห็นสิ่งผิดปกติ และการปักใจเชื่อว่า อานิเซโต สามีของเหยื่อที่ภายนอกดูเหมือน จะเป็นคู่รักที่สมบูรณ์แบบโดยแท้จริงแล้วทั้งสองกลับเป็นผู้อยู่ในเบื้องหลังเหตุการณ์ความวุ่นวายในครั้งนี้ ด้วยอุปสรรคสำคัญคือไม่ใช่การไม่ยอมแพ้คนจากหลักฐานของเขาเลย ที่ติดอยู่ในขณะที่ตัวของผู้ต้องสงสัยยังคงลอยนวลและชีวิตของ ไอรีน ที่ยังติดอยู่บนเส้นด้าย พร้อมทำให้ เอเลียส จึงต้องเดินหน้าเพื่อการเปิดโปงความจริงที่เก็บซ่อนเอาไว้อย่างนานแสนนาน และการปลดล็อคหน้ากากของครอบครัวที่แสนอบอุ่น     \r\n",
-    "rating": 8.8,
-    "genres": [
-      "ดูซีรี่ย์พากย์ไทย",
-      "ซีรีส์แนะนำใหม่ 2026",
-      "พากย์ไทย"
-    ],
-    "duration": "ซีรีส์ 3 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "GOSERIES4K",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3"
-    ],
-    "episodeUrls": {
-      "1": "https://torbo007.com/embed/f1878d9a174ea2586f91de6cff4a56a8",
-      "2": "https://torbo007.com/embed/4e5e34abf8204042ae208634bd7e8170",
-      "3": "https://torbo007.com/embed/cd57dcefac0edd877c43f59fdf0f7a0a"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "gs-135484",
-    "postId": "135484",
-    "originalUrl": "https://goseries4k.com/murder-in-galicia/"
   },
   {
     "titleTh": "The Empress ซีซี่ จักรพรรดินีแห่งรัก (2026)",
