@@ -122,14 +122,6 @@
 
         try {
           const player = jwplayer("player");
-          const cleanHlsConfig = {
-            maxBufferLength: 60,
-            maxMaxBufferLength: 120,
-            maxBufferSize: 60 * 1024 * 1024,
-            fragLoadingTimeOut: 60000,
-            fragLoadingMaxRetry: 5
-          };
-
           player.setup({
             key: "W7zSm81+mmIsg7F+fyHRKhF3ggLkTqtGMhvI92kbqf/ysE99",
             width: "100%",
@@ -139,8 +131,13 @@
             playsinline: true,
             autostart: true,
             sources: [{ file: streamUrl, type: "hls" }],
-            hlsConfig: cleanHlsConfig,
-            hlsjsConfig: cleanHlsConfig,
+            hlsConfig: {
+              maxBufferLength: 60,
+              maxMaxBufferLength: 120,
+              maxBufferSize: 60 * 1024 * 1024,
+              fragLoadingTimeOut: 60000,
+              fragLoadingMaxRetry: 5
+            },
             skin: {
               controlbar: { iconsActive: color },
               timeslider: { progress: color },
@@ -155,45 +152,11 @@
             }
           });
 
-          // ป้องกันข้อผิดพลาดและเล่นต่อเนื่องอัตโนมัติแบบไม่มีโฆษณา
-          let retryCount = 0;
           player.on('error', function(err) {
             console.warn('[JWPlayer Error Event]', err);
-            if (retryCount < 3) {
-              retryCount++;
-              console.log('[Auto-Recovery] Retrying stream reload (' + retryCount + '/3)...');
-              setTimeout(function() {
-                try {
-                  const currentPos = typeof player.getPosition === "function" ? player.getPosition() : 0;
-                  player.load([{ file: streamUrl, type: "hls" }]);
-                  if (currentPos > 5) {
-                    player.once('firstFrame', function() {
-                      try { player.seek(currentPos); } catch(e) {}
-                    });
-                  }
-                  player.play();
-                } catch(e) {}
-              }, 1500);
-            } else if (isIOS) {
-              const p = document.getElementById("player");
-              if (p) {
-                p.innerHTML = "";
-                const v = document.createElement("video");
-                v.controls = true;
-                v.playsInline = true;
-                v.autoplay = true;
-                v.style.width = "100%";
-                v.style.height = "100%";
-                v.src = streamUrl;
-                setupNativeVideo(v);
-                p.appendChild(v);
-                v.play().catch(function() {});
-              }
-            } else {
-              const p = document.getElementById("player");
-              if (p) {
-                p.innerHTML = '<div style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;background:#0a0a14;color:#f8fafc;text-align:center;padding:24px;gap:12px;"><p style="color:#e2e8f0;font-size:15px;">การเชื่อมต่อสตรีมสะดุดชั่วคราว</p><button onclick="window.location.reload()" style="background:#e50914;color:#fff;border:none;padding:10px 22px;border-radius:8px;font-size:14px;font-weight:600;cursor:pointer;">แตะเพื่อโหลดใหม่</button></div>';
-              }
+            const p = document.getElementById("player");
+            if (p) {
+              p.innerHTML = '<div style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;background:#0a0a14;color:#f8fafc;text-align:center;padding:24px;gap:12px;"><p style="color:#e2e8f0;font-size:15px;">การเชื่อมต่อสตรีมสะดุดชั่วคราว</p><button onclick="window.location.reload()" style="background:#e50914;color:#fff;border:none;padding:10px 22px;border-radius:8px;font-size:14px;font-weight:600;cursor:pointer;">แตะเพื่อโหลดใหม่</button></div>';
             }
           });
 
