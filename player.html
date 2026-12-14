@@ -90,7 +90,10 @@
       const color = '#e50914';
 
       const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-      const isAndroid = /Android/i.test(navigator.userAgent);
+      // ตรวจจับ Android ทั้งโหมดมือถือและโหมดแท็บเล็ต/เดสก์ท็อป (เช่น Redmi Pad 2 ที่ Chrome ส่ง UA เป็น X11; Linux แต่มี maxTouchPoints > 0)
+      const isAndroid = /Android/i.test(navigator.userAgent)
+        || (/Linux/i.test(navigator.userAgent) && navigator.maxTouchPoints > 0)
+        || !!(navigator.userAgentData && /Android/i.test(navigator.userAgentData.platform || ''));
 
       // =========================================================
       // ระบบ Auto-Sync & Anti-Freeze Watcher (แบบประหยัด CPU)
@@ -204,21 +207,17 @@
           load(context, config, callbacks) {
             const origSuccess = callbacks.onSuccess;
             callbacks.onSuccess = function(response, stats, ctx, networkDetails) {
-              if (response && response.data instanceof ArrayBuffer && response.data.byteLength > 70) {
-                const bytes = new Uint8Array(response.data, 0, Math.min(256, response.data.byteLength));
-                // ตรวจจับไฟล์ .ts ที่ปลอมหัวเป็น PNG (89 50 4E 47) แล้วตัดหัวทิ้งให้เริ่มที่ 0x47
-                if (bytes[0] === 0x89 && bytes[1] === 0x50 && bytes[2] === 0x4E && bytes[3] === 0x47) {
-                  let offset = -1;
-                  for (let i = 8; i < bytes.length - 8; i++) {
-                    if (bytes[i] === 0x49 && bytes[i + 1] === 0x45 && bytes[i + 2] === 0x4E && bytes[i + 3] === 0x44) {
-                      offset = i + 8;
+              if (response && response.data instanceof ArrayBuffer && response.data.byteLength > 564) {
+                const bytes = new Uint8Array(response.data, 0, Math.min(1024, response.data.byteLength));
+                // ตรวจจับไฟล์ .ts ที่ปลอมหัวเป็น PNG หรือมี packet นำหน้าไม่ครบ 188 bytes (เช่น torbo007 เริ่ม TS จริงที่ byte 252)
+                // หาตำแหน่งเริ่มต้นของ MPEG-TS แท้ที่เรียงตัวทุก 188 bytes (0x47 ที่ i, i+188, i+376)
+                const isAlreadyAligned = bytes[0] === 0x47 && bytes[188] === 0x47 && bytes[376] === 0x47;
+                if (!isAlreadyAligned) {
+                  const limit = bytes.length - 376;
+                  for (let i = 1; i < limit; i++) {
+                    if (bytes[i] === 0x47 && bytes[i + 188] === 0x47 && bytes[i + 376] === 0x47) {
+                      response.data = response.data.slice(i);
                       break;
-                    }
-                  }
-                  if (offset > 0) {
-                    while (offset < bytes.length && bytes[offset] !== 0x47) offset++;
-                    if (offset < response.data.byteLength) {
-                      response.data = response.data.slice(offset);
                     }
                   }
                 }
