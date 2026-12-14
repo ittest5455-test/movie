@@ -70,7 +70,6 @@
     }
   </style>
   <script src="https://ssl.p.jwpcdn.com/player/v/8.38.2/jwplayer.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.18/dist/hls.min.js"></script>
 </head>
 <body>
   <div id="player"></div>
@@ -96,179 +95,15 @@
         || !!(navigator.userAgentData && /Android/i.test(navigator.userAgentData.platform || ''));
 
       // =========================================================
-      // ระบบ Auto-Sync & Anti-Freeze Watcher (แบบประหยัด CPU)
-      // แก้ปัญหาไฟล์ต้นทางตัดต่อภาพหาย (PTS gap / Video Frame Stall)
-      // ใช้การตรวจจับแบบช่วงเวลา 2 วินาที เพื่อไม่ให้รบกวน CPU บนแท็บเล็ต/มือถือ
+      // ตั้งค่าตัวเล่นให้ตรงกับต้นทาง (torbo007.com) โดยไม่มีสคริปต์ดีดข้ามเวลา
+      // ไม่มี Anti-Freeze Watcher, ไม่มี bufferStallTimer seek, ไม่มี PngStripLoader
       // =========================================================
-      function attachAntiFreezeWatcher(v) {
-        if (!v || v._hasAntiFreeze) return;
-        v._hasAntiFreeze = true;
-
-        v.setAttribute('playsinline', '');
-        v.setAttribute('webkit-playsinline', '');
-
-        // บน iOS และ Android (เช่น Redmi Pad) ไม่ต้องใช้ Anti-Freeze Watcher
-        // เพื่อป้องกัน totalVideoFrames รายงานคลาดเคลื่อนแล้วดีดข้าม Keyframe (ทีละ 3-4 วินาที)
-        if (isIOS || isAndroid) return;
-
-        let lastDecodedFrames = 0;
-        let lastCurrentTime = 0;
-        let consecutiveStalls = 0;
-        let lastNudgeAt = 0;
-
-        setInterval(function() {
-          if (!v || v.paused || v.seeking || v.ended || v.currentTime < 2 || v.readyState < 3) {
-            lastCurrentTime = v ? v.currentTime : 0;
-            if (v && typeof v.getVideoPlaybackQuality === 'function') {
-              const qIdle = v.getVideoPlaybackQuality();
-              if (qIdle && qIdle.totalVideoFrames !== undefined) {
-                lastDecodedFrames = qIdle.totalVideoFrames;
-              }
-            }
-            consecutiveStalls = 0;
-            return;
-          }
-
-          const timeAdvanced = Math.abs(v.currentTime - lastCurrentTime);
-          lastCurrentTime = v.currentTime;
-
-          if (typeof v.getVideoPlaybackQuality === 'function') {
-            const q = v.getVideoPlaybackQuality();
-            if (q && q.totalVideoFrames !== undefined && q.totalVideoFrames > 0) {
-              if (q.totalVideoFrames === lastDecodedFrames && timeAdvanced > 1.2) {
-                consecutiveStalls++;
-                // ต้องค้างสนิทต่อเนื่อง 3 รอบ (~6 วินาที) ขณะที่เสียงยังเดินหน้า และเว้นระยะอย่างน้อย 20 วินาทีต่อครั้ง
-                if (consecutiveStalls >= 3 && (Date.now() - lastNudgeAt > 20000)) {
-                  console.warn('[Anti-Freeze Auto-Sync] Video frozen for ~6s at ' + v.currentTime.toFixed(2) + 's! Nudging +0.2s...');
-                  try {
-                    v.currentTime += 0.2;
-                    lastNudgeAt = Date.now();
-                  } catch(e) {}
-                  consecutiveStalls = 0;
-                }
-              } else {
-                lastDecodedFrames = q.totalVideoFrames;
-                consecutiveStalls = 0;
-              }
-            }
-          }
-        }, 2000);
-      }
-
-      // คอยตรวจจับแท็ก video ทั้งใน JWPlayer และ Native Video ตลอดเวลา
-      setInterval(function() {
-        const videos = document.querySelectorAll('video');
-        videos.forEach(function(v) {
-          attachAntiFreezeWatcher(v);
-        });
-      }, 1000);
-
       function setupNativeVideo(v) {
         v.setAttribute('playsinline', '');
         v.setAttribute('webkit-playsinline', '');
-        attachAntiFreezeWatcher(v);
-        let vTimer = null;
-        v.addEventListener('waiting', function() {
-          if (vTimer) clearTimeout(vTimer);
-          vTimer = setTimeout(function() {
-            if (!v.paused && v.readyState < 3 && v.currentTime > 2) {
-              console.warn('[Auto-Recovery] Native video stall -> nudge 0.2s');
-              v.currentTime += 0.2;
-              v.play().catch(function() {});
-            }
-          }, 10000);
-        });
-        v.addEventListener('playing', function() { if (vTimer) clearTimeout(vTimer); });
-        v.addEventListener('timeupdate', function() { if (vTimer) clearTimeout(vTimer); });
-      }
-
-      // =========================================================
-      // ตัวเล่นเฉพาะสำหรับ Android / Tablet (เช่น Redmi Pad 2)
-      // ใช้ Hls.js 1.5.18 + Native <video> โดยตรง ไม่ผ่าน JWPlayer และตัดหัว PNG ของสตรีมทิ้ง
-      // เพื่อความลื่นไหล 60/90Hz และไม่เกิดอาการกระตุกหรือเด้งข้าม Keyframe
-      // =========================================================
-      function initAndroidHlsPlayer() {
-        const p = document.getElementById("player");
-        if (!p || !window.Hls || !window.Hls.isSupported()) return false;
-
-        p.innerHTML = "";
-        const v = document.createElement("video");
-        v.controls = true;
-        v.playsInline = true;
-        v.setAttribute("playsinline", "");
-        v.setAttribute("webkit-playsinline", "");
-        v.autoplay = true;
-        v.style.width = "100%";
-        v.style.height = "100%";
-        p.appendChild(v);
-
-        const BaseLoader = window.Hls.DefaultConfig.loader;
-        class PngStripLoader extends BaseLoader {
-          load(context, config, callbacks) {
-            const origSuccess = callbacks.onSuccess;
-            callbacks.onSuccess = function(response, stats, ctx, networkDetails) {
-              if (response && response.data instanceof ArrayBuffer && response.data.byteLength > 564) {
-                const bytes = new Uint8Array(response.data, 0, Math.min(1024, response.data.byteLength));
-                // ตรวจจับไฟล์ .ts ที่ปลอมหัวเป็น PNG หรือมี packet นำหน้าไม่ครบ 188 bytes (เช่น torbo007 เริ่ม TS จริงที่ byte 252)
-                // หาตำแหน่งเริ่มต้นของ MPEG-TS แท้ที่เรียงตัวทุก 188 bytes (0x47 ที่ i, i+188, i+376)
-                const isAlreadyAligned = bytes[0] === 0x47 && bytes[188] === 0x47 && bytes[376] === 0x47;
-                if (!isAlreadyAligned) {
-                  const limit = bytes.length - 376;
-                  for (let i = 1; i < limit; i++) {
-                    if (bytes[i] === 0x47 && bytes[i + 188] === 0x47 && bytes[i + 376] === 0x47) {
-                      response.data = response.data.slice(i);
-                      break;
-                    }
-                  }
-                }
-              }
-              return origSuccess(response, stats, ctx, networkDetails);
-            };
-            return super.load(context, config, callbacks);
-          }
-        }
-
-        const hls = new window.Hls({
-          fLoader: PngStripLoader,
-          maxBufferLength: 20,
-          maxMaxBufferLength: 40,
-          backBufferLength: 10,
-          maxBufferSize: 45 * 1024 * 1024,
-          enableWorker: true,
-          lowLatencyMode: false,
-          fragLoadingTimeOut: 30000,
-          fragLoadingMaxRetry: 8,
-          manifestLoadingTimeOut: 20000,
-          manifestLoadingMaxRetry: 6,
-          levelLoadingTimeOut: 20000,
-          levelLoadingMaxRetry: 6
-        });
-
-        let mediaRecoveryAttempts = 0;
-        hls.on(window.Hls.Events.ERROR, function(event, data) {
-          if (!data || !data.fatal) return;
-          if (data.type === window.Hls.ErrorTypes.NETWORK_ERROR) {
-            hls.startLoad();
-          } else if (data.type === window.Hls.ErrorTypes.MEDIA_ERROR && mediaRecoveryAttempts < 3) {
-            mediaRecoveryAttempts++;
-            hls.recoverMediaError();
-          } else {
-            p.innerHTML = '<div style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;background:#0a0a14;color:#f8fafc;text-align:center;padding:24px;gap:12px;"><p style="color:#e2e8f0;font-size:15px;">การเชื่อมต่อสตรีมสะดุดชั่วคราว</p><button onclick="window.location.reload()" style="background:#e50914;color:#fff;border:none;padding:10px 22px;border-radius:8px;font-size:14px;font-weight:600;cursor:pointer;">แตะเพื่อโหลดใหม่</button></div>';
-          }
-        });
-
-        hls.loadSource(streamUrl);
-        hls.attachMedia(v);
-        hls.on(window.Hls.Events.MANIFEST_PARSED, function() {
-          v.play().catch(function() {});
-        });
-        return true;
       }
 
       function initJW() {
-        if (isAndroid && initAndroidHlsPlayer()) {
-          return;
-        }
         if (!window.jwplayer) {
           const v = document.createElement("video");
           v.controls = true;
@@ -287,15 +122,25 @@
 
         try {
           const player = jwplayer("player");
+          const cleanHlsConfig = {
+            maxBufferLength: 60,
+            maxMaxBufferLength: 120,
+            maxBufferSize: 60 * 1024 * 1024,
+            fragLoadingTimeOut: 60000,
+            fragLoadingMaxRetry: 5
+          };
+
           player.setup({
             key: "W7zSm81+mmIsg7F+fyHRKhF3ggLkTqtGMhvI92kbqf/ysE99",
             width: "100%",
             height: "100%",
             preload: "auto",
-            hlshtml: !isIOS,       // บน iOS / iPhone ให้ใช้ Native HLS ของ Apple แทน Hls.js เพื่อเปิดใช้ Apple Video Toolbox และ ProMotion 120Hz แบบไม่กระตุก
+            hlshtml: !isIOS,
             playsinline: true,
             autostart: true,
             sources: [{ file: streamUrl, type: "hls" }],
+            hlsConfig: cleanHlsConfig,
+            hlsjsConfig: cleanHlsConfig,
             skin: {
               controlbar: { iconsActive: color },
               timeslider: { progress: color },
@@ -307,55 +152,10 @@
               backgroundOpacity: 0,
               edgeStyle: 'uniform',
               windowOpacity: 0
-            },
-            // =========================================================
-            // การตั้งค่า Buffer แยกตามอุปกรณ์:
-            // Android / Tablet (เช่น Redmi Pad) ใช้ Buffer ขนาดพอดีโควตา MSE เพื่อป้องกันการบีบแรมและกระตุก
-            // =========================================================
-            hlsjsConfig: {
-              maxBufferLength: isAndroid ? 25 : 30,
-              maxMaxBufferLength: isAndroid ? 45 : 60,
-              backBufferLength: isAndroid ? 15 : 30,
-              maxBufferSize: isAndroid ? (45 * 1024 * 1024) : (60 * 1024 * 1024),
-              maxBufferHole: isAndroid ? 2.0 : 1.0,
-              nudgeOffset: 0.1,
-              nudgeMaxRetry: isAndroid ? 3 : 10,
-              stretchShortVideoTrack: true,
-              forceKeyFrameOnDiscontinuity: true,
-              manifestLoadingTimeOut: 20000,
-              manifestLoadingMaxRetry: 6,
-              levelLoadingTimeOut: 20000,
-              levelLoadingMaxRetry: 6,
-              fragLoadingTimeOut: 30000,
-              fragLoadingMaxRetry: 8,
-              enableWorker: true,
-              lowLatencyMode: false
             }
           });
 
-          // ตรวจจับและกู้คืนสถานะค้างหมุน (Stall Buffer Recovery) โดยไม่สั่ง seek ข้ามไปข้างหน้า
-          // เพื่อป้องกันอาการหมุนแล้วเด้งข้าม Keyframe บน Android / Redmi Pad
-          let bufferStallTimer = null;
-          player.on('buffer', function() {
-            if (bufferStallTimer) clearTimeout(bufferStallTimer);
-            bufferStallTimer = setTimeout(function() {
-              const state = typeof player.getState === 'function' ? player.getState() : '';
-              if (state === 'buffering' || state === 'loading') {
-                console.warn('[Auto-Recovery] Playback buffer stalled for >15s -> Resuming play...');
-                try {
-                  player.play();
-                } catch(e) {}
-              }
-            }, 15000);
-          });
-          player.on('play', function() {
-            if (bufferStallTimer) { clearTimeout(bufferStallTimer); bufferStallTimer = null; }
-          });
-          player.on('time', function() {
-            if (bufferStallTimer) { clearTimeout(bufferStallTimer); bufferStallTimer = null; }
-          });
-
-          // ป้องกันข้อผิดพลาดและเล่นต่อเนื่องอัตโนมัติแบบ 100% ไม่มีโฆษณา
+          // ป้องกันข้อผิดพลาดและเล่นต่อเนื่องอัตโนมัติแบบไม่มีโฆษณา
           let retryCount = 0;
           player.on('error', function(err) {
             console.warn('[JWPlayer Error Event]', err);
@@ -375,7 +175,6 @@
                 } catch(e) {}
               }, 1500);
             } else if (isIOS) {
-              // เฉพาะ iOS ที่รองรับ HLS ใน Native <video> ได้โดยตรง
               const p = document.getElementById("player");
               if (p) {
                 p.innerHTML = "";
@@ -391,7 +190,6 @@
                 v.play().catch(function() {});
               }
             } else {
-              // บน Android / Desktop: แสดงปุ่มให้ผู้ใช้กดโหลดสตรีมใหม่แทนการสลับไป Native Video ที่เล่นสตรีม PNG-TS ไม่ได้
               const p = document.getElementById("player");
               if (p) {
                 p.innerHTML = '<div style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;background:#0a0a14;color:#f8fafc;text-align:center;padding:24px;gap:12px;"><p style="color:#e2e8f0;font-size:15px;">การเชื่อมต่อสตรีมสะดุดชั่วคราว</p><button onclick="window.location.reload()" style="background:#e50914;color:#fff;border:none;padding:10px 22px;border-radius:8px;font-size:14px;font-weight:600;cursor:pointer;">แตะเพื่อโหลดใหม่</button></div>';
@@ -418,10 +216,6 @@
           });
 
           player.on('ready', function() {
-            try {
-              const v = document.querySelector('#player video, video');
-              if (v) attachAntiFreezeWatcher(v);
-            } catch(e) {}
             try {
               const rewindContainer = document.querySelector('.jw-display-icon-rewind');
               if (rewindContainer) {
