@@ -111,10 +111,17 @@
         let lastDecodedFrames = 0;
         let lastCurrentTime = 0;
         let consecutiveStalls = 0;
+        let lastNudgeAt = 0;
 
         setInterval(function() {
-          if (!v || v.paused || v.seeking || v.ended || v.currentTime < 2) {
+          if (!v || v.paused || v.seeking || v.ended || v.currentTime < 2 || v.readyState < 3) {
             lastCurrentTime = v ? v.currentTime : 0;
+            if (v && typeof v.getVideoPlaybackQuality === 'function') {
+              const qIdle = v.getVideoPlaybackQuality();
+              if (qIdle && qIdle.totalVideoFrames !== undefined) {
+                lastDecodedFrames = qIdle.totalVideoFrames;
+              }
+            }
             consecutiveStalls = 0;
             return;
           }
@@ -127,12 +134,12 @@
             if (q && q.totalVideoFrames !== undefined && q.totalVideoFrames > 0) {
               if (q.totalVideoFrames === lastDecodedFrames && timeAdvanced > 1.2) {
                 consecutiveStalls++;
-                // ต้องค้างสนิทต่อเนื่อง 2 รอบ (~4 วินาที) ขณะที่เสียงยังเดินหน้า จึงค่อยดีดข้าม
-                // ป้องกันการดีดข้ามผิดพลาดบน Android Tablet (เช่น Redmi Pad) ที่อาจทำให้กระตุก
-                if (consecutiveStalls >= 2) {
-                  console.warn('[Anti-Freeze Auto-Sync] Video frozen for ~4s at ' + v.currentTime.toFixed(2) + 's! Nudging +0.3s...');
+                // ต้องค้างสนิทต่อเนื่อง 3 รอบ (~6 วินาที) ขณะที่เสียงยังเดินหน้า และเว้นระยะอย่างน้อย 20 วินาทีต่อครั้ง
+                if (consecutiveStalls >= 3 && (Date.now() - lastNudgeAt > 20000)) {
+                  console.warn('[Anti-Freeze Auto-Sync] Video frozen for ~6s at ' + v.currentTime.toFixed(2) + 's! Nudging +0.2s...');
                   try {
-                    v.currentTime += 0.3;
+                    v.currentTime += 0.2;
+                    lastNudgeAt = Date.now();
                   } catch(e) {}
                   consecutiveStalls = 0;
                 }
@@ -161,12 +168,12 @@
         v.addEventListener('waiting', function() {
           if (vTimer) clearTimeout(vTimer);
           vTimer = setTimeout(function() {
-            if (!v.paused && v.readyState < 3) {
-              console.warn('[Auto-Recovery] Native video stall -> nudge 0.5s');
-              v.currentTime += 0.5;
+            if (!v.paused && v.readyState < 3 && v.currentTime > 2) {
+              console.warn('[Auto-Recovery] Native video stall -> nudge 0.2s');
+              v.currentTime += 0.2;
               v.play().catch(function() {});
             }
-          }, 2500);
+          }, 10000);
         });
         v.addEventListener('playing', function() { if (vTimer) clearTimeout(vTimer); });
         v.addEventListener('timeupdate', function() { if (vTimer) clearTimeout(vTimer); });
@@ -217,13 +224,13 @@
             // Android / Tablet (เช่น Redmi Pad) ใช้ Buffer ขนาดพอดีโควตา MSE เพื่อป้องกันการบีบแรมและกระตุก
             // =========================================================
             hlsjsConfig: {
-              maxBufferLength: isAndroid ? 20 : 30,
-              maxMaxBufferLength: isAndroid ? 40 : 60,
+              maxBufferLength: isAndroid ? 25 : 30,
+              maxMaxBufferLength: isAndroid ? 45 : 60,
               backBufferLength: isAndroid ? 15 : 30,
-              maxBufferSize: isAndroid ? (30 * 1024 * 1024) : (60 * 1024 * 1024),
-              maxBufferHole: 0.5,
+              maxBufferSize: isAndroid ? (45 * 1024 * 1024) : (60 * 1024 * 1024),
+              maxBufferHole: 1.0,
               nudgeOffset: 0.1,
-              nudgeMaxRetry: 30,
+              nudgeMaxRetry: 10,
               stretchShortVideoTrack: true,
               forceKeyFrameOnDiscontinuity: true,
               manifestLoadingTimeOut: 20000,
@@ -237,21 +244,20 @@
             }
           });
 
-          // ตรวจจับและกู้คืนสถานะค้างหมุน (Stall Buffer Recovery) เมื่อดูไปนานๆ
+          // ตรวจจับและกู้คืนสถานะค้างหมุน (Stall Buffer Recovery) โดยไม่สั่ง seek ข้ามไปข้างหน้า
+          // เพื่อป้องกันอาการหมุนแล้วเด้งข้าม Keyframe บน Android / Redmi Pad
           let bufferStallTimer = null;
           player.on('buffer', function() {
             if (bufferStallTimer) clearTimeout(bufferStallTimer);
             bufferStallTimer = setTimeout(function() {
               const state = typeof player.getState === 'function' ? player.getState() : '';
               if (state === 'buffering' || state === 'loading') {
-                console.warn('[Auto-Recovery] Playback buffer stalled for >4.5s -> Auto-nudging +0.3s...');
+                console.warn('[Auto-Recovery] Playback buffer stalled for >15s -> Resuming play...');
                 try {
-                  const pos = player.getPosition();
-                  player.seek(pos + 0.3);
                   player.play();
                 } catch(e) {}
               }
-            }, 4500);
+            }, 15000);
           });
           player.on('play', function() {
             if (bufferStallTimer) { clearTimeout(bufferStallTimer); bufferStallTimer = null; }
@@ -271,14 +277,16 @@
                 try {
                   const currentPos = typeof player.getPosition === "function" ? player.getPosition() : 0;
                   player.load([{ file: streamUrl, type: "hls" }]);
-                  player.play();
                   if (currentPos > 5) {
-                    player.seek(currentPos);
+                    player.once('firstFrame', function() {
+                      try { player.seek(currentPos); } catch(e) {}
+                    });
                   }
+                  player.play();
                 } catch(e) {}
-              }, 1000);
-            } else {
-              // ถ้า JWPlayer ขัดข้อง ให้ใช้ Native Video แทน โดยไม่เปิดหน้าเว็บที่มีโฆษณาเด็ดขาด
+              }, 1500);
+            } else if (isIOS) {
+              // เฉพาะ iOS ที่รองรับ HLS ใน Native <video> ได้โดยตรง
               const p = document.getElementById("player");
               if (p) {
                 p.innerHTML = "";
@@ -292,6 +300,12 @@
                 setupNativeVideo(v);
                 p.appendChild(v);
                 v.play().catch(function() {});
+              }
+            } else {
+              // บน Android / Desktop: แสดงปุ่มให้ผู้ใช้กดโหลดสตรีมใหม่แทนการสลับไป Native Video ที่เล่นสตรีม PNG-TS ไม่ได้
+              const p = document.getElementById("player");
+              if (p) {
+                p.innerHTML = '<div style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;background:#0a0a14;color:#f8fafc;text-align:center;padding:24px;gap:12px;"><p style="color:#e2e8f0;font-size:15px;">การเชื่อมต่อสตรีมสะดุดชั่วคราว</p><button onclick="window.location.reload()" style="background:#e50914;color:#fff;border:none;padding:10px 22px;border-radius:8px;font-size:14px;font-weight:600;cursor:pointer;">แตะเพื่อโหลดใหม่</button></div>';
               }
             }
           });
