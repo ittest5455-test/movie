@@ -2327,18 +2327,20 @@ function initMovieStreamApp() {
   // Centralized URL cleaner that converts third-party embed links to ad-free /player.html streams
   function getCleanPlayerUrl(url) {
     if (!url || typeof url !== "string") return "";
-    if (url.startsWith("/player.html")) return url;
+    if (url.startsWith("/player.html") || url.startsWith("/player?")) return url;
 
     // Filter out ad banners or image URLs scraped mistakenly
     if (url.includes(".gif") || url.includes(".png") || url.includes(".jpg") || url.includes(".webp") || url.includes("wp-content/uploads")) {
       return "";
     }
 
+    const playerVer = "20261214_2245";
+
     // 1. 24HD.TODAY / 24HD.MEDIA (player77hdfree / vdohide / playermhd)
     if (url.includes("player77hdfree.xyz") || url.includes("vdohide.com") || url.includes("playermhd.p2phls.xyz") || url.includes("weplayhls.xyz")) {
       const vdoMatch = url.match(/\/embed\/([a-zA-Z0-9_\-]+)/i) || url.match(/[?&]v=([a-zA-Z0-9_\-]+)/i);
       if (vdoMatch && vdoMatch[1]) {
-        return `/player.html?id=${encodeURIComponent(vdoMatch[1])}&src=player77`;
+        return `/player?id=${encodeURIComponent(vdoMatch[1])}&src=player77&v=${playerVer}`;
       }
     }
 
@@ -2346,7 +2348,7 @@ function initMovieStreamApp() {
     if (url.includes("24playerhd.com")) {
       const idMatch = url.match(/[?&]id=([a-f0-9]{20,})/i) || url.match(/\/([a-f0-9]{24})\b/i);
       if (idMatch && idMatch[1]) {
-        return `/player.html?id=${encodeURIComponent(idMatch[1])}&src=24player`;
+        return `/player?id=${encodeURIComponent(idMatch[1])}&src=24player&v=${playerVer}`;
       }
     }
 
@@ -2354,7 +2356,7 @@ function initMovieStreamApp() {
     if (url.includes("torbo007.com")) {
       const md5Match = url.match(/\/embed\/([a-f0-9]{20,})/i) || url.match(/[?&]v=([a-f0-9]{20,})/i);
       if (md5Match && md5Match[1]) {
-        return `/player.html?id=${encodeURIComponent(md5Match[1])}&src=torbo007`;
+        return `/player?id=${encodeURIComponent(md5Match[1])}&src=torbo007&v=${playerVer}`;
       }
     }
 
@@ -2362,7 +2364,7 @@ function initMovieStreamApp() {
     if (url.includes("getplay-cdn.com")) {
       const md5Match = url.match(/\/embed\/([a-f0-9]{20,})/i) || url.match(/[?&]v=([a-f0-9]{20,})/i);
       if (md5Match && md5Match[1]) {
-        return `/player.html?id=${encodeURIComponent(md5Match[1])}`;
+        return `/player?id=${encodeURIComponent(md5Match[1])}&v=${playerVer}`;
       }
     }
 
@@ -2370,7 +2372,7 @@ function initMovieStreamApp() {
     if (url.includes("ok-hd.com")) {
       const md5Match = url.match(/\/(?:play|embed)\/([a-f0-9]{20,})/i) || url.match(/[?&]v=([a-f0-9]{20,})/i);
       if (md5Match && md5Match[1]) {
-        return `/player.html?id=${encodeURIComponent(md5Match[1])}&src=ok-hd`;
+        return `/player?id=${encodeURIComponent(md5Match[1])}&src=ok-hd&v=${playerVer}`;
       }
     }
 
@@ -2433,7 +2435,7 @@ function initMovieStreamApp() {
     
 
     // Routing handled cleanly by getCleanPlayerUrl
-    if (url && url.startsWith("/player.html")) {
+    if (url && (url.startsWith("/player.html") || url.startsWith("/player?"))) {
 
       iframeVideoPlayer.removeAttribute("sandbox");
 
@@ -2457,7 +2459,7 @@ function initMovieStreamApp() {
 
     iframeVideoPlayer.allowFullscreen = true;
 
-    if (url && url.startsWith("/player.html")) {
+    if (url && (url.startsWith("/player.html") || url.startsWith("/player?"))) {
 
       iframeVideoPlayer.removeAttribute("referrerpolicy");
 
