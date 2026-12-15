@@ -51,33 +51,58 @@ export async function onRequest(context) {
   }
 
   try {
-    // 1. Request Playback Token from target CDN
-    const tokenRes = await fetch(`${API_BASE}/api/tokenplay`, {
-      method: "POST",
-      headers: {
-        "User-Agent": userAgent,
-        "Content-Type": "application/json",
-        "X-Requested-With": "XMLHttpRequest",
-        "Referer": embedUrl,
-        "Origin": API_BASE
-      },
-      body: JSON.stringify({ md5: id, parent: parentHost })
-    });
+    let masterM3u8Url = "";
 
-    if (!tokenRes.ok) {
-      return new Response(`Token request failed: ${tokenRes.status}`, { status: 502, headers: corsHeaders });
+    // 1. Request Playback Stream ID / Token from target CDN
+    if (!isOKHD && !isGOSeries) {
+      // getplay-cdn.com updated to /api/v2/stream/{id} (no longer uses /api/tokenplay)
+      const v2Res = await fetch(
+        `${API_BASE}/api/v2/stream/${encodeURIComponent(id)}?parent=${encodeURIComponent(parentHost)}&_=${Date.now()}`,
+        {
+          headers: {
+            "User-Agent": userAgent,
+            "Referer": embedUrl,
+            "Origin": API_BASE
+          }
+        }
+      );
+      if (v2Res.ok) {
+        const v2Data = await v2Res.json();
+        if (v2Data && v2Data.stream_id) {
+          masterM3u8Url = `${streamDomain}/api/stream/${v2Data.stream_id}/${m3u8Path}`;
+        }
+      }
     }
 
-    const tokenData = await tokenRes.json();
-    if (!tokenData || tokenData.error || !tokenData.stream_id) {
-      return new Response(JSON.stringify({ error: tokenData?.error || "Invalid token data" }), {
-        status: 502,
-        headers: { ...corsHeaders, "Content-Type": "application/json" }
+    if (!masterM3u8Url) {
+      const tokenRes = await fetch(`${API_BASE}/api/tokenplay`, {
+        method: "POST",
+        headers: {
+          "User-Agent": userAgent,
+          "Content-Type": "application/json",
+          "X-Requested-With": "XMLHttpRequest",
+          "Referer": embedUrl,
+          "Origin": API_BASE
+        },
+        body: JSON.stringify({ md5: id, parent: parentHost })
       });
+
+      if (!tokenRes.ok) {
+        return new Response(`Token request failed: ${tokenRes.status}`, { status: 502, headers: corsHeaders });
+      }
+
+      const tokenData = await tokenRes.json();
+      if (!tokenData || tokenData.error || !tokenData.stream_id) {
+        return new Response(JSON.stringify({ error: tokenData?.error || "Invalid token data" }), {
+          status: 502,
+          headers: { ...corsHeaders, "Content-Type": "application/json" }
+        });
+      }
+
+      masterM3u8Url = `${streamDomain}/api/stream/${tokenData.stream_id}/${m3u8Path}?token=${encodeURIComponent(tokenData.token)}&expires=${tokenData.expires}&parent=${encodeURIComponent(parentHost)}&sid=${tokenData.session_id}`;
     }
 
     // 2. Fetch Master m3u8 playlist
-    const masterM3u8Url = `${streamDomain}/api/stream/${tokenData.stream_id}/${m3u8Path}?token=${encodeURIComponent(tokenData.token)}&expires=${tokenData.expires}&parent=${encodeURIComponent(parentHost)}&sid=${tokenData.session_id}`;
     
     const masterRes = await fetch(masterM3u8Url, {
       headers: {
