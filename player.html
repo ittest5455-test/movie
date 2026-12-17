@@ -96,7 +96,7 @@
       // ตรวจจับ TV Box / Android TV / Smart TV สเป็คต่ำ (รวมถึง ?tv=1)
       const uaLower = navigator.userAgent.toLowerCase();
       const isTVBox = urlParams.get('tv') === '1'
-        || /googletv|smarttv|smart-tv|browsehere|aft|leanback|crkey|mibox|bravia|tizen|webos|android tv|\btv\b|\bbox\b/i.test(uaLower)
+        || /googletv|smarttv|smart-tv|browsehere|aft|leanback|crkey|mibox|bravia|tizen|webos|android tv|hi96|h96|x96|t95|tx3|tx6|s905|s912|amlogic|\btv\b|\bbox\b/i.test(uaLower)
         || (/android|linux/i.test(uaLower) && !('ontouchstart' in window) && (navigator.maxTouchPoints || 0) === 0);
 
       // =========================================================
