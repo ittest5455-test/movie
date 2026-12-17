@@ -93,6 +93,11 @@
       const isAndroid = /Android/i.test(navigator.userAgent)
         || (/Linux/i.test(navigator.userAgent) && navigator.maxTouchPoints > 0)
         || !!(navigator.userAgentData && /Android/i.test(navigator.userAgentData.platform || ''));
+      // ตรวจจับ TV Box / Android TV / Smart TV สเป็คต่ำ (รวมถึง ?tv=1)
+      const uaLower = navigator.userAgent.toLowerCase();
+      const isTVBox = urlParams.get('tv') === '1'
+        || /googletv|smarttv|smart-tv|browsehere|aft|leanback|crkey|mibox|bravia|tizen|webos|android tv|\btv\b|\bbox\b/i.test(uaLower)
+        || (/android|linux/i.test(uaLower) && !('ontouchstart' in window) && (navigator.maxTouchPoints || 0) === 0);
 
       // =========================================================
       // ตั้งค่าตัวเล่นให้ตรงกับต้นทาง (torbo007.com) โดยไม่มีสคริปต์ดีดข้ามเวลา
@@ -131,7 +136,20 @@
             playsinline: true,
             autostart: true,
             sources: [{ file: streamUrl, type: "hls" }],
-            hlsjsConfig: {
+            hlsjsConfig: isTVBox ? {
+              maxBufferLength: 10,
+              maxMaxBufferLength: 20,
+              backBufferLength: 5,
+              maxBufferSize: 12 * 1024 * 1024,
+              startLevel: 0,
+              capLevelToPlayerSize: true,
+              enableWorker: false,
+              stretchShortVideoTrack: true,
+              nudgeMaxRetry: 10,
+              nudgeOffset: 0.2,
+              fragLoadingTimeOut: 60000,
+              fragLoadingMaxRetry: 5
+            } : {
               maxBufferLength: 25,
               maxMaxBufferLength: 60,
               backBufferLength: 15,

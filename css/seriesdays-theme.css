@@ -1159,3 +1159,25 @@ body {
     font-size: 0.84rem !important;
   }
 }
+
+/* ---------- 10. TV Box / Android TV Low-Spec Performance Mode ---------- */
+html.is-tv-device *,
+html.is-tv-device *::before,
+html.is-tv-device *::after {
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  box-shadow: none !important;
+  transition: none !important;
+  animation: none !important;
+}
+
+html.is-tv-device .header-nav {
+  background: #0a0a14 !important;
+}
+
+html.is-tv-device .movie-card:focus,
+html.is-tv-device .genre-tag:focus,
+html.is-tv-device .top-rank-card:focus {
+  outline: 3px solid #00f2fe !important;
+  outline-offset: 2px !important;
+}
