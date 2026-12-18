@@ -845,7 +845,7 @@ def update_goseries4k():
                         if str(ep_n) in ordered_ep_urls: continue
                         ep_h = ep_cache.get(did, "")
                         if ep_h:
-                            embed_m = re.search(r'https?:\\?/\\?/torbo007\.com\\?/embed\\?/[a-zA-Z0-9]+', ep_h) or re.search(r'(?:src|data-src)=["\'](https?://[^"\']+)["\']', ep_h)
+                            embed_m = re.search(r'https?:\\?/\\?/(?:dohd007|torbo007)\.com\\?/embed\\?/[a-zA-Z0-9]+', ep_h) or re.search(r'(?:src|data-src)=["\'](https?://[^"\']+)["\']', ep_h)
                             if embed_m:
                                 matched_url = (embed_m.group(1) if embed_m.lastindex else embed_m.group(0)).replace('\\/', '/')
                                 if not any(ext in matched_url.lower() for ext in ['.gif', '.png', '.jpg', '.jpeg', '.webp', 'uploads', 'banner']):
@@ -1608,13 +1608,13 @@ def score_movie_quality(m):
     video = m.get("videoUrl", "")
     eps = len(m.get("episodes", []))
     
-    # 1. แหล่งที่มา (เน้น GOSERIES4K เป็นหลัก)
+    # 1. แหล่งที่มา (สมดุลระหว่าง GOSERIES4K และ WOW-DRAMA เพื่อให้คะแนนเซิร์ฟเวอร์ตัดสิน)
     if source == "GOSERIES4K":
-        score += 75
+        score += 60
     elif source == "WOW-DRAMA":
-        score += 45
+        score += 60
     elif source == "MYSERIESHD":
-        score += 40
+        score += 45
     elif "24HD" in source:
         score += 5
         
@@ -1631,13 +1631,15 @@ def score_movie_quality(m):
     # 3. จำนวนตอน
     score += min(eps * 2, 60)
     
-    # 4. สตรีมเซิร์ฟเวอร์
-    if "torbo007" in video:
+    # 4. สตรีมเซิร์ฟเวอร์ (เน้น Cloudflare R2 / getplayer.xyz ก่อน torbo007 เก่าบน TikTok CDN)
+    if "dohd007" in video:
+        score += 55
+    elif "getplay-cdn" in video:
         score += 45
     elif "ok-hd" in video:
-        score += 30
-    elif "getplay-cdn" in video:
-        score += 25
+        score += 35
+    elif "torbo007" in video:
+        score += 15
     elif "player77" in video:
         score -= 30
         
@@ -1664,6 +1666,8 @@ def merge_cluster(cluster):
         best["episodes"] = max_eps_item["episodes"]
         best["episodeUrls"] = max_eps_item["episodeUrls"]
         best["duration"] = max_eps_item["duration"]
+        if max_eps_item.get("videoUrl"):
+            best["videoUrl"] = max_eps_item["videoUrl"]
         
     # ค้นหาโปสเตอร์ที่สะอาดที่สุด
     if "images/clean_posters/wow-" not in best.get("poster", ""):
