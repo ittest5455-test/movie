@@ -249,7 +249,7 @@ export async function onRequest(context) {
 
     const responseHeaders = new Headers(corsHeaders);
     responseHeaders.set("Content-Type", "application/vnd.apple.mpegurl");
-    responseHeaders.set("Cache-Control", "no-cache, no-store, must-revalidate");
+    responseHeaders.set("Cache-Control", "public, max-age=300");
 
     return new Response(finalPlaylist, {
       status: 200,
