@@ -223,7 +223,7 @@ export async function onRequest(context) {
         .map(line => {
           const trimmed = line.trim();
           if (!trimmed) return line;
-          if (trimmed.startsWith("#EXT-X-KEY:") && trimmed.includes("cdn.getplayer.xyz")) {
+          if (trimmed.startsWith("#EXT-X-KEY:") && (trimmed.includes("cdn.getplayer.xyz") || trimmed.includes("getplay-cdn.com"))) {
             return trimmed.replace(/URI="([^"]+)"/, (_, uri) => `URI="${proxyPrefix}${encodeURIComponent(uri)}"`);
           }
           if (!trimmed.startsWith("#") && trimmed.includes("cdn.getplayer.xyz")) {
@@ -240,7 +240,7 @@ export async function onRequest(context) {
 
     const responseHeaders = new Headers(corsHeaders);
     responseHeaders.set("Content-Type", "application/vnd.apple.mpegurl");
-    responseHeaders.set("Cache-Control", "public, max-age=1800");
+    responseHeaders.set("Cache-Control", "no-cache, no-store, must-revalidate");
 
     return new Response(finalPlaylist, {
       status: 200,

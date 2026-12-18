@@ -85,7 +85,7 @@
         : '';
       const streamUrl = (src === 'player77' || src === 'vdohls' || src === '24player')
         ? apiOrigin + '/api/vdohls?id=' + encodeURIComponent(id) + (src === '24player' ? '&src=24player' : '')
-        : apiOrigin + '/api/wow?id=' + encodeURIComponent(id) + (src ? '&src=' + encodeURIComponent(src) : '');
+        : apiOrigin + '/api/wow?id=' + encodeURIComponent(id) + (src ? '&src=' + encodeURIComponent(src) : '') + '&v=2';
       const color = '#e50914';
 
       const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
