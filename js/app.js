@@ -2334,7 +2334,7 @@ function initMovieStreamApp() {
       return "";
     }
 
-    const playerVer = "20261214_2245";
+    const playerVer = "20261218_2230";
 
     // 1. 24HD.TODAY / 24HD.MEDIA (player77hdfree / vdohide / playermhd)
     if (url.includes("player77hdfree.xyz") || url.includes("vdohide.com") || url.includes("playermhd.p2phls.xyz") || url.includes("weplayhls.xyz")) {
@@ -2352,7 +2352,13 @@ function initMovieStreamApp() {
       }
     }
 
-    // 3. GOSERIES4K (torbo007.com)
+    // 3. GOSERIES4K (dohd007.com / torbo007.com)
+    if (url.includes("dohd007.com")) {
+      const md5Match = url.match(/\/embed\/([a-f0-9]{20,})/i) || url.match(/[?&]v=([a-f0-9]{20,})/i);
+      if (md5Match && md5Match[1]) {
+        return `/player?id=${encodeURIComponent(md5Match[1])}&src=dohd007&v=${playerVer}`;
+      }
+    }
     if (url.includes("torbo007.com")) {
       const md5Match = url.match(/\/embed\/([a-f0-9]{20,})/i) || url.match(/[?&]v=([a-f0-9]{20,})/i);
       if (md5Match && md5Match[1]) {

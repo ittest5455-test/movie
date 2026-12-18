@@ -18,14 +18,16 @@ export async function onRequest(context) {
   if (segTarget) {
     try {
       const segUrl = new URL(segTarget);
-      const allowedHosts = ["cdn.getplayer.xyz", "getplay-cdn.com", "torbo007.com", "test1.ok-720.com"];
+      const allowedHosts = ["cdn.getplayer.xyz", "getplay-cdn.com", "torbo007.com", "r2.torbo007.com", "dohd007.com", "test1.ok-720.com"];
       const isAllowed = allowedHosts.some(h => segUrl.hostname === h || segUrl.hostname.endsWith("." + h));
       if (!isAllowed || (segUrl.protocol !== "https:" && segUrl.protocol !== "http:")) {
         return new Response("Forbidden segment host", { status: 403, headers: corsHeaders });
       }
-      const segReferer = segUrl.hostname.includes("torbo007")
-        ? "https://torbo007.com/"
-        : (segUrl.hostname.includes("ok-720") ? "https://ok-hd.com/" : "https://getplay-cdn.com/");
+      const segReferer = (segUrl.hostname.includes("dohd007") || segUrl.hostname.includes("r2.torbo007"))
+        ? "https://dohd007.com/"
+        : (segUrl.hostname.includes("torbo007")
+          ? "https://torbo007.com/"
+          : (segUrl.hostname.includes("ok-720") ? "https://ok-hd.com/" : "https://getplay-cdn.com/"));
       const segOrigin = new URL(segReferer).origin;
       const reqHeaders = {
         "User-Agent": context.request.headers.get("User-Agent") || "Mozilla/5.0",
@@ -66,9 +68,10 @@ export async function onRequest(context) {
 
   const userAgent = context.request.headers.get("User-Agent") || "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15";
   
-  // Support MYSERIESHD (ok-hd), WOW-DRAMA (getplay-cdn) and GOSERIES4K (torbo007)
+  // Support MYSERIESHD (ok-hd), WOW-DRAMA (getplay-cdn) and GOSERIES4K (torbo007 / dohd007)
   const src = (url.searchParams.get("src") || "").toLowerCase();
   const isOKHD = src === "ok-hd" || src === "okhd" || src === "myserieshd" || (targetUrl && targetUrl.includes("ok-hd.com"));
+  const isDoHD = src === "dohd007" || (targetUrl && targetUrl.includes("dohd007"));
   const isGOSeries = src === "torbo007" || src === "goseries" || src === "goseries4k" || (targetUrl && targetUrl.includes("torbo007"));
   
   let API_BASE = "https://getplay-cdn.com";
@@ -83,6 +86,12 @@ export async function onRequest(context) {
     embedUrl = `https://ok-hd.com/play/${id}`;
     streamDomain = "https://test1.ok-720.com";
     m3u8Path = "playerlist.m3u8";
+  } else if (isDoHD) {
+    API_BASE = "https://dohd007.com";
+    parentHost = "goseries4k.com";
+    embedUrl = `https://dohd007.com/embed/${id}`;
+    streamDomain = "https://dohd007.com";
+    m3u8Path = "index.m3u8";
   } else if (isGOSeries) {
     API_BASE = "https://torbo007.com";
     parentHost = "goseries4k.com";
@@ -95,7 +104,7 @@ export async function onRequest(context) {
     let masterM3u8Url = "";
 
     // 1. Request Playback Stream ID / Token from target CDN
-    if (!isOKHD && !isGOSeries) {
+    if ((!isOKHD && !isGOSeries) || isDoHD) {
       // getplay-cdn.com updated to /api/v2/stream/{id} (no longer uses /api/tokenplay)
       const v2Res = await fetch(
         `${API_BASE}/api/v2/stream/${encodeURIComponent(id)}?parent=${encodeURIComponent(parentHost)}&_=${Date.now()}`,
@@ -223,10 +232,10 @@ export async function onRequest(context) {
         .map(line => {
           const trimmed = line.trim();
           if (!trimmed) return line;
-          if (trimmed.startsWith("#EXT-X-KEY:") && (trimmed.includes("cdn.getplayer.xyz") || trimmed.includes("getplay-cdn.com"))) {
+          if (trimmed.startsWith("#EXT-X-KEY:") && (trimmed.includes("cdn.getplayer.xyz") || trimmed.includes("getplay-cdn.com") || trimmed.includes("dohd007.com"))) {
             return trimmed.replace(/URI="([^"]+)"/, (_, uri) => `URI="${proxyPrefix}${encodeURIComponent(uri)}"`);
           }
-          if (!trimmed.startsWith("#") && trimmed.includes("cdn.getplayer.xyz")) {
+          if (!trimmed.startsWith("#") && (trimmed.includes("cdn.getplayer.xyz") || trimmed.includes("r2.torbo007.com"))) {
             let absUrl = trimmed;
             try {
               absUrl = new URL(trimmed, masterM3u8Url).toString();

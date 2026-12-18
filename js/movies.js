@@ -14073,7 +14073,7 @@ window.movies = [
     "year": 2026,
     "poster": "images/clean_posters/gs-134403.jpg",
     "backdrop": "images/clean_posters/gs-134403.jpg",
-    "videoUrl": "https://torbo007.com/embed/baa4888648827ab79080526df1bb247e",
+    "videoUrl": "https://dohd007.com/embed/9fd22b298ddbf55c7d1c8d940a15cedb",
     "sourceType": "embed",
     "description": "เรื่องย่อ-เดอะ เทอร์มินอล ลิสต์: ดับมือสังหาร 2💥\r\n บอกเล่าเรื่องราวของ เจมส์ รีช ผู้บังคับบัญชาหน่วย ที่ต้องพยายามเอาตัวรอดจากการตายในครั้งก่อน จากแผนการปฏิบัติการลับในครั้งก่อน แต่แล้วเขาต้องจับลูกทีมขึ้นมาอีกครั้ง เมื่อการเดินทางกลับย้านเกิด รีช ต้องเริ่มเจาะตัวเองขึ้นมาแบบลึกลับ จนกระทั่งทุกอย่างเริ่มเผยหลักฐานมากขึ้นเรื่อยและเบื้องหลังแผนสมคบคิดระดับชาติ ที่พร้อมเชื่อมโยงถึงแก๊งอาชญากรรมข้ามชาติ และทหารช้นสูงในกระทรวง ต่างกันนั้นกลับมีศัตรูในเงามืดได้ออกมาตามฆ่าล้างครอบครัว พร้อมเอาตัวเขาเองเป็นประกันครั้งใหญ่อีกครั้ง เมื่อการตัดสินใจที่เขาจึงเขียนรายชื่อคนที่มีส่วนเกี่ยวข้องทั้งหมดลงในหลังรูปภาพของลูกสาว จนกระทั่งเรื่องราวทุกอย่างคือการออกตามล่าฆ่าล้างแค้นทุกคน พร้อมการจดร้ายชื่อออกมาอย่างโหดเหี้ยม และนี่เองจึงเป็นความสนุกของซีซั่นสองที่จะมาถึง\r\n",
     "rating": 8.8,
@@ -14097,14 +14097,14 @@ window.movies = [
       "ตอนที่ 8"
     ],
     "episodeUrls": {
-      "1": "https://torbo007.com/embed/baa4888648827ab79080526df1bb247e",
-      "2": "https://torbo007.com/embed/5764d7b485c8260ac27719d43672ac35",
-      "3": "https://torbo007.com/embed/9b407e0873ae642a84d00aabb9cbe89b",
-      "4": "https://torbo007.com/embed/1111418e0dc1a2a3393e8e98e37d00ff",
-      "5": "https://torbo007.com/embed/6665aa49b5ad50cd2115586ccb228e50",
-      "6": "https://torbo007.com/embed/28813be57f520253c07e3984b692daf3",
-      "7": "https://torbo007.com/embed/84b06e4a232950585be381fbc25e3054",
-      "8": "https://torbo007.com/embed/4d456608cc0d9fd4a1e951e9a387c55c"
+      "1": "https://dohd007.com/embed/9fd22b298ddbf55c7d1c8d940a15cedb",
+      "2": "https://dohd007.com/embed/4afe6a10e70ad11423e4fe921ec9077a",
+      "3": "https://dohd007.com/embed/76baf4ab2cebb7b20f90a8567617a938",
+      "4": "https://dohd007.com/embed/973f961450df54080127f142dee70a24",
+      "5": "https://dohd007.com/embed/dd8eb6d9a4119c4466d98d725de0a85b",
+      "6": "https://dohd007.com/embed/fd9289a0a23a484e58c20f006479a562",
+      "7": "https://dohd007.com/embed/c2ccc7c90f56eaaca706e8179271365e",
+      "8": "https://dohd007.com/embed/0005e9c3c12e9b5df206790b7209eddc"
     },
     "languages": [
       "Thai (พากย์ไทย)"
