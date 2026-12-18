@@ -13,6 +13,47 @@ export async function onRequest(context) {
     return new Response(null, { headers: corsHeaders });
   }
 
+  // Segment proxy for CDNs (e.g. cdn.getplayer.xyz) that block third-party Origins via CORS
+  const segTarget = url.searchParams.get("seg");
+  if (segTarget) {
+    try {
+      const segUrl = new URL(segTarget);
+      const allowedHosts = ["cdn.getplayer.xyz", "getplay-cdn.com", "torbo007.com", "test1.ok-720.com"];
+      const isAllowed = allowedHosts.some(h => segUrl.hostname === h || segUrl.hostname.endsWith("." + h));
+      if (!isAllowed || (segUrl.protocol !== "https:" && segUrl.protocol !== "http:")) {
+        return new Response("Forbidden segment host", { status: 403, headers: corsHeaders });
+      }
+      const segReferer = segUrl.hostname.includes("torbo007")
+        ? "https://torbo007.com/"
+        : (segUrl.hostname.includes("ok-720") ? "https://ok-hd.com/" : "https://getplay-cdn.com/");
+      const segOrigin = new URL(segReferer).origin;
+      const reqHeaders = {
+        "User-Agent": context.request.headers.get("User-Agent") || "Mozilla/5.0",
+        "Referer": segReferer,
+        "Origin": segOrigin
+      };
+      const rangeHeader = context.request.headers.get("Range");
+      if (rangeHeader) reqHeaders["Range"] = rangeHeader;
+
+      const segRes = await fetch(segUrl.toString(), { headers: reqHeaders });
+      const resHeaders = new Headers(corsHeaders);
+      const ct = segRes.headers.get("Content-Type");
+      if (ct) resHeaders.set("Content-Type", ct);
+      const cl = segRes.headers.get("Content-Length");
+      if (cl) resHeaders.set("Content-Length", cl);
+      const cr = segRes.headers.get("Content-Range");
+      if (cr) resHeaders.set("Content-Range", cr);
+      resHeaders.set("Cache-Control", segRes.headers.get("Cache-Control") || "public, max-age=432000");
+
+      return new Response(segRes.body, {
+        status: segRes.status,
+        headers: resHeaders
+      });
+    } catch (err) {
+      return new Response("Segment proxy error: " + err.message, { status: 502, headers: corsHeaders });
+    }
+  }
+
   // Extract ID if full URL passed
   if (!id && targetUrl) {
     const m = targetUrl.match(/\/embed\/([a-f0-9]{20,})/i) || targetUrl.match(/[?&]v=([a-f0-9]{20,})/i);
@@ -172,6 +213,29 @@ export async function onRequest(context) {
           finalPlaylist = await variantRes.text();
         }
       }
+    }
+
+    // 4. Proxy segment / key URLs on hosts that omit CORS headers for third-party Origins (e.g. cdn.getplayer.xyz)
+    if (!finalPlaylist.includes("#EXT-X-STREAM-INF:")) {
+      const proxyPrefix = `${url.origin}${url.pathname}?seg=`;
+      finalPlaylist = finalPlaylist
+        .split("\n")
+        .map(line => {
+          const trimmed = line.trim();
+          if (!trimmed) return line;
+          if (trimmed.startsWith("#EXT-X-KEY:") && trimmed.includes("cdn.getplayer.xyz")) {
+            return trimmed.replace(/URI="([^"]+)"/, (_, uri) => `URI="${proxyPrefix}${encodeURIComponent(uri)}"`);
+          }
+          if (!trimmed.startsWith("#") && trimmed.includes("cdn.getplayer.xyz")) {
+            let absUrl = trimmed;
+            try {
+              absUrl = new URL(trimmed, masterM3u8Url).toString();
+            } catch (e) {}
+            return `${proxyPrefix}${encodeURIComponent(absUrl)}`;
+          }
+          return line;
+        })
+        .join("\n");
     }
 
     const responseHeaders = new Headers(corsHeaders);
