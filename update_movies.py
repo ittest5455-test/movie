@@ -1,4 +1,4 @@
-# -*- coding: utf-8 -*-
+﻿# -*- coding: utf-8 -*-
 """
 ระบบอัปเดตหนังและซีรีส์ใหม่อัตโนมัติ (Auto-Updater)
 ดึงข้อมูลภาพยนตร์และซีรีส์ใหม่จาก 24-HD, GOSERIES4K, WOW-DRAMA และ MYSERIESHD (เฉพาะพากย์ไทย ปี 2026)
@@ -610,9 +610,9 @@ def update_24hdx_net(max_pages=3):
     new_movies = []
     seen_links = set()
 
-    pages_to_check = ["https://24-hdx.net/"]
+    pages_to_check = ["https://24-hd.io/"]
     for p in range(1, max_pages + 1):
-        cat_url = "https://24-hdx.net/category/newmovie-2026/" if p == 1 else f"https://24-hdx.net/category/newmovie-2026/page/{p}/"
+        cat_url = "https://24-hd.io/category/newmovie-2026/" if p == 1 else f"https://24-hd.io/category/newmovie-2026/page/{p}/"
         pages_to_check.append(cat_url)
 
     cards_to_process = []
@@ -745,6 +745,28 @@ def update_24hdx_net(max_pages=3):
 
     return new_movies
 
+def _fetch_gs_html(url, timeout=15):
+    """ดึง HTML จาก goseries4k.com โดยใช้ urllib ก่อน และ fallback ไป Node fetch เมื่อติด 403"""
+    try:
+        req = urllib.request.Request(url, headers=HEADERS)
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            return resp.read().decode('utf-8', errors='ignore')
+    except Exception as e:
+        if "403" not in str(e):
+            raise
+    js = (
+        "fetch(process.argv[1],{headers:{"
+        "'User-Agent':'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',"
+        "'Accept':'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',"
+        "'Accept-Language':'th-TH,th;q=0.9,en;q=0.8'"
+        "}}).then(async r=>{if(!r.ok)process.exit(2);process.stdout.write(await r.text());}).catch(()=>process.exit(1));"
+    )
+    res = subprocess.run(["node", "-e", js, url], capture_output=True, text=True, encoding="utf-8", errors="ignore", timeout=timeout)
+    if res.returncode == 0 and res.stdout:
+        return res.stdout
+    raise RuntimeError(f"HTTP Error 403: Forbidden (node fallback code={res.returncode})")
+
+
 def update_goseries4k():
     print("\n--- กำลังตรวจสอบซีรีส์ใหม่และอัปเดตตอนล่าสุดจาก GOSERIES4K (พากย์ไทย) ---")
     new_series = []
@@ -759,9 +781,7 @@ def update_goseries4k():
         for page in range(1, 4):
             p_url = base_cat if page == 1 else f"{base_cat}page/{page}/"
             try:
-                req = urllib.request.Request(p_url, headers=HEADERS)
-                with urllib.request.urlopen(req, timeout=10) as resp:
-                    html_txt = resp.read().decode('utf-8', errors='ignore')
+                html_txt = _fetch_gs_html(p_url, timeout=15)
             except Exception as e:
                 print(f"  [-] ข้อผิดพลาดหน้า {page}: {e}")
                 break
