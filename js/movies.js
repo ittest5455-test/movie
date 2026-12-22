@@ -502,273 +502,6 @@ window.movies = [
     "originalUrl": "https://www.24hd.today/give-me-some-sugah-2026"
   },
   {
-    "titleTh": "Blazing Him (2026) โอบรักผ่านบทเพลง",
-    "titleEn": "Blazing Him (2026) โอบรักผ่านบทเพลง EP.1-8",
-    "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/06/Blazing-Him-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/06/Blazing-Him-2026.webp",
-    "videoUrl": "https://player77hdfree.xyz/embed/JcGD-1X_dzo7u",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ เรื่อง Blazing Him (2026) โอบรักผ่านบทเพลง EP.1-8 ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
-    "rating": 7.3,
-    "genres": [
-      "24HD.TODAY",
-      "พากย์ไทย",
-      "7.3⭐",
-      "ดูซีรี่ย์พากย์ไทย"
-    ],
-    "duration": "ซีรีส์",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "24HD.TODAY",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://player77hdfree.xyz/embed/JcGD-1X_dzo7u"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdtoday-128724",
-    "postId": "128724",
-    "originalUrl": "https://www.24hd.today/blazing-him-2026"
-  },
-  {
-    "titleTh": "The Melody of Love ลำนำหัวใจใต้จันทรา",
-    "titleEn": "The Melody of Love ลำนำหัวใจใต้จันทรา",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-113626.jpg",
-    "backdrop": "images/clean_posters/wow-113626.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/f8662a17791cb203316ea1437df49df3",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์จีน The Melody of Love (2026) ลำนำหัวใจใต้จันทรา โลกที่มนุษย์และวิญญาณแห่งดนตรีมีความเกี่ยวข้องกันนางเอกจึงตัดสินใจสละพลัง",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ซีรีส์จีน",
-      "ซีรีส์จีน พากย์ไทย",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 36 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8",
-      "ตอนที่ 9",
-      "ตอนที่ 10",
-      "ตอนที่ 11",
-      "ตอนที่ 12",
-      "ตอนที่ 13",
-      "ตอนที่ 14",
-      "ตอนที่ 15",
-      "ตอนที่ 16",
-      "ตอนที่ 17",
-      "ตอนที่ 18",
-      "ตอนที่ 19",
-      "ตอนที่ 20",
-      "ตอนที่ 21",
-      "ตอนที่ 22",
-      "ตอนที่ 23",
-      "ตอนที่ 24",
-      "ตอนที่ 25",
-      "ตอนที่ 26",
-      "ตอนที่ 27",
-      "ตอนที่ 28",
-      "ตอนที่ 29",
-      "ตอนที่ 30",
-      "ตอนที่ 31",
-      "ตอนที่ 32",
-      "ตอนที่ 33",
-      "ตอนที่ 34",
-      "ตอนที่ 35",
-      "ตอนที่ 36"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/f8662a17791cb203316ea1437df49df3",
-      "2": "https://getplay-cdn.com/embed/ebd2758d493048fc19907644f241afcc",
-      "3": "https://getplay-cdn.com/embed/a543a34ca04c9e87c5dc3642f58ca559",
-      "4": "https://getplay-cdn.com/embed/65fe18ec847aad3362be2f8c203ec59c",
-      "5": "https://getplay-cdn.com/embed/e840169c4ff27402eb7e17f5fc032002",
-      "6": "https://getplay-cdn.com/embed/3f22b916bd6878e852ce513927a0f9ef",
-      "7": "https://getplay-cdn.com/embed/8b089bca063a246b094ebf97314e6049",
-      "8": "https://getplay-cdn.com/embed/6a17908e600e1a0004d176492ce33c9b",
-      "9": "https://getplay-cdn.com/embed/0aef44a6efd47a41f81bb3896fab1c05",
-      "10": "https://getplay-cdn.com/embed/3bd57f45067c78cf44b0319dd209636f",
-      "11": "https://getplay-cdn.com/embed/acff21170229f76866afc079f36d50ec",
-      "12": "https://getplay-cdn.com/embed/a6e25d7d619b40eee182f8b4a1422e59",
-      "13": "https://getplay-cdn.com/embed/d5bc630a3b282ab052aa9074d286906f",
-      "14": "https://getplay-cdn.com/embed/f7cae39be7eb39597dc2946c65c54213",
-      "15": "https://getplay-cdn.com/embed/ad9b8a72e0e944774c56e20d3f447696",
-      "16": "https://getplay-cdn.com/embed/bc9df9fb1af3cc57ed1fb4b5fd7a87f2",
-      "17": "https://getplay-cdn.com/embed/f1ab9d1f92e9e5028794a7bf187334ae",
-      "18": "https://getplay-cdn.com/embed/ce8942a88608fbd9c8c8643bb757cbef",
-      "19": "https://getplay-cdn.com/embed/0aed0962f47307bec0f24863f29e5336",
-      "20": "https://getplay-cdn.com/embed/30635f42126f5bcacb73ff3cfd41e8f6",
-      "21": "https://getplay-cdn.com/embed/db09bb5c5f021454799ede4b76b94c8f",
-      "22": "https://getplay-cdn.com/embed/cdda3d5f7f4b4b03164694375dbcda7c",
-      "23": "https://getplay-cdn.com/embed/e8ff458a8ae10dc91851314dc1e0d3e6",
-      "24": "https://getplay-cdn.com/embed/d2e2029efe7fa124f142e541efbd8688",
-      "25": "https://getplay-cdn.com/embed/03f5d8ed172649cd536e3def34022c64",
-      "26": "https://getplay-cdn.com/embed/4b9dcf2637f23bbe1ed1afbab8928be7",
-      "27": "https://getplay-cdn.com/embed/b18a430cd5dbed5fd2f503653c27e134",
-      "28": "https://getplay-cdn.com/embed/925e370a42d62c281323bb600d359f0b",
-      "29": "https://getplay-cdn.com/embed/08788ad3a90d63d3197464c43a51daea",
-      "30": "https://getplay-cdn.com/embed/ef60369053dbe9df148cd759b352f9ae",
-      "31": "https://getplay-cdn.com/embed/da2c225da4892b98a27013254af46579",
-      "32": "https://getplay-cdn.com/embed/1c8752aa5c7a6cdf835bfdc4065584db",
-      "33": "https://getplay-cdn.com/embed/477b2c8c57fd6d4f8de84f195ee9c147",
-      "34": "https://getplay-cdn.com/embed/e77400889acb5026b05235a114a32b0e",
-      "35": "https://getplay-cdn.com/embed/5719ab25272f4e66841c5e4efd35f672",
-      "36": "https://getplay-cdn.com/embed/e73adf9761b7acdb3626d4172a36d975"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-113626",
-    "postId": "113626",
-    "originalUrl": "https://wow-drama.com/the-melody-of-love-2026/"
-  },
-  {
-    "titleTh": "Nine to Six (2026) เมื่อหัวใจเริ่มทำงาน",
-    "titleEn": "Nine to Six (2026) เมื่อหัวใจเริ่มทำงาน",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-113322.jpg",
-    "backdrop": "images/clean_posters/wow-113322.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/deb905b68b3a97d55a7f546df06ed6df",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ Nine to Six (2026) เมื่อหัวใจเริ่มทำงานพากย์ไทยนางเอกเธอเป็นผู้จัดการฝ่ายกฎหมายสาวที่ให้ความสำคัญกับงานเป็นสิ่งแรกและไม่",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ซีรีส์เกาหลี",
-      "ซีรีส์เกาหลี พากย์ไทย",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 8 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/deb905b68b3a97d55a7f546df06ed6df",
-      "2": "https://getplay-cdn.com/embed/300f7e896c0fe1810945847b1a93dca1",
-      "3": "https://getplay-cdn.com/embed/1c979f4038229cb7393843fc6a8c9911",
-      "4": "https://getplay-cdn.com/embed/8a70c438715edd48df56030efb7aed70",
-      "5": "https://getplay-cdn.com/embed/ef0868dc73f8ce05950c3eba9a9c26c6",
-      "6": "https://getplay-cdn.com/embed/23e3d3ac45157f5760f1e14cbbcf3e2b",
-      "7": "https://getplay-cdn.com/embed/e4a8f8085cfc16eeca46b17b67f66dc4",
-      "8": "https://getplay-cdn.com/embed/a21c2012f7dc8a8258e2856794839c6b"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-113322",
-    "postId": "113322",
-    "originalUrl": "https://wow-drama.com/nine-to-six-2026/"
-  },
-  {
-    "titleTh": "Teach Me Touch Me (2026) สัมผัสกันต์ธีร์",
-    "titleEn": "Teach Me Touch Me (2026) สัมผัสกันต์ธีร์ EP.1-10",
-    "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/10/Teach-Me-Touch-Me-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/10/Teach-Me-Touch-Me-2026.webp",
-    "videoUrl": "https://player77hdfree.xyz/embed/eopdw_SgB-WfI",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ เรื่อง Teach Me Touch Me (2026) สัมผัสกันต์ธีร์ EP.1-10 ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
-    "rating": 6.9,
-    "genres": [
-      "24HD.TODAY",
-      "พากย์ไทย",
-      "6.9⭐",
-      "ดูซีรี่ย์พากย์ไทย"
-    ],
-    "duration": "ซีรีส์",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "24HD.TODAY",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://player77hdfree.xyz/embed/eopdw_SgB-WfI"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdtoday-135726",
-    "postId": "135726",
-    "originalUrl": "https://www.24hd.today/teach-me-touch-me-2026"
-  },
-  {
-    "titleTh": "Love on Hire (2026) รับจ้างเลิกรัก",
-    "titleEn": "Love on Hire (2026) รับจ้างเลิกรัก",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-110225.jpg",
-    "backdrop": "images/clean_posters/wow-110225.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/635b3e839e15b3cbb0f82ca8bacc82cd",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ไทย Love on Hire (2026) รับจ้างเลิกรัก นางเอกในตอนนี้นั้นพยายามอย่างมากในการจับตาดูผู้หญิงคนหนึ่งที่พังงานแต่งของตัวเองต้องติดตามชม",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ละครไทย",
-      "ละครไทย ย้อนหลัง",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 10 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8",
-      "ตอนที่ 9",
-      "ตอนที่ 10"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/635b3e839e15b3cbb0f82ca8bacc82cd",
-      "2": "https://getplay-cdn.com/embed/f60e55b09f8e7b3991dac6692576ad92",
-      "3": "https://getplay-cdn.com/embed/98b80fdd31c924d7cef4d38a1a812d4e",
-      "4": "https://getplay-cdn.com/embed/459922d48a4f52239bf09239a22e98a4",
-      "5": "https://getplay-cdn.com/embed/58c0e4bb3965582a4b1a905ed06684e5",
-      "6": "https://getplay-cdn.com/embed/7988633e7aa1b1930d42718f1fa8d476",
-      "7": "https://getplay-cdn.com/embed/5c61b0c994086729d43e9034a3a8d2f6",
-      "8": "https://getplay-cdn.com/embed/dec004466e3ad3dd70ce3b93fb5f88ad",
-      "9": "https://getplay-cdn.com/embed/9592836ccfca22ecd3371f9e258be6d4",
-      "10": "https://getplay-cdn.com/embed/16647ed89cf6ba18f36a2ab51ad31cd3"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-110225",
-    "postId": "110225",
-    "originalUrl": "https://wow-drama.com/love-on-hire-2026/"
-  },
-  {
     "titleTh": "Morte Cucina (2026) ครัวสาว",
     "titleEn": "Morte Cucina (2026) ครัวสาว",
     "year": 2026,
@@ -799,6 +532,178 @@ window.movies = [
     "id": "24hdtoday-139218",
     "postId": "139218",
     "originalUrl": "https://www.24hd.today/morte-cucina-2026"
+  },
+  {
+    "titleTh": "Sacred Jewel (2026) ศึกชิงมณีศักดิ์สิทธิ์",
+    "titleEn": "Sacred Jewel (2026) ศึกชิงมณีศักดิ์สิทธิ์ พากย์ไทย",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-114004.jpg",
+    "backdrop": "images/clean_posters/wow-114004.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/b78f1095b9768b6d731316e71b9e1661",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ : ซีรี่ส์เกาหลีเรื่อง ศึกชิงมณีศักดิ์สิทธิ์ พ [&hellip;]",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ซีรีส์เกาหลี",
+      "ซีรีส์เกาหลี พากย์ไทย",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 6 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/b78f1095b9768b6d731316e71b9e1661",
+      "2": "https://getplay-cdn.com/embed/7c53690f810956a886851c34408d3f2d",
+      "3": "https://getplay-cdn.com/embed/0b12995fcd60a8cd8e0bbad42b81ae9d",
+      "4": "https://getplay-cdn.com/embed/53d9e2112de1f521d18831fb76fc0882",
+      "5": "https://getplay-cdn.com/embed/dd2e943ce761622fef0e19c7894b274a",
+      "6": "https://getplay-cdn.com/embed/9653c7b2f1d5167d2eeff16eddfa154c"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-114004",
+    "postId": "114004",
+    "originalUrl": "https://wow-drama.com/sacred-jewel-2026/"
+  },
+  {
+    "titleTh": "Under Her Rules ใต้เงาจันทรา (2026)",
+    "titleEn": "Under Her Rules ใต้เงาจันทรา (2026)",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-111921.jpg",
+    "backdrop": "images/clean_posters/wow-111921.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/4dfcf5c26eb7de420842d6b7cd6e6872",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ Under Her Rules ใต้เงาจันทรา (2026) นางเอกในตอนนี้นั้นเพิ่งได้งานมาใหม่แต่ดันมาเจอกับบุคคลที่คาดไม่ถึงซึ่งเคยพบเจอกันเมื่อสองปีก่อน",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ละครไทย",
+      "ละครไทย ย้อนหลัง",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 7 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/4dfcf5c26eb7de420842d6b7cd6e6872",
+      "2": "https://getplay-cdn.com/embed/1ee39862960c53eee68bfa2ecd085833",
+      "3": "https://getplay-cdn.com/embed/b9bb06a41866c3cf9bf37c35140f232d",
+      "4": "https://getplay-cdn.com/embed/7b595b6aab6035d499918ea3d266139d",
+      "5": "https://getplay-cdn.com/embed/0543a3c7ee85f9c16d2551b2aa741345",
+      "6": "https://getplay-cdn.com/embed/5f4fb085d2956f23b78d3a40b9111e3a",
+      "7": "https://getplay-cdn.com/embed/c3ae866c770356c11d2cbcca7fc5d8cd"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-111921",
+    "postId": "111921",
+    "originalUrl": "https://wow-drama.com/under-her-rules-2026/"
+  },
+  {
+    "titleTh": "The Grim Lover (2026) รักลืมตาย",
+    "titleEn": "The Grim Lover (2026) รักลืมตาย ตอนที่ 1-13",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-113653.jpg",
+    "backdrop": "images/clean_posters/wow-113653.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/cb0ceb7eeb99654ba3ac2f19493ec91e",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ไทย The Grim Lover (2026) รักลืมตาย นายเอกชีวิตต้องพลิกผันอย่างสิ้นเชิงเมื่อพระเอกที่เป็นคนรักประสบอุบัติเหตุเสียชีวิตก่อนถึงวันแต่ง",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ละครไทย",
+      "ละครไทย ย้อนหลัง",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 4 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/cb0ceb7eeb99654ba3ac2f19493ec91e",
+      "2": "https://getplay-cdn.com/embed/75a2075f75d8b34f02b9e3d188deb184",
+      "3": "https://getplay-cdn.com/embed/b7451aee46ee4e4f64f8d0e6ca1e3de4",
+      "4": "https://getplay-cdn.com/embed/06899496542f856873320b0308634519"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-113653",
+    "postId": "113653",
+    "originalUrl": "https://wow-drama.com/the-grim-lover-2026/"
+  },
+  {
+    "titleTh": "Kidnap Game (2026) เกมลักพาตัว",
+    "titleEn": "Kidnap Game (2026) เกมลักพาตัว",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-108505.jpg",
+    "backdrop": "images/clean_posters/wow-108505.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/015b662d5ae8efdc674d81357be1384e",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ญี่ปุ่น Kidnap Game (2026) เกมลักพาตัว คน 7 คนจาก 7 เมืองทั่วเอเชียต้องตกเป็นผู้เล่นในเกมลักพาตัวที่ไม่มีใครรู้จุดประสงค์พวกเขา",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ซีรีส์ญี่ปุ่น",
+      "ซีรีส์ญี่ปุ่น พากย์ไทย",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 7 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/015b662d5ae8efdc674d81357be1384e",
+      "2": "https://getplay-cdn.com/embed/9c5c99e3d04ef46cd422ea470615a803",
+      "3": "https://getplay-cdn.com/embed/d2cd70823742a283e775641229fc905c",
+      "4": "https://getplay-cdn.com/embed/203d276cff9e40a91a14fca858a2a24d",
+      "5": "https://getplay-cdn.com/embed/665de9cdf3f8ec63e2d3c17b79fd69e5",
+      "6": "https://getplay-cdn.com/embed/d69dd4ccd540c25b28414b030ff20e10",
+      "7": "https://getplay-cdn.com/embed/e06e27898dc31b7769e8b758f292e26e"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-108505",
+    "postId": "108505",
+    "originalUrl": "https://wow-drama.com/kidnap-game-2026/"
   },
   {
     "titleTh": "Beast Games Season 3 (2026) บีสต์เกมส์ ซีซั่น 3",
@@ -867,14 +772,14 @@ window.movies = [
     "originalUrl": "https://www.24hd.today/bridgerton-season-3-2024"
   },
   {
-    "titleTh": "Yunchu's Vengeance (2026) เมฆาบัญชารัก",
-    "titleEn": "Yunchu's Vengeance (2026) เมฆาบัญชารัก",
+    "titleTh": "The Forgotten Concubine's Revenge แค้นเลือดล้างบัลลังก์",
+    "titleEn": "The Forgotten Concubine's Revenge แค้นเลือดล้างบัลลังก์",
     "year": 2026,
-    "poster": "images/clean_posters/wow-114118.jpg",
-    "backdrop": "images/clean_posters/wow-114118.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/b839117cb21899a373423c8bafbde6d4",
+    "poster": "images/clean_posters/wow-111119.jpg",
+    "backdrop": "images/clean_posters/wow-111119.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/be49950d603199fee022237e35c3fbae",
     "sourceType": "embed",
-    "description": "ซีรี่ส์ Yunchu&#039;s Vengeance (2026) เมฆาบัญชารักพากย์ไทยนางเอกในตอนนี้นั้นตัดสินใจที่จะเดินเส้นใหม่ในการแก้แค้นอดีตสามีของตัวเองและ",
+    "description": "ซีรี่ส์ The Forgotten Concubine&#039;s Revenge (2026) แค้นเลือดล้างบัลลังก์ นางเอกนางกำนัลที่ต้องเผชิญกับความสูญเสียครั้งใหญ่หลังลูกสาวผู้",
     "rating": 8.7,
     "genres": [
       "พากย์ไทย",
@@ -882,7 +787,82 @@ window.movies = [
       "ซีรีส์จีน พากย์ไทย",
       "ซีรีส์ใหม่ 2026"
     ],
-    "duration": "ซีรีส์ 24 ตอนจบ",
+    "duration": "ซีรีส์ 22 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8",
+      "ตอนที่ 9",
+      "ตอนที่ 10",
+      "ตอนที่ 11",
+      "ตอนที่ 12",
+      "ตอนที่ 13",
+      "ตอนที่ 14",
+      "ตอนที่ 15",
+      "ตอนที่ 16",
+      "ตอนที่ 17",
+      "ตอนที่ 18",
+      "ตอนที่ 19",
+      "ตอนที่ 20",
+      "ตอนที่ 21",
+      "ตอนที่ 22"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/be49950d603199fee022237e35c3fbae",
+      "2": "https://getplay-cdn.com/embed/3e3b3d6ace91720e1721b74a2a8418dd",
+      "3": "https://getplay-cdn.com/embed/3d8c116e4cb1f3078ed3ada806a10b5d",
+      "4": "https://getplay-cdn.com/embed/8d37982e816295afc1f773c80707901d",
+      "5": "https://getplay-cdn.com/embed/3ef5ddd058ab81d3d473d3eb7f39bc0d",
+      "6": "https://getplay-cdn.com/embed/308b4a80140506a06cb9f676c627aabb",
+      "7": "https://getplay-cdn.com/embed/c0c3798589213e25d38834f9f30895dd",
+      "8": "https://getplay-cdn.com/embed/bac31b67b676efc15eb26623e9109b5d",
+      "9": "https://getplay-cdn.com/embed/1a502b5f4e762f54fd3d4df636358420",
+      "10": "https://getplay-cdn.com/embed/7aecd8b39c3b8555334022e77ce3ef7d",
+      "11": "https://getplay-cdn.com/embed/6e2325cd5a45cca20371319b1fafbd64",
+      "12": "https://getplay-cdn.com/embed/3a1ae1e3fb5b2fdc36538b7dfd7ac28d",
+      "13": "https://getplay-cdn.com/embed/12b3d7e1bd8b13b018a0280bf0cf8003",
+      "14": "https://getplay-cdn.com/embed/3c00abef650e2a689d21fba82a1fd58d",
+      "15": "https://getplay-cdn.com/embed/beefeb73062374267e4ca299b430ec56",
+      "16": "https://getplay-cdn.com/embed/3430ee2d71220276b777d5edff1feccb",
+      "17": "https://getplay-cdn.com/embed/2bea0da9b24ec0528ca18db1c3d22dea",
+      "18": "https://getplay-cdn.com/embed/e11d9873dbcbe3952ce2e0834c66322a",
+      "19": "https://getplay-cdn.com/embed/ec492466ec034cd6db7eebd8b95dc922",
+      "20": "https://getplay-cdn.com/embed/dfe3a7c448109d8844cb1935c73282b4",
+      "21": "https://getplay-cdn.com/embed/75563116e556ae28dafc7c1e471229e9",
+      "22": "https://getplay-cdn.com/embed/3929e3001e983acb1163f7c0a38607ab"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-111119",
+    "postId": "111119",
+    "originalUrl": "https://wow-drama.com/the-forgotten-concubines-revenge-2026/"
+  },
+  {
+    "titleTh": "The Melody of Love ลำนำหัวใจใต้จันทรา",
+    "titleEn": "The Melody of Love ลำนำหัวใจใต้จันทรา",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-113626.jpg",
+    "backdrop": "images/clean_posters/wow-113626.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/f8662a17791cb203316ea1437df49df3",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์จีน The Melody of Love (2026) ลำนำหัวใจใต้จันทรา โลกที่มนุษย์และวิญญาณแห่งดนตรีมีความเกี่ยวข้องกันนางเอกจึงตัดสินใจสละพลัง",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ซีรีส์จีน",
+      "ซีรีส์จีน พากย์ไทย",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 37 ตอนจบ",
     "trailerUrl": "",
     "cast": [],
     "source": "WOW-DRAMA",
@@ -910,50 +890,76 @@ window.movies = [
       "ตอนที่ 21",
       "ตอนที่ 22",
       "ตอนที่ 23",
-      "ตอนที่ 24"
+      "ตอนที่ 24",
+      "ตอนที่ 25",
+      "ตอนที่ 26",
+      "ตอนที่ 27",
+      "ตอนที่ 28",
+      "ตอนที่ 29",
+      "ตอนที่ 30",
+      "ตอนที่ 31",
+      "ตอนที่ 32",
+      "ตอนที่ 33",
+      "ตอนที่ 34",
+      "ตอนที่ 35",
+      "ตอนที่ 36",
+      "ตอนที่ 37"
     ],
     "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/b839117cb21899a373423c8bafbde6d4",
-      "2": "https://getplay-cdn.com/embed/d6a16c621d7f81bae905de5e3758fc18",
-      "3": "https://getplay-cdn.com/embed/e524e661700ab900975f09b7e20f9b7d",
-      "4": "https://getplay-cdn.com/embed/fdc97c3687743b8f5cd4728663186441",
-      "5": "https://getplay-cdn.com/embed/02092f51a7b4f7c217b5a9b831cf1f5e",
-      "6": "https://getplay-cdn.com/embed/e2d7094088b08702e1693c772f0fab2d",
-      "7": "https://getplay-cdn.com/embed/7ec25767ed6e0cf329b7555253dcd7c6",
-      "8": "https://getplay-cdn.com/embed/d130d1bf2e1225c3d50ccc0c2f1268ae",
-      "9": "https://getplay-cdn.com/embed/7a5fb32e94b6d2bb0bf1b61c516ff584",
-      "10": "https://getplay-cdn.com/embed/c3b5b6d815c00506cf89f11c528c4a5e",
-      "11": "https://getplay-cdn.com/embed/878129e2eccfa919a3f6d139a9aa3b60",
-      "12": "https://getplay-cdn.com/embed/66196fe8d257c08bf4da9aac3f353c01",
-      "13": "https://getplay-cdn.com/embed/6ecc0da2f697cf46427236154b8a1111",
-      "14": "https://getplay-cdn.com/embed/35ed1db12a4198edfd6be35c563ce407",
-      "15": "https://getplay-cdn.com/embed/02cac205777ff31d69b476d46a76a49b",
-      "16": "https://getplay-cdn.com/embed/10f9f2316802e1cc0a0aa1ab1b8a8b16",
-      "17": "https://getplay-cdn.com/embed/7fecb3a3dca971ec48f9a9b82dc84691",
-      "18": "https://getplay-cdn.com/embed/7f5642f78fb82f22efd194cefc835681",
-      "19": "https://getplay-cdn.com/embed/9b44979c4310c0a63ba55b05b9e1a459",
-      "20": "https://getplay-cdn.com/embed/58f06b474fdf50b15f37127d263d40ed",
-      "21": "https://getplay-cdn.com/embed/78ea0e9a0844813515f76da5b26a9008",
-      "22": "https://getplay-cdn.com/embed/c1166882de50967f7ff4a3684d35632f",
-      "23": "https://getplay-cdn.com/embed/08d2dbf4ea75011dd35919dca0217ca6",
-      "24": "https://getplay-cdn.com/embed/45fa8e0f0559b28a99fb1a839929b260"
+      "1": "https://getplay-cdn.com/embed/f8662a17791cb203316ea1437df49df3",
+      "2": "https://getplay-cdn.com/embed/ebd2758d493048fc19907644f241afcc",
+      "3": "https://getplay-cdn.com/embed/a543a34ca04c9e87c5dc3642f58ca559",
+      "4": "https://getplay-cdn.com/embed/65fe18ec847aad3362be2f8c203ec59c",
+      "5": "https://getplay-cdn.com/embed/e840169c4ff27402eb7e17f5fc032002",
+      "6": "https://getplay-cdn.com/embed/3f22b916bd6878e852ce513927a0f9ef",
+      "7": "https://getplay-cdn.com/embed/8b089bca063a246b094ebf97314e6049",
+      "8": "https://getplay-cdn.com/embed/6a17908e600e1a0004d176492ce33c9b",
+      "9": "https://getplay-cdn.com/embed/0aef44a6efd47a41f81bb3896fab1c05",
+      "10": "https://getplay-cdn.com/embed/3bd57f45067c78cf44b0319dd209636f",
+      "11": "https://getplay-cdn.com/embed/acff21170229f76866afc079f36d50ec",
+      "12": "https://getplay-cdn.com/embed/a6e25d7d619b40eee182f8b4a1422e59",
+      "13": "https://getplay-cdn.com/embed/d5bc630a3b282ab052aa9074d286906f",
+      "14": "https://getplay-cdn.com/embed/f7cae39be7eb39597dc2946c65c54213",
+      "15": "https://getplay-cdn.com/embed/ad9b8a72e0e944774c56e20d3f447696",
+      "16": "https://getplay-cdn.com/embed/bc9df9fb1af3cc57ed1fb4b5fd7a87f2",
+      "17": "https://getplay-cdn.com/embed/f1ab9d1f92e9e5028794a7bf187334ae",
+      "18": "https://getplay-cdn.com/embed/ce8942a88608fbd9c8c8643bb757cbef",
+      "19": "https://getplay-cdn.com/embed/0aed0962f47307bec0f24863f29e5336",
+      "20": "https://getplay-cdn.com/embed/30635f42126f5bcacb73ff3cfd41e8f6",
+      "21": "https://getplay-cdn.com/embed/db09bb5c5f021454799ede4b76b94c8f",
+      "22": "https://getplay-cdn.com/embed/cdda3d5f7f4b4b03164694375dbcda7c",
+      "23": "https://getplay-cdn.com/embed/e8ff458a8ae10dc91851314dc1e0d3e6",
+      "24": "https://getplay-cdn.com/embed/d2e2029efe7fa124f142e541efbd8688",
+      "25": "https://getplay-cdn.com/embed/03f5d8ed172649cd536e3def34022c64",
+      "26": "https://getplay-cdn.com/embed/4b9dcf2637f23bbe1ed1afbab8928be7",
+      "27": "https://getplay-cdn.com/embed/b18a430cd5dbed5fd2f503653c27e134",
+      "28": "https://getplay-cdn.com/embed/925e370a42d62c281323bb600d359f0b",
+      "29": "https://getplay-cdn.com/embed/08788ad3a90d63d3197464c43a51daea",
+      "30": "https://getplay-cdn.com/embed/ef60369053dbe9df148cd759b352f9ae",
+      "31": "https://getplay-cdn.com/embed/da2c225da4892b98a27013254af46579",
+      "32": "https://getplay-cdn.com/embed/1c8752aa5c7a6cdf835bfdc4065584db",
+      "33": "https://getplay-cdn.com/embed/477b2c8c57fd6d4f8de84f195ee9c147",
+      "34": "https://getplay-cdn.com/embed/e77400889acb5026b05235a114a32b0e",
+      "35": "https://getplay-cdn.com/embed/5719ab25272f4e66841c5e4efd35f672",
+      "36": "https://getplay-cdn.com/embed/e73adf9761b7acdb3626d4172a36d975",
+      "37": "https://getplay-cdn.com/embed/ac3bad5d880a0744e0b038d44ef8a8d9"
     },
     "languages": [
       "Thai (พากย์ไทย)"
     ],
-    "id": "wow-114118",
-    "postId": "114118",
-    "originalUrl": "https://wow-drama.com/yunchus-vengeance-2026/"
+    "id": "wow-113626",
+    "postId": "113626",
+    "originalUrl": "https://wow-drama.com/the-melody-of-love-2026/"
   },
   {
-    "titleTh": "The Chemistry (2026) จ๊าบเจน",
-    "titleEn": "The Chemistry (2026) จ๊าบเจน",
+    "titleTh": "Love Bound (2026) รักนี้ตีตรา",
+    "titleEn": "Love Bound (2026) รักนี้ตีตรา ตอนที่ 1-8",
     "year": 2026,
-    "poster": "images/clean_posters/wow-110708.jpg",
-    "backdrop": "images/clean_posters/wow-110708.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/e1685f43b5634a046347676bbd477088",
+    "poster": "images/clean_posters/wow-111916.jpg",
+    "backdrop": "images/clean_posters/wow-111916.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/a0f9f3108181015f1cf8918bdd322701",
     "sourceType": "embed",
-    "description": "ซีรี่ส์ไทย The Chemistry (2026) จ๊าบเจน พระเอกตกหลุมรักนางเอกตั้งแต่เราเห็นด้วยความที่มีนิสัยที่แตกต่างกันแต่ก็ดันเจอเรื่องเข้าต้องติดตามชม",
+    "description": "ซีรี่ส์ไทย Love Bound (2026) รักนี้ตีตรา นางเอกในตอนนี้นั้นกำลังรู้สึกสับสนกับตัวเองเป็นอย่างมากหลังจากที่สูญเสียคนรักแถมยังโดนหักหลังอีกด้วย",
     "rating": 8.7,
     "genres": [
       "พากย์ไทย",
@@ -961,7 +967,52 @@ window.movies = [
       "ละครไทย ย้อนหลัง",
       "ซีรีส์ใหม่ 2026"
     ],
-    "duration": "ซีรีส์ 8 ตอนจบ",
+    "duration": "ซีรีส์ 7 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/a0f9f3108181015f1cf8918bdd322701",
+      "2": "https://getplay-cdn.com/embed/929ce3e26f1ed1e534d0021ef9c8d555",
+      "3": "https://getplay-cdn.com/embed/d98f4a5343c830cd63e8f8790d0627f0",
+      "4": "https://getplay-cdn.com/embed/fe9e16071813bc98320d8c1d1355581f",
+      "5": "https://getplay-cdn.com/embed/1b19b415f55baaeb46e62c3e33110059",
+      "6": "https://getplay-cdn.com/embed/8d01f3bcca8fa2ecd1d2bec8a383d6dd",
+      "7": "https://getplay-cdn.com/embed/86994f63b71818214d4d600719c91c5d"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-111916",
+    "postId": "111916",
+    "originalUrl": "https://wow-drama.com/love-bound-2026/"
+  },
+  {
+    "titleTh": "You Are My Fateful Love เธอคือรักแท้ที่รอคอย",
+    "titleEn": "You Are My Fateful Love เธอคือรักแท้ที่รอคอย",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-93507.jpg",
+    "backdrop": "images/clean_posters/wow-93507.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/12ffd0e53009fa20ae4c108196f43f35",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ You Are My Fateful Love เธอคือรักแท้ที่รอคอย พระเอกตอนนี้ได้เข้ามาในชีวิตของนางเอกช่วงเวลาที่นางเอกนั้นเจอกับความลำบากพอดี",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ซีรีส์จีน",
+      "ซีรีส์จีน พากย์ไทย",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 28 ตอนจบ",
     "trailerUrl": "",
     "cast": [],
     "source": "WOW-DRAMA",
@@ -973,24 +1024,64 @@ window.movies = [
       "ตอนที่ 5",
       "ตอนที่ 6",
       "ตอนที่ 7",
-      "ตอนที่ 8"
+      "ตอนที่ 8",
+      "ตอนที่ 9",
+      "ตอนที่ 10",
+      "ตอนที่ 11",
+      "ตอนที่ 12",
+      "ตอนที่ 13",
+      "ตอนที่ 14",
+      "ตอนที่ 15",
+      "ตอนที่ 16",
+      "ตอนที่ 17",
+      "ตอนที่ 18",
+      "ตอนที่ 19",
+      "ตอนที่ 20",
+      "ตอนที่ 21",
+      "ตอนที่ 22",
+      "ตอนที่ 23",
+      "ตอนที่ 24",
+      "ตอนที่ 25",
+      "ตอนที่ 26",
+      "ตอนที่ 27",
+      "ตอนที่ 28"
     ],
     "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/e1685f43b5634a046347676bbd477088",
-      "2": "https://getplay-cdn.com/embed/1df1dd4ca82594a4fe9aaa46451eaa7e",
-      "3": "https://getplay-cdn.com/embed/759cbc46bf0dc425bfc661364f86115e",
-      "4": "https://getplay-cdn.com/embed/9eaf94cd2a65c04470497dfd84c907cc",
-      "5": "https://getplay-cdn.com/embed/b20016461d6d428a022395d478dd8ec8",
-      "6": "https://getplay-cdn.com/embed/0c0713fa58e6e5994f51b6f5da901a7b",
-      "7": "https://getplay-cdn.com/embed/0256fa3fbe7a8b51836a5fc10a865ebe",
-      "8": "https://getplay-cdn.com/embed/77e6bcd75e487b5f9fd90f9ba8ca419d"
+      "1": "https://getplay-cdn.com/embed/12ffd0e53009fa20ae4c108196f43f35",
+      "2": "https://getplay-cdn.com/embed/75a2ccc0494322acf192e58e7409fa35",
+      "3": "https://getplay-cdn.com/embed/25a423a61849cdc6c861901bb9a5c4b8",
+      "4": "https://getplay-cdn.com/embed/a3a49848400c4622aaaafb506068cd4d",
+      "5": "https://getplay-cdn.com/embed/5615ee1212b1ae6c95c32c03e368f580",
+      "6": "https://getplay-cdn.com/embed/bd8d0bff70f20ea0e066e49222cfc368",
+      "7": "https://getplay-cdn.com/embed/96ad383bc71a4de8a4cdfd8c7f863427",
+      "8": "https://getplay-cdn.com/embed/36da8cc6bb90ee09c96f5b593713a5f2",
+      "9": "https://getplay-cdn.com/embed/3c6c28890452844dc908c5a665276aa9",
+      "10": "https://getplay-cdn.com/embed/c8bed17c321510c23574e2aa1aa47f72",
+      "11": "https://getplay-cdn.com/embed/38081567eec1c232c305a859d2661663",
+      "12": "https://getplay-cdn.com/embed/e0e838ba687dea591afc4d32d4ea8c89",
+      "13": "https://getplay-cdn.com/embed/23ca61040fcd3a27da08cd8b4b55a093",
+      "14": "https://getplay-cdn.com/embed/51977ebdcef97a21ddd26bb04090c7bc",
+      "15": "https://getplay-cdn.com/embed/096f13fccd6f511eebe6e0579ff3bf14",
+      "16": "https://getplay-cdn.com/embed/a9946a7a8c99a60de181c992bea29a0d",
+      "17": "https://getplay-cdn.com/embed/29d937d678435edeba3eeb7e3203c51b",
+      "18": "https://getplay-cdn.com/embed/932619ca2fe39b02d2b62ed259ba6c47",
+      "19": "https://getplay-cdn.com/embed/1cc1ab74dea02b00f5aae9b0c22e6438",
+      "20": "https://getplay-cdn.com/embed/6e53ef3ace0b08841835c6f086f641d2",
+      "21": "https://getplay-cdn.com/embed/322fa178773558ba6e11ef42f4414aee",
+      "22": "https://getplay-cdn.com/embed/8210dce43db37821f0d1d45924d075e6",
+      "23": "https://getplay-cdn.com/embed/128c187a65d9f7b01b198f60bfb4fb84",
+      "24": "https://getplay-cdn.com/embed/32121a2dd6762f1016352c23c33e85e0",
+      "25": "https://getplay-cdn.com/embed/e8c474d1a4e95dc3b6abc045e6c32872",
+      "26": "https://getplay-cdn.com/embed/89fd71d26937dd83e6f3fcb0bd9d464f",
+      "27": "https://getplay-cdn.com/embed/bf57bf913c79048ff8baab560155257f",
+      "28": "https://getplay-cdn.com/embed/4c2b5d75fe383bf082aff8c4b795c05e"
     },
     "languages": [
       "Thai (พากย์ไทย)"
     ],
-    "id": "wow-110708",
-    "postId": "110708",
-    "originalUrl": "https://wow-drama.com/the-chemistry-2026/"
+    "id": "wow-93507",
+    "postId": "93507",
+    "originalUrl": "https://wow-drama.com/you-are-my-fateful-love-2026/"
   },
   {
     "titleTh": "Possessed (2026) ผีเข้า",
@@ -2327,14 +2418,14 @@ window.movies = [
     "originalUrl": "https://www.24hd.today/killer-toon-2013"
   },
   {
-    "titleTh": "Love Bound (2026) รักนี้ตีตรา",
-    "titleEn": "Love Bound (2026) รักนี้ตีตรา ตอนที่ 1-8",
+    "titleTh": "The Soulmate Rings (2026) แหวนรักข้ามเวลา",
+    "titleEn": "The Soulmate Rings (2026) แหวนรักข้ามเวลา",
     "year": 2026,
-    "poster": "images/clean_posters/wow-111916.jpg",
-    "backdrop": "images/clean_posters/wow-111916.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/a0f9f3108181015f1cf8918bdd322701",
+    "poster": "images/clean_posters/wow-108709.jpg",
+    "backdrop": "images/clean_posters/wow-108709.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/0345e8b76e251fbdae68a4f01922cba4",
     "sourceType": "embed",
-    "description": "ซีรี่ส์ไทย Love Bound (2026) รักนี้ตีตรา นางเอกในตอนนี้นั้นกำลังรู้สึกสับสนกับตัวเองเป็นอย่างมากหลังจากที่สูญเสียคนรักแถมยังโดนหักหลังอีกด้วย",
+    "description": "ละครไทย The Soulmate Rings (2026) แหวนรักข้ามเวลา พระเอกในตอนนี้นั้นได้ยันเวลากลับไปในช่วงสมัยสงครามโลกครั้งที่สองเช่นเดียวกันกับนางเอก",
     "rating": 8.7,
     "genres": [
       "พากย์ไทย",
@@ -2342,7 +2433,7 @@ window.movies = [
       "ละครไทย ย้อนหลัง",
       "ซีรีส์ใหม่ 2026"
     ],
-    "duration": "ซีรีส์ 7 ตอนจบ",
+    "duration": "ซีรีส์ 23 ตอนจบ",
     "trailerUrl": "",
     "cast": [],
     "source": "WOW-DRAMA",
@@ -2353,23 +2444,162 @@ window.movies = [
       "ตอนที่ 4",
       "ตอนที่ 5",
       "ตอนที่ 6",
-      "ตอนที่ 7"
+      "ตอนที่ 7",
+      "ตอนที่ 8",
+      "ตอนที่ 9",
+      "ตอนที่ 10",
+      "ตอนที่ 11",
+      "ตอนที่ 12",
+      "ตอนที่ 13",
+      "ตอนที่ 14",
+      "ตอนที่ 15",
+      "ตอนที่ 16",
+      "ตอนที่ 17",
+      "ตอนที่ 18",
+      "ตอนที่ 19",
+      "ตอนที่ 20",
+      "ตอนที่ 21",
+      "ตอนที่ 22",
+      "ตอนที่ 23"
     ],
     "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/a0f9f3108181015f1cf8918bdd322701",
-      "2": "https://getplay-cdn.com/embed/929ce3e26f1ed1e534d0021ef9c8d555",
-      "3": "https://getplay-cdn.com/embed/d98f4a5343c830cd63e8f8790d0627f0",
-      "4": "https://getplay-cdn.com/embed/fe9e16071813bc98320d8c1d1355581f",
-      "5": "https://getplay-cdn.com/embed/1b19b415f55baaeb46e62c3e33110059",
-      "6": "https://getplay-cdn.com/embed/8d01f3bcca8fa2ecd1d2bec8a383d6dd",
-      "7": "https://getplay-cdn.com/embed/86994f63b71818214d4d600719c91c5d"
+      "1": "https://getplay-cdn.com/embed/0345e8b76e251fbdae68a4f01922cba4",
+      "2": "https://getplay-cdn.com/embed/70a11dd1428becf4fc62e2f989287500",
+      "3": "https://getplay-cdn.com/embed/a85db4746ff880db718715531c9a4304",
+      "4": "https://getplay-cdn.com/embed/e83a9acd92b622c528735bb78c577de0",
+      "5": "https://getplay-cdn.com/embed/800368d7b4b745440ebd0ea52f681b6d",
+      "6": "https://getplay-cdn.com/embed/57e65131b6e38abcf1a771f72b7dfc04",
+      "7": "https://getplay-cdn.com/embed/8ceaa45e75c899a3dcfd5493581ae990",
+      "8": "https://getplay-cdn.com/embed/7196bb82807f15e8c0eec0c22089a3c7",
+      "9": "https://getplay-cdn.com/embed/c90b2adf0c1d24629d295554798f7a8b",
+      "10": "https://getplay-cdn.com/embed/cac8c64c15341580eea65f4f46d5fbb6",
+      "11": "https://getplay-cdn.com/embed/c372c315604a1497295ff57a3272f35a",
+      "12": "https://getplay-cdn.com/embed/3843eba262d6afb703ee591985033edb",
+      "13": "https://getplay-cdn.com/embed/bdaf70ac727503e6f3dfc7768c1a5add",
+      "14": "https://getplay-cdn.com/embed/8d1345ac8fb1289a1bdbebfa2eaaffa4",
+      "15": "https://getplay-cdn.com/embed/00ebf40309b8602c4708ca55914dbdd9",
+      "16": "https://getplay-cdn.com/embed/e30e214022bd0d705e49b1a2b652fff3",
+      "17": "https://getplay-cdn.com/embed/5f831e9cecafa057ff25b125bd21cced",
+      "18": "https://getplay-cdn.com/embed/2175e9c63a7d0955384147596bd582c4",
+      "19": "https://getplay-cdn.com/embed/afb897b839219aad4cc1bf3f8865bc85",
+      "20": "https://getplay-cdn.com/embed/563e8110fcb339f51681fd4d29e7a931",
+      "21": "https://getplay-cdn.com/embed/13f9547bd544d3e4736233c8cfaae69a",
+      "22": "https://getplay-cdn.com/embed/c97df1eff0d29e3964da1944be3f9299",
+      "23": "https://getplay-cdn.com/embed/f59b216678847fa6a667f8acbc7099e5"
     },
     "languages": [
       "Thai (พากย์ไทย)"
     ],
-    "id": "wow-111916",
-    "postId": "111916",
-    "originalUrl": "https://wow-drama.com/love-bound-2026/"
+    "id": "wow-108709",
+    "postId": "108709",
+    "originalUrl": "https://wow-drama.com/the-soulmate-rings-2026/"
+  },
+  {
+    "titleTh": "Gunshot (2026) ผมหลงรักฆาตกร",
+    "titleEn": "Gunshot (2026) ผมหลงรักฆาตกร",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-113283.jpg",
+    "backdrop": "images/clean_posters/wow-113283.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/fdba24384f2079db0dfe63ad9f6a70e2",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ไทย Gunshot (2026) ผมหลงรักฆาตกร พระเอกตำรวจหนุ่มที่ต้องเข้ามาเกี่ยวข้องนายเอกผู้มีเบื้องหลังบางอย่างที่ไม่อาจเปิดเผยได้ความใกล้ชิด",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ละครไทย",
+      "ละครไทย ย้อนหลัง",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 5 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/fdba24384f2079db0dfe63ad9f6a70e2",
+      "2": "https://getplay-cdn.com/embed/63ea281dbb07f215113ac44b9f621a81",
+      "3": "https://getplay-cdn.com/embed/13dccaeadb064d01154dc8ce84af65e5",
+      "4": "https://getplay-cdn.com/embed/eaae7f61af8280243584145819baeb70",
+      "5": "https://getplay-cdn.com/embed/3242aeb296aaa3032f212eaa65f50cc4"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-113283",
+    "postId": "113283",
+    "originalUrl": "https://wow-drama.com/gunshot-2026/"
+  },
+  {
+    "titleTh": "I Will Always Save You (2026) โปรดอยู่ในความคุ้มครองของป้องปืน",
+    "titleEn": "I Will Always Save You (2026) โปรดอยู่ในความคุ้มครองของป้องปืน",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-115032.jpg",
+    "backdrop": "images/clean_posters/wow-115032.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/80028e1b3d4314a92dc019a4d37a659e",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ไทย I Will Always Save You (2026) โปรดอยู่ในความคุ้มครองของป้องปืน ชีวิตของนายเอกไม่เคยสงบสุขอีกเลยหลังจากที่เขากลายมาเป็นพยานคนสำ",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ละครไทย",
+      "ละครไทย ย้อนหลัง",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/80028e1b3d4314a92dc019a4d37a659e"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-115032",
+    "postId": "115032",
+    "originalUrl": "https://wow-drama.com/i-will-always-save-you-2026/"
+  },
+  {
+    "titleTh": "Kiss Me, Remember? (2026) จำเลยจุ๊บ",
+    "titleEn": "Kiss Me, Remember? (2026) จำเลยจุ๊บ",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-115025.jpg",
+    "backdrop": "images/clean_posters/wow-115025.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/6e7102b0aae2f9ed658da183b183e577",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ไทย Kiss Me, Remember? (2026) จำเลยจุ๊บ ในตอนนี้นั้นความสัมพันธ์ของทั้งคู่ค่อนข้างที่จะกำกวมเพราะนายเอกนั้นช่วยเหลือเขาเอาไว้จากการ",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ละครไทย",
+      "ละครไทย ย้อนหลัง",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/6e7102b0aae2f9ed658da183b183e577"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-115025",
+    "postId": "115025",
+    "originalUrl": "https://wow-drama.com/kiss-me-remember-2026/"
   },
   {
     "titleTh": "Oxytoxin (2026) จุนใจไอดาว ( )",
@@ -2480,90 +2710,6 @@ window.movies = [
     "id": "wow-110311",
     "postId": "110311",
     "originalUrl": "https://wow-drama.com/the-hidden-shadows-2026/"
-  },
-  {
-    "titleTh": "The Grim Lover (2026) รักลืมตาย",
-    "titleEn": "The Grim Lover (2026) รักลืมตาย ตอนที่ 1-13",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-113653.jpg",
-    "backdrop": "images/clean_posters/wow-113653.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/cb0ceb7eeb99654ba3ac2f19493ec91e",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ไทย The Grim Lover (2026) รักลืมตาย นายเอกชีวิตต้องพลิกผันอย่างสิ้นเชิงเมื่อพระเอกที่เป็นคนรักประสบอุบัติเหตุเสียชีวิตก่อนถึงวันแต่ง",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ละครไทย",
-      "ละครไทย ย้อนหลัง",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 4 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/cb0ceb7eeb99654ba3ac2f19493ec91e",
-      "2": "https://getplay-cdn.com/embed/75a2075f75d8b34f02b9e3d188deb184",
-      "3": "https://getplay-cdn.com/embed/b7451aee46ee4e4f64f8d0e6ca1e3de4",
-      "4": "https://getplay-cdn.com/embed/06899496542f856873320b0308634519"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-113653",
-    "postId": "113653",
-    "originalUrl": "https://wow-drama.com/the-grim-lover-2026/"
-  },
-  {
-    "titleTh": "Under Her Rules ใต้เงาจันทรา (2026)",
-    "titleEn": "Under Her Rules ใต้เงาจันทรา (2026)",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-111921.jpg",
-    "backdrop": "images/clean_posters/wow-111921.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/4dfcf5c26eb7de420842d6b7cd6e6872",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ Under Her Rules ใต้เงาจันทรา (2026) นางเอกในตอนนี้นั้นเพิ่งได้งานมาใหม่แต่ดันมาเจอกับบุคคลที่คาดไม่ถึงซึ่งเคยพบเจอกันเมื่อสองปีก่อน",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ละครไทย",
-      "ละครไทย ย้อนหลัง",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 7 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/4dfcf5c26eb7de420842d6b7cd6e6872",
-      "2": "https://getplay-cdn.com/embed/1ee39862960c53eee68bfa2ecd085833",
-      "3": "https://getplay-cdn.com/embed/b9bb06a41866c3cf9bf37c35140f232d",
-      "4": "https://getplay-cdn.com/embed/7b595b6aab6035d499918ea3d266139d",
-      "5": "https://getplay-cdn.com/embed/0543a3c7ee85f9c16d2551b2aa741345",
-      "6": "https://getplay-cdn.com/embed/5f4fb085d2956f23b78d3a40b9111e3a",
-      "7": "https://getplay-cdn.com/embed/c3ae866c770356c11d2cbcca7fc5d8cd"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-111921",
-    "postId": "111921",
-    "originalUrl": "https://wow-drama.com/under-her-rules-2026/"
   },
   {
     "titleTh": "เลิฟรัก ฮักข้าวซอย Love @ Fifty First Bite (2026)",
@@ -2966,6 +3112,104 @@ window.movies = [
     "originalUrl": "https://wow-drama.com/scarlet-heart-ullavee-2026/"
   },
   {
+    "titleTh": "The Chemistry (2026) จ๊าบเจน",
+    "titleEn": "The Chemistry (2026) จ๊าบเจน",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-110708.jpg",
+    "backdrop": "images/clean_posters/wow-110708.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/e1685f43b5634a046347676bbd477088",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ไทย The Chemistry (2026) จ๊าบเจน พระเอกตกหลุมรักนางเอกตั้งแต่เราเห็นด้วยความที่มีนิสัยที่แตกต่างกันแต่ก็ดันเจอเรื่องเข้าต้องติดตามชม",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ละครไทย",
+      "ละครไทย ย้อนหลัง",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 8 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/e1685f43b5634a046347676bbd477088",
+      "2": "https://getplay-cdn.com/embed/1df1dd4ca82594a4fe9aaa46451eaa7e",
+      "3": "https://getplay-cdn.com/embed/759cbc46bf0dc425bfc661364f86115e",
+      "4": "https://getplay-cdn.com/embed/9eaf94cd2a65c04470497dfd84c907cc",
+      "5": "https://getplay-cdn.com/embed/b20016461d6d428a022395d478dd8ec8",
+      "6": "https://getplay-cdn.com/embed/0c0713fa58e6e5994f51b6f5da901a7b",
+      "7": "https://getplay-cdn.com/embed/0256fa3fbe7a8b51836a5fc10a865ebe",
+      "8": "https://getplay-cdn.com/embed/77e6bcd75e487b5f9fd90f9ba8ca419d"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-110708",
+    "postId": "110708",
+    "originalUrl": "https://wow-drama.com/the-chemistry-2026/"
+  },
+  {
+    "titleTh": "Love on Hire (2026) รับจ้างเลิกรัก",
+    "titleEn": "Love on Hire (2026) รับจ้างเลิกรัก",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-110225.jpg",
+    "backdrop": "images/clean_posters/wow-110225.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/635b3e839e15b3cbb0f82ca8bacc82cd",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ไทย Love on Hire (2026) รับจ้างเลิกรัก นางเอกในตอนนี้นั้นพยายามอย่างมากในการจับตาดูผู้หญิงคนหนึ่งที่พังงานแต่งของตัวเองต้องติดตามชม",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ละครไทย",
+      "ละครไทย ย้อนหลัง",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 10 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8",
+      "ตอนที่ 9",
+      "ตอนที่ 10"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/635b3e839e15b3cbb0f82ca8bacc82cd",
+      "2": "https://getplay-cdn.com/embed/f60e55b09f8e7b3991dac6692576ad92",
+      "3": "https://getplay-cdn.com/embed/98b80fdd31c924d7cef4d38a1a812d4e",
+      "4": "https://getplay-cdn.com/embed/459922d48a4f52239bf09239a22e98a4",
+      "5": "https://getplay-cdn.com/embed/58c0e4bb3965582a4b1a905ed06684e5",
+      "6": "https://getplay-cdn.com/embed/7988633e7aa1b1930d42718f1fa8d476",
+      "7": "https://getplay-cdn.com/embed/5c61b0c994086729d43e9034a3a8d2f6",
+      "8": "https://getplay-cdn.com/embed/dec004466e3ad3dd70ce3b93fb5f88ad",
+      "9": "https://getplay-cdn.com/embed/9592836ccfca22ecd3371f9e258be6d4",
+      "10": "https://getplay-cdn.com/embed/16647ed89cf6ba18f36a2ab51ad31cd3"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-110225",
+    "postId": "110225",
+    "originalUrl": "https://wow-drama.com/love-on-hire-2026/"
+  },
+  {
     "titleTh": "Built in Love (2026) ก่อร่างสร้างเลิฟ",
     "titleEn": "Built in Love (2026) ก่อร่างสร้างเลิฟ ตอนที่ 1-10",
     "year": 2026,
@@ -3101,81 +3345,6 @@ window.movies = [
     "originalUrl": "https://wow-drama.com/my-secret-boyfriends-2026/"
   },
   {
-    "titleTh": "The Soulmate Rings (2026) แหวนรักข้ามเวลา",
-    "titleEn": "The Soulmate Rings (2026) แหวนรักข้ามเวลา",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-108709.jpg",
-    "backdrop": "images/clean_posters/wow-108709.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/0345e8b76e251fbdae68a4f01922cba4",
-    "sourceType": "embed",
-    "description": "ละครไทย The Soulmate Rings (2026) แหวนรักข้ามเวลา พระเอกในตอนนี้นั้นได้ยันเวลากลับไปในช่วงสมัยสงครามโลกครั้งที่สองเช่นเดียวกันกับนางเอก",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ละครไทย",
-      "ละครไทย ย้อนหลัง",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 22 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8",
-      "ตอนที่ 9",
-      "ตอนที่ 10",
-      "ตอนที่ 11",
-      "ตอนที่ 12",
-      "ตอนที่ 13",
-      "ตอนที่ 14",
-      "ตอนที่ 15",
-      "ตอนที่ 16",
-      "ตอนที่ 17",
-      "ตอนที่ 18",
-      "ตอนที่ 19",
-      "ตอนที่ 20",
-      "ตอนที่ 21",
-      "ตอนที่ 22"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/0345e8b76e251fbdae68a4f01922cba4",
-      "2": "https://getplay-cdn.com/embed/70a11dd1428becf4fc62e2f989287500",
-      "3": "https://getplay-cdn.com/embed/a85db4746ff880db718715531c9a4304",
-      "4": "https://getplay-cdn.com/embed/e83a9acd92b622c528735bb78c577de0",
-      "5": "https://getplay-cdn.com/embed/800368d7b4b745440ebd0ea52f681b6d",
-      "6": "https://getplay-cdn.com/embed/57e65131b6e38abcf1a771f72b7dfc04",
-      "7": "https://getplay-cdn.com/embed/8ceaa45e75c899a3dcfd5493581ae990",
-      "8": "https://getplay-cdn.com/embed/7196bb82807f15e8c0eec0c22089a3c7",
-      "9": "https://getplay-cdn.com/embed/c90b2adf0c1d24629d295554798f7a8b",
-      "10": "https://getplay-cdn.com/embed/cac8c64c15341580eea65f4f46d5fbb6",
-      "11": "https://getplay-cdn.com/embed/c372c315604a1497295ff57a3272f35a",
-      "12": "https://getplay-cdn.com/embed/3843eba262d6afb703ee591985033edb",
-      "13": "https://getplay-cdn.com/embed/bdaf70ac727503e6f3dfc7768c1a5add",
-      "14": "https://getplay-cdn.com/embed/8d1345ac8fb1289a1bdbebfa2eaaffa4",
-      "15": "https://getplay-cdn.com/embed/00ebf40309b8602c4708ca55914dbdd9",
-      "16": "https://getplay-cdn.com/embed/e30e214022bd0d705e49b1a2b652fff3",
-      "17": "https://getplay-cdn.com/embed/5f831e9cecafa057ff25b125bd21cced",
-      "18": "https://getplay-cdn.com/embed/2175e9c63a7d0955384147596bd582c4",
-      "19": "https://getplay-cdn.com/embed/afb897b839219aad4cc1bf3f8865bc85",
-      "20": "https://getplay-cdn.com/embed/563e8110fcb339f51681fd4d29e7a931",
-      "21": "https://getplay-cdn.com/embed/13f9547bd544d3e4736233c8cfaae69a",
-      "22": "https://getplay-cdn.com/embed/c97df1eff0d29e3964da1944be3f9299"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-108709",
-    "postId": "108709",
-    "originalUrl": "https://wow-drama.com/the-soulmate-rings-2026/"
-  },
-  {
     "titleTh": "Hook Your Heart (2026) ศึกวันชิงใจ",
     "titleEn": "Hook Your Heart (2026) ศึกวันชิงใจ",
     "year": 2026,
@@ -3209,45 +3378,6 @@ window.movies = [
     "id": "wow-114180",
     "postId": "114180",
     "originalUrl": "https://wow-drama.com/hook-your-heart-2026/"
-  },
-  {
-    "titleTh": "Gunshot (2026) ผมหลงรักฆาตกร",
-    "titleEn": "Gunshot (2026) ผมหลงรักฆาตกร",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-113283.jpg",
-    "backdrop": "images/clean_posters/wow-113283.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/fdba24384f2079db0dfe63ad9f6a70e2",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ไทย Gunshot (2026) ผมหลงรักฆาตกร พระเอกตำรวจหนุ่มที่ต้องเข้ามาเกี่ยวข้องนายเอกผู้มีเบื้องหลังบางอย่างที่ไม่อาจเปิดเผยได้ความใกล้ชิด",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ละครไทย",
-      "ละครไทย ย้อนหลัง",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 4 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/fdba24384f2079db0dfe63ad9f6a70e2",
-      "2": "https://getplay-cdn.com/embed/63ea281dbb07f215113ac44b9f621a81",
-      "3": "https://getplay-cdn.com/embed/13dccaeadb064d01154dc8ce84af65e5",
-      "4": "https://getplay-cdn.com/embed/eaae7f61af8280243584145819baeb70"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-113283",
-    "postId": "113283",
-    "originalUrl": "https://wow-drama.com/gunshot-2026/"
   },
   {
     "titleTh": "LOVEx3 (2026) หลักสูตร (รัก) ภาคบังคับ",
@@ -3653,112 +3783,14 @@ window.movies = [
     "originalUrl": "https://wow-drama.com/beneath-the-lies-2026/"
   },
   {
-    "titleTh": "My Chef in Crime (2026) เหตุเกิดที่คุณเชฟ",
-    "titleEn": "My Chef in Crime (2026) เหตุเกิดที่คุณเชฟ",
+    "titleTh": "Phoenix Rising from the Faint Moon",
+    "titleEn": "Phoenix Rising from the Faint Moon",
     "year": 2026,
-    "poster": "images/clean_posters/wow-111749.jpg",
-    "backdrop": "images/clean_posters/wow-111749.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/a45fca2e48ed11722dbe2f2f367caf61",
+    "poster": "images/clean_posters/wow-112643.jpg",
+    "backdrop": "images/clean_posters/wow-112643.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/a73f53b730e1eb5deacbfa50f3ac7760",
     "sourceType": "embed",
-    "description": "ซีรี่ส์My Chef in Crime (2026) เหตุเกิดที่คุณเชฟ นางเอกในตอนนี้นั้นได้เข้ามาช่วยเหลือเพื่อนตัวเองที่กำลังโดนกล่าวหาว่าเป็นฆาตกรในคดีฆาตกรรม",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ละครไทย",
-      "ละครไทย ย้อนหลัง",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 8 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/a45fca2e48ed11722dbe2f2f367caf61",
-      "2": "https://getplay-cdn.com/embed/4507b8be207c1726c06af6505c9b6b1d",
-      "3": "https://getplay-cdn.com/embed/6cb3b5e4528af157cdfd7b1c16414047",
-      "4": "https://getplay-cdn.com/embed/322c1ab3bab62facf39493b2ad429737",
-      "5": "https://getplay-cdn.com/embed/03783eb12130ce838ae612a8aff8e281",
-      "6": "https://getplay-cdn.com/embed/7cc4d2e327f16af0c2a62b22ff8148ec",
-      "7": "https://getplay-cdn.com/embed/370686f7c77c833109aae7a7821db97c",
-      "8": "https://getplay-cdn.com/embed/6bd6e5e5dc1caaf08b5fa2b0033f80ef"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-111749",
-    "postId": "111749",
-    "originalUrl": "https://wow-drama.com/my-chef-in-crime-2026/"
-  },
-  {
-    "titleTh": "Third Person (2026) ถ้อยรัก คำลวง",
-    "titleEn": "Third Person (2026) ถ้อยรัก คำลวง EP1-10",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-107167.jpg",
-    "backdrop": "images/clean_posters/wow-107167.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/ae8f02d3657b37fe9797189c21a7f137",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ไทย Third Person (2026) ถ้อยรัก คำลวง นางเอกที่ต้องใช้ชีวิตหลังอุบัติเหตุที่ทำให้ความทรงจำในช่วง 4 ปีที่ผ่านมาหายไปแม้จะมีนาเดียคอย",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ละครไทย",
-      "ละครไทย ย้อนหลัง",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 10 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8",
-      "ตอนที่ 9",
-      "ตอนที่ 10"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/ae8f02d3657b37fe9797189c21a7f137",
-      "2": "https://getplay-cdn.com/embed/40f7cebf8537615289d65d952b9b8233",
-      "3": "https://getplay-cdn.com/embed/2724a08b0dca8cb9db6afcf40a999bb1",
-      "4": "https://getplay-cdn.com/embed/d77fd06b0ee03fbaf314c1af8518d570",
-      "5": "https://getplay-cdn.com/embed/b584cafda8ec2864272ed042b887a2f5",
-      "6": "https://getplay-cdn.com/embed/526e5031db8551d5f595afd30d019c3c",
-      "7": "https://getplay-cdn.com/embed/17a7f07f6cccc900fc0a14d8fdf3f413",
-      "8": "https://getplay-cdn.com/embed/0ce2e76a8b574fb0b63620bae57141e3",
-      "9": "https://getplay-cdn.com/embed/3c8898bddfcad70ba5d023e4f1959f14",
-      "10": "https://getplay-cdn.com/embed/4278c1825f880c9cd1322b9b9a31848d"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-107167",
-    "postId": "107167",
-    "originalUrl": "https://wow-drama.com/third-person-2026/"
-  },
-  {
-    "titleTh": "You Are My Fateful Love เธอคือรักแท้ที่รอคอย",
-    "titleEn": "You Are My Fateful Love เธอคือรักแท้ที่รอคอย",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-93507.jpg",
-    "backdrop": "images/clean_posters/wow-93507.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/12ffd0e53009fa20ae4c108196f43f35",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ You Are My Fateful Love เธอคือรักแท้ที่รอคอย พระเอกตอนนี้ได้เข้ามาในชีวิตของนางเอกช่วงเวลาที่นางเอกนั้นเจอกับความลำบากพอดี",
+    "description": "ซีรี่ส์ Phoenix Rising from the Faint Moon (2026) ปริศนารักทะลุมิติ นางเอกในตอนนี้นั้นต้องพยายามปรับตัวเป็นอย่างมากหลังจากที่ได้มา",
     "rating": 8.7,
     "genres": [
       "พากย์ไทย",
@@ -3766,7 +3798,44 @@ window.movies = [
       "ซีรีส์จีน พากย์ไทย",
       "ซีรีส์ใหม่ 2026"
     ],
-    "duration": "ซีรีส์ 28 ตอนจบ",
+    "duration": "ซีรีส์ 3 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/a73f53b730e1eb5deacbfa50f3ac7760",
+      "2": "https://getplay-cdn.com/embed/5257d465502933d41e387c4b7b6d8fc6",
+      "3": "https://getplay-cdn.com/embed/a4934a976f9eff0f58f0601750d55688"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-112643",
+    "postId": "112643",
+    "originalUrl": "https://wow-drama.com/phoenix-rising-from-the-faint-moon-2026/"
+  },
+  {
+    "titleTh": "Yunchu's Vengeance (2026) เมฆาบัญชารัก",
+    "titleEn": "Yunchu's Vengeance (2026) เมฆาบัญชารัก",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-114118.jpg",
+    "backdrop": "images/clean_posters/wow-114118.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/b839117cb21899a373423c8bafbde6d4",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ Yunchu&#039;s Vengeance (2026) เมฆาบัญชารักพากย์ไทยนางเอกในตอนนี้นั้นตัดสินใจที่จะเดินเส้นใหม่ในการแก้แค้นอดีตสามีของตัวเองและ",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ซีรีส์จีน",
+      "ซีรีส์จีน พากย์ไทย",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 24 ตอนจบ",
     "trailerUrl": "",
     "cast": [],
     "source": "WOW-DRAMA",
@@ -3794,121 +3863,40 @@ window.movies = [
       "ตอนที่ 21",
       "ตอนที่ 22",
       "ตอนที่ 23",
-      "ตอนที่ 24",
-      "ตอนที่ 25",
-      "ตอนที่ 26",
-      "ตอนที่ 27",
-      "ตอนที่ 28"
+      "ตอนที่ 24"
     ],
     "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/12ffd0e53009fa20ae4c108196f43f35",
-      "2": "https://getplay-cdn.com/embed/75a2ccc0494322acf192e58e7409fa35",
-      "3": "https://getplay-cdn.com/embed/25a423a61849cdc6c861901bb9a5c4b8",
-      "4": "https://getplay-cdn.com/embed/a3a49848400c4622aaaafb506068cd4d",
-      "5": "https://getplay-cdn.com/embed/5615ee1212b1ae6c95c32c03e368f580",
-      "6": "https://getplay-cdn.com/embed/bd8d0bff70f20ea0e066e49222cfc368",
-      "7": "https://getplay-cdn.com/embed/96ad383bc71a4de8a4cdfd8c7f863427",
-      "8": "https://getplay-cdn.com/embed/36da8cc6bb90ee09c96f5b593713a5f2",
-      "9": "https://getplay-cdn.com/embed/3c6c28890452844dc908c5a665276aa9",
-      "10": "https://getplay-cdn.com/embed/c8bed17c321510c23574e2aa1aa47f72",
-      "11": "https://getplay-cdn.com/embed/38081567eec1c232c305a859d2661663",
-      "12": "https://getplay-cdn.com/embed/e0e838ba687dea591afc4d32d4ea8c89",
-      "13": "https://getplay-cdn.com/embed/23ca61040fcd3a27da08cd8b4b55a093",
-      "14": "https://getplay-cdn.com/embed/51977ebdcef97a21ddd26bb04090c7bc",
-      "15": "https://getplay-cdn.com/embed/096f13fccd6f511eebe6e0579ff3bf14",
-      "16": "https://getplay-cdn.com/embed/a9946a7a8c99a60de181c992bea29a0d",
-      "17": "https://getplay-cdn.com/embed/29d937d678435edeba3eeb7e3203c51b",
-      "18": "https://getplay-cdn.com/embed/932619ca2fe39b02d2b62ed259ba6c47",
-      "19": "https://getplay-cdn.com/embed/1cc1ab74dea02b00f5aae9b0c22e6438",
-      "20": "https://getplay-cdn.com/embed/6e53ef3ace0b08841835c6f086f641d2",
-      "21": "https://getplay-cdn.com/embed/322fa178773558ba6e11ef42f4414aee",
-      "22": "https://getplay-cdn.com/embed/8210dce43db37821f0d1d45924d075e6",
-      "23": "https://getplay-cdn.com/embed/128c187a65d9f7b01b198f60bfb4fb84",
-      "24": "https://getplay-cdn.com/embed/32121a2dd6762f1016352c23c33e85e0",
-      "25": "https://getplay-cdn.com/embed/e8c474d1a4e95dc3b6abc045e6c32872",
-      "26": "https://getplay-cdn.com/embed/89fd71d26937dd83e6f3fcb0bd9d464f",
-      "27": "https://getplay-cdn.com/embed/bf57bf913c79048ff8baab560155257f",
-      "28": "https://getplay-cdn.com/embed/4c2b5d75fe383bf082aff8c4b795c05e"
+      "1": "https://getplay-cdn.com/embed/b839117cb21899a373423c8bafbde6d4",
+      "2": "https://getplay-cdn.com/embed/d6a16c621d7f81bae905de5e3758fc18",
+      "3": "https://getplay-cdn.com/embed/e524e661700ab900975f09b7e20f9b7d",
+      "4": "https://getplay-cdn.com/embed/fdc97c3687743b8f5cd4728663186441",
+      "5": "https://getplay-cdn.com/embed/02092f51a7b4f7c217b5a9b831cf1f5e",
+      "6": "https://getplay-cdn.com/embed/e2d7094088b08702e1693c772f0fab2d",
+      "7": "https://getplay-cdn.com/embed/7ec25767ed6e0cf329b7555253dcd7c6",
+      "8": "https://getplay-cdn.com/embed/d130d1bf2e1225c3d50ccc0c2f1268ae",
+      "9": "https://getplay-cdn.com/embed/7a5fb32e94b6d2bb0bf1b61c516ff584",
+      "10": "https://getplay-cdn.com/embed/c3b5b6d815c00506cf89f11c528c4a5e",
+      "11": "https://getplay-cdn.com/embed/878129e2eccfa919a3f6d139a9aa3b60",
+      "12": "https://getplay-cdn.com/embed/66196fe8d257c08bf4da9aac3f353c01",
+      "13": "https://getplay-cdn.com/embed/6ecc0da2f697cf46427236154b8a1111",
+      "14": "https://getplay-cdn.com/embed/35ed1db12a4198edfd6be35c563ce407",
+      "15": "https://getplay-cdn.com/embed/02cac205777ff31d69b476d46a76a49b",
+      "16": "https://getplay-cdn.com/embed/10f9f2316802e1cc0a0aa1ab1b8a8b16",
+      "17": "https://getplay-cdn.com/embed/7fecb3a3dca971ec48f9a9b82dc84691",
+      "18": "https://getplay-cdn.com/embed/7f5642f78fb82f22efd194cefc835681",
+      "19": "https://getplay-cdn.com/embed/9b44979c4310c0a63ba55b05b9e1a459",
+      "20": "https://getplay-cdn.com/embed/58f06b474fdf50b15f37127d263d40ed",
+      "21": "https://getplay-cdn.com/embed/78ea0e9a0844813515f76da5b26a9008",
+      "22": "https://getplay-cdn.com/embed/c1166882de50967f7ff4a3684d35632f",
+      "23": "https://getplay-cdn.com/embed/08d2dbf4ea75011dd35919dca0217ca6",
+      "24": "https://getplay-cdn.com/embed/45fa8e0f0559b28a99fb1a839929b260"
     },
     "languages": [
       "Thai (พากย์ไทย)"
     ],
-    "id": "wow-93507",
-    "postId": "93507",
-    "originalUrl": "https://wow-drama.com/you-are-my-fateful-love-2026/"
-  },
-  {
-    "titleTh": "The Forgotten Concubine's Revenge แค้นเลือดล้างบัลลังก์",
-    "titleEn": "The Forgotten Concubine's Revenge แค้นเลือดล้างบัลลังก์",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-111119.jpg",
-    "backdrop": "images/clean_posters/wow-111119.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/be49950d603199fee022237e35c3fbae",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ The Forgotten Concubine&#039;s Revenge (2026) แค้นเลือดล้างบัลลังก์ นางเอกนางกำนัลที่ต้องเผชิญกับความสูญเสียครั้งใหญ่หลังลูกสาวผู้",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ซีรีส์จีน",
-      "ซีรีส์จีน พากย์ไทย",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 21 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8",
-      "ตอนที่ 9",
-      "ตอนที่ 10",
-      "ตอนที่ 11",
-      "ตอนที่ 12",
-      "ตอนที่ 13",
-      "ตอนที่ 14",
-      "ตอนที่ 15",
-      "ตอนที่ 16",
-      "ตอนที่ 17",
-      "ตอนที่ 18",
-      "ตอนที่ 19",
-      "ตอนที่ 20",
-      "ตอนที่ 21"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/be49950d603199fee022237e35c3fbae",
-      "2": "https://getplay-cdn.com/embed/3e3b3d6ace91720e1721b74a2a8418dd",
-      "3": "https://getplay-cdn.com/embed/3d8c116e4cb1f3078ed3ada806a10b5d",
-      "4": "https://getplay-cdn.com/embed/8d37982e816295afc1f773c80707901d",
-      "5": "https://getplay-cdn.com/embed/3ef5ddd058ab81d3d473d3eb7f39bc0d",
-      "6": "https://getplay-cdn.com/embed/308b4a80140506a06cb9f676c627aabb",
-      "7": "https://getplay-cdn.com/embed/c0c3798589213e25d38834f9f30895dd",
-      "8": "https://getplay-cdn.com/embed/bac31b67b676efc15eb26623e9109b5d",
-      "9": "https://getplay-cdn.com/embed/1a502b5f4e762f54fd3d4df636358420",
-      "10": "https://getplay-cdn.com/embed/7aecd8b39c3b8555334022e77ce3ef7d",
-      "11": "https://getplay-cdn.com/embed/6e2325cd5a45cca20371319b1fafbd64",
-      "12": "https://getplay-cdn.com/embed/3a1ae1e3fb5b2fdc36538b7dfd7ac28d",
-      "13": "https://getplay-cdn.com/embed/12b3d7e1bd8b13b018a0280bf0cf8003",
-      "14": "https://getplay-cdn.com/embed/3c00abef650e2a689d21fba82a1fd58d",
-      "15": "https://getplay-cdn.com/embed/beefeb73062374267e4ca299b430ec56",
-      "16": "https://getplay-cdn.com/embed/3430ee2d71220276b777d5edff1feccb",
-      "17": "https://getplay-cdn.com/embed/2bea0da9b24ec0528ca18db1c3d22dea",
-      "18": "https://getplay-cdn.com/embed/e11d9873dbcbe3952ce2e0834c66322a",
-      "19": "https://getplay-cdn.com/embed/ec492466ec034cd6db7eebd8b95dc922",
-      "20": "https://getplay-cdn.com/embed/dfe3a7c448109d8844cb1935c73282b4",
-      "21": "https://getplay-cdn.com/embed/75563116e556ae28dafc7c1e471229e9"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-111119",
-    "postId": "111119",
-    "originalUrl": "https://wow-drama.com/the-forgotten-concubines-revenge-2026/"
+    "id": "wow-114118",
+    "postId": "114118",
+    "originalUrl": "https://wow-drama.com/yunchus-vengeance-2026/"
   },
   {
     "titleTh": "Not Yours (2026) เมื่อผมไม่ใช่ ( )",
@@ -6152,65 +6140,14 @@ window.movies = [
     "originalUrl": "https://wow-drama.com/dazzling-%e0%b8%9e%e0%b8%b2%e0%b8%81%e0%b8%a2%e0%b9%8c%e0%b9%84%e0%b8%97%e0%b8%a2/"
   },
   {
-    "titleTh": "The Fixers (2026) เดอะ ฟิกเซอร์ส คู่หูล้างเงื่อนงำ",
-    "titleEn": "The Fixers (2026) เดอะ ฟิกเซอร์ส: คู่หูล้างเงื่อนงำ",
+    "titleTh": "Signal 2 (2026) สัญญาณลับ ล่าข้ามเวลา 2",
+    "titleEn": "Signal 2 (2026) สัญญาณลับ ล่าข้ามเวลา 2",
     "year": 2026,
-    "poster": "images/clean_posters/wow-107073.jpg",
-    "backdrop": "images/clean_posters/wow-107073.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/dad9946a7321093c8692d417c829397e",
+    "poster": "images/clean_posters/wow-113994.jpg",
+    "backdrop": "images/clean_posters/wow-113994.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/04cbbe72e3fd5ac587534c0d0277ce06",
     "sourceType": "embed",
-    "description": "ซีรี่ส์ The Fixers (2026) เดอะ ฟิกเซอร์ส: คู่หูล้างเงื่อนงำ พระเอกอดีตนักเลงที่ชีวิตตกต่ำและเต็มไปด้วยหนี้สินได้เข้ามาเป็นสมาชิกของ ชิงเหอ",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ซีรีส์จีน",
-      "ซีรีส์จีน พากย์ไทย",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 10 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8",
-      "ตอนที่ 9",
-      "ตอนที่ 10"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/dad9946a7321093c8692d417c829397e",
-      "2": "https://getplay-cdn.com/embed/dd255561732a6cdd5377e055fac12bba",
-      "3": "https://getplay-cdn.com/embed/37f3ba2678500834a8a8cc54add90555",
-      "4": "https://getplay-cdn.com/embed/89b5628310626f4f3b41fa0dbd86766a",
-      "5": "https://getplay-cdn.com/embed/5bd05900b79da045c07ce0419464b1cb",
-      "6": "https://getplay-cdn.com/embed/642bde3cc11922fc1764f8d34fa8cf73",
-      "7": "https://getplay-cdn.com/embed/8e4d94c85c35f5d6056ebb2e5550cc7f",
-      "8": "https://getplay-cdn.com/embed/56b264ac9f79152b7ec682b077a4bc7f",
-      "9": "https://getplay-cdn.com/embed/744b7b0471d6074ecff9ce01966a9080",
-      "10": "https://getplay-cdn.com/embed/0eee9335215c089531f8a59d8a705365"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-107073",
-    "postId": "107073",
-    "originalUrl": "https://wow-drama.com/the-fixers-2026/"
-  },
-  {
-    "titleTh": "Sacred Jewel (2026) ศึกชิงมณีศักดิ์สิทธิ์",
-    "titleEn": "Sacred Jewel (2026) ศึกชิงมณีศักดิ์สิทธิ์ พากย์ไทย",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-114004.jpg",
-    "backdrop": "images/clean_posters/wow-114004.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/b78f1095b9768b6d731316e71b9e1661",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ : ซีรี่ส์เกาหลีเรื่อง ศึกชิงมณีศักดิ์สิทธิ์ พ [&hellip;]",
+    "description": "ซีรี่ส์ Signal 2 (2026) สัญญาณลับ ล่าข้ามเวลา 2 พระเอกในตอนนี้นั้นกำลังเผชิญกับปัญหาใหญ่เมื่อเพื่อนที่ตัวเองเคยสนิทกลับเปลี่ยนแปลงกระทันหัน",
     "rating": 8.7,
     "genres": [
       "พากย์ไทย",
@@ -6231,19 +6168,115 @@ window.movies = [
       "ตอนที่ 6"
     ],
     "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/b78f1095b9768b6d731316e71b9e1661",
-      "2": "https://getplay-cdn.com/embed/7c53690f810956a886851c34408d3f2d",
-      "3": "https://getplay-cdn.com/embed/0b12995fcd60a8cd8e0bbad42b81ae9d",
-      "4": "https://getplay-cdn.com/embed/53d9e2112de1f521d18831fb76fc0882",
-      "5": "https://getplay-cdn.com/embed/dd2e943ce761622fef0e19c7894b274a",
-      "6": "https://getplay-cdn.com/embed/9653c7b2f1d5167d2eeff16eddfa154c"
+      "1": "https://getplay-cdn.com/embed/04cbbe72e3fd5ac587534c0d0277ce06",
+      "2": "https://getplay-cdn.com/embed/affccca23cd51aa576a1c3077d7000ef",
+      "3": "https://getplay-cdn.com/embed/59258f880aaf8baf054ed0adcfc160ce",
+      "4": "https://getplay-cdn.com/embed/a76f0b544a884e02e63547b149fc1a21",
+      "5": "https://getplay-cdn.com/embed/a6abc5a76b3751f69b94098013dde45b",
+      "6": "https://getplay-cdn.com/embed/f053db0f97183bcddeea56aefb412ff9"
     },
     "languages": [
       "Thai (พากย์ไทย)"
     ],
-    "id": "wow-114004",
-    "postId": "114004",
-    "originalUrl": "https://wow-drama.com/sacred-jewel-2026/"
+    "id": "wow-113994",
+    "postId": "113994",
+    "originalUrl": "https://wow-drama.com/signal-2-2026/"
+  },
+  {
+    "titleTh": "Oh! My Guard นี่ฉันอยากมีบอดี้การ์ดหรือนี่",
+    "titleEn": "Oh! My Guard นี่ฉันอยากมีบอดี้การ์ดหรือนี่",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-110251.jpg",
+    "backdrop": "images/clean_posters/wow-110251.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/232a57920de6c50936d40944cf8e29f5",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ Oh! My Guard นี่ฉันอยากมีบอดี้การ์ดหรือนี่ นางเอกเข้าไปอยู่ในนิยายเรื่องโปรดของตัวเองและพยายามที่จะปกป้องพระเอกจากปัญหาต่างๆ",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ซีรีส์เกาหลี",
+      "ซีรีส์เกาหลี พากย์ไทย",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 11 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8",
+      "ตอนที่ 9",
+      "ตอนที่ 10",
+      "ตอนที่ 11"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/232a57920de6c50936d40944cf8e29f5",
+      "2": "https://getplay-cdn.com/embed/a38301ea84bfc37d2a433fb49c9895db",
+      "3": "https://getplay-cdn.com/embed/4903beb5ab4ce2bd5f9798ac2d2c28f8",
+      "4": "https://getplay-cdn.com/embed/122798c2c3fa708290631395af076269",
+      "5": "https://getplay-cdn.com/embed/4b6b6b5759c9593f4fc67ea314a70a4a",
+      "6": "https://getplay-cdn.com/embed/b7eb69ceb5eb699ad6d33c11d58791d6",
+      "7": "https://getplay-cdn.com/embed/ff858e39e2ba169291cfc196332fdd5f",
+      "8": "https://getplay-cdn.com/embed/6d66301a09260d60d21997056db39c02",
+      "9": "https://getplay-cdn.com/embed/bca5d36c422c74c5b31ab5641ef44ea7",
+      "10": "https://getplay-cdn.com/embed/049ab9e6e010b423d74ef6bab849d8f5",
+      "11": "https://getplay-cdn.com/embed/f4afacf201af976ea45c257786c18730"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-110251",
+    "postId": "110251",
+    "originalUrl": "https://wow-drama.com/oh-my-guard-2026/"
+  },
+  {
+    "titleTh": "One of a Kind Romance พี่ดาราเขาเป็นติ่งหนู",
+    "titleEn": "One of a Kind Romance พี่ดาราเขาเป็นติ่งหนู",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-111910.jpg",
+    "backdrop": "images/clean_posters/wow-111910.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/1168ff9c603b5832eac63dbc2813f6ee",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ One of a Kind Romance พี่ดาราเขาเป็นติ่งหนู นางเอกล้มเลิกความฝันเดิมในการเป็นนักเขียนเพื่อเป็นผู้จัดให้กับดาราอย่างพระเอก",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ซีรีส์เกาหลี",
+      "ซีรีส์เกาหลี พากย์ไทย",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 6 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/1168ff9c603b5832eac63dbc2813f6ee",
+      "2": "https://getplay-cdn.com/embed/15ef6e4887899232c5bdce009691f7c8",
+      "3": "https://getplay-cdn.com/embed/2a71fe085ddb62d9d5127a550acec3b1",
+      "4": "https://getplay-cdn.com/embed/fa4d01d829fe8989ce14952409b5f99c",
+      "5": "https://getplay-cdn.com/embed/b7a54b174e3f3129631b30fc89ca2aae",
+      "6": "https://getplay-cdn.com/embed/2ccd078ec9700f6b937914ea96ab4b56"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-111910",
+    "postId": "111910",
+    "originalUrl": "https://wow-drama.com/one-of-a-kind-romance-2026/"
   },
   {
     "titleTh": "Gift (2026) ของขวัญ",
@@ -6350,14 +6383,14 @@ window.movies = [
     "originalUrl": "https://wow-drama.com/tantara-2026/"
   },
   {
-    "titleTh": "Signal 2 (2026) สัญญาณลับ ล่าข้ามเวลา 2",
-    "titleEn": "Signal 2 (2026) สัญญาณลับ ล่าข้ามเวลา 2",
+    "titleTh": "Nine to Six (2026) เมื่อหัวใจเริ่มทำงาน",
+    "titleEn": "Nine to Six (2026) เมื่อหัวใจเริ่มทำงาน",
     "year": 2026,
-    "poster": "images/clean_posters/wow-113994.jpg",
-    "backdrop": "images/clean_posters/wow-113994.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/04cbbe72e3fd5ac587534c0d0277ce06",
+    "poster": "images/clean_posters/wow-113322.jpg",
+    "backdrop": "images/clean_posters/wow-113322.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/deb905b68b3a97d55a7f546df06ed6df",
     "sourceType": "embed",
-    "description": "ซีรี่ส์ Signal 2 (2026) สัญญาณลับ ล่าข้ามเวลา 2 พระเอกในตอนนี้นั้นกำลังเผชิญกับปัญหาใหญ่เมื่อเพื่อนที่ตัวเองเคยสนิทกลับเปลี่ยนแปลงกระทันหัน",
+    "description": "ซีรี่ส์ Nine to Six (2026) เมื่อหัวใจเริ่มทำงานพากย์ไทยนางเอกเธอเป็นผู้จัดการฝ่ายกฎหมายสาวที่ให้ความสำคัญกับงานเป็นสิ่งแรกและไม่",
     "rating": 8.7,
     "genres": [
       "พากย์ไทย",
@@ -6365,48 +6398,7 @@ window.movies = [
       "ซีรีส์เกาหลี พากย์ไทย",
       "ซีรีส์ใหม่ 2026"
     ],
-    "duration": "ซีรีส์ 5 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/04cbbe72e3fd5ac587534c0d0277ce06",
-      "2": "https://getplay-cdn.com/embed/affccca23cd51aa576a1c3077d7000ef",
-      "3": "https://getplay-cdn.com/embed/59258f880aaf8baf054ed0adcfc160ce",
-      "4": "https://getplay-cdn.com/embed/a76f0b544a884e02e63547b149fc1a21",
-      "5": "https://getplay-cdn.com/embed/a6abc5a76b3751f69b94098013dde45b"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-113994",
-    "postId": "113994",
-    "originalUrl": "https://wow-drama.com/signal-2-2026/"
-  },
-  {
-    "titleTh": "Oh! My Guard นี่ฉันอยากมีบอดี้การ์ดหรือนี่",
-    "titleEn": "Oh! My Guard นี่ฉันอยากมีบอดี้การ์ดหรือนี่",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-110251.jpg",
-    "backdrop": "images/clean_posters/wow-110251.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/232a57920de6c50936d40944cf8e29f5",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ Oh! My Guard นี่ฉันอยากมีบอดี้การ์ดหรือนี่ นางเอกเข้าไปอยู่ในนิยายเรื่องโปรดของตัวเองและพยายามที่จะปกป้องพระเอกจากปัญหาต่างๆ",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ซีรีส์เกาหลี",
-      "ซีรีส์เกาหลี พากย์ไทย",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 10 ตอนจบ",
+    "duration": "ซีรีส์ 8 ตอนจบ",
     "trailerUrl": "",
     "cast": [],
     "source": "WOW-DRAMA",
@@ -6418,69 +6410,24 @@ window.movies = [
       "ตอนที่ 5",
       "ตอนที่ 6",
       "ตอนที่ 7",
-      "ตอนที่ 8",
-      "ตอนที่ 9",
-      "ตอนที่ 10"
+      "ตอนที่ 8"
     ],
     "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/232a57920de6c50936d40944cf8e29f5",
-      "2": "https://getplay-cdn.com/embed/a38301ea84bfc37d2a433fb49c9895db",
-      "3": "https://getplay-cdn.com/embed/4903beb5ab4ce2bd5f9798ac2d2c28f8",
-      "4": "https://getplay-cdn.com/embed/122798c2c3fa708290631395af076269",
-      "5": "https://getplay-cdn.com/embed/4b6b6b5759c9593f4fc67ea314a70a4a",
-      "6": "https://getplay-cdn.com/embed/b7eb69ceb5eb699ad6d33c11d58791d6",
-      "7": "https://getplay-cdn.com/embed/ff858e39e2ba169291cfc196332fdd5f",
-      "8": "https://getplay-cdn.com/embed/6d66301a09260d60d21997056db39c02",
-      "9": "https://getplay-cdn.com/embed/bca5d36c422c74c5b31ab5641ef44ea7",
-      "10": "https://getplay-cdn.com/embed/049ab9e6e010b423d74ef6bab849d8f5"
+      "1": "https://getplay-cdn.com/embed/deb905b68b3a97d55a7f546df06ed6df",
+      "2": "https://getplay-cdn.com/embed/300f7e896c0fe1810945847b1a93dca1",
+      "3": "https://getplay-cdn.com/embed/1c979f4038229cb7393843fc6a8c9911",
+      "4": "https://getplay-cdn.com/embed/8a70c438715edd48df56030efb7aed70",
+      "5": "https://getplay-cdn.com/embed/ef0868dc73f8ce05950c3eba9a9c26c6",
+      "6": "https://getplay-cdn.com/embed/23e3d3ac45157f5760f1e14cbbcf3e2b",
+      "7": "https://getplay-cdn.com/embed/e4a8f8085cfc16eeca46b17b67f66dc4",
+      "8": "https://getplay-cdn.com/embed/a21c2012f7dc8a8258e2856794839c6b"
     },
     "languages": [
       "Thai (พากย์ไทย)"
     ],
-    "id": "wow-110251",
-    "postId": "110251",
-    "originalUrl": "https://wow-drama.com/oh-my-guard-2026/"
-  },
-  {
-    "titleTh": "One of a Kind Romance พี่ดาราเขาเป็นติ่งหนู",
-    "titleEn": "One of a Kind Romance พี่ดาราเขาเป็นติ่งหนู",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-111910.jpg",
-    "backdrop": "images/clean_posters/wow-111910.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/1168ff9c603b5832eac63dbc2813f6ee",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ One of a Kind Romance พี่ดาราเขาเป็นติ่งหนู นางเอกล้มเลิกความฝันเดิมในการเป็นนักเขียนเพื่อเป็นผู้จัดให้กับดาราอย่างพระเอก",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ซีรีส์เกาหลี",
-      "ซีรีส์เกาหลี พากย์ไทย",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 5 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/1168ff9c603b5832eac63dbc2813f6ee",
-      "2": "https://getplay-cdn.com/embed/15ef6e4887899232c5bdce009691f7c8",
-      "3": "https://getplay-cdn.com/embed/2a71fe085ddb62d9d5127a550acec3b1",
-      "4": "https://getplay-cdn.com/embed/fa4d01d829fe8989ce14952409b5f99c",
-      "5": "https://getplay-cdn.com/embed/b7a54b174e3f3129631b30fc89ca2aae"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-111910",
-    "postId": "111910",
-    "originalUrl": "https://wow-drama.com/one-of-a-kind-romance-2026/"
+    "id": "wow-113322",
+    "postId": "113322",
+    "originalUrl": "https://wow-drama.com/nine-to-six-2026/"
   },
   {
     "titleTh": "The Perfect Lie (2026) รักซ่อนลวง",
@@ -7848,51 +7795,6 @@ window.movies = [
     "id": "wow-102644",
     "postId": "102644",
     "originalUrl": "https://wow-drama.com/dream-to-you-%e0%b8%9e%e0%b8%b2%e0%b8%81%e0%b8%a2%e0%b9%8c%e0%b9%84%e0%b8%97%e0%b8%a2/"
-  },
-  {
-    "titleTh": "Kidnap Game (2026) เกมลักพาตัว",
-    "titleEn": "Kidnap Game (2026) เกมลักพาตัว",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-108505.jpg",
-    "backdrop": "images/clean_posters/wow-108505.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/015b662d5ae8efdc674d81357be1384e",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ญี่ปุ่น Kidnap Game (2026) เกมลักพาตัว คน 7 คนจาก 7 เมืองทั่วเอเชียต้องตกเป็นผู้เล่นในเกมลักพาตัวที่ไม่มีใครรู้จุดประสงค์พวกเขา",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ซีรีส์ญี่ปุ่น",
-      "ซีรีส์ญี่ปุ่น พากย์ไทย",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 7 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/015b662d5ae8efdc674d81357be1384e",
-      "2": "https://getplay-cdn.com/embed/9c5c99e3d04ef46cd422ea470615a803",
-      "3": "https://getplay-cdn.com/embed/d2cd70823742a283e775641229fc905c",
-      "4": "https://getplay-cdn.com/embed/203d276cff9e40a91a14fca858a2a24d",
-      "5": "https://getplay-cdn.com/embed/665de9cdf3f8ec63e2d3c17b79fd69e5",
-      "6": "https://getplay-cdn.com/embed/d69dd4ccd540c25b28414b030ff20e10",
-      "7": "https://getplay-cdn.com/embed/e06e27898dc31b7769e8b758f292e26e"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-108505",
-    "postId": "108505",
-    "originalUrl": "https://wow-drama.com/kidnap-game-2026/"
   },
   {
     "titleTh": "Extraordinary Attorney Minami มินามิ ทนายอัจฉริยะ",
@@ -9348,6 +9250,57 @@ window.movies = [
     "originalUrl": "https://wow-drama.com/girl-xx-%e0%b8%9e%e0%b8%b2%e0%b8%81%e0%b8%a2%e0%b9%8c%e0%b9%84%e0%b8%97%e0%b8%a2/"
   },
   {
+    "titleTh": "The Fixers (2026) เดอะ ฟิกเซอร์ส คู่หูล้างเงื่อนงำ",
+    "titleEn": "The Fixers (2026) เดอะ ฟิกเซอร์ส: คู่หูล้างเงื่อนงำ",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-107073.jpg",
+    "backdrop": "images/clean_posters/wow-107073.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/dad9946a7321093c8692d417c829397e",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ The Fixers (2026) เดอะ ฟิกเซอร์ส: คู่หูล้างเงื่อนงำ พระเอกอดีตนักเลงที่ชีวิตตกต่ำและเต็มไปด้วยหนี้สินได้เข้ามาเป็นสมาชิกของ ชิงเหอ",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ซีรีส์จีน",
+      "ซีรีส์จีน พากย์ไทย",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 10 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8",
+      "ตอนที่ 9",
+      "ตอนที่ 10"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/dad9946a7321093c8692d417c829397e",
+      "2": "https://getplay-cdn.com/embed/dd255561732a6cdd5377e055fac12bba",
+      "3": "https://getplay-cdn.com/embed/37f3ba2678500834a8a8cc54add90555",
+      "4": "https://getplay-cdn.com/embed/89b5628310626f4f3b41fa0dbd86766a",
+      "5": "https://getplay-cdn.com/embed/5bd05900b79da045c07ce0419464b1cb",
+      "6": "https://getplay-cdn.com/embed/642bde3cc11922fc1764f8d34fa8cf73",
+      "7": "https://getplay-cdn.com/embed/8e4d94c85c35f5d6056ebb2e5550cc7f",
+      "8": "https://getplay-cdn.com/embed/56b264ac9f79152b7ec682b077a4bc7f",
+      "9": "https://getplay-cdn.com/embed/744b7b0471d6074ecff9ce01966a9080",
+      "10": "https://getplay-cdn.com/embed/0eee9335215c089531f8a59d8a705365"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-107073",
+    "postId": "107073",
+    "originalUrl": "https://wow-drama.com/the-fixers-2026/"
+  },
+  {
     "titleTh": "The Early Spring (2026) ฤดูใหม่นี้มีเพียงสองเรา",
     "titleEn": "The Early Spring (2026) ฤดูใหม่นี้มีเพียงสองเรา",
     "year": 2026,
@@ -10797,6 +10750,170 @@ window.movies = [
     "id": "wow-99054",
     "postId": "99054",
     "originalUrl": "https://wow-drama.com/doctor-on-the-edge-%e0%b8%9e%e0%b8%b2%e0%b8%81%e0%b8%a2%e0%b9%8c%e0%b9%84%e0%b8%97%e0%b8%a2/"
+  },
+  {
+    "titleTh": "Blazing Him (2026) โอบรักผ่านบทเพลง",
+    "titleEn": "Blazing Him (2026) โอบรักผ่านบทเพลง EP.1-8",
+    "year": 2026,
+    "poster": "https://www.24hd.today/wp-content/uploads/2026/06/Blazing-Him-2026.webp",
+    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/06/Blazing-Him-2026.webp",
+    "videoUrl": "https://player77hdfree.xyz/embed/JcGD-1X_dzo7u",
+    "sourceType": "embed",
+    "description": "ดูหนังออนไลน์ เรื่อง Blazing Him (2026) โอบรักผ่านบทเพลง EP.1-8 ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
+    "rating": 7.3,
+    "genres": [
+      "24HD.TODAY",
+      "พากย์ไทย",
+      "7.3⭐",
+      "ดูซีรี่ย์พากย์ไทย"
+    ],
+    "duration": "ซีรีส์",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "24HD.TODAY",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://player77hdfree.xyz/embed/JcGD-1X_dzo7u"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdtoday-128724",
+    "postId": "128724",
+    "originalUrl": "https://www.24hd.today/blazing-him-2026"
+  },
+  {
+    "titleTh": "Teach Me Touch Me (2026) สัมผัสกันต์ธีร์",
+    "titleEn": "Teach Me Touch Me (2026) สัมผัสกันต์ธีร์ EP.1-10",
+    "year": 2026,
+    "poster": "https://www.24hd.today/wp-content/uploads/2026/10/Teach-Me-Touch-Me-2026.webp",
+    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/10/Teach-Me-Touch-Me-2026.webp",
+    "videoUrl": "https://player77hdfree.xyz/embed/eopdw_SgB-WfI",
+    "sourceType": "embed",
+    "description": "ดูหนังออนไลน์ เรื่อง Teach Me Touch Me (2026) สัมผัสกันต์ธีร์ EP.1-10 ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
+    "rating": 6.9,
+    "genres": [
+      "24HD.TODAY",
+      "พากย์ไทย",
+      "6.9⭐",
+      "ดูซีรี่ย์พากย์ไทย"
+    ],
+    "duration": "ซีรีส์",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "24HD.TODAY",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://player77hdfree.xyz/embed/eopdw_SgB-WfI"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdtoday-135726",
+    "postId": "135726",
+    "originalUrl": "https://www.24hd.today/teach-me-touch-me-2026"
+  },
+  {
+    "titleTh": "My Chef in Crime (2026) เหตุเกิดที่คุณเชฟ",
+    "titleEn": "My Chef in Crime (2026) เหตุเกิดที่คุณเชฟ",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-111749.jpg",
+    "backdrop": "images/clean_posters/wow-111749.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/a45fca2e48ed11722dbe2f2f367caf61",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์My Chef in Crime (2026) เหตุเกิดที่คุณเชฟ นางเอกในตอนนี้นั้นได้เข้ามาช่วยเหลือเพื่อนตัวเองที่กำลังโดนกล่าวหาว่าเป็นฆาตกรในคดีฆาตกรรม",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ละครไทย",
+      "ละครไทย ย้อนหลัง",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 8 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/a45fca2e48ed11722dbe2f2f367caf61",
+      "2": "https://getplay-cdn.com/embed/4507b8be207c1726c06af6505c9b6b1d",
+      "3": "https://getplay-cdn.com/embed/6cb3b5e4528af157cdfd7b1c16414047",
+      "4": "https://getplay-cdn.com/embed/322c1ab3bab62facf39493b2ad429737",
+      "5": "https://getplay-cdn.com/embed/03783eb12130ce838ae612a8aff8e281",
+      "6": "https://getplay-cdn.com/embed/7cc4d2e327f16af0c2a62b22ff8148ec",
+      "7": "https://getplay-cdn.com/embed/370686f7c77c833109aae7a7821db97c",
+      "8": "https://getplay-cdn.com/embed/6bd6e5e5dc1caaf08b5fa2b0033f80ef"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-111749",
+    "postId": "111749",
+    "originalUrl": "https://wow-drama.com/my-chef-in-crime-2026/"
+  },
+  {
+    "titleTh": "Third Person (2026) ถ้อยรัก คำลวง",
+    "titleEn": "Third Person (2026) ถ้อยรัก คำลวง EP1-10",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-107167.jpg",
+    "backdrop": "images/clean_posters/wow-107167.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/ae8f02d3657b37fe9797189c21a7f137",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ไทย Third Person (2026) ถ้อยรัก คำลวง นางเอกที่ต้องใช้ชีวิตหลังอุบัติเหตุที่ทำให้ความทรงจำในช่วง 4 ปีที่ผ่านมาหายไปแม้จะมีนาเดียคอย",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ละครไทย",
+      "ละครไทย ย้อนหลัง",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 10 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8",
+      "ตอนที่ 9",
+      "ตอนที่ 10"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/ae8f02d3657b37fe9797189c21a7f137",
+      "2": "https://getplay-cdn.com/embed/40f7cebf8537615289d65d952b9b8233",
+      "3": "https://getplay-cdn.com/embed/2724a08b0dca8cb9db6afcf40a999bb1",
+      "4": "https://getplay-cdn.com/embed/d77fd06b0ee03fbaf314c1af8518d570",
+      "5": "https://getplay-cdn.com/embed/b584cafda8ec2864272ed042b887a2f5",
+      "6": "https://getplay-cdn.com/embed/526e5031db8551d5f595afd30d019c3c",
+      "7": "https://getplay-cdn.com/embed/17a7f07f6cccc900fc0a14d8fdf3f413",
+      "8": "https://getplay-cdn.com/embed/0ce2e76a8b574fb0b63620bae57141e3",
+      "9": "https://getplay-cdn.com/embed/3c8898bddfcad70ba5d023e4f1959f14",
+      "10": "https://getplay-cdn.com/embed/4278c1825f880c9cd1322b9b9a31848d"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-107167",
+    "postId": "107167",
+    "originalUrl": "https://wow-drama.com/third-person-2026/"
   },
   {
     "titleTh": "Khemjira Forever (2026) เขมจิราต้องรอดตลอดกาล",
