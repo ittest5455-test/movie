@@ -627,7 +627,7 @@ def update_24hdx_net(max_pages=3):
 
         articles = re.findall(r'<article[^>]*class=["\']movie-poster nf4-card["\'][^>]*>(.*?)</article>', page_html, re.DOTALL)
         for art in articles:
-            link_m = re.search(r'href=["\'](https://24-hdx\.net/[^"\'#/]+/?)["\']', art)
+            link_m = re.search(r'href=["\'](https://(?:24-hd\.io|24-hdx\.net)/[^"\'#/]+/?)["\']', art)
             if not link_m:
                 continue
             link = link_m.group(1)
