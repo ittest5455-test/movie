@@ -1,6 +1,3111 @@
 // ฐานข้อมูลภาพยนตร์รวม 24-HD และ GOSERIES4K ปี 2026 พากย์ไทย
 window.movies = [
   {
+    "titleTh": "อเวนเจอร์ส ดูมส์เดย์ Avenger Doom Day 2026",
+    "titleEn": "อเวนเจอร์ส ดูมส์เดย์ Avenger Doom Day 2026",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/12/%E0%B8%AD%E0%B9%80%E0%B8%A7%E0%B8%99%E0%B9%80%E0%B8%88%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%AA-%E0%B8%94%E0%B8%B9%E0%B8%A1%E0%B8%AA%E0%B9%8C%E0%B9%80%E0%B8%94%E0%B8%A2%E0%B9%8C-Avenger-Doom-Day-2026-e1796830934882.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/12/%E0%B8%AD%E0%B9%80%E0%B8%A7%E0%B8%99%E0%B9%80%E0%B8%88%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%AA-%E0%B8%94%E0%B8%B9%E0%B8%A1%E0%B8%AA%E0%B9%8C%E0%B9%80%E0%B8%94%E0%B8%A2%E0%B9%8C-Avenger-Doom-Day-2026-e1796830934882.png",
+    "videoUrl": "https://weplayhls.xyz/embed/Qh_CcK0pif-gA",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Avengers: Doomsday เป็นภาพยนตร์ซูเปอร์ฮีโร่ปี 2026 กำกับโดย แอนโทนี และ โจ รัสโซ เขียนบทโดย สตีเฟน แมคฟีลี และ ไมเคิล วอลดรอน",
+    "rating": 8.2,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "8.2⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/Wb8Tq_HD4E8",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/Qh_CcK0pif-gA"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103677",
+    "postId": "103677",
+    "originalUrl": "https://24-hd.io/avenger-doom-day-2026/"
+  },
+  {
+    "titleTh": "ไวโอเลนท์ ไนท์ 2 Violent Night 2 (2026)",
+    "titleEn": "ไวโอเลนท์ ไนท์ 2 Violent Night 2 (2026)",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/12/%E0%B9%84%E0%B8%A7%E0%B9%82%E0%B8%AD%E0%B9%80%E0%B8%A5%E0%B8%99%E0%B8%97%E0%B9%8C-%E0%B9%84%E0%B8%99%E0%B8%97%E0%B9%8C-2-Violent-Night-2-2026-e1796830521555.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/12/%E0%B9%84%E0%B8%A7%E0%B9%82%E0%B8%AD%E0%B9%80%E0%B8%A5%E0%B8%99%E0%B8%97%E0%B9%8C-%E0%B9%84%E0%B8%99%E0%B8%97%E0%B9%8C-2-Violent-Night-2-2026-e1796830521555.png",
+    "videoUrl": "https://weplayhls.xyz/embed/T9jXs-Yfk_8jJ",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ ไวโอเลนท์ ไนท์ 2 Violent Night 2 ซานตาคลอสติดอยู่ในห้างสรรพสินค้าที่ทรุดโทรมในรัฐนิวเจอร์ซีย์ และถูกตัดขาดจากขั้วโลกเหนือ",
+    "rating": 6.8,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "6.8⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/FmM2giDwLAE",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/T9jXs-Yfk_8jJ"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103751",
+    "postId": "103751",
+    "originalUrl": "https://24-hd.io/violent-night-2-2026/"
+  },
+  {
+    "titleTh": "อเวนเจอร์ส เผด็จศึก อังกอร์ Avengers 4 Endgame Encore 2026",
+    "titleEn": "อเวนเจอร์ส เผด็จศึก อังกอร์ Avengers 4 Endgame Encore 2026",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/09/%E0%B8%AD%E0%B9%80%E0%B8%A7%E0%B8%99%E0%B9%80%E0%B8%88%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%AA-%E0%B9%80%E0%B8%9C%E0%B8%94%E0%B9%87%E0%B8%88%E0%B8%A8%E0%B8%B6%E0%B8%81-%E0%B8%AD%E0%B8%B1%E0%B8%87%E0%B8%81%E0%B8%AD%E0%B8%A3%E0%B9%8C-Avengers-4-Endgame-Encore-2026-e1789857728412.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/09/%E0%B8%AD%E0%B9%80%E0%B8%A7%E0%B8%99%E0%B9%80%E0%B8%88%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%AA-%E0%B9%80%E0%B8%9C%E0%B8%94%E0%B9%87%E0%B8%88%E0%B8%A8%E0%B8%B6%E0%B8%81-%E0%B8%AD%E0%B8%B1%E0%B8%87%E0%B8%81%E0%B8%AD%E0%B8%A3%E0%B9%8C-Avengers-4-Endgame-Encore-2026-e1789857728412.png",
+    "videoUrl": "https://weplayhls.xyz/embed/k0_UKBCat0-4V",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ อเวนเจอร์ส เผด็จศึก อังกอร์ Avengers 4 Endgame Encore 2026 หลังจากเหตุการณ์ร้ายแรงใน Avengers: Infinity War (2018) จักรวาลก็ตกอยู่ในสภาพพังพินาศ",
+    "rating": 8.4,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "8.4⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/L2NAh3CIdig",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/k0_UKBCat0-4V"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-101772",
+    "postId": "101772",
+    "originalUrl": "https://24-hd.io/avengers-4-endgame-encore-2026/"
+  },
+  {
+    "titleTh": "The Rules (2026) กฎหลังเที่ยงคืน",
+    "titleEn": "The Rules (2026) กฎหลังเที่ยงคืน",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-110779.jpg",
+    "backdrop": "images/clean_posters/wow-110779.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/9d1c37ffda3e911cb17738fdfd606e5f",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ไทย The Rules (2026) กฎหลังเที่ยงคืน นางเอกในตอนนี้นั้นพยายามทำทุกอย่างเพื่อออกตามหาพี่ชายตัวเองที่ตอนนี้นั้นหายตัวไปอย่างไร้ร่องรอย",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ละครไทย",
+      "ละครไทย ย้อนหลัง",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 8 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/9d1c37ffda3e911cb17738fdfd606e5f",
+      "2": "https://getplay-cdn.com/embed/14af26373ef376d9964a8295cf726926",
+      "3": "https://getplay-cdn.com/embed/02fd7111ceaf96618152af0d00f44df1",
+      "4": "https://getplay-cdn.com/embed/6d7eb59b3174d3d1caa88ef54fe5cd4d",
+      "5": "https://getplay-cdn.com/embed/9c7f12e87359cfa1b9928d69a0ddbb7c",
+      "6": "https://getplay-cdn.com/embed/1fd1eb5e5983e128df520613241e017a",
+      "7": "https://getplay-cdn.com/embed/0503351217efa1311c06fe3e14d2061b",
+      "8": "https://getplay-cdn.com/embed/5a2a8b1641fe09378f51e59ee89a0076"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-110779",
+    "postId": "110779",
+    "originalUrl": "https://wow-drama.com/the-rules-2026/"
+  },
+  {
+    "titleTh": "Spider Man Brand New Day (2026) สไปเดอร์แมน แบรนด์ นิว เดย์",
+    "titleEn": "ฝรั่ง Spider Man Brand New Day (2026) สไปเดอร์แมน แบรนด์ นิว เดย์",
+    "year": 2026,
+    "poster": "https://myserieshd.com/wp-content/uploads/2026/10/%E0%B8%AA%E0%B9%84%E0%B8%9B%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B9%81%E0%B8%A1%E0%B8%99-%E0%B9%81%E0%B8%9A%E0%B8%A3%E0%B8%99%E0%B8%94%E0%B9%8C-%E0%B8%99%E0%B8%B4%E0%B8%A7-%E0%B9%80%E0%B8%94%E0%B8%A2%E0%B9%8C-11.jpg",
+    "backdrop": "https://myserieshd.com/wp-content/uploads/2026/10/%E0%B8%AA%E0%B9%84%E0%B8%9B%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B9%81%E0%B8%A1%E0%B8%99-%E0%B9%81%E0%B8%9A%E0%B8%A3%E0%B8%99%E0%B8%94%E0%B9%8C-%E0%B8%99%E0%B8%B4%E0%B8%A7-%E0%B9%80%E0%B8%94%E0%B8%A2%E0%B9%8C-11.jpg",
+    "videoUrl": "https://ok-hd.com/play/91846f6da28d4526f4d9f914111cdfc9",
+    "sourceType": "embed",
+    "description": "ดูหนังฝรั่ง Spider Man Brand New Day (2026) สไปเดอร์แมน แบรนด์ นิว เดย์ พากย์ไทย หลังจากทุกคนลืมตัวตนที่แท้จริงของเขา สไปเดอร์แมนจึงใช้ชีวิตอย่างโดดเดี่ยวและคอยช่วยเหลือผู้คนในเมืองอย่างเงียบ ๆ แต่เมื...",
+    "rating": 8.8,
+    "genres": [
+      "ยอดนิยม 2026",
+      "ดูซีรี่ย์พากย์ไทย",
+      "ซีรีส์ใหม่ 2026",
+      "พากย์ไทย",
+      "ซีรีส์จีน",
+      "ซีรีส์จีน พากย์ไทย"
+    ],
+    "duration": "ภาพยนตร์เต็มเรื่อง",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "MYSERIESHD",
+    "episodes": [
+      "ตอนที่ 1"
+    ],
+    "episodeUrls": {
+      "1": "https://ok-hd.com/play/91846f6da28d4526f4d9f914111cdfc9"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "mshd-19467",
+    "postId": "19467",
+    "originalUrl": "https://myserieshd.com/spider-man-brand-new-day-2026/"
+  },
+  {
+    "titleTh": "มฤตยูแหวกโลก Worldbreaker (2025)",
+    "titleEn": "มฤตยูแหวกโลก Worldbreaker (2025)",
+    "year": 2025,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/03/-2569-03-24-%E0%B9%80%E0%B8%A7%E0%B8%A5%E0%B8%B2-17.20.23-e1774347986628.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/03/-2569-03-24-%E0%B9%80%E0%B8%A7%E0%B8%A5%E0%B8%B2-17.20.23-e1774347986628.png",
+    "videoUrl": "https://weplayhls.xyz/embed/Bn-wlh4nAb_h6",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ หากคุณกำลังมองหาภาพยนตร์แอ็กชันไซไฟที่เต็มไปด้วยความมันส์ระดับโลก “มฤตยูแหวกโลก Worldbreaker (2025)” คือหนึ่งในเรื่องที่ไม่ควรมองข้าม",
+    "rating": 6.4,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "6.4⭐",
+      "หนังปี 2025"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/fkqw1Xs5ca4",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/Bn-wlh4nAb_h6"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-97782",
+    "postId": "97782",
+    "originalUrl": "https://24-hd.io/%e0%b8%a1%e0%b8%a4%e0%b8%95%e0%b8%a2%e0%b8%b9%e0%b9%81%e0%b8%ab%e0%b8%a7%e0%b8%81%e0%b9%82%e0%b8%a5%e0%b8%81-worldbreaker-2025/"
+  },
+  {
+    "titleTh": "แก๊งโอเวอร์ GangOver 2026",
+    "titleEn": "แก๊งโอเวอร์ GangOver 2026",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B9%81%E0%B8%81%E0%B9%8A%E0%B8%87%E0%B9%82%E0%B8%AD%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B9%8C-GangOver-2026-e1791918989386.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B9%81%E0%B8%81%E0%B9%8A%E0%B8%87%E0%B9%82%E0%B8%AD%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B9%8C-GangOver-2026-e1791918989386.png",
+    "videoUrl": "https://weplayhls.xyz/embed/hqHa_D6p7z-on",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ แก๊งโอเวอร์ GangOver 2026 เมื่ออดีตตำรวจความจำเสื่อม ลาออกไปแล้วกลับมาคิดว่าตำเองยังเป็นตำรวจตื่นมาทำงานทุกวันจะเกิดอะไรขึ้นมาดูกัน",
+    "rating": 7.4,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.4⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/a28p9c4zTdI",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/hqHa_D6p7z-on"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102766",
+    "postId": "102766",
+    "originalUrl": "https://24-hd.io/gangover-2026/"
+  },
+  {
+    "titleTh": "One Year to Live Buy a Man (2026) ซื้อผู้ชาย เพราะอยู่ได้อีกปี",
+    "titleEn": "One Year to Live Buy a Man (2026) ซื้อผู้ชาย เพราะอยู่ได้อีกปี",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/11/One-Year-to-Live-Buy-a-Man-2026-%E0%B8%8B%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%8A%E0%B8%B2%E0%B8%A2-%E0%B9%80%E0%B8%9E%E0%B8%A3%E0%B8%B2%E0%B8%B0%E0%B8%AD%E0%B8%A2%E0%B8%B9%E0%B9%88%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%AD%E0%B8%B5%E0%B8%81%E0%B8%9B%E0%B8%B5-e1793945636759.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/11/One-Year-to-Live-Buy-a-Man-2026-%E0%B8%8B%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%8A%E0%B8%B2%E0%B8%A2-%E0%B9%80%E0%B8%9E%E0%B8%A3%E0%B8%B2%E0%B8%B0%E0%B8%AD%E0%B8%A2%E0%B8%B9%E0%B9%88%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%AD%E0%B8%B5%E0%B8%81%E0%B8%9B%E0%B8%B5-e1793945636759.png",
+    "videoUrl": "https://weplayhls.xyz/embed/pOlW_mc-AD6ut",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ One Year to Live Buy a Man (2026) ซื้อผู้ชาย เพราะอยู่ได้อีกปี ยูอิ คาตาคุระ หญิงสาววัย 40 ปีผู้ระมัดระวังตัว",
+    "rating": 6.7,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "6.7⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/WH-RRKQGdJ8",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/pOlW_mc-AD6ut"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103570",
+    "postId": "103570",
+    "originalUrl": "https://24-hd.io/one-year-to-live-buy-a-man-2026/"
+  },
+  {
+    "titleTh": "คริสต์มาสแบบเดนมาร์ก A Danish Christmas (2026)",
+    "titleEn": "คริสต์มาสแบบเดนมาร์ก A Danish Christmas (2026)",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/12/%E0%B8%84%E0%B8%A3%E0%B8%B4%E0%B8%AA%E0%B8%95%E0%B9%8C%E0%B8%A1%E0%B8%B2%E0%B8%AA%E0%B9%81%E0%B8%9A%E0%B8%9A%E0%B9%80%E0%B8%94%E0%B8%99%E0%B8%A1%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%81-A-Danish-Christmas-2026-e1796830995731.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/12/%E0%B8%84%E0%B8%A3%E0%B8%B4%E0%B8%AA%E0%B8%95%E0%B9%8C%E0%B8%A1%E0%B8%B2%E0%B8%AA%E0%B9%81%E0%B8%9A%E0%B8%9A%E0%B9%80%E0%B8%94%E0%B8%99%E0%B8%A1%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%81-A-Danish-Christmas-2026-e1796830995731.png",
+    "videoUrl": "https://weplayhls.xyz/embed/H8_b5-fwVSWaD",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ คริสต์มาสแบบเดนมาร์ก A Danish Christmas (2026) มารี (อุลเลอรัป) เป็นผู้บริหารด้านเทคโนโลยีโรงแรมที่อาศัยอยู่ในชิคาโก",
+    "rating": 6.5,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "6.5⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/VQjAY0boXCA",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/H8_b5-fwVSWaD"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103624",
+    "postId": "103624",
+    "originalUrl": "https://24-hd.io/a-danish-christmas-2026/"
+  },
+  {
+    "titleTh": "Possible Love (2026) รักเป็นไปได้",
+    "titleEn": "Possible Love (2026) รักเป็นไปได้",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/12/Possible-Love-2026-%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B9%84%E0%B8%9B%E0%B9%84%E0%B8%94%E0%B9%89-e1796831025409.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/12/Possible-Love-2026-%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B9%84%E0%B8%9B%E0%B9%84%E0%B8%94%E0%B9%89-e1796831025409.png",
+    "videoUrl": "https://weplayhls.xyz/embed/u_DJOb2b-jzeC",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Possible Love (2026) รักเป็นไปได้ เส้นทางชีวิตของคนแปลกหน้าสี่คนมาบรรจบกันโดยบังเอิญ นำไปสู่ความผูกพันทางอารมณ์ที่ซับซ้อน",
+    "rating": 7.6,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.6⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/N4nGBXV77uE",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/u_DJOb2b-jzeC"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103621",
+    "postId": "103621",
+    "originalUrl": "https://24-hd.io/possible-love-2026/"
+  },
+  {
+    "titleTh": "A Dog s Perfect Christmas (2026) คริสต์มาสไร้ที่ติของเจ้าตูบ",
+    "titleEn": "A Dog s Perfect Christmas (2026) คริสต์มาสไร้ที่ติของเจ้าตูบ",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/12/A-Dog-s-Perfect-Christmas-2026-%E0%B8%84%E0%B8%A3%E0%B8%B4%E0%B8%AA%E0%B8%95%E0%B9%8C%E0%B8%A1%E0%B8%B2%E0%B8%AA%E0%B9%84%E0%B8%A3%E0%B9%89%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%95%E0%B8%B4%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%95%E0%B8%B9%E0%B8%9A-e1796831063487.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/12/A-Dog-s-Perfect-Christmas-2026-%E0%B8%84%E0%B8%A3%E0%B8%B4%E0%B8%AA%E0%B8%95%E0%B9%8C%E0%B8%A1%E0%B8%B2%E0%B8%AA%E0%B9%84%E0%B8%A3%E0%B9%89%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%95%E0%B8%B4%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%95%E0%B8%B9%E0%B8%9A-e1796831063487.png",
+    "videoUrl": "https://weplayhls.xyz/embed/MRh-xw31r_Xsp",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ A Dog s Perfect Christmas (2026) คริสต์มาสไร้ที่ติของเจ้าตูบ",
+    "rating": 6.6,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "6.6⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/L18ih13Bf-U",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/MRh-xw31r_Xsp"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103619",
+    "postId": "103619",
+    "originalUrl": "https://24-hd.io/a-dog-s-perfect-christmas-2026/"
+  },
+  {
+    "titleTh": "Crawlers (2026) ฝูงขยุ้มแมงมุมคลั่ง",
+    "titleEn": "Crawlers (2026) ฝูงขยุ้มแมงมุมคลั่ง",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/12/Crawlers-2026-%E0%B8%9D%E0%B8%B9%E0%B8%87%E0%B8%82%E0%B8%A2%E0%B8%B8%E0%B9%89%E0%B8%A1%E0%B9%81%E0%B8%A1%E0%B8%87%E0%B8%A1%E0%B8%B8%E0%B8%A1%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B9%88%E0%B8%87-e1796831094943.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/12/Crawlers-2026-%E0%B8%9D%E0%B8%B9%E0%B8%87%E0%B8%82%E0%B8%A2%E0%B8%B8%E0%B9%89%E0%B8%A1%E0%B9%81%E0%B8%A1%E0%B8%87%E0%B8%A1%E0%B8%B8%E0%B8%A1%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B9%88%E0%B8%87-e1796831094943.png",
+    "videoUrl": "https://weplayhls.xyz/embed/81_j6L0TaO-Uu",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Crawlers (2026) ฝูงขยุ้มแมงมุมคลั่ง ผู้เช่าในอพาร์ตเมนต์พาราดีโซ",
+    "rating": 5.5,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "5.5⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/4DowjB87tRE",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/81_j6L0TaO-Uu"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103618",
+    "postId": "103618",
+    "originalUrl": "https://24-hd.io/crawlers-2026/"
+  },
+  {
+    "titleTh": "A Marriage Beyond Control (2026) สมรสฉันฉันคุมเอง",
+    "titleEn": "A Marriage Beyond Control (2026) สมรสฉันฉันคุมเอง",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/12/A-Marriage-Beyond-Control-2026-%E0%B8%AA%E0%B8%A1%E0%B8%A3%E0%B8%AA%E0%B8%89%E0%B8%B1%E0%B8%99%E0%B8%89%E0%B8%B1%E0%B8%99%E0%B8%84%E0%B8%B8%E0%B8%A1%E0%B9%80%E0%B8%AD%E0%B8%87-e1796831162741.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/12/A-Marriage-Beyond-Control-2026-%E0%B8%AA%E0%B8%A1%E0%B8%A3%E0%B8%AA%E0%B8%89%E0%B8%B1%E0%B8%99%E0%B8%89%E0%B8%B1%E0%B8%99%E0%B8%84%E0%B8%B8%E0%B8%A1%E0%B9%80%E0%B8%AD%E0%B8%87-e1796831162741.png",
+    "videoUrl": "https://weplayhls.xyz/embed/V7kG_onIYY-sF",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ A Marriage Beyond Control (2026) สมรสฉันฉันคุมเอง หลังจากใช้ชีวิตแต่งงานแบบคลุมถุงชนที่อยู่ห่างไกลกันมาสามปี แพทย์นิติเวช มู่ซีวาน",
+    "rating": 6.5,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "6.5⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/m9SmyAYJQIk",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/V7kG_onIYY-sF"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103612",
+    "postId": "103612",
+    "originalUrl": "https://24-hd.io/a-marriage-beyond-control-2026/"
+  },
+  {
+    "titleTh": "Verity (2026) เงื่อนวิปลาส",
+    "titleEn": "Verity (2026) เงื่อนวิปลาส",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/12/Verity-2026-%E0%B9%80%E0%B8%87%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%A7%E0%B8%B4%E0%B8%9B%E0%B8%A5%E0%B8%B2%E0%B8%AA-e1796830733520.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/12/Verity-2026-%E0%B9%80%E0%B8%87%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%A7%E0%B8%B4%E0%B8%9B%E0%B8%A5%E0%B8%B2%E0%B8%AA-e1796830733520.png",
+    "videoUrl": "https://weplayhls.xyz/embed/2q-Lsm9zf_2jb",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Verity (2026) เงื่อนวิปลาส โลเวน แอชลีย์ ผู้ได้รับการว่าจ้างให้เขียนหนังสือแทนเวริตี ครอว์ฟอร์ด นักเขียนขายดี ได้ค้นพบบันทึกอัตชีวประวัติของเวริตี",
+    "rating": 6.2,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "6.2⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/S2dyVCaT_4I",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/2q-Lsm9zf_2jb"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103609",
+    "postId": "103609",
+    "originalUrl": "https://24-hd.io/verity-2026/"
+  },
+  {
+    "titleTh": "นินโญ่ ดังเท่าไหร่ก็ไม่คุ้ม Ninho Fame Ain&#8217;t Worth It (2026)",
+    "titleEn": "นินโญ่ ดังเท่าไหร่ก็ไม่คุ้ม Ninho Fame Ain&#8217;t Worth It (2026)",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/12/%E0%B8%94%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%97%E0%B9%88%E0%B8%B2%E0%B9%84%E0%B8%AB%E0%B8%A3%E0%B9%88%E0%B8%81%E0%B9%87%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B8%84%E0%B8%B8%E0%B9%89%E0%B8%A1-Ninho-Fame-Aint-Worth-It-2026-e1796830702991.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/12/%E0%B8%94%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%97%E0%B9%88%E0%B8%B2%E0%B9%84%E0%B8%AB%E0%B8%A3%E0%B9%88%E0%B8%81%E0%B9%87%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B8%84%E0%B8%B8%E0%B9%89%E0%B8%A1-Ninho-Fame-Aint-Worth-It-2026-e1796830702991.png",
+    "videoUrl": "https://weplayhls.xyz/embed/NXhwN-Eqx_12o",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ นินโญ่ ดังเท่าไหร่ก็ไม่คุ้ม Ninho Fame Ain&#039;t Worth It (2026) สารคดีเรื่องนี้บอกเล่าเรื่องราวอาชีพที่เข้มข้นยาวนานนับทศวรรษของนินโญ่",
+    "rating": 6.6,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "6.6⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/ffFwoav7sFo",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/NXhwN-Eqx_12o"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103607",
+    "postId": "103607",
+    "originalUrl": "https://24-hd.io/ninho-fame-aint-worth-it-2026/"
+  },
+  {
+    "titleTh": "คองยักษ์ปะทะโคตรอสูร Omega (2026)",
+    "titleEn": "คองยักษ์ปะทะโคตรอสูร Omega (2026)",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/12/%E0%B8%84%E0%B8%AD%E0%B8%87%E0%B8%A2%E0%B8%B1%E0%B8%81%E0%B8%A9%E0%B9%8C%E0%B8%9B%E0%B8%B0%E0%B8%97%E0%B8%B0%E0%B9%82%E0%B8%84%E0%B8%95%E0%B8%A3%E0%B8%AD%E0%B8%AA%E0%B8%B9%E0%B8%A3-Omega-2026-e1796830674175.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/12/%E0%B8%84%E0%B8%AD%E0%B8%87%E0%B8%A2%E0%B8%B1%E0%B8%81%E0%B8%A9%E0%B9%8C%E0%B8%9B%E0%B8%B0%E0%B8%97%E0%B8%B0%E0%B9%82%E0%B8%84%E0%B8%95%E0%B8%A3%E0%B8%AD%E0%B8%AA%E0%B8%B9%E0%B8%A3-Omega-2026-e1796830674175.png",
+    "videoUrl": "https://weplayhls.xyz/embed/md_l8h75Kc-xl",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ คองยักษ์ปะทะโคตรอสูร Omega หลังจากรอดชีวิตจากสึนามิครั้งร้ายแรง",
+    "rating": 3.0,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "3.0⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/NyoXp4lO9-c",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/md_l8h75Kc-xl"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103745",
+    "postId": "103745",
+    "originalUrl": "https://24-hd.io/omega-2026/"
+  },
+  {
+    "titleTh": "วาฬตก Whalefall (2026)",
+    "titleEn": "วาฬตก Whalefall (2026)",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/12/%E0%B8%A7%E0%B8%B2%E0%B8%AC%E0%B8%95%E0%B8%81-Whalefall-2026-e1796830563314.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/12/%E0%B8%A7%E0%B8%B2%E0%B8%AC%E0%B8%95%E0%B8%81-Whalefall-2026-e1796830563314.png",
+    "videoUrl": "https://weplayhls.xyz/embed/1LZhJ_9DZ-Q1f",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ วาฬตก Whalefall (2026) ภาพยนตร์เรื่องนี้ติดตามเรื่องราวของนักดำน้ำคนหนึ่งที่กำลังค้นหาซากศพของพ่อ แต่กลับถูกวาฬสเปิร์มขนาด 80 ฟุต หนัก 60 ตัน",
+    "rating": 6.5,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "6.5⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/rN9F6-tbySY",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/1LZhJ_9DZ-Q1f"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103749",
+    "postId": "103749",
+    "originalUrl": "https://24-hd.io/whalefall-2026/"
+  },
+  {
+    "titleTh": "หวัดดีครับ รับกระทืบ Brawlers (2026)",
+    "titleEn": "ฝรั่ง หวัดดีครับ รับกระทืบ Brawlers (2026) พากย์ไทย",
+    "year": 2026,
+    "poster": "https://myserieshd.com/wp-content/uploads/2026/11/%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%94%E0%B8%B5%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B8%9A-%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%B7%E0%B8%9A-11.jpg",
+    "backdrop": "https://myserieshd.com/wp-content/uploads/2026/11/%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%94%E0%B8%B5%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B8%9A-%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%B7%E0%B8%9A-11.jpg",
+    "videoUrl": "https://ok-hd.com/play/e2324c3824bc1f69df40929f8f4a9afa",
+    "sourceType": "embed",
+    "description": "ดูหนังฝรั่ง หวัดดีครับ รับกระทืบ Brawlers (2026) พากย์ไทย นาอิม ชายหนุ่มที่ต้องการช่วยชีวิตสุนัขคู่ใจ จึงจำเป็นต้องหาเงินก้อนใหญ่ด้วยการเข้าสู่วงการนักสู้ใต้ดินในเมืองมาร์กเซย รับงานใช้กำลังแลกค่าจ้าง...",
+    "rating": 8.8,
+    "genres": [
+      "ดูซีรี่ย์พากย์ไทย",
+      "ซีรีส์ใหม่ 2026",
+      "พากย์ไทย",
+      "ซีรีส์จีน",
+      "ซีรีส์จีน พากย์ไทย"
+    ],
+    "duration": "ภาพยนตร์เต็มเรื่อง",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "MYSERIESHD",
+    "episodes": [
+      "ตอนที่ 1"
+    ],
+    "episodeUrls": {
+      "1": "https://ok-hd.com/play/e2324c3824bc1f69df40929f8f4a9afa"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "mshd-20214",
+    "postId": "20214",
+    "originalUrl": "https://myserieshd.com/brawlers-2026/"
+  },
+  {
+    "titleTh": "Battle Through the Heavens The Battle of Two Emperors (2026) สัประยุทธ์ทะลุฟ้าเดอะมูฟวี่ สงครามสองจักรพรรดิ",
+    "titleEn": "Battle Through the Heavens The Battle of Two Emperors (2026) สัประยุทธ์ทะลุฟ้าเดอะมูฟวี่ สงครามสองจักรพรรดิ",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/12/Battle-Through-the-Heavens-The-Battle-of-Two-Emperors-2026-%E0%B8%AA%E0%B8%B1%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B9%8C%E0%B8%97%E0%B8%B0%E0%B8%A5%E0%B8%B8%E0%B8%9F%E0%B9%89%E0%B8%B2%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88-%E0%B8%AA%E0%B8%87%E0%B8%84%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%AA%E0%B8%AD%E0%B8%87%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%9E%E0%B8%A3%E0%B8%A3%E0%B8%94%E0%B8%B4-e1796830493485.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/12/Battle-Through-the-Heavens-The-Battle-of-Two-Emperors-2026-%E0%B8%AA%E0%B8%B1%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B9%8C%E0%B8%97%E0%B8%B0%E0%B8%A5%E0%B8%B8%E0%B8%9F%E0%B9%89%E0%B8%B2%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88-%E0%B8%AA%E0%B8%87%E0%B8%84%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%AA%E0%B8%AD%E0%B8%87%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%9E%E0%B8%A3%E0%B8%A3%E0%B8%94%E0%B8%B4-e1796830493485.png",
+    "videoUrl": "https://weplayhls.xyz/embed/ooBshH-qNh_Gm",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Battle Through the Heavens The Battle of Two Emperors (2026) สัประยุทธ์ทะลุฟ้าเดอะมูฟวี่ สงครามสองจักรพรรดิ เหนือโรงเรียนคานาอัน",
+    "rating": 6.0,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "6.0⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/jAhNRArUTA8",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/ooBshH-qNh_Gm"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103753",
+    "postId": "103753",
+    "originalUrl": "https://24-hd.io/battle-through-the-heavens-the-battle-of-two-emperors-2026/"
+  },
+  {
+    "titleTh": "The Mosquito Bowl (2026) เกมเดิมพันชีวิต",
+    "titleEn": "The Mosquito Bowl (2026) เกมเดิมพันชีวิต",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/11/The-Mosquito-Bowl-2026-%E0%B9%80%E0%B8%81%E0%B8%A1%E0%B9%80%E0%B8%94%E0%B8%B4%E0%B8%A1%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%8A%E0%B8%B5%E0%B8%A7%E0%B8%B4%E0%B8%95-e1795758611544.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/11/The-Mosquito-Bowl-2026-%E0%B9%80%E0%B8%81%E0%B8%A1%E0%B9%80%E0%B8%94%E0%B8%B4%E0%B8%A1%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%8A%E0%B8%B5%E0%B8%A7%E0%B8%B4%E0%B8%95-e1795758611544.png",
+    "videoUrl": "https://weplayhls.xyz/embed/XtzUd-E_ctRGl",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ The Mosquito Bowl (2026) เกมเดิมพันชีวิต หลังเหตุการณ์เพิร์ลฮาร์เบอร์ นักฟุตบอลดาวเด่นจากวิทยาลัย 4 คนเข้าร่วมกองทัพนาวิกโยธิน",
+    "rating": 7.0,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.0⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/CPFkLjHfKoc",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/XtzUd-E_ctRGl"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103692",
+    "postId": "103692",
+    "originalUrl": "https://24-hd.io/the-mosquito-bowl-2026/"
+  },
+  {
+    "titleTh": "Her in Frame (2026) เธอในภาพนั้น",
+    "titleEn": "Her in Frame (2026) เธอในภาพนั้น",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/11/Her-in-Frame-2026-%E0%B9%80%E0%B8%98%E0%B8%AD%E0%B9%83%E0%B8%99%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%99%E0%B8%B1%E0%B9%89%E0%B8%99-e1794369652465.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/11/Her-in-Frame-2026-%E0%B9%80%E0%B8%98%E0%B8%AD%E0%B9%83%E0%B8%99%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%99%E0%B8%B1%E0%B9%89%E0%B8%99-e1794369652465.png",
+    "videoUrl": "https://weplayhls.xyz/embed/h_2C5wJW-BhKK",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Her in Frame (2026) เธอในภาพนั้น ภาพถ่ายเก่าแก่ภาพหนึ่งเชื่อมโยงชีวิตในอดีตและความเป็นจริง",
+    "rating": 7.7,
+    "genres": [
+      "ยอดนิยม 2026",
+      "24HDX",
+      "พากย์ไทย",
+      "7.7⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/fp3DWGXeTjQ",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/h_2C5wJW-BhKK"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103606",
+    "postId": "103606",
+    "originalUrl": "https://24-hd.io/her-in-frame-2026/"
+  },
+  {
+    "titleTh": "รามายานา Ramayana Rise of a Legend (2026)",
+    "titleEn": "รามายานา Ramayana Rise of a Legend (2026)",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/11/%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B8%B2-Ramayana-Rise-of-a-Legend-2026-e1795758635202.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/11/%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B8%B2-Ramayana-Rise-of-a-Legend-2026-e1795758635202.png",
+    "videoUrl": "https://weplayhls.xyz/embed/8-7dWLsC_bseg",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ รามายานา Ramayana Rise of a Legend",
+    "rating": 8.4,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "8.4⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/1mcWaOQAc1s",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/8-7dWLsC_bseg"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103690",
+    "postId": "103690",
+    "originalUrl": "https://24-hd.io/ramayana-rise-of-a-legend-2026/"
+  },
+  {
+    "titleTh": "High End The Watch Theft Ring (2026) เจาะขบวนการโจรกรรมนาฬิกาหรู",
+    "titleEn": "High End The Watch Theft Ring (2026) เจาะขบวนการโจรกรรมนาฬิกาหรู",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/11/High-End-The-Watch-Theft-Ring-2026-%E0%B9%80%E0%B8%88%E0%B8%B2%E0%B8%B0%E0%B8%82%E0%B8%9A%E0%B8%A7%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%82%E0%B8%88%E0%B8%A3%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%99%E0%B8%B2%E0%B8%AC%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%AB%E0%B8%A3%E0%B8%B9-e1794369624581.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/11/High-End-The-Watch-Theft-Ring-2026-%E0%B9%80%E0%B8%88%E0%B8%B2%E0%B8%B0%E0%B8%82%E0%B8%9A%E0%B8%A7%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%82%E0%B8%88%E0%B8%A3%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%99%E0%B8%B2%E0%B8%AC%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%AB%E0%B8%A3%E0%B8%B9-e1794369624581.png",
+    "videoUrl": "https://weplayhls.xyz/embed/2QS_ylwf06-e1",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ High End The Watch Theft Ring (2026) เจาะขบวนการโจรกรรมนาฬิกาหรู ตรวจสอบคดีอื้อฉาว &quot;Caso Relojes&quot; (&quot;กระเป๋าใส่นาฬิกา&quot;) ที่โด่งดังในชิลี",
+    "rating": 4.4,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "4.4⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/2InihTUI880",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/2QS_ylwf06-e1"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103630",
+    "postId": "103630",
+    "originalUrl": "https://24-hd.io/high-end-the-watch-theft-ring-2026/"
+  },
+  {
+    "titleTh": "Drive The Pretenders (2026) แกล้งรัก หักพวงมาลัย",
+    "titleEn": "Drive The Pretenders (2026) แกล้งรัก หักพวงมาลัย",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/11/Drive-The-Pretenders-2026-%E0%B9%81%E0%B8%81%E0%B8%A5%E0%B9%89%E0%B8%87%E0%B8%A3%E0%B8%B1%E0%B8%81-%E0%B8%AB%E0%B8%B1%E0%B8%81%E0%B8%9E%E0%B8%A7%E0%B8%87%E0%B8%A1%E0%B8%B2%E0%B8%A5%E0%B8%B1%E0%B8%A2-e1794369585192.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/11/Drive-The-Pretenders-2026-%E0%B9%81%E0%B8%81%E0%B8%A5%E0%B9%89%E0%B8%87%E0%B8%A3%E0%B8%B1%E0%B8%81-%E0%B8%AB%E0%B8%B1%E0%B8%81%E0%B8%9E%E0%B8%A7%E0%B8%87%E0%B8%A1%E0%B8%B2%E0%B8%A5%E0%B8%B1%E0%B8%A2-e1794369585192.png",
+    "videoUrl": "https://weplayhls.xyz/embed/EE_Dy3IF3O-eB",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Drive The Pretenders (2026) แกล้งรัก หักพวงมาลัย ช่างซ่อมรถแข่งสาวคนหนึ่งแสร้งทำเป็นว่าหมั้นหมายกับนักแข่งรถชื่อดังที่ฉาวโฉ่ที่สุดในวงการ",
+    "rating": 5.6,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "5.6⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/sV69CJwUwU",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/EE_Dy3IF3O-eB"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103628",
+    "postId": "103628",
+    "originalUrl": "https://24-hd.io/drive-the-pretenders-2026/"
+  },
+  {
+    "titleTh": "ไร้ผู้ปกป้อง ฆาตกรรมในกาลิเซีย Unprotected Murder in Galicia (2026)",
+    "titleEn": "ไร้ผู้ปกป้อง ฆาตกรรมในกาลิเซีย Unprotected Murder in Galicia (2026)",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/11/Unprotected-Murder-in-Galicia-2026-%E0%B9%84%E0%B8%A3%E0%B9%89%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%9B%E0%B8%81%E0%B8%9B%E0%B9%89%E0%B8%AD%E0%B8%87-%E0%B8%86%E0%B8%B2%E0%B8%95%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B9%83%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A5%E0%B8%B4%E0%B9%80%E0%B8%8B%E0%B8%B5%E0%B8%A2-e1794369540794.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/11/Unprotected-Murder-in-Galicia-2026-%E0%B9%84%E0%B8%A3%E0%B9%89%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%9B%E0%B8%81%E0%B8%9B%E0%B9%89%E0%B8%AD%E0%B8%87-%E0%B8%86%E0%B8%B2%E0%B8%95%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B9%83%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A5%E0%B8%B4%E0%B9%80%E0%B8%8B%E0%B8%B5%E0%B8%A2-e1794369540794.png",
+    "videoUrl": "https://weplayhls.xyz/embed/fou-SBl_ZnJCV",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ ไร้ผู้ปกป้อง ฆาตกรรมในกาลิเซีย Unprotected Murder in Galicia  ในปี 2015 กลุ่มโจรได้ทำร้ายอิซาเบล ฟูเอนเตสจนเกือบเสียชีวิตในบ้านของเธอเอง",
+    "rating": 6.2,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "6.2⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/V7qdKH-USL8",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/fou-SBl_ZnJCV"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103611",
+    "postId": "103611",
+    "originalUrl": "https://24-hd.io/unprotected-murder-in-galicia-2026/"
+  },
+  {
+    "titleTh": "ก็อดซิลล่า ลบศูนย์ Godzilla Minus Zero (2026)",
+    "titleEn": "ก็อดซิลล่า ลบศูนย์ Godzilla Minus Zero (2026)",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/11/%E0%B8%81%E0%B9%87%E0%B8%AD%E0%B8%94%E0%B8%8B%E0%B8%B4%E0%B8%A5%E0%B8%A5%E0%B9%88%E0%B8%B2-%E0%B8%A5%E0%B8%9A%E0%B8%A8%E0%B8%B9%E0%B8%99%E0%B8%A2%E0%B9%8C-Godzilla-Minus-Zero-2026-e1794369251433.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/11/%E0%B8%81%E0%B9%87%E0%B8%AD%E0%B8%94%E0%B8%8B%E0%B8%B4%E0%B8%A5%E0%B8%A5%E0%B9%88%E0%B8%B2-%E0%B8%A5%E0%B8%9A%E0%B8%A8%E0%B8%B9%E0%B8%99%E0%B8%A2%E0%B9%8C-Godzilla-Minus-Zero-2026-e1794369251433.png",
+    "videoUrl": "https://weplayhls.xyz/embed/idq_Ab-LRDqk9",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ ก็อดซิลล่า ลบศูนย์ Godzilla Minus Zero เรื่องราวเกิดขึ้นในปี 1949",
+    "rating": 8.2,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "8.2⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/qAT9VyapKnw",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/idq_Ab-LRDqk9"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103610",
+    "postId": "103610",
+    "originalUrl": "https://24-hd.io/godzilla-minus-zero-2026/"
+  },
+  {
+    "titleTh": "The Intern (2026) อินเทิร์น",
+    "titleEn": "The Intern (2026) อินเทิร์น",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/11/The-Intern-2026-%E0%B8%AD%E0%B8%B4%E0%B8%99%E0%B9%80%E0%B8%97%E0%B8%B4%E0%B8%A3%E0%B9%8C%E0%B8%99-e1793945667616.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/11/The-Intern-2026-%E0%B8%AD%E0%B8%B4%E0%B8%99%E0%B9%80%E0%B8%97%E0%B8%B4%E0%B8%A3%E0%B9%8C%E0%B8%99-e1793945667616.png",
+    "videoUrl": "https://weplayhls.xyz/embed/LsgT1C-6t9_3b",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ The Intern อินเทิร์น พนักงานฝึกงานรุ่นพี่เริ่มทำงานในสตาร์ทอัพด้านแฟชั่นที่นำโดยผู้ประกอบการรุ่นใหม่",
+    "rating": 7.0,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.0⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/dHYn67WEsZI",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/LsgT1C-6t9_3b"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103571",
+    "postId": "103571",
+    "originalUrl": "https://24-hd.io/the-intern-2026/"
+  },
+  {
+    "titleTh": "Possessed (2026) ผีเข้า",
+    "titleEn": "Possessed (2026) ผีเข้า",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/11/%E0%B8%9C%E0%B8%B5%E0%B9%80%E0%B8%82%E0%B9%89%E0%B8%B2-e1793768423200.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/11/%E0%B8%9C%E0%B8%B5%E0%B9%80%E0%B8%82%E0%B9%89%E0%B8%B2-e1793768423200.png",
+    "videoUrl": "https://weplayhls.xyz/embed/J-qCfm_UDn4ZE",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Possessed (2026) ผีเข้า นัท พยาบาลสาว กลับไปยังบ้านเกิดเพื่อดูแลแม่ที่กำลังพักฟื้น แต่เธอกลับต้องเผชิญกับคดีสุดสยองที่เกี่ยวข้องกับแม็ค",
+    "rating": 6.5,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "6.5⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/f24b_1Jrgm8",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/J-qCfm_UDn4ZE"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103495",
+    "postId": "103495",
+    "originalUrl": "https://24-hd.io/possessed-2026/"
+  },
+  {
+    "titleTh": "Lupin จอมโจรลูแปง ซีซั่น 4 (2026)",
+    "titleEn": "Lupin จอมโจรลูแปง ซีซั่น 4 (2026) พากย์ไทย EP.1-8",
+    "year": 2026,
+    "poster": "images/clean_posters/gs-134644.jpg",
+    "backdrop": "images/clean_posters/gs-134644.jpg",
+    "videoUrl": "https://torbo007.com/embed/ba9606ab8c344ba308f8ce508dcc044a",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ-จอมโจรลูแปง ซีซั่น 4\r\n เป็นอีกหนึ่งเรื่องราวต่อซีซั่นแรก พร้อมการบอกเล่าเรื่องราวของ อัสซาน ดิออป ผู้มีชีวิตอยู่ในคุกมานานนับ 4 ปี จนกระทั่งมีการพ้นโทษ และการตั้งใจกลับมาเริ่มต้นชีวิตครั้งใหม่ อย่างสงบสุขพร้อมหน้ากับครอบครัว ในเมื่อการปรากฎตัวสของเขาเอง กลับเป็นการลอกเลียนแบบแผนการใชีชีวิตอย่างเงียบๆ แต่ต้องพังลงไปเมื่อกลุ่มคนที่ป้นอสชญกรลอกเลียนแบบ พร้อมการก่อเหตุปล้นโดยใช้สไตล์ และกลโกงถอกแบบมาจาก อาร์แซน ลูแปง จนทำให้ทุกอย่างกลางเป็นอัสซานถูกป้ายยาความผิดพลาดในครั้งนี้ กลับต้องตกเป็นเป้าหมายที่ต้องสงสัยอีกครั้ง และนี่เองกลับเป็นการกลับมาทวงคืนความยุติธรรมของเขาอีกครั้ง และพร้อมก้าวเข้ามาสู่วงการจอมโจรสุภาพบุรุษอีกครั้ง เพื่อการออกตามล่าและงัดเหลี่ยมกับตัวลอมที่กำลังลอยนวนอยู่ในตอนนี้ พร้อมทั้งการพิสูจน์ความบริสุทธิ์ของตังเองในกรุงปารีส เพราะเหตุนี้เองเรื่องราวทั้งหมดจึงเริ่มวุ่นวายมากขึ้นเรื่อยๆ \r\n",
+    "rating": 8.8,
+    "genres": [
+      "ดูซีรี่ย์พากย์ไทย",
+      "ซีรีส์แนะนำใหม่ 2026",
+      "พากย์ไทย"
+    ],
+    "duration": "ซีรีส์ 8 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "GOSERIES4K",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8"
+    ],
+    "episodeUrls": {
+      "1": "https://torbo007.com/embed/ba9606ab8c344ba308f8ce508dcc044a",
+      "2": "https://torbo007.com/embed/bc1c441cd10b32272d66b3f18ad78e81",
+      "3": "https://torbo007.com/embed/4de8664183452006e4beda083b903cf2",
+      "4": "https://torbo007.com/embed/46376c347632e57be58ab34cda9381f2",
+      "5": "https://torbo007.com/embed/dfa0786d8c749ae34bca5a85894072bf",
+      "6": "https://torbo007.com/embed/369dd4fdd2c7c38b34e57baca333cf31",
+      "7": "https://torbo007.com/embed/ffd24188a04becb5e5f9ef2a4f2d41d8",
+      "8": "https://torbo007.com/embed/ae67104d0ac4ec1d3ed43d4cbc645ca3"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "gs-134644",
+    "postId": "134644",
+    "originalUrl": "https://goseries4k.com/lupin-4/"
+  },
+  {
+    "titleTh": "Apocalypse Z New World อะโพคาลิปซิส เซต้า โลกใหม่ (2026)",
+    "titleEn": "ฝรั่ง Apocalypse Z: New World อะโพคาลิปซิส เซต้า: โลกใหม่ (2026)",
+    "year": 2026,
+    "poster": "https://myserieshd.com/wp-content/uploads/2026/11/%E0%B8%AD%E0%B8%B0%E0%B9%82%E0%B8%9E%E0%B8%84%E0%B8%B2%E0%B8%A5%E0%B8%B4%E0%B8%9B%E0%B8%8B%E0%B8%B4%E0%B8%AA-%E0%B9%80%E0%B8%8B%E0%B8%95%E0%B9%89%E0%B8%B2-%E0%B9%82%E0%B8%A5%E0%B8%81%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88-11.jpg",
+    "backdrop": "https://myserieshd.com/wp-content/uploads/2026/11/%E0%B8%AD%E0%B8%B0%E0%B9%82%E0%B8%9E%E0%B8%84%E0%B8%B2%E0%B8%A5%E0%B8%B4%E0%B8%9B%E0%B8%8B%E0%B8%B4%E0%B8%AA-%E0%B9%80%E0%B8%8B%E0%B8%95%E0%B9%89%E0%B8%B2-%E0%B9%82%E0%B8%A5%E0%B8%81%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88-11.jpg",
+    "videoUrl": "https://ok-hd.com/play/041f964752bdb5cb8dbbb65ce58937a4",
+    "sourceType": "embed",
+    "description": "ดูหนังฝรั่ง Apocalypse Z: New World อะโพคาลิปซิส เซต้า: โลกใหม่ (2026) พากย์ไทย เมื่อโลกถูกฝูงซอมบี้เข้ายึดครอง พระเอกและกลุ่มเพื่อนต้องร่วมกันปกป้องผู้รอดชีวิต แต่เมื่อเสบียงอาหารเริ่มขาดแคลน พวกเขาจ...",
+    "rating": 8.8,
+    "genres": [
+      "ดูซีรี่ย์พากย์ไทย",
+      "ซีรีส์ใหม่ 2026",
+      "พากย์ไทย",
+      "ซีรีส์จีน",
+      "ซีรีส์จีน พากย์ไทย"
+    ],
+    "duration": "ภาพยนตร์เต็มเรื่อง",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "MYSERIESHD",
+    "episodes": [
+      "ตอนที่ 1"
+    ],
+    "episodeUrls": {
+      "1": "https://ok-hd.com/play/041f964752bdb5cb8dbbb65ce58937a4"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "mshd-19880",
+    "postId": "19880",
+    "originalUrl": "https://myserieshd.com/apocalypse-z-new-world-2026/"
+  },
+  {
+    "titleTh": "เรื่องราวของเมืองเดอร์รี A Story of Derry (2026)",
+    "titleEn": "เรื่องราวของเมืองเดอร์รี A Story of Derry (2026)",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/11/%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%A3%E0%B8%B2%E0%B8%A7%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A3%E0%B8%B5-A-Story-of-Derry-2026-e1793672001120.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/11/%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%A3%E0%B8%B2%E0%B8%A7%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A3%E0%B8%B5-A-Story-of-Derry-2026-e1793672001120.png",
+    "videoUrl": "https://weplayhls.xyz/embed/0n_j-cN7YvX8G",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ เรื่องราวของเมืองเดอร์รี A Story of Derry  ในปี 1962 คู่สามีภรรยาคู่หนึ่งพร้อมลูกชายย้ายมาอยู่ที่เมืองเดอร์รี รัฐเมน",
+    "rating": 7.9,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.9⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/7tyYZ9l0yoQ",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/0n_j-cN7YvX8G"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103445",
+    "postId": "103445",
+    "originalUrl": "https://24-hd.io/a-story-of-derry-2026/"
+  },
+  {
+    "titleTh": "Collision Course (2026) ดับเครื่องชน เกมปล้นลวง",
+    "titleEn": "Collision Course (2026) ดับเครื่องชน เกมปล้นลวง",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/11/Collision-Course-2026-%E0%B8%94%E0%B8%B1%E0%B8%9A%E0%B9%80%E0%B8%84%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%8A%E0%B8%99-%E0%B9%80%E0%B8%81%E0%B8%A1%E0%B8%9B%E0%B8%A5%E0%B9%89%E0%B8%99%E0%B8%A5%E0%B8%A7%E0%B8%87-e1793671928794.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/11/Collision-Course-2026-%E0%B8%94%E0%B8%B1%E0%B8%9A%E0%B9%80%E0%B8%84%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%8A%E0%B8%99-%E0%B9%80%E0%B8%81%E0%B8%A1%E0%B8%9B%E0%B8%A5%E0%B9%89%E0%B8%99%E0%B8%A5%E0%B8%A7%E0%B8%87-e1793671928794.png",
+    "videoUrl": "https://weplayhls.xyz/embed/PdB7uV-b_iV4C",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Collision Course (2026) ดับเครื่องชน เกมปล้นลวง ในช่วงวิกฤตเศรษฐกิจ โจรกลุ่มหนึ่งบุกโจมตีธนาคารในกรุงมาดริด",
+    "rating": 5.8,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "5.8⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/8hVLhaK619k",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/PdB7uV-b_iV4C"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103448",
+    "postId": "103448",
+    "originalUrl": "https://24-hd.io/collision-course-2026/"
+  },
+  {
+    "titleTh": "โทนี่ Tony (2026)",
+    "titleEn": "โทนี่ Tony (2026)",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/11/%E0%B9%82%E0%B8%97%E0%B8%99%E0%B8%B5%E0%B9%88-Tony-2026-e1793671894289.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/11/%E0%B9%82%E0%B8%97%E0%B8%99%E0%B8%B5%E0%B9%88-Tony-2026-e1793671894289.png",
+    "videoUrl": "https://weplayhls.xyz/embed/uoow_xC-ApPMm",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Tony (2026) แอนโทนี บอร์เดน วัย 19 ปี เดินทางไปยังเมืองโพรวินซ์ทาวน์ และบังเอิญเข้าไปพัวพันกับโลกที่วุ่นวายของห้องครัวร้านอาหาร",
+    "rating": 7.5,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.5⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/k1MVnzd2aVc",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/uoow_xC-ApPMm"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103442",
+    "postId": "103442",
+    "originalUrl": "https://24-hd.io/tony-2026/"
+  },
+  {
+    "titleTh": "Chiikawa the Movie The Secret of Mermaid Island (2026) จิคาวะ เดอะมูฟวี่ ความลับของเกาะนางเงือก",
+    "titleEn": "Chiikawa the Movie The Secret of Mermaid Island (2026) จิคาวะ เดอะมูฟวี่ ความลับของเกาะนางเงือก",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/11/Chiikawa-the-Movie-The-Secret-of-Mermaid-Island-2026-%E0%B8%88%E0%B8%B4%E0%B8%84%E0%B8%B2%E0%B8%A7%E0%B8%B0-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88-%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%A5%E0%B8%B1%E0%B8%9A%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%81%E0%B8%B2%E0%B8%B0%E0%B8%99%E0%B8%B2%E0%B8%87%E0%B9%80%E0%B8%87%E0%B8%B7%E0%B8%AD%E0%B8%81-e1793671820394.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/11/Chiikawa-the-Movie-The-Secret-of-Mermaid-Island-2026-%E0%B8%88%E0%B8%B4%E0%B8%84%E0%B8%B2%E0%B8%A7%E0%B8%B0-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88-%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%A5%E0%B8%B1%E0%B8%9A%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%81%E0%B8%B2%E0%B8%B0%E0%B8%99%E0%B8%B2%E0%B8%87%E0%B9%80%E0%B8%87%E0%B8%B7%E0%B8%AD%E0%B8%81-e1793671820394.png",
+    "videoUrl": "https://weplayhls.xyz/embed/74-DqNvEkr_Nd",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Chiikawa the Movie The Secret of Mermaid Island (2026) จิคาวะ เดอะมูฟวี่ ความลับของเกาะนางเงือก ชิอิคาวะและผองเพื่อนพบคำเชิญไปยัง &quot;เกาะพิเศษ&quot;",
+    "rating": 7.6,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.6⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/bqN9wLOsKdM",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/74-DqNvEkr_Nd"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103447",
+    "postId": "103447",
+    "originalUrl": "https://24-hd.io/chiikawa-the-movie-the-secret-of-mermaid-island-2026/"
+  },
+  {
+    "titleTh": "The Birthday Gift (2026) สุขสันต์วันป่วน",
+    "titleEn": "The Birthday Gift (2026) สุขสันต์วันป่วน",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/11/The-Birthday-Gift-2026-%E0%B8%AA%E0%B8%B8%E0%B8%82%E0%B8%AA%E0%B8%B1%E0%B8%99%E0%B8%95%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%9B%E0%B9%88%E0%B8%A7%E0%B8%99-e1793671725819.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/11/The-Birthday-Gift-2026-%E0%B8%AA%E0%B8%B8%E0%B8%82%E0%B8%AA%E0%B8%B1%E0%B8%99%E0%B8%95%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%9B%E0%B9%88%E0%B8%A7%E0%B8%99-e1793671725819.png",
+    "videoUrl": "https://weplayhls.xyz/embed/1ThPv-A35t_48",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ The Birthday Gift (2026) สุขสันต์วันป่วน งานเลี้ยงวันเกิดเด็กที่จัดเตรียมไว้อย่างดีกลับกลายเป็นเรื่องวุ่นวาย",
+    "rating": 5.4,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "5.4⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/1Gl0_XDd78M",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/1ThPv-A35t_48"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103446",
+    "postId": "103446",
+    "originalUrl": "https://24-hd.io/the-birthday-gift-2026/"
+  },
+  {
+    "titleTh": "มืดค่ำ อย่า! ย่างกราย Never After Dark (2026)",
+    "titleEn": "มืดค่ำ อย่า! ย่างกราย Never After Dark (2026)",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/11/%E0%B8%A1%E0%B8%B7%E0%B8%94%E0%B8%84%E0%B9%88%E0%B8%B3-%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2-%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%A3%E0%B8%B2%E0%B8%A2-Never-After-Dark-2026-e1793671649944.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/11/%E0%B8%A1%E0%B8%B7%E0%B8%94%E0%B8%84%E0%B9%88%E0%B8%B3-%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2-%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%A3%E0%B8%B2%E0%B8%A2-Never-After-Dark-2026-e1793671649944.png",
+    "videoUrl": "https://weplayhls.xyz/embed/ipnp0_zLS-HeC",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Never After Dark (2026) มืดค่ำ อย่า! ย่างกราย หมอดูเร่ร่อนที่ช่วยเหลือวิญญาณที่หลงทางให้ข้ามภพภูมิอื่น",
+    "rating": 6.8,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "6.8⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/fu33xTw654A",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/ipnp0_zLS-HeC"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103444",
+    "postId": "103444",
+    "originalUrl": "https://24-hd.io/never-after-dark-2026/"
+  },
+  {
+    "titleTh": "ClayFace (2026) เคลย์เฟซ",
+    "titleEn": "ClayFace (2026) เคลย์เฟซ",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/10/ClayFace-2026-%E0%B9%80%E0%B8%84%E0%B8%A5%E0%B8%A2%E0%B9%8C%E0%B9%80%E0%B8%9F%E0%B8%8B-e1793412473731.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/ClayFace-2026-%E0%B9%80%E0%B8%84%E0%B8%A5%E0%B8%A2%E0%B9%8C%E0%B9%80%E0%B8%9F%E0%B8%8B-e1793412473731.png",
+    "videoUrl": "https://weplayhls.xyz/embed/LeTCP_wvG-v4B",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ ClayFace (2026) เคลย์เฟซ แมตต์ ฮาเกน ดาวรุ่งแห่งฮอลลีวูด กลายร่างเป็นปีศาจร้ายที่เต็มไปด้วยความแค้น",
+    "rating": 7.8,
+    "genres": [
+      "ยอดนิยม 2026",
+      "24HDX",
+      "พากย์ไทย",
+      "7.8⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/XbARXxtAXds",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/LeTCP_wvG-v4B"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103431",
+    "postId": "103431",
+    "originalUrl": "https://24-hd.io/clayface-2026/"
+  },
+  {
+    "titleTh": "Ali G Who Iz I. (2026) อาลี จี นี่ใครอะ",
+    "titleEn": "Ali G Who Iz I. (2026) อาลี จี นี่ใครอะ",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/10/Ali-G-Who-Iz-I.-2026-%E0%B8%AD%E0%B8%B2%E0%B8%A5%E0%B8%B5-%E0%B8%88%E0%B8%B5-%E0%B8%99%E0%B8%B5%E0%B9%88%E0%B9%83%E0%B8%84%E0%B8%A3%E0%B8%AD%E0%B8%B0-e1793412301525.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/Ali-G-Who-Iz-I.-2026-%E0%B8%AD%E0%B8%B2%E0%B8%A5%E0%B8%B5-%E0%B8%88%E0%B8%B5-%E0%B8%99%E0%B8%B5%E0%B9%88%E0%B9%83%E0%B8%84%E0%B8%A3%E0%B8%AD%E0%B8%B0-e1793412301525.png",
+    "videoUrl": "https://weplayhls.xyz/embed/b-Bvo7_DIhVdv",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Ali G Who Iz I. (2026) อาลี จี นี่ใครอะ เมื่ออาลี จี รู้ว่าแฟนสาวที่คบกันมานานตั้งครรภ์ได้ 8 เดือน เขาจึงตัดสินใจยุติการพักผ่อน 20 ปี",
+    "rating": 5.5,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "5.5⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/6t7C4qaHihE",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/b-Bvo7_DIhVdv"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103432",
+    "postId": "103432",
+    "originalUrl": "https://24-hd.io/ali-g-who-iz-i-2026/"
+  },
+  {
+    "titleTh": "สุกดุแลน Sukdulan (2026)",
+    "titleEn": "สุกดุแลน Sukdulan (2026)",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B8%AA%E0%B8%B8%E0%B8%81%E0%B8%94%E0%B8%B8%E0%B9%81%E0%B8%A5%E0%B8%99-Sukdulan-2026-e1793158464412.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B8%AA%E0%B8%B8%E0%B8%81%E0%B8%94%E0%B8%B8%E0%B9%81%E0%B8%A5%E0%B8%99-Sukdulan-2026-e1793158464412.png",
+    "videoUrl": "https://weplayhls.xyz/embed/M0Uc_hwFB-dvL",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ สุกดุแลน Sukdulan  เอเลนซึ่งติดอยู่ในชีวิตทางเพศที่ไม่ราบรื่นกับออร์ลี ค้นพบความตื่นเต้นในความสัมพันธ์ลับๆ กับมิเกลหนุ่มเจ้าชู้",
+    "rating": 6.6,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "6.6⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/B-yGDMsYsRo",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/M0Uc_hwFB-dvL"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103394",
+    "postId": "103394",
+    "originalUrl": "https://24-hd.io/sukdulan-2026/"
+  },
+  {
+    "titleTh": "เดอะ ด็อก สตาร์ The Dog Stars (2026)",
+    "titleEn": "เดอะ ด็อก สตาร์ The Dog Stars (2026)",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%94%E0%B9%87%E0%B8%AD%E0%B8%81-%E0%B8%AA%E0%B8%95%E0%B8%B2%E0%B8%A3%E0%B9%8C-The-Dog-Stars-2026-e1793158424448.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%94%E0%B9%87%E0%B8%AD%E0%B8%81-%E0%B8%AA%E0%B8%95%E0%B8%B2%E0%B8%A3%E0%B9%8C-The-Dog-Stars-2026-e1793158424448.png",
+    "videoUrl": "https://weplayhls.xyz/embed/n9-Jjal_xY2vo",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ เดอะ ด็อก สตาร์ The Dog Stars ในโลกหลังวันสิ้นโลก ไวรัสได้เขียนชีวิตในสมัยโบราณไปจนหมดสิ้นผู้มีอำนาจต้องอาศัยความนักล่าซากดึกดำบรรพ์และรีเปอร์",
+    "rating": 6.5,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "6.5⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/-xSxaE1ClEE",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/n9-Jjal_xY2vo"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103393",
+    "postId": "103393",
+    "originalUrl": "https://24-hd.io/the-dog-stars-2026/"
+  },
+  {
+    "titleTh": "เดอะ พาราไดซ์ The Paradise (2026)",
+    "titleEn": "เดอะ พาราไดซ์ The Paradise (2026)",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%9E%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B9%84%E0%B8%94%E0%B8%8B%E0%B9%8C-The-Paradise-2026-e1793158395936.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%9E%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B9%84%E0%B8%94%E0%B8%8B%E0%B9%8C-The-Paradise-2026-e1793158395936.png",
+    "videoUrl": "https://weplayhls.xyz/embed/t-dkCiLyq_Gfn",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ เดอะ พาราไดซ์ The Paradise  ในเซคันเดอราบาดช่วงทศวรรษ 1980",
+    "rating": 6.0,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "6.0⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/YyUOobkX4QU",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/t-dkCiLyq_Gfn"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103392",
+    "postId": "103392",
+    "originalUrl": "https://24-hd.io/the-paradise-2026/"
+  },
+  {
+    "titleTh": "Schumacher 94 The Birth of a Legend ชูมัคเกอร์ 1994 กำเนิดตำนาน (2026)",
+    "titleEn": "Schumacher 94 The Birth of a Legend ชูมัคเกอร์ 1994 กำเนิดตำนาน (2026)",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/10/Schumacher-94-The-Birth-of-a-Legend-2026-%E0%B8%8A%E0%B8%B9%E0%B8%A1%E0%B8%B1%E0%B8%84%E0%B9%80%E0%B8%81%E0%B8%AD%E0%B8%A3%E0%B9%8C-1994-%E0%B8%81%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B8%B3%E0%B8%99%E0%B8%B2%E0%B8%99-e1793158363205.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/Schumacher-94-The-Birth-of-a-Legend-2026-%E0%B8%8A%E0%B8%B9%E0%B8%A1%E0%B8%B1%E0%B8%84%E0%B9%80%E0%B8%81%E0%B8%AD%E0%B8%A3%E0%B9%8C-1994-%E0%B8%81%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B8%B3%E0%B8%99%E0%B8%B2%E0%B8%99-e1793158363205.png",
+    "videoUrl": "https://weplayhls.xyz/embed/1rx3SI-k_9fud",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Schumacher 94 The Birth of a Legend ชูมัคเกอร์ 1994 กำเนิดตำนาน เรื่องราวติดตามฤดูกาลแจ้งเกิดของไมเคิล ชูมาเคอร์ในวัย 25 ปีในปี 1994",
+    "rating": 7.5,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.5⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/7fDrlNje1iU",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/1rx3SI-k_9fud"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103391",
+    "postId": "103391",
+    "originalUrl": "https://24-hd.io/schumacher-94-the-birth-of-a-legend-2026/"
+  },
+  {
+    "titleTh": "Detective Conan The Counterfeit Case of Ultra 30 (2026) ยอดนักสืบจิ๋วโคนัน คดีฆาตกรรมหมายเลข 30",
+    "titleEn": "Detective Conan The Counterfeit Case of Ultra 30 (2026) ยอดนักสืบจิ๋วโคนัน คดีฆาตกรรมหมายเลข 30",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/10/Detective-Conan-The-Counterfeit-Case-of-Ultra-30-2026-%E0%B8%A2%E0%B8%AD%E0%B8%94%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%AA%E0%B8%B7%E0%B8%9A%E0%B8%88%E0%B8%B4%E0%B9%8B%E0%B8%A7%E0%B9%82%E0%B8%84%E0%B8%99%E0%B8%B1%E0%B8%99-%E0%B8%84%E0%B8%94%E0%B8%B5%E0%B8%86%E0%B8%B2%E0%B8%95%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%A5%E0%B8%82-30-e1793158333111.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/Detective-Conan-The-Counterfeit-Case-of-Ultra-30-2026-%E0%B8%A2%E0%B8%AD%E0%B8%94%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%AA%E0%B8%B7%E0%B8%9A%E0%B8%88%E0%B8%B4%E0%B9%8B%E0%B8%A7%E0%B9%82%E0%B8%84%E0%B8%99%E0%B8%B1%E0%B8%99-%E0%B8%84%E0%B8%94%E0%B8%B5%E0%B8%86%E0%B8%B2%E0%B8%95%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%A5%E0%B8%82-30-e1793158333111.png",
+    "videoUrl": "https://weplayhls.xyz/embed/v-A8y_dbNKQRj",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ ยอดนักสืบจิ๋วโคนัน คดีฆาตกรรมหมายเลข 30 โคนัน กลุ่มเด็กนักสืบ และผองเพื่อน เดินทางไปเยี่ยมชมโรงงานผลิตธนบัตรที่นากาโนะ ในช่วงที่มีการเปิดตัวธนบัตร",
+    "rating": 7.8,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.8⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/WWNZGCffhj4",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/v-A8y_dbNKQRj"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103390",
+    "postId": "103390",
+    "originalUrl": "https://24-hd.io/detective-conan-the-counterfeit-case-of-ultra-30-2026/"
+  },
+  {
+    "titleTh": "The Hidden Shadows (2026) แรงเงา",
+    "titleEn": "The Hidden Shadows (2026) แรงเงา",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-110311.jpg",
+    "backdrop": "images/clean_posters/wow-110311.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/c9f6f48897638df3da1f14755fa39371",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ไทย The Hidden Shadows (2026) แรงเงา นางเอกในตอนนี้นั้นตัดสินใจสวมบทบาทมาเป็นน้องสาวฝาแฝดของตัวเองเพื่อทวงคืนความยุติธรรมให้ได้",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ละครไทย",
+      "ละครไทย ย้อนหลัง",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 17 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8",
+      "ตอนที่ 9",
+      "ตอนที่ 10",
+      "ตอนที่ 11",
+      "ตอนที่ 12",
+      "ตอนที่ 13",
+      "ตอนที่ 14",
+      "ตอนที่ 15",
+      "ตอนที่ 16",
+      "ตอนที่ 17"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/c9f6f48897638df3da1f14755fa39371",
+      "2": "https://getplay-cdn.com/embed/62cf31a761c80293aa7360beb06903a4",
+      "3": "https://getplay-cdn.com/embed/c6190887de211571dc14c622bdc9cc5c",
+      "4": "https://getplay-cdn.com/embed/08b7c089be5b048613576fa088cdd252",
+      "5": "https://getplay-cdn.com/embed/18194212304cac3004083307c715111a",
+      "6": "https://getplay-cdn.com/embed/88e8c75455e94a0797ac331da21cca5e",
+      "7": "https://getplay-cdn.com/embed/79cde8dcf9515127fe6b69e07a70a182",
+      "8": "https://getplay-cdn.com/embed/9721c807595fbeb17978089c9c91e49b",
+      "9": "https://getplay-cdn.com/embed/779c7fe1a14a8326d3e1ae9b6d825d94",
+      "10": "https://getplay-cdn.com/embed/d1357c4cf1e422bcf5898346809f0c59",
+      "11": "https://getplay-cdn.com/embed/529321c6da116ef54a7d6008e6a22bfc",
+      "12": "https://getplay-cdn.com/embed/ddad48f89d32de746850313e1daa2627",
+      "13": "https://getplay-cdn.com/embed/f9ffe39f99b60f66450356bed99a984e",
+      "14": "https://getplay-cdn.com/embed/023fa5a23d56529635a013a89b0684b7",
+      "15": "https://getplay-cdn.com/embed/85dcdf8b81bcc405ae966db0819590a6",
+      "16": "https://getplay-cdn.com/embed/7f0cb4a06e83b658d32ae371edc9ffec",
+      "17": "https://getplay-cdn.com/embed/9f8a25d9e8342e2dc4d1ff4e79dd7844"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-110311",
+    "postId": "110311",
+    "originalUrl": "https://wow-drama.com/the-hidden-shadows-2026/"
+  },
+  {
+    "titleTh": "Night Patrol (2026) ไนท์เพอโทรว",
+    "titleEn": "Night Patrol (2026) ไนท์เพอโทรว",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/10/Night-Patrol-2026-%E0%B9%84%E0%B8%99%E0%B8%97%E0%B9%8C%E0%B9%80%E0%B8%9E%E0%B8%AD%E0%B9%82%E0%B8%97%E0%B8%A3%E0%B8%A7-e1792967854426.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/Night-Patrol-2026-%E0%B9%84%E0%B8%99%E0%B8%97%E0%B9%8C%E0%B9%80%E0%B8%9E%E0%B8%AD%E0%B9%82%E0%B8%97%E0%B8%A3%E0%B8%A7-e1792967854426.png",
+    "videoUrl": "https://weplayhls.xyz/embed/sU-iPzLO_b4xH",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Night Patrol (2026) ไนท์เพอโทรว",
+    "rating": 4.5,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "4.5⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/8J_pMGZScB8",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/sU-iPzLO_b4xH"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103327",
+    "postId": "103327",
+    "originalUrl": "https://24-hd.io/night-patrol-2026/"
+  },
+  {
+    "titleTh": "Gajab Raat (2026) คืนพลิกชะตา",
+    "titleEn": "Gajab Raat (2026) คืนพลิกชะตา",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/10/Gajab-Raat-2026-%E0%B8%84%E0%B8%B7%E0%B8%99%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%81%E0%B8%8A%E0%B8%B0%E0%B8%95%E0%B8%B2-e1792967827384.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/Gajab-Raat-2026-%E0%B8%84%E0%B8%B7%E0%B8%99%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%81%E0%B8%8A%E0%B8%B0%E0%B8%95%E0%B8%B2-e1792967827384.png",
+    "videoUrl": "https://weplayhls.xyz/embed/k-KM9jO_jd1Uv",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Gajab Raat (2026) คืนพลิกชะตา แผนการหาเงินในคืนนั้นของตำรวจฉ้อฉลคนหนึ่งต้องหยุดชะงักลง",
+    "rating": 6.5,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "6.5⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/BwFuJbHNE4o",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/k-KM9jO_jd1Uv"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103325",
+    "postId": "103325",
+    "originalUrl": "https://24-hd.io/gajab-raat-2026/"
+  },
+  {
+    "titleTh": "ผู้หลบหนีตัวจิ๋ว Tiny Fugitives (2026)",
+    "titleEn": "ผู้หลบหนีตัวจิ๋ว Tiny Fugitives (2026)",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%AB%E0%B8%A5%E0%B8%9A%E0%B8%AB%E0%B8%99%E0%B8%B5%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B8%88%E0%B8%B4%E0%B9%8B%E0%B8%A7-Tiny-Fugitives-2026-e1792967798442.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%AB%E0%B8%A5%E0%B8%9A%E0%B8%AB%E0%B8%99%E0%B8%B5%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B8%88%E0%B8%B4%E0%B9%8B%E0%B8%A7-Tiny-Fugitives-2026-e1792967798442.png",
+    "videoUrl": "https://weplayhls.xyz/embed/B_MMQTyp-ILwg",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ ผู้หลบหนีตัวจิ๋ว Tiny Fugitives กลุ่มเด็กอายุสิบสองขวบสุดบ้าบิ่นออกเดินทางไปเข้าค่ายพักแรมเพื่อใช้ชีวิตที่เหลืออยู่ พวกเขาจะต้องเอาชนะบ็อบ",
+    "rating": 5.4,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "5.4⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/QICrtSs26c0",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/B_MMQTyp-ILwg"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103323",
+    "postId": "103323",
+    "originalUrl": "https://24-hd.io/tiny-fugitives-2026/"
+  },
+  {
+    "titleTh": "ไฟล์พลังจิต The Psychic Files (2026)",
+    "titleEn": "ไฟล์พลังจิต The Psychic Files (2026)",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B9%84%E0%B8%9F%E0%B8%A5%E0%B9%8C%E0%B8%9E%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%88%E0%B8%B4%E0%B8%95-The-Psychic-Files-2026-e1792967689266.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B9%84%E0%B8%9F%E0%B8%A5%E0%B9%8C%E0%B8%9E%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%88%E0%B8%B4%E0%B8%95-The-Psychic-Files-2026-e1792967689266.png",
+    "videoUrl": "https://weplayhls.xyz/embed/QD-jziUWg_i4X",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ ไฟล์พลังจิต The Psychic Files  สตรีมเมอร์สองคนที่ชอบความตื่นเต้นบุกเข้าไปในบ้านของหมอดูระดับตำนานเพื่อสร้างชื่อเสียง",
+    "rating": 3.0,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "3.0⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/FbRgWT1jJnk",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/QD-jziUWg_i4X"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103309",
+    "postId": "103309",
+    "originalUrl": "https://24-hd.io/the-psychic-files-2026/"
+  },
+  {
+    "titleTh": "เรื่องราวลิลา Cerita Lila (2026)",
+    "titleEn": "เรื่องราวลิลา Cerita Lila (2026)",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%A3%E0%B8%B2%E0%B8%A7%E0%B8%A5%E0%B8%B4%E0%B8%A5%E0%B8%B2-Cerita-Lila-2026-e1792967761998.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%A3%E0%B8%B2%E0%B8%A7%E0%B8%A5%E0%B8%B4%E0%B8%A5%E0%B8%B2-Cerita-Lila-2026-e1792967761998.png",
+    "videoUrl": "https://weplayhls.xyz/embed/zV_lrt41vM-xO",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ เรื่องราวลิลา Cerita Lila เมื่อเนียและแม่ย้ายเข้าไปอยู่ในบ้านหลังใหม่ เนียได้ผูกมิตรกับไลลา วิญญาณที่กำลังตามหาฝาแฝดที่หายไป",
+    "rating": 7.1,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.1⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/kY2XUULjXPo",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/zV_lrt41vM-xO"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103315",
+    "postId": "103315",
+    "originalUrl": "https://24-hd.io/cerita-lila-2026/"
+  },
+  {
+    "titleTh": "The Terminal List 2 เดอะ เทอร์มินอล ลิสต์ ดับมือสังหาร 2 (2026)",
+    "titleEn": "The Terminal List 2 เดอะ เทอร์มินอล ลิสต์: ดับมือสังหาร 2 (2026) พากย์ไทย",
+    "year": 2026,
+    "poster": "images/clean_posters/gs-134403.jpg",
+    "backdrop": "images/clean_posters/gs-134403.jpg",
+    "videoUrl": "https://dohd007.com/embed/9fd22b298ddbf55c7d1c8d940a15cedb",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ-เดอะ เทอร์มินอล ลิสต์: ดับมือสังหาร 2💥\r\n บอกเล่าเรื่องราวของ เจมส์ รีช ผู้บังคับบัญชาหน่วย ที่ต้องพยายามเอาตัวรอดจากการตายในครั้งก่อน จากแผนการปฏิบัติการลับในครั้งก่อน แต่แล้วเขาต้องจับลูกทีมขึ้นมาอีกครั้ง เมื่อการเดินทางกลับย้านเกิด รีช ต้องเริ่มเจาะตัวเองขึ้นมาแบบลึกลับ จนกระทั่งทุกอย่างเริ่มเผยหลักฐานมากขึ้นเรื่อยและเบื้องหลังแผนสมคบคิดระดับชาติ ที่พร้อมเชื่อมโยงถึงแก๊งอาชญากรรมข้ามชาติ และทหารช้นสูงในกระทรวง ต่างกันนั้นกลับมีศัตรูในเงามืดได้ออกมาตามฆ่าล้างครอบครัว พร้อมเอาตัวเขาเองเป็นประกันครั้งใหญ่อีกครั้ง เมื่อการตัดสินใจที่เขาจึงเขียนรายชื่อคนที่มีส่วนเกี่ยวข้องทั้งหมดลงในหลังรูปภาพของลูกสาว จนกระทั่งเรื่องราวทุกอย่างคือการออกตามล่าฆ่าล้างแค้นทุกคน พร้อมการจดร้ายชื่อออกมาอย่างโหดเหี้ยม และนี่เองจึงเป็นความสนุกของซีซั่นสองที่จะมาถึง\r\n",
+    "rating": 8.8,
+    "genres": [
+      "ดูซีรี่ย์พากย์ไทย",
+      "ซีรีส์แนะนำใหม่ 2026",
+      "พากย์ไทย"
+    ],
+    "duration": "ซีรีส์ 8 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "GOSERIES4K",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8"
+    ],
+    "episodeUrls": {
+      "1": "https://dohd007.com/embed/9fd22b298ddbf55c7d1c8d940a15cedb",
+      "2": "https://dohd007.com/embed/4afe6a10e70ad11423e4fe921ec9077a",
+      "3": "https://dohd007.com/embed/76baf4ab2cebb7b20f90a8567617a938",
+      "4": "https://dohd007.com/embed/973f961450df54080127f142dee70a24",
+      "5": "https://dohd007.com/embed/dd8eb6d9a4119c4466d98d725de0a85b",
+      "6": "https://dohd007.com/embed/fd9289a0a23a484e58c20f006479a562",
+      "7": "https://dohd007.com/embed/c2ccc7c90f56eaaca706e8179271365e",
+      "8": "https://dohd007.com/embed/0005e9c3c12e9b5df206790b7209eddc"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "gs-134403",
+    "postId": "134403",
+    "originalUrl": "https://goseries4k.com/the-terminal-list/"
+  },
+  {
+    "titleTh": "Surviving Hurricane Otis (2026) ฝ่าเฮอร์ริเคนคลั่ง กลางทะเล",
+    "titleEn": "Surviving Hurricane Otis (2026) ฝ่าเฮอร์ริเคนคลั่ง กลางทะเล",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/10/Surviving-Hurricane-Otis-2026-%E0%B8%9D%E0%B9%88%E0%B8%B2%E0%B9%80%E0%B8%AE%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A3%E0%B8%B4%E0%B9%80%E0%B8%84%E0%B8%99%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B9%88%E0%B8%87-%E0%B8%81%E0%B8%A5%E0%B8%B2%E0%B8%87%E0%B8%97%E0%B8%B0%E0%B9%80%E0%B8%A5-e1792766060435.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/Surviving-Hurricane-Otis-2026-%E0%B8%9D%E0%B9%88%E0%B8%B2%E0%B9%80%E0%B8%AE%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A3%E0%B8%B4%E0%B9%80%E0%B8%84%E0%B8%99%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B9%88%E0%B8%87-%E0%B8%81%E0%B8%A5%E0%B8%B2%E0%B8%87%E0%B8%97%E0%B8%B0%E0%B9%80%E0%B8%A5-e1792766060435.png",
+    "videoUrl": "https://weplayhls.xyz/embed/Q_cxHf-PCJEzn",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Surviving Hurricane Otis (2026) ฝ่าเฮอร์ริเคนคลั่ง กลางทะเล กลางทะเล วอร์ลพูลและแคนดี้ น้องชายต่างแม่ของเขา ต้องดิ้นรนเพื่อเอาชีวิตรอด",
+    "rating": 7.2,
+    "genres": [
+      "ยอดนิยม 2026",
+      "24HDX",
+      "พากย์ไทย",
+      "7.2⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/l8_2puoMa-Q",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/Q_cxHf-PCJEzn"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103271",
+    "postId": "103271",
+    "originalUrl": "https://24-hd.io/surviving-hurricane-otis-2026/"
+  },
+  {
+    "titleTh": "เดอะ ฟลอลิส The Florist (2026)",
+    "titleEn": "เดอะ ฟลอลิส The Florist (2026)",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%9F%E0%B8%A5%E0%B8%AD%E0%B8%A5%E0%B8%B4%E0%B8%AA-The-Florist-2026-e1792698890402.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%9F%E0%B8%A5%E0%B8%AD%E0%B8%A5%E0%B8%B4%E0%B8%AA-The-Florist-2026-e1792698890402.png",
+    "videoUrl": "https://weplayhls.xyz/embed/WwuNo_HV-yxIv",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ เดอะ ฟลอลิส The Florist นักจัดสวนผู้เงียบขรึมซึ่งซ่อนชีวิตลับในฐานะมือที่อาจเป็นอันตรายสุด",
+    "rating": 4.8,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "4.8⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/yCVm-eftbos",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/WwuNo_HV-yxIv"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103237",
+    "postId": "103237",
+    "originalUrl": "https://24-hd.io/the-florist-2026/"
+  },
+  {
+    "titleTh": "Thai Fighters (2026) สิงห์เหนือ เสือใต้",
+    "titleEn": "Thai Fighters (2026) สิงห์เหนือ เสือใต้",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/10/Thai-Fighters-2026-%E0%B8%AA%E0%B8%B4%E0%B8%87%E0%B8%AB%E0%B9%8C%E0%B9%80%E0%B8%AB%E0%B8%99%E0%B8%B7%E0%B8%AD-%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B8%AD%E0%B9%83%E0%B8%95%E0%B9%89-e1792698752425.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/Thai-Fighters-2026-%E0%B8%AA%E0%B8%B4%E0%B8%87%E0%B8%AB%E0%B9%8C%E0%B9%80%E0%B8%AB%E0%B8%99%E0%B8%B7%E0%B8%AD-%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B8%AD%E0%B9%83%E0%B8%95%E0%B9%89-e1792698752425.png",
+    "videoUrl": "https://weplayhls.xyz/embed/mhHEjdy_K-meL",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Thai Fighters (2026) สิงห์เหนือ เสือใต้ ภาพยนตร์แอ็คชั่นสุดมันส์เรื่องนี้มีฉากหลังอยู่ในภาคกลางของประเทศไทย",
+    "rating": 4.5,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "4.5⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/gnJPdwvNY3U",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/mhHEjdy_K-meL"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103233",
+    "postId": "103233",
+    "originalUrl": "https://24-hd.io/thai-fighters-2026/"
+  },
+  {
+    "titleTh": "Bad Apples (2025) แอปเปิ้ลเน่า",
+    "titleEn": "Bad Apples (2025) แอปเปิ้ลเน่า",
+    "year": 2025,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/10/Bad-Apples-2025-%E0%B9%81%E0%B8%AD%E0%B8%9B%E0%B9%80%E0%B8%9B%E0%B8%B4%E0%B9%89%E0%B8%A5%E0%B9%80%E0%B8%99%E0%B9%88%E0%B8%B2-e1792698788746.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/Bad-Apples-2025-%E0%B9%81%E0%B8%AD%E0%B8%9B%E0%B9%80%E0%B8%9B%E0%B8%B4%E0%B9%89%E0%B8%A5%E0%B9%80%E0%B8%99%E0%B9%88%E0%B8%B2-e1792698788746.png",
+    "videoUrl": "https://weplayhls.xyz/embed/5V-KHqCmb_BDa",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ ภาพยนตร์เรื่อง Bad Apples (2025) เล่าเรื่องราวของมาเรีย สเปนเซอร์ (รับบทโดย เซอร์ชา โรแนน) ครูประถมที่เหนื่อยล้า ซึ่งบังเอิญลักพาตัวและขังแดนนี่",
+    "rating": 5.5,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "5.5⭐",
+      "หนังปี 2025"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/4nhu80EmVQE",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/5V-KHqCmb_BDa"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103234",
+    "postId": "103234",
+    "originalUrl": "https://24-hd.io/bad-apples-2025/"
+  },
+  {
+    "titleTh": "The Don’s Hired Muscle Stepmom (2026) แม่เลี้ยงจอมพลังมัดใจเจ้าพ่อ",
+    "titleEn": "The Don’s Hired Muscle Stepmom (2026) แม่เลี้ยงจอมพลังมัดใจเจ้าพ่อ",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/10/The-Dons-Hired-Muscle-Stepmom-2026-%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B9%80%E0%B8%A5%E0%B8%B5%E0%B9%89%E0%B8%A2%E0%B8%87%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%9E%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%A1%E0%B8%B1%E0%B8%94%E0%B9%83%E0%B8%88%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%9E%E0%B9%88%E0%B8%AD-e1792698857742.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/The-Dons-Hired-Muscle-Stepmom-2026-%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B9%80%E0%B8%A5%E0%B8%B5%E0%B9%89%E0%B8%A2%E0%B8%87%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%9E%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%A1%E0%B8%B1%E0%B8%94%E0%B9%83%E0%B8%88%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%9E%E0%B9%88%E0%B8%AD-e1792698857742.png",
+    "videoUrl": "https://weplayhls.xyz/embed/mjCJ_rIs-3RUK",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ The Don’s Hired Muscle Stepmom (2026) แม่เลี้ยงจอมพลังมัดใจเจ้าพ่อ ข้อตกลง: มีอาเซ็นสัญญาหนึ่งปีกับซามูเอล หัวหน้าแก๊งอาชญากรผู้ทรงอิทธิพล",
+    "rating": 7.1,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.1⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/zFuEFj-EzQ8",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/mjCJ_rIs-3RUK"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103236",
+    "postId": "103236",
+    "originalUrl": "https://24-hd.io/the-dons-hired-muscle-stepmom-2026/"
+  },
+  {
+    "titleTh": "Household Waste Disposal Expert (2026) นักกำจัดขยะครัวเรือน",
+    "titleEn": "Household Waste Disposal Expert (2026) นักกำจัดขยะครัวเรือน",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/10/Household-Waste-Disposal-Expert-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%81%E0%B8%B3%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%82%E0%B8%A2%E0%B8%B0%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B8%A7%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B8%99-e1792698830391.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/Household-Waste-Disposal-Expert-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%81%E0%B8%B3%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%82%E0%B8%A2%E0%B8%B0%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B8%A7%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B8%99-e1792698830391.png",
+    "videoUrl": "https://weplayhls.xyz/embed/n_ufdbosr-j7t",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Household Waste Disposal Expert (2026) นักกำจัดขยะครัวเรือน เรื่องย่อ: ภายนอกแล้ว เอเลน่าดูเหมือนจะเป็นแม่บ้านธรรมดาๆ ที่เรียบร้อย แต่เบื้องหลัง",
+    "rating": 6.2,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "6.2⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/n_ufdbosr-j7t"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103235",
+    "postId": "103235",
+    "originalUrl": "https://24-hd.io/household-waste-disposal-expert-2026/"
+  },
+  {
+    "titleTh": "Time Traveling Stylist (2026) ดีไซเนอร์ย้อนเวลา",
+    "titleEn": "Time Traveling Stylist (2026) ดีไซเนอร์ย้อนเวลา",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/10/Time-Traveling-Stylist-2026-%E0%B8%94%E0%B8%B5%E0%B9%84%E0%B8%8B%E0%B9%80%E0%B8%99%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A2%E0%B9%89%E0%B8%AD%E0%B8%99%E0%B9%80%E0%B8%A7%E0%B8%A5%E0%B8%B2-e1792698928971.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/Time-Traveling-Stylist-2026-%E0%B8%94%E0%B8%B5%E0%B9%84%E0%B8%8B%E0%B9%80%E0%B8%99%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A2%E0%B9%89%E0%B8%AD%E0%B8%99%E0%B9%80%E0%B8%A7%E0%B8%A5%E0%B8%B2-e1792698928971.png",
+    "videoUrl": "https://weplayhls.xyz/embed/9Dte-vCWR_Ywy",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Time Traveling Stylist (2026) ดีไซเนอร์ย้อนเวลา เป็นหนังสั้นแนวโรแมนติกเกี่ยวกับการเดินทางข้ามเวลา",
+    "rating": 3.8,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "3.8⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/Rj8gs8qu2Dg",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/9Dte-vCWR_Ywy"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103238",
+    "postId": "103238",
+    "originalUrl": "https://24-hd.io/time-traveling-stylist-2026/"
+  },
+  {
+    "titleTh": "Therapy Done Right (2026) นักบำบัดนอกตำรา",
+    "titleEn": "Therapy Done Right (2026) นักบำบัดนอกตำรา",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/10/Therapy-Done-Right-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%9A%E0%B8%B3%E0%B8%9A%E0%B8%B1%E0%B8%94%E0%B8%99%E0%B8%AD%E0%B8%81%E0%B8%95%E0%B8%B3%E0%B8%A3%E0%B8%B2-e1792595590271.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/Therapy-Done-Right-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%9A%E0%B8%B3%E0%B8%9A%E0%B8%B1%E0%B8%94%E0%B8%99%E0%B8%AD%E0%B8%81%E0%B8%95%E0%B8%B3%E0%B8%A3%E0%B8%B2-e1792595590271.png",
+    "videoUrl": "https://weplayhls.xyz/embed/QCxU-NWJ8k_w1",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Therapy Done Right (2026) นักบำบัดนอกตำรา นักจิตวิเคราะห์ชื่อดังผู้ผิดหวังกับการบำบัดแบบดั้งเดิม เริ่มเข้าไปแทรกแซงชีวิตของคนไข้โดยไม่ให้ใครรู้",
+    "rating": 6.2,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "6.2⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/vZN90Dx2Ctk",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/QCxU-NWJ8k_w1"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103116",
+    "postId": "103116",
+    "originalUrl": "https://24-hd.io/therapy-done-right-2026/"
+  },
+  {
+    "titleTh": "Seriously Single Too (2026) สาวโสดสนิทเหมือนกัน",
+    "titleEn": "Seriously Single Too (2026) สาวโสดสนิทเหมือนกัน",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/10/Seriously-Single-Too-2026-%E0%B8%AA%E0%B8%B2%E0%B8%A7%E0%B9%82%E0%B8%AA%E0%B8%94%E0%B8%AA%E0%B8%99%E0%B8%B4%E0%B8%97%E0%B9%80%E0%B8%AB%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%99%E0%B8%81%E0%B8%B1%E0%B8%99-e1792595636362.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/Seriously-Single-Too-2026-%E0%B8%AA%E0%B8%B2%E0%B8%A7%E0%B9%82%E0%B8%AA%E0%B8%94%E0%B8%AA%E0%B8%99%E0%B8%B4%E0%B8%97%E0%B9%80%E0%B8%AB%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%99%E0%B8%81%E0%B8%B1%E0%B8%99-e1792595636362.png",
+    "videoUrl": "https://weplayhls.xyz/embed/hqhaHP-7_uu8Z",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Seriously Single Too (2026) สาวโสดสนิทเหมือนกัน ดีเนโอและโนนี เพื่อนสนิทวางแผนที่จะไปปาร์ตี้ด้วยกัน",
+    "rating": 3.4,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "3.4⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/YnsY_9q7m6U",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/hqhaHP-7_uu8Z"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103114",
+    "postId": "103114",
+    "originalUrl": "https://24-hd.io/seriously-single-too-2026/"
+  },
+  {
+    "titleTh": "The Silent Shock (2026) ขอโง่ต่อไม่ได้หรือไง",
+    "titleEn": "The Silent Shock (2026) ขอโง่ต่อไม่ได้หรือไง",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/10/The-Silent-Shock-2026-%E0%B8%82%E0%B8%AD%E0%B9%82%E0%B8%87%E0%B9%88%E0%B8%95%E0%B9%88%E0%B8%AD%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%AB%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B9%84%E0%B8%87-e1792595567596.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/The-Silent-Shock-2026-%E0%B8%82%E0%B8%AD%E0%B9%82%E0%B8%87%E0%B9%88%E0%B8%95%E0%B9%88%E0%B8%AD%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%AB%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B9%84%E0%B8%87-e1792595567596.png",
+    "videoUrl": "https://weplayhls.xyz/embed/4-sjpQI1UA_8y",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ The Silent Shock (2026) ขอโง่ต่อไม่ได้หรือไง นักจิตวิเคราะห์ชื่อดังผู้ผิดหวังกับการบำบัดแบบดั้งเดิม เริ่มเข้าไปแทรกแซงชีวิตของคนไข้โดยไม่ให้ใครรู้",
+    "rating": 7.2,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.2⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/wV62CYRfPCA",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/4-sjpQI1UA_8y"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103117",
+    "postId": "103117",
+    "originalUrl": "https://24-hd.io/the-silent-shock-2026/"
+  },
+  {
+    "titleTh": "เดอะ เวท The Weight (2026)",
+    "titleEn": "เดอะ เวท The Weight (2026)",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B9%80%E0%B8%A7%E0%B8%97-The-Weight-2026-e1792595613493.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B9%80%E0%B8%A7%E0%B8%97-The-Weight-2026-e1792595613493.png",
+    "videoUrl": "https://weplayhls.xyz/embed/yhoT1-9i2_qTX",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ เดอะ เวท The Weight",
+    "rating": 6.9,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "6.9⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/7YpuMymmiJ8",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/yhoT1-9i2_qTX"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103115",
+    "postId": "103115",
+    "originalUrl": "https://24-hd.io/the-weight-2026/"
+  },
+  {
+    "titleTh": "Love of Your Life (2026) ให้หัวใจได้รักอีกครั้ง",
+    "titleEn": "Love of Your Life (2026) ให้หัวใจได้รักอีกครั้ง",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/10/Love-of-Your-Life-2026-%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B9%83%E0%B8%88%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%AD%E0%B8%B5%E0%B8%81%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B9%89%E0%B8%87-e1792595657542.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/Love-of-Your-Life-2026-%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B9%83%E0%B8%88%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%AD%E0%B8%B5%E0%B8%81%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B9%89%E0%B8%87-e1792595657542.png",
+    "videoUrl": "https://weplayhls.xyz/embed/KlUyFI-nRF_Sf",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Love of Your Life (2026) ให้หัวใจได้รักอีกครั้ง มายา พยาบาลสาวฉลาดและมีอารมณ์ขัน ถูกดึงดูดเข้าสู่ความรักที่ลึกซึ้ง",
+    "rating": 6.9,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "6.9⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/3CfrxV2GyZ0",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/KlUyFI-nRF_Sf"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103113",
+    "postId": "103113",
+    "originalUrl": "https://24-hd.io/love-of-your-life-2026/"
+  },
+  {
+    "titleTh": "ล้างมือให้สะอาด Clean Hands (2026)",
+    "titleEn": "ล้างมือให้สะอาด Clean Hands (2026)",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B8%A5%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%AA%E0%B8%B0%E0%B8%AD%E0%B8%B2%E0%B8%94-Clean-Hands-2026-e1792595677600.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B8%A5%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%AA%E0%B8%B0%E0%B8%AD%E0%B8%B2%E0%B8%94-Clean-Hands-2026-e1792595677600.png",
+    "videoUrl": "https://weplayhls.xyz/embed/J5_y-fMBbx18t",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ ล้างมือให้สะอาด Clean Hands เรื่องนี้บอกเล่าเรื่องราวที่เกิดขึ้นในชีวิตจริงของเควิน",
+    "rating": 6.0,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "6.0⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/ym6pyc4r3xc",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/J5_y-fMBbx18t"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103112",
+    "postId": "103112",
+    "originalUrl": "https://24-hd.io/clean-hands-2026/"
+  },
+  {
+    "titleTh": "Hot Wheels Let’s Race Attack of the T Rex (2026) ซิ่งสุดใจให้ถึงฝัน!",
+    "titleEn": "Hot Wheels Let’s Race Attack of the T-Rex (2026) ซิ่งสุดใจให้ถึงฝัน!",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/10/Hot-Wheels-Lets-Race-Attack-of-the-T-Rex-2026-%E0%B8%8B%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B9%83%E0%B8%88%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%96%E0%B8%B6%E0%B8%87%E0%B8%9D%E0%B8%B1%E0%B8%99-e1792595699364.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/Hot-Wheels-Lets-Race-Attack-of-the-T-Rex-2026-%E0%B8%8B%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B9%83%E0%B8%88%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%96%E0%B8%B6%E0%B8%87%E0%B8%9D%E0%B8%B1%E0%B8%99-e1792595699364.png",
+    "videoUrl": "https://weplayhls.xyz/embed/2Tl-oIJ7_sQkp",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Hot Wheels Let’s Race Attack of the T-Rex (2026) ซิ่งสุดใจให้ถึงฝัน! ทีเร็กซ์ยักษ์เริ่มตื่นขึ้นมาใต้โรงจอดรถ Ultimate Garage และคุกคามเมือง Hot",
+    "rating": 7.5,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.5⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/EnDez_YpcHY",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/2Tl-oIJ7_sQkp"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103111",
+    "postId": "103111",
+    "originalUrl": "https://24-hd.io/hot-wheels-lets-race-attack-of-the-t-rex-2026/"
+  },
+  {
+    "titleTh": "Where the Mask Ends (2026) ปลดหน้ากาก",
+    "titleEn": "Where the Mask Ends (2026) ปลดหน้ากาก",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-109607.jpg",
+    "backdrop": "images/clean_posters/wow-109607.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/e5a1232e0273d7039c4fe2b00ccc4a3a",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ Where the Mask Ends (2026) ปลดหน้ากาก นางเอกในตอนนี้นั้นพยายามเอาตัวเองให้รอดจากจวนตระกูลพระเอกเพราะทุกอย่างเต็มไปด้วยการแข่งขัน",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ซีรีส์จีน",
+      "ซีรีส์จีน พากย์ไทย",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 30 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8",
+      "ตอนที่ 9",
+      "ตอนที่ 10",
+      "ตอนที่ 11",
+      "ตอนที่ 12",
+      "ตอนที่ 13",
+      "ตอนที่ 14",
+      "ตอนที่ 15",
+      "ตอนที่ 16",
+      "ตอนที่ 17",
+      "ตอนที่ 18",
+      "ตอนที่ 19",
+      "ตอนที่ 20",
+      "ตอนที่ 21",
+      "ตอนที่ 22",
+      "ตอนที่ 23",
+      "ตอนที่ 24",
+      "ตอนที่ 25",
+      "ตอนที่ 26",
+      "ตอนที่ 27",
+      "ตอนที่ 28",
+      "ตอนที่ 29",
+      "ตอนที่ 30"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/e5a1232e0273d7039c4fe2b00ccc4a3a",
+      "2": "https://getplay-cdn.com/embed/3185bfbd2130c2092857bc03a2782a4f",
+      "3": "https://getplay-cdn.com/embed/bd754969b8604447ef257fa17723034e",
+      "4": "https://getplay-cdn.com/embed/80d242ffaad76b891d4f3863741356b6",
+      "5": "https://getplay-cdn.com/embed/93fa0c6100bdc6595a402b2f5f61c76f",
+      "6": "https://getplay-cdn.com/embed/b9ae3e0471a5abbbcebfaefbc076571b",
+      "7": "https://getplay-cdn.com/embed/e75de7ca2550c3fa4c7319fef5ef2b8d",
+      "8": "https://getplay-cdn.com/embed/b196a658858ef66198dc0058a66214e4",
+      "9": "https://getplay-cdn.com/embed/c1822c7f7d8ee9a81136902084a6593d",
+      "10": "https://getplay-cdn.com/embed/8ffffa0d5e259904170dbc820fb6cf1a",
+      "11": "https://getplay-cdn.com/embed/34353c4efaae3ff67411e6dbfde5516a",
+      "12": "https://getplay-cdn.com/embed/9b7d975010392e73dcfa804adb810a61",
+      "13": "https://getplay-cdn.com/embed/424ff0db3c30a4bdd315069645f86994",
+      "14": "https://getplay-cdn.com/embed/0d8c0fc05e14c84c6596679be959ba30",
+      "15": "https://getplay-cdn.com/embed/f2688aa5f24254ca0f60753a70d8d3f5",
+      "16": "https://getplay-cdn.com/embed/32d80277735c89cf37cb81c769051a10",
+      "17": "https://getplay-cdn.com/embed/c6a16413993c76531baa854320c5ba1a",
+      "18": "https://getplay-cdn.com/embed/1d0928d3927a44d5e1915a618e720b61",
+      "19": "https://getplay-cdn.com/embed/555e98da02c7a66f0b125452f8bf07d4",
+      "20": "https://getplay-cdn.com/embed/80182ed680bd91c9814284925fe04f5b",
+      "21": "https://getplay-cdn.com/embed/bfb68fc6b05ecd2b8808568937991d02",
+      "22": "https://getplay-cdn.com/embed/7eaf90eb6c6d8f7d159bde9e0ac759d1",
+      "23": "https://getplay-cdn.com/embed/b1eb9642e555d2805796a2191cc95752",
+      "24": "https://getplay-cdn.com/embed/b4082816b8765bdd98fba708af02e6f6",
+      "25": "https://getplay-cdn.com/embed/630e4ae4b58ddfb2366cc56e577aa404",
+      "26": "https://getplay-cdn.com/embed/29a44355227fe4b308270bc788ea0e3d",
+      "27": "https://getplay-cdn.com/embed/0e6c4b0d27581bebcf19277f344be9ba",
+      "28": "https://getplay-cdn.com/embed/26e7a399d7ecabc7b66622ac21ffb5b0",
+      "29": "https://getplay-cdn.com/embed/37b43a228417f9b8132ad0bca76d6aa5",
+      "30": "https://getplay-cdn.com/embed/7d4f854735cce7c66429053132b95358"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-109607",
+    "postId": "109607",
+    "originalUrl": "https://wow-drama.com/where-the-mask-ends-2026/"
+  },
+  {
+    "titleTh": "Lego Friends Heartlake the Musical (2026) เลโก้ เฟรนส์ ฮาร์ทเลค เดอะมิวสิคัล",
+    "titleEn": "Lego Friends Heartlake the Musical (2026) เลโก้ เฟรนส์ ฮาร์ทเลค เดอะมิวสิคัล",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/10/Lego-Friends-Heartlake-the-Musical-2026-%E0%B9%80%E0%B8%A5%E0%B9%82%E0%B8%81%E0%B9%89-%E0%B9%80%E0%B8%9F%E0%B8%A3%E0%B8%99%E0%B8%AA%E0%B9%8C-%E0%B8%AE%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%97%E0%B9%80%E0%B8%A5%E0%B8%84-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%B4%E0%B8%A7%E0%B8%AA%E0%B8%B4%E0%B8%84%E0%B8%B1%E0%B8%A5-e1792512464496.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/Lego-Friends-Heartlake-the-Musical-2026-%E0%B9%80%E0%B8%A5%E0%B9%82%E0%B8%81%E0%B9%89-%E0%B9%80%E0%B8%9F%E0%B8%A3%E0%B8%99%E0%B8%AA%E0%B9%8C-%E0%B8%AE%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%97%E0%B9%80%E0%B8%A5%E0%B8%84-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%B4%E0%B8%A7%E0%B8%AA%E0%B8%B4%E0%B8%84%E0%B8%B1%E0%B8%A5-e1792512464496.png",
+    "videoUrl": "https://weplayhls.xyz/embed/T-vTDOT5A_DUn",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Lego Friends Heartlake the Musical (2026) เลโก้ เฟรนส์ ฮาร์ทเลค เดอะมิวสิคัล เรื่องราวเล่าถึงเด็กหญิงคนหนึ่งที่สร้างโลกขึ้นมาจากตัวต่อเลโก้",
+    "rating": 8.2,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "8.2⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/sHOPsEww7yg",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/T-vTDOT5A_DUn"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103036",
+    "postId": "103036",
+    "originalUrl": "https://24-hd.io/lego-friends-heartlake-the-musical-2026/"
+  },
+  {
+    "titleTh": "Runner (2026) พี่บึ้ก…โคตรคน ชนนรก",
+    "titleEn": "Runner (2026) พี่บึ้ก…โคตรคน ชนนรก",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/10/Runner-2026-%E0%B8%9E%E0%B8%B5%E0%B9%88%E0%B8%9A%E0%B8%B6%E0%B9%89%E0%B8%81%E2%80%A6%E0%B9%82%E0%B8%84%E0%B8%95%E0%B8%A3%E0%B8%84%E0%B8%99-%E0%B8%8A%E0%B8%99%E0%B8%99%E0%B8%A3%E0%B8%81-e1792512498137.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/Runner-2026-%E0%B8%9E%E0%B8%B5%E0%B9%88%E0%B8%9A%E0%B8%B6%E0%B9%89%E0%B8%81%E2%80%A6%E0%B9%82%E0%B8%84%E0%B8%95%E0%B8%A3%E0%B8%84%E0%B8%99-%E0%B8%8A%E0%B8%99%E0%B8%99%E0%B8%A3%E0%B8%81-e1792512498137.png",
+    "videoUrl": "https://weplayhls.xyz/embed/qT1-FwH_u0ADD",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Runner (2026) พี่บึ้ก…โคตรคน ชนนรก ที่กองทหารและคู่หูที่เล่าเรื่องราวของเขาที่มาถึงเป้าหมายของแก๊งค้ายาสีแดงมีการเร่งดำเนินการดำเนินการต่างๆ",
+    "rating": 6.5,
+    "genres": [
+      "ยอดนิยม 2026",
+      "24HDX",
+      "พากย์ไทย",
+      "6.5⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/NYRmqfxTS7E",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/qT1-FwH_u0ADD"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103038",
+    "postId": "103038",
+    "originalUrl": "https://24-hd.io/runner-2026/"
+  },
+  {
+    "titleTh": "เดอะ สตรอม The Storm (2026)",
+    "titleEn": "เดอะ สตรอม The Storm (2026)",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%AA%E0%B8%95%E0%B8%A3%E0%B8%AD%E0%B8%A1-The-Storm-2026-e1792512534896.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%AA%E0%B8%95%E0%B8%A3%E0%B8%AD%E0%B8%A1-The-Storm-2026-e1792512534896.png",
+    "videoUrl": "https://weplayhls.xyz/embed/Hn_1OY-nOZOT5",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ เดอะ สตรอม The Storm เมื่อพายุพัดกระหน่ำจนทำให้เพื่อนเก่าสมัยมหาวิทยาลัยติดอยู่ที่รีสอร์ตหรู",
+    "rating": 5.2,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "5.2⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/Zfb-62tjT_Y",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/Hn_1OY-nOZOT5"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103040",
+    "postId": "103040",
+    "originalUrl": "https://24-hd.io/the-storm-2026/"
+  },
+  {
+    "titleTh": "Norm The Tale of Norm MacDonald (2026) นอร์ม เรื่องเล่าของนอร์ม แม็คโดนัลด์",
+    "titleEn": "Norm The Tale of Norm MacDonald (2026) นอร์ม เรื่องเล่าของนอร์ม แม็คโดนัลด์",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/10/Norm-The-Tale-of-Norm-MacDonald-2026-%E0%B8%99%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A1-%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A5%E0%B9%88%E0%B8%B2%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%99%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A1-%E0%B9%81%E0%B8%A1%E0%B9%87%E0%B8%84%E0%B9%82%E0%B8%94%E0%B8%99%E0%B8%B1%E0%B8%A5%E0%B8%94%E0%B9%8C-e1792512652124.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/Norm-The-Tale-of-Norm-MacDonald-2026-%E0%B8%99%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A1-%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A5%E0%B9%88%E0%B8%B2%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%99%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A1-%E0%B9%81%E0%B8%A1%E0%B9%87%E0%B8%84%E0%B9%82%E0%B8%94%E0%B8%99%E0%B8%B1%E0%B8%A5%E0%B8%94%E0%B9%8C-e1792512652124.png",
+    "videoUrl": "https://weplayhls.xyz/embed/mV3_vvG0n-Ixj",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Norm The Tale of Norm MacDonald (2026) นอร์ม เรื่องเล่าของนอร์ม แม็คโดนัลด์ สารคดีของ Judd Apatow เกี่ยวกับ Norm Macdonald ใช้ฟุตเทจจากคลังภาพ",
+    "rating": 8.0,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "8.0⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/dIBNCBAzBos",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/mV3_vvG0n-Ixj"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103042",
+    "postId": "103042",
+    "originalUrl": "https://24-hd.io/norm-the-tale-of-norm-macdonald-2026/"
+  },
+  {
+    "titleTh": "ดัท ดอท Dutdot (2026)",
+    "titleEn": "ดัท ดอท Dutdot (2026)",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B8%94%E0%B8%B1%E0%B8%97-%E0%B8%94%E0%B8%AD%E0%B8%97-Dutdot-2026-e1792512617308.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B8%94%E0%B8%B1%E0%B8%97-%E0%B8%94%E0%B8%AD%E0%B8%97-Dutdot-2026-e1792512617308.png",
+    "videoUrl": "https://weplayhls.xyz/embed/6y-CygJ1_3dtX",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Dutdot รักแรกพบและความหลงใหล: เธอตกหลุมรักช่างสักของเธออย่างรวดเร็ว นำพาเธอไปสู่การเดินทางอันน่าตื่นเต้นของความรักครั้งแรก ความใกล้ชิด",
+    "rating": 4.0,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "4.0⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/v6feiF3iEZA",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/6y-CygJ1_3dtX"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103043",
+    "postId": "103043",
+    "originalUrl": "https://24-hd.io/dutdot-2026/"
+  },
+  {
+    "titleTh": "เทนซิง Tenzing (2026)",
+    "titleEn": "เทนซิง Tenzing (2026)",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%97%E0%B8%99%E0%B8%8B%E0%B8%B4%E0%B8%87-Tenzing-2026-e1792416129885.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%97%E0%B8%99%E0%B8%8B%E0%B8%B4%E0%B8%87-Tenzing-2026-e1792416129885.png",
+    "videoUrl": "https://weplayhls.xyz/embed/YN_JPntJfX-NB",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ เทนซิง Tenzing “เทนซิง” สร้างจากเรื่องจริง เล่าเรื่องราวที่ไม่ค่อยมีใครรู้จักของเทนซิง นอร์เกย์ นักปีนเขาชาวหิมาลัยผู้มากความสามารถ",
+    "rating": 7.7,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.7⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/KkYCY5YR12U",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/YN_JPntJfX-NB"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102961",
+    "postId": "102961",
+    "originalUrl": "https://24-hd.io/tenzing-2026/"
+  },
+  {
+    "titleTh": "Digger (2026) ดิกเกอร์",
+    "titleEn": "Digger (2026) ดิกเกอร์",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/10/Digger-2026-%E0%B8%94%E0%B8%B4%E0%B8%81%E0%B9%80%E0%B8%81%E0%B8%AD%E0%B8%A3%E0%B9%8C-e1792418346454.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/Digger-2026-%E0%B8%94%E0%B8%B4%E0%B8%81%E0%B9%80%E0%B8%81%E0%B8%AD%E0%B8%A3%E0%B9%8C-e1792418346454.png",
+    "videoUrl": "https://weplayhls.xyz/embed/G-1yYG_TRWsnX",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Digger (2026) ดิกเกอร์ ชายผู้ทรงอำนาจที่สุดในโลกเริ่มภารกิจสุดกำลังเพื่อพิสูจน์ว่าตนเองคือผู้กอบกู้มวลมนุษยชาติ",
+    "rating": 7.7,
+    "genres": [
+      "ยอดนิยม 2026",
+      "24HDX",
+      "พากย์ไทย",
+      "7.7⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/job8V254NAE",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/G-1yYG_TRWsnX"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102957",
+    "postId": "102957",
+    "originalUrl": "https://24-hd.io/digger-2026/"
+  },
+  {
+    "titleTh": "The Last Mecha Tempest (2026) เทมเพสต์ หุ่นรบสุดท้าย",
+    "titleEn": "The Last Mecha Tempest (2026) เทมเพสต์ หุ่นรบสุดท้าย",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/10/The-Last-Mecha-Tempest-2026-%E0%B9%80%E0%B8%97%E0%B8%A1%E0%B9%80%E0%B8%9E%E0%B8%AA%E0%B8%95%E0%B9%8C-%E0%B8%AB%E0%B8%B8%E0%B9%88%E0%B8%99%E0%B8%A3%E0%B8%9A%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B8%97%E0%B9%89%E0%B8%B2%E0%B8%A2-e1792418521387.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/The-Last-Mecha-Tempest-2026-%E0%B9%80%E0%B8%97%E0%B8%A1%E0%B9%80%E0%B8%9E%E0%B8%AA%E0%B8%95%E0%B9%8C-%E0%B8%AB%E0%B8%B8%E0%B9%88%E0%B8%99%E0%B8%A3%E0%B8%9A%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B8%97%E0%B9%89%E0%B8%B2%E0%B8%A2-e1792418521387.png",
+    "videoUrl": "https://weplayhls.xyz/embed/YzX_1hq-Jxnoy",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ The Last Mecha Tempest (2026) เทมเพสต์ หุ่นรบสุดท้าย เป็นภาพยนตร์ดราม่าไซไฟสุดเข้มข้นที่เล่าเรื่องราวของโคลท์ ธอร์น",
+    "rating": 6.8,
+    "genres": [
+      "ยอดนิยม 2026",
+      "24HDX",
+      "พากย์ไทย",
+      "6.8⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/aAqTsAFZeL0",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/YzX_1hq-Jxnoy"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102955",
+    "postId": "102955",
+    "originalUrl": "https://24-hd.io/the-last-mecha-tempest-2026/"
+  },
+  {
+    "titleTh": "Definitely Not The Dragon God (2026) ปริศนาสายเลือดมังกร",
+    "titleEn": "Definitely Not The Dragon God (2026) ปริศนาสายเลือดมังกร",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/10/Definitely-Not-The-Dragon-God-2026-%E0%B8%9B%E0%B8%A3%E0%B8%B4%E0%B8%A8%E0%B8%99%E0%B8%B2%E0%B8%AA%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%A5%E0%B8%B7%E0%B8%AD%E0%B8%94%E0%B8%A1%E0%B8%B1%E0%B8%87%E0%B8%81%E0%B8%A3-e1792418586311.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/Definitely-Not-The-Dragon-God-2026-%E0%B8%9B%E0%B8%A3%E0%B8%B4%E0%B8%A8%E0%B8%99%E0%B8%B2%E0%B8%AA%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%A5%E0%B8%B7%E0%B8%AD%E0%B8%94%E0%B8%A1%E0%B8%B1%E0%B8%87%E0%B8%81%E0%B8%A3-e1792418586311.png",
+    "videoUrl": "https://weplayhls.xyz/embed/vR-z7_Za2k6Rl",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Definitely Not The Dragon God (2026) ปริศนาสายเลือดมังกร อาริสใช้ชีวิตเป็นผู้รับใช้ที่ต่ำต้อยที่สุดของสถาบัน",
+    "rating": 7.1,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.1⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/LuPcqhNQQnQ",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/vR-z7_Za2k6Rl"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102959",
+    "postId": "102959",
+    "originalUrl": "https://24-hd.io/definitely-not-the-dragon-god-2026/"
+  },
+  {
+    "titleTh": "The Weak Ice Wolf Girl Who Became Dragon Queen (2026) ราชินีหมาป่าน้ำแข็ง",
+    "titleEn": "The Weak Ice Wolf Girl Who Became Dragon Queen (2026) ราชินีหมาป่าน้ำแข็ง",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/10/The-Weak-Ice-Wolf-Girl-Who-Became-Dragon-Queen-2026-%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%B4%E0%B8%99%E0%B8%B5%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%9B%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B9%81%E0%B8%82%E0%B9%87%E0%B8%87-e1792418622218.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/The-Weak-Ice-Wolf-Girl-Who-Became-Dragon-Queen-2026-%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%B4%E0%B8%99%E0%B8%B5%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%9B%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B9%81%E0%B8%82%E0%B9%87%E0%B8%87-e1792418622218.png",
+    "videoUrl": "https://weplayhls.xyz/embed/l_w-f1A64O3Rv",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ The Weak Ice Wolf Girl Who Became Dragon Queen (2026) ราชินีหมาป่าน้ำแข็ง หลังจากที่เผ่าหมาป่ากำจัดเผ่ามังกรและเข้ายึดครองอาณาจักรได้แล้ว",
+    "rating": 7.5,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.5⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/dAuCWhqe0cg",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/l_w-f1A64O3Rv"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102965",
+    "postId": "102965",
+    "originalUrl": "https://24-hd.io/the-weak-ice-wolf-girl-who-became-dragon-queen-2026/"
+  },
+  {
+    "titleTh": "The Boss Who Lost His Shield (2026) วันที่เขา เสียเธอไป",
+    "titleEn": "The Boss Who Lost His Shield (2026) วันที่เขา เสียเธอไป",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/10/The-Boss-Who-Lost-His-Shield-2026-%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%80%E0%B8%82%E0%B8%B2-%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B8%A2%E0%B9%80%E0%B8%98%E0%B8%AD%E0%B9%84%E0%B8%9B-e1792418661933.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/The-Boss-Who-Lost-His-Shield-2026-%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%80%E0%B8%82%E0%B8%B2-%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B8%A2%E0%B9%80%E0%B8%98%E0%B8%AD%E0%B9%84%E0%B8%9B-e1792418661933.png",
+    "videoUrl": "https://weplayhls.xyz/embed/iHa-u2A0a_9Us",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ The Boss Who Lost His Shield (2026) วันที่เขา เสียเธอไป",
+    "rating": 7.4,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.4⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/yCJe876yimM",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/iHa-u2A0a_9Us"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102967",
+    "postId": "102967",
+    "originalUrl": "https://24-hd.io/the-boss-who-lost-his-shield-2026/"
+  },
+  {
+    "titleTh": "The Mortal I Married Made Heaven Bow (2026) สามีมนุษย์ ผู้ทำสวรรค์สยบ",
+    "titleEn": "The Mortal I Married Made Heaven Bow (2026) สามีมนุษย์ ผู้ทำสวรรค์สยบ",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/10/The-Mortal-I-Married-Made-Heaven-Bow-2026-%E0%B8%AA%E0%B8%B2%E0%B8%A1%E0%B8%B5%E0%B8%A1%E0%B8%99%E0%B8%B8%E0%B8%A9%E0%B8%A2%E0%B9%8C-%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%97%E0%B8%B3%E0%B8%AA%E0%B8%A7%E0%B8%A3%E0%B8%A3%E0%B8%84%E0%B9%8C%E0%B8%AA%E0%B8%A2%E0%B8%9A-e1792418698292.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/The-Mortal-I-Married-Made-Heaven-Bow-2026-%E0%B8%AA%E0%B8%B2%E0%B8%A1%E0%B8%B5%E0%B8%A1%E0%B8%99%E0%B8%B8%E0%B8%A9%E0%B8%A2%E0%B9%8C-%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%97%E0%B8%B3%E0%B8%AA%E0%B8%A7%E0%B8%A3%E0%B8%A3%E0%B8%84%E0%B9%8C%E0%B8%AA%E0%B8%A2%E0%B8%9A-e1792418698292.png",
+    "videoUrl": "https://weplayhls.xyz/embed/X-2OXv_WHh3YY",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ The Mortal I Married Made Heaven Bow (2026) สามีมนุษย์ ผู้ทำสวรรค์สยบ",
+    "rating": 7.3,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.3⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/08wDLfYznbc",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/X-2OXv_WHh3YY"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102969",
+    "postId": "102969",
+    "originalUrl": "https://24-hd.io/the-mortal-i-married-made-heaven-bow-2026/"
+  },
+  {
+    "titleTh": "I Am the Hidden Boss (2026) นักสู้กู้สังเวียน",
+    "titleEn": "I Am the Hidden Boss (2026) นักสู้กู้สังเวียน",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/10/I-Am-the-Hidden-Boss-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%AA%E0%B8%B9%E0%B9%89%E0%B8%81%E0%B8%B9%E0%B9%89%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%A7%E0%B8%B5%E0%B8%A2%E0%B8%99-e1792418738755.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/I-Am-the-Hidden-Boss-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%AA%E0%B8%B9%E0%B9%89%E0%B8%81%E0%B8%B9%E0%B9%89%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%A7%E0%B8%B5%E0%B8%A2%E0%B8%99-e1792418738755.png",
+    "videoUrl": "https://weplayhls.xyz/embed/B-B84sC_cUT7i",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ I Am the Hidden Boss (2026) นักสู้กู้สังเวียน การเปิดเผยและการแก้แค้น: เพ็กกี้ปล่อยให้ตัวร้ายเผยความโหดร้ายและความเย่อหยิ่งของตนเองออกมาอย่างเงียบๆ",
+    "rating": 7.2,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.2⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/OtGOXyqh4L4",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/B-B84sC_cUT7i"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102971",
+    "postId": "102971",
+    "originalUrl": "https://24-hd.io/i-am-the-hidden-boss-2026/"
+  },
+  {
+    "titleTh": "street fighter 2026 สตรีทไฟท์เตอร์",
+    "titleEn": "street fighter 2026 สตรีทไฟท์เตอร์",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/10/street-fighter-2026-%E0%B8%AA%E0%B8%95%E0%B8%A3%E0%B8%B5%E0%B8%97%E0%B9%84%E0%B8%9F%E0%B8%97%E0%B9%8C%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C-e1792420026234.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/street-fighter-2026-%E0%B8%AA%E0%B8%95%E0%B8%A3%E0%B8%B5%E0%B8%97%E0%B9%84%E0%B8%9F%E0%B8%97%E0%B9%8C%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C-e1792420026234.png",
+    "videoUrl": "https://weplayhls.xyz/embed/X1bKg_O-afrtI",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ street fighter 2026 สตรีทไฟท์เตอร์ ริวและเคน สองนักสู้จาก Street Fighter กลับมาพบกันอีกครั้งเมื่อชุนลี่ชักชวนพวกเขาเข้าร่วมการแข่งขัน World Warrior",
+    "rating": 6.0,
+    "genres": [
+      "ยอดนิยม 2026",
+      "24HDX",
+      "พากย์ไทย",
+      "6.0⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/U6sbm1OaJb8",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/X1bKg_O-afrtI"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-103010",
+    "postId": "103010",
+    "originalUrl": "https://24-hd.io/street-fighter-2026/"
+  },
+  {
+    "titleTh": "Madam Commander The Captain Surrenders (2026) ผู้การหญิง กัปตันขอยอมแพ้",
+    "titleEn": "Madam Commander The Captain Surrenders (2026) ผู้การหญิง กัปตันขอยอมแพ้",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/10/Madam-Commander-The-Captain-Surrenders-2026-%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AB%E0%B8%8D%E0%B8%B4%E0%B8%87-%E0%B8%81%E0%B8%B1%E0%B8%9B%E0%B8%95%E0%B8%B1%E0%B8%99%E0%B8%82%E0%B8%AD%E0%B8%A2%E0%B8%AD%E0%B8%A1%E0%B9%81%E0%B8%9E%E0%B9%89-e1792418779804.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/Madam-Commander-The-Captain-Surrenders-2026-%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AB%E0%B8%8D%E0%B8%B4%E0%B8%87-%E0%B8%81%E0%B8%B1%E0%B8%9B%E0%B8%95%E0%B8%B1%E0%B8%99%E0%B8%82%E0%B8%AD%E0%B8%A2%E0%B8%AD%E0%B8%A1%E0%B9%81%E0%B8%9E%E0%B9%89-e1792418779804.png",
+    "videoUrl": "https://weplayhls.xyz/embed/n5-tDI_2UQjhO",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Madam Commander The Captain Surrenders (2026) ผู้การหญิง กัปตันขอยอมแพ้ เฟลลา อดีตนักบินกองทัพอากาศ",
+    "rating": 7.2,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.2⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/kJ4gqou6NZo",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/n5-tDI_2UQjhO"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102973",
+    "postId": "102973",
+    "originalUrl": "https://24-hd.io/madam-commander-the-captain-surrenders-2026/"
+  },
+  {
+    "titleTh": "Our Linked Senses (2026) สัมผัสเชื่อมสองเรา",
+    "titleEn": "Our Linked Senses (2026) สัมผัสเชื่อมสองเรา",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/10/Our-Linked-Senses-2026-%E0%B8%AA%E0%B8%B1%E0%B8%A1%E0%B8%9C%E0%B8%B1%E0%B8%AA%E0%B9%80%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A1%E0%B8%AA%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B2-e1792418812219.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/Our-Linked-Senses-2026-%E0%B8%AA%E0%B8%B1%E0%B8%A1%E0%B8%9C%E0%B8%B1%E0%B8%AA%E0%B9%80%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A1%E0%B8%AA%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B2-e1792418812219.png",
+    "videoUrl": "https://weplayhls.xyz/embed/jOmUlZ_P-JUyi",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Our Linked Senses (2026) สัมผัสเชื่อมสองเรา จาก Focus Features และ Working Title สู่ภาพยนตร์ที่น่าหลงใหลซึ่งดัดแปลงมาจากนวนิยายเรื่อง Sense and",
+    "rating": 7.1,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.1⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/e3VCRfsbjDM",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/jOmUlZ_P-JUyi"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102975",
+    "postId": "102975",
+    "originalUrl": "https://24-hd.io/our-linked-senses-2026/"
+  },
+  {
+    "titleTh": "The Zero Talent Nanny Raised Beast Kings (2026) สู้สุดใจเพื่ออสูรน้อยทั้งห้า",
+    "titleEn": "The Zero Talent Nanny Raised Beast Kings (2026) สู้สุดใจเพื่ออสูรน้อยทั้งห้า",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/10/The-Zero-Talent-Nanny-Raised-Beast-Kings-2026-%E0%B8%AA%E0%B8%B9%E0%B9%89%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B9%83%E0%B8%88%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%AD%E0%B8%AA%E0%B8%B9%E0%B8%A3%E0%B8%99%E0%B9%89%E0%B8%AD%E0%B8%A2%E0%B8%97%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B8%AB%E0%B9%89%E0%B8%B2-e1792170831863.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/The-Zero-Talent-Nanny-Raised-Beast-Kings-2026-%E0%B8%AA%E0%B8%B9%E0%B9%89%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B9%83%E0%B8%88%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%AD%E0%B8%AA%E0%B8%B9%E0%B8%A3%E0%B8%99%E0%B9%89%E0%B8%AD%E0%B8%A2%E0%B8%97%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B8%AB%E0%B9%89%E0%B8%B2-e1792170831863.png",
+    "videoUrl": "https://weplayhls.xyz/embed/D-g_aT3NhIF7n",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ The Zero Talent Nanny Raised Beast Kings สู้สุดใจเพื่ออสูรน้อยทั้งห้า เรื่องย่อ: เรื่องราวติดตามชีวิตของมีอา ฮาร์เปอร์",
+    "rating": 7.5,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.5⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/dNw0owVJOcI",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/D-g_aT3NhIF7n"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102925",
+    "postId": "102925",
+    "originalUrl": "https://24-hd.io/the-zero-talent-nanny-raised-beast-kings/"
+  },
+  {
+    "titleTh": "The Charming Beast Tamer (2026) นักฝึกอสูรเสน่ห์ล้น",
+    "titleEn": "The Charming Beast Tamer (2026) นักฝึกอสูรเสน่ห์ล้น",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/10/The-Charming-Beast-Tamer-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%9D%E0%B8%B6%E0%B8%81%E0%B8%AD%E0%B8%AA%E0%B8%B9%E0%B8%A3%E0%B9%80%E0%B8%AA%E0%B8%99%E0%B9%88%E0%B8%AB%E0%B9%8C%E0%B8%A5%E0%B9%89%E0%B8%99-e1792170773297.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/The-Charming-Beast-Tamer-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%9D%E0%B8%B6%E0%B8%81%E0%B8%AD%E0%B8%AA%E0%B8%B9%E0%B8%A3%E0%B9%80%E0%B8%AA%E0%B8%99%E0%B9%88%E0%B8%AB%E0%B9%8C%E0%B8%A5%E0%B9%89%E0%B8%99-e1792170773297.png",
+    "videoUrl": "https://weplayhls.xyz/embed/nbOpR_DI1-P2d",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ The Charming Beast Tamer นักฝึกอสูรเสน่ห์ล้น เรื่องย่อ: เรน นักฝึกสัตว์อสูร ถูกขับออกจากกลุ่มของเหล่าฮีโร่ เพราะพวกเขาเห็นว่าทักษะของเขาอ่อนแอ",
+    "rating": 7.4,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.4⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/hPmO5vPMC8M",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/nbOpR_DI1-P2d"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102924",
+    "postId": "102924",
+    "originalUrl": "https://24-hd.io/the-charming-beast-tamer-2026/"
+  },
+  {
+    "titleTh": "บัดดี้ Buddy (2026)",
+    "titleEn": "บัดดี้ Buddy (2026)",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B8%9A%E0%B8%B1%E0%B8%94%E0%B8%94%E0%B8%B5%E0%B9%89-Buddy-2026-e1792170716717.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B8%9A%E0%B8%B1%E0%B8%94%E0%B8%94%E0%B8%B5%E0%B9%89-Buddy-2026-e1792170716717.png",
+    "videoUrl": "https://weplayhls.xyz/embed/XDVqN_eJIx-hs",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ บัดดี้ Buddy เด็กหญิงผู้กล้าหาญและเพื่อนๆ ของเธอต้องหนีออกจากรายการโทรทัศน์สำหรับเด็กรายการหนึ่ง",
+    "rating": 7.2,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.2⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/i4wFMteQwWY",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/XDVqN_eJIx-hs"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102923",
+    "postId": "102923",
+    "originalUrl": "https://24-hd.io/buddy-2026/"
+  },
+  {
+    "titleTh": "Khlung (2026) คลึง ( )",
+    "titleEn": "Khlung (2026) คลึง ตอนที่ 1-8 (เต็มเรื่อง)",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-107718.jpg",
+    "backdrop": "images/clean_posters/wow-107718.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/1d531eb762dee09ce7afd8f29b787c28",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ไทย Khlung (2026) คลึง นางเอกหญิงสาวที่พยายามใช้ชีวิตต่อหลังสูญเสียครอบครัวต้องกลับมาเผชิญหน้ากับตงหยางชายผู้เชื่อมโยงกับเหตุการณ์ใน",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ละครไทย",
+      "ละครไทย ย้อนหลัง",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 8 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/1d531eb762dee09ce7afd8f29b787c28",
+      "2": "https://getplay-cdn.com/embed/b428d6f61bcf78075d6fca14731536ac",
+      "3": "https://getplay-cdn.com/embed/7fc8eb73ea2ec1e5eb52e889a9a3d225",
+      "4": "https://getplay-cdn.com/embed/8afa5b015e911bbc50e557b02a0a8221",
+      "5": "https://getplay-cdn.com/embed/783da2aef0303687ac66a0934810d17b",
+      "6": "https://getplay-cdn.com/embed/d45732288b9e1f0d62c21d2feb697d7b",
+      "7": "https://getplay-cdn.com/embed/cb451a1cdbda0944f006e087ea82d69f",
+      "8": "https://getplay-cdn.com/embed/9eccbe4288281fce9fc5dd0f81acbc85"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-107718",
+    "postId": "107718",
+    "originalUrl": "https://wow-drama.com/khlung-2026/"
+  },
+  {
+    "titleTh": "VisionQuest วิกฤตวิชั่น (2026)",
+    "titleEn": "VisionQuest วิกฤตวิชั่น (2026) พากย์ไทย EP.1-8",
+    "year": 2026,
+    "poster": "images/clean_posters/gs-134058.jpg",
+    "backdrop": "images/clean_posters/gs-134058.jpg",
+    "videoUrl": "https://torbo007.com/embed/ca1d6ee9488c56827c7d4f17b7027dcd",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ-วิกฤตวิชั่น👥🖤\r\n เรื่องราวหลังจากได้รับการประกอบร่างขึ้นมาใหม่ วิชั่น หรือ ไวต์วิชั่น (White Vision) ต้องใช้ชีวิตหลบซ่อนจากผู้ที่ต้องการจับตัวเขาไปเป็นอาวุธ ท่ามกลางความทรงจำที่ยังหลงเหลืออยู่ เขาพยายามค้นหาคำตอบว่าตัวเองเป็นใคร และควรมีชีวิตอยู่ต่อไปเพื่อจุดประสงค์ใด วิชั่นจึงหันไปสำรวจระบบปัญญาประดิษฐ์ที่ฝังอยู่ภายในตัวเอง ไม่ว่าจะเป็น F.R.I.D.A.Y., E.D.I.T.H. และ J.A.R.V.I.S. รวมถึงอัลตรอน (Ultron) ศัตรูเก่าที่เต็มไปด้วยความอันตราย แต่ชีวิตที่เคยสงบกลับพังทลาย เมื่อมีค่าหัวถูกตั้งขึ้นเพื่อตามล่าตัวเขา วิชั่นจึงต้องหลบหนีไปพร้อมกับโทมัส เชพเพิร์ด (Thomas Shepherd) เด็กหนุ่มปริศนาที่อาจเกี่ยวข้องกับทอมมี่ ลูกชายของเขาในอดีต ระหว่างการเดินทาง วิชั่นต้องเผชิญหน้ากับความจริงเกี่ยวกับตัวตนของตัวเอง พร้อมต่อสู้กับอิทธิพลของอัลตรอนที่อาจเปลี่ยนแปลงความคิดและการตัดสินใจของเขาไปตลอดกาล การเดินทางครั้งนี้จึงไม่ใช่เพียงการเอาชีวิตรอดจากผู้ไล่ล่า แต่เป็นการค้นหาความหมายของการมีชีวิต ความทรงจำ และความเป็นมนุษย์ ท่ามกลางปริศนาที่อาจเชื่อมโยงเขากับครอบครัวที่สูญเสียไป วิชั่นจะสามารถค้นพบตัวตนที่แท้จริงของตัวเองได้หรือไม่ ต้องติดตามในซีรี่ย์ซูเปอร์ฮีโร่จาก Marvel\r\n",
+    "rating": 8.8,
+    "genres": [
+      "ดูซีรี่ย์พากย์ไทย",
+      "ซีรีส์แนะนำใหม่ 2026",
+      "พากย์ไทย"
+    ],
+    "duration": "ซีรีส์ 8 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "GOSERIES4K",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8"
+    ],
+    "episodeUrls": {
+      "1": "https://torbo007.com/embed/ca1d6ee9488c56827c7d4f17b7027dcd",
+      "2": "https://torbo007.com/embed/9cb1ebdb19e7c18c02645aad26bad93d",
+      "3": "https://torbo007.com/embed/2005d31f5ab5a0efd0f16a2c5869b7ae",
+      "4": "https://torbo007.com/embed/b8a34314c9efbc8a5acab5f9ac5eba73",
+      "5": "https://torbo007.com/embed/079ef5d998ac182f648e42f30a96948c",
+      "6": "https://torbo007.com/embed/7cf7550bca4b2b7325e0b97b1ec4a49d",
+      "7": "https://torbo007.com/embed/0a1a8042fef0dd7a3cc6af8c6e2d0ac3",
+      "8": "https://torbo007.com/embed/11bc7540cfc9e3dc1d892c902c558e28"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "gs-134058",
+    "postId": "134058",
+    "originalUrl": "https://goseries4k.com/visionquest/"
+  },
+  {
+    "titleTh": "Onslaught แม่คลั่ง ล้างหน่วยนรก (2026)",
+    "titleEn": "Onslaught แม่คลั่ง ล้างหน่วยนรก (2026)",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/10/Onslaught-%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B9%88%E0%B8%87-%E0%B8%A5%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%AB%E0%B8%99%E0%B9%88%E0%B8%A7%E0%B8%A2%E0%B8%99%E0%B8%A3%E0%B8%81-2026-e1792091985902.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/Onslaught-%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B9%88%E0%B8%87-%E0%B8%A5%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%AB%E0%B8%99%E0%B9%88%E0%B8%A7%E0%B8%A2%E0%B8%99%E0%B8%A3%E0%B8%81-2026-e1792091985902.png",
+    "videoUrl": "https://weplayhls.xyz/embed/Zi-8kTnX8J_h3",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Onslaught แม่คลั่ง ล้างหน่วยนรก เมื่อหน่วยทหารสุดยอดที่ได้รับการดัดแปลงพันธุกรรมหลุดออกมาอาละวาดในทะเลทราย",
+    "rating": 5.4,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "5.4⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/L24CYVpQ-LI",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/Zi-8kTnX8J_h3"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102871",
+    "postId": "102871",
+    "originalUrl": "https://24-hd.io/onslaught-2026/"
+  },
+  {
+    "titleTh": "แฟนสาวเฮนไทของฉัน My Hentai Girlfriend (2026)",
+    "titleEn": "แฟนสาวเฮนไทของฉัน My Hentai Girlfriend (2026)",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B9%81%E0%B8%9F%E0%B8%99%E0%B8%AA%E0%B8%B2%E0%B8%A7%E0%B9%80%E0%B8%AE%E0%B8%99%E0%B9%84%E0%B8%97%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%89%E0%B8%B1%E0%B8%99-My-Hentai-Girlfriend-2026-e1792092170140.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B9%81%E0%B8%9F%E0%B8%99%E0%B8%AA%E0%B8%B2%E0%B8%A7%E0%B9%80%E0%B8%AE%E0%B8%99%E0%B9%84%E0%B8%97%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%89%E0%B8%B1%E0%B8%99-My-Hentai-Girlfriend-2026-e1792092170140.png",
+    "videoUrl": "https://weplayhls.xyz/embed/xHY-LO_ZzeFG1",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ แฟนสาวเฮนไทของฉัน My Hentai Girlfriend  อากิระ ทาคามูระ คือคอสเพลเยอร์สาวสุดเย้ายวนที่เข้ามาแทรกกลางระหว่างพวกเขา",
+    "rating": 4.3,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "4.3⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/H1UC2_MHXl0",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/xHY-LO_ZzeFG1"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102870",
+    "postId": "102870",
+    "originalUrl": "https://24-hd.io/my-hentai-girlfriend-2026/"
+  },
+  {
+    "titleTh": "Renegade Immortal Slaying the Blood Progenitor (2026) ฝืนลิขิตฟ้าข้าขอเป็นเซียน เดอะมูฟวี่ ศึกสังหารเซียน",
+    "titleEn": "Renegade Immortal Slaying the Blood Progenitor (2026) ฝืนลิขิตฟ้าข้าขอเป็นเซียน เดอะมูฟวี่ ศึกสังหารเซียน",
+    "year": 2026,
+    "poster": "https://24-hd.io/wp-content/uploads/2026/10/Renegade-Immortal-Slaying-the-Blood-Progenitor-2026-%E0%B8%9D%E0%B8%B7%E0%B8%99%E0%B8%A5%E0%B8%B4%E0%B8%82%E0%B8%B4%E0%B8%95%E0%B8%9F%E0%B9%89%E0%B8%B2%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%82%E0%B8%AD%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B9%80%E0%B8%8B%E0%B8%B5%E0%B8%A2%E0%B8%99-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88-%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%8B%E0%B8%B5%E0%B8%A2%E0%B8%99-e1792092140212.png",
+    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/Renegade-Immortal-Slaying-the-Blood-Progenitor-2026-%E0%B8%9D%E0%B8%B7%E0%B8%99%E0%B8%A5%E0%B8%B4%E0%B8%82%E0%B8%B4%E0%B8%95%E0%B8%9F%E0%B9%89%E0%B8%B2%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%82%E0%B8%AD%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B9%80%E0%B8%8B%E0%B8%B5%E0%B8%A2%E0%B8%99-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88-%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%8B%E0%B8%B5%E0%B8%A2%E0%B8%99-e1792092140212.png",
+    "videoUrl": "https://weplayhls.xyz/embed/FXqs-4jy_xO8F",
+    "sourceType": "embed",
+    "description": "เรื่องย่อ Renegade Immortal Slaying the Blood Progenitor (2026) ฝืนลิขิตฟ้าข้าขอเป็นเซียน เดอะมูฟวี่ ศึกสังหารเซียน ความขัดแย้ง: หวังหลิน ตัวเอกของเรื่อง",
+    "rating": 7.2,
+    "genres": [
+      "24HDX",
+      "พากย์ไทย",
+      "7.2⭐",
+      "หนังปี 2026"
+    ],
+    "duration": "ภาพยนตร์",
+    "trailerUrl": "https://www.youtube.com/embed/HM2gbOnFNfw",
+    "cast": [],
+    "source": "24HDX",
+    "episodes": [
+      "เต็มเรื่อง"
+    ],
+    "episodeUrls": {
+      "1": "https://weplayhls.xyz/embed/FXqs-4jy_xO8F"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "24hdx-102839",
+    "postId": "102839",
+    "originalUrl": "https://24-hd.io/renegade-immortal-slaying-the-blood-progenitor-2026/"
+  },
+  {
     "titleTh": "Ray Gunn (2026) เรย์ กันน์",
     "titleEn": "Ray Gunn (2026) เรย์ กันน์",
     "year": 2026,
@@ -357,52 +3462,6 @@ window.movies = [
     "id": "gs-134824",
     "postId": "134824",
     "originalUrl": "https://goseries4k.com/dead-end-job/"
-  },
-  {
-    "titleTh": "Lupin จอมโจรลูแปง ซีซั่น 4 (2026)",
-    "titleEn": "Lupin จอมโจรลูแปง ซีซั่น 4 (2026) พากย์ไทย EP.1-8",
-    "year": 2026,
-    "poster": "images/clean_posters/gs-134644.jpg",
-    "backdrop": "images/clean_posters/gs-134644.jpg",
-    "videoUrl": "https://torbo007.com/embed/ba9606ab8c344ba308f8ce508dcc044a",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ-จอมโจรลูแปง ซีซั่น 4\r\n เป็นอีกหนึ่งเรื่องราวต่อซีซั่นแรก พร้อมการบอกเล่าเรื่องราวของ อัสซาน ดิออป ผู้มีชีวิตอยู่ในคุกมานานนับ 4 ปี จนกระทั่งมีการพ้นโทษ และการตั้งใจกลับมาเริ่มต้นชีวิตครั้งใหม่ อย่างสงบสุขพร้อมหน้ากับครอบครัว ในเมื่อการปรากฎตัวสของเขาเอง กลับเป็นการลอกเลียนแบบแผนการใชีชีวิตอย่างเงียบๆ แต่ต้องพังลงไปเมื่อกลุ่มคนที่ป้นอสชญกรลอกเลียนแบบ พร้อมการก่อเหตุปล้นโดยใช้สไตล์ และกลโกงถอกแบบมาจาก อาร์แซน ลูแปง จนทำให้ทุกอย่างกลางเป็นอัสซานถูกป้ายยาความผิดพลาดในครั้งนี้ กลับต้องตกเป็นเป้าหมายที่ต้องสงสัยอีกครั้ง และนี่เองกลับเป็นการกลับมาทวงคืนความยุติธรรมของเขาอีกครั้ง และพร้อมก้าวเข้ามาสู่วงการจอมโจรสุภาพบุรุษอีกครั้ง เพื่อการออกตามล่าและงัดเหลี่ยมกับตัวลอมที่กำลังลอยนวนอยู่ในตอนนี้ พร้อมทั้งการพิสูจน์ความบริสุทธิ์ของตังเองในกรุงปารีส เพราะเหตุนี้เองเรื่องราวทั้งหมดจึงเริ่มวุ่นวายมากขึ้นเรื่อยๆ \r\n",
-    "rating": 8.8,
-    "genres": [
-      "ดูซีรี่ย์พากย์ไทย",
-      "ซีรีส์แนะนำใหม่ 2026",
-      "พากย์ไทย"
-    ],
-    "duration": "ซีรีส์ 8 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "GOSERIES4K",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8"
-    ],
-    "episodeUrls": {
-      "1": "https://torbo007.com/embed/ba9606ab8c344ba308f8ce508dcc044a",
-      "2": "https://torbo007.com/embed/bc1c441cd10b32272d66b3f18ad78e81",
-      "3": "https://torbo007.com/embed/4de8664183452006e4beda083b903cf2",
-      "4": "https://torbo007.com/embed/46376c347632e57be58ab34cda9381f2",
-      "5": "https://torbo007.com/embed/dfa0786d8c749ae34bca5a85894072bf",
-      "6": "https://torbo007.com/embed/369dd4fdd2c7c38b34e57baca333cf31",
-      "7": "https://torbo007.com/embed/ffd24188a04becb5e5f9ef2a4f2d41d8",
-      "8": "https://torbo007.com/embed/ae67104d0ac4ec1d3ed43d4cbc645ca3"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "gs-134644",
-    "postId": "134644",
-    "originalUrl": "https://goseries4k.com/lupin-4/"
   },
   {
     "titleTh": "Chor Nikal Ke Bhaga 2 (2026) ปล้นกลางสมุทร 2",
@@ -1082,39 +4141,6 @@ window.movies = [
     "id": "wow-93507",
     "postId": "93507",
     "originalUrl": "https://wow-drama.com/you-are-my-fateful-love-2026/"
-  },
-  {
-    "titleTh": "Possessed (2026) ผีเข้า",
-    "titleEn": "Possessed (2026) ผีเข้า",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/11/%E0%B8%9C%E0%B8%B5%E0%B9%80%E0%B8%82%E0%B9%89%E0%B8%B2-e1793768423200.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/11/%E0%B8%9C%E0%B8%B5%E0%B9%80%E0%B8%82%E0%B9%89%E0%B8%B2-e1793768423200.png",
-    "videoUrl": "https://weplayhls.xyz/embed/J-qCfm_UDn4ZE",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Possessed (2026) ผีเข้า นัท พยาบาลสาว กลับไปยังบ้านเกิดเพื่อดูแลแม่ที่กำลังพักฟื้น แต่เธอกลับต้องเผชิญกับคดีสุดสยองที่เกี่ยวข้องกับแม็ค",
-    "rating": 6.5,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "6.5⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/f24b_1Jrgm8",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/J-qCfm_UDn4ZE"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103495",
-    "postId": "103495",
-    "originalUrl": "https://24-hdx.net/possessed-2026/"
   },
   {
     "titleTh": "Confessions of a Shaman (2026) คำสารภาพของหมอผี",
@@ -1934,39 +4960,6 @@ window.movies = [
     "originalUrl": "https://www.24hd.today/one-last-order-2026"
   },
   {
-    "titleTh": "The Mosquito Bowl (2026) เกมเดิมพันชีวิต",
-    "titleEn": "The Mosquito Bowl (2026) เกมเดิมพันชีวิต",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/11/The-Mosquito-Bowl-2026-%E0%B9%80%E0%B8%81%E0%B8%A1%E0%B9%80%E0%B8%94%E0%B8%B4%E0%B8%A1%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%8A%E0%B8%B5%E0%B8%A7%E0%B8%B4%E0%B8%95-e1795758611544.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/11/The-Mosquito-Bowl-2026-%E0%B9%80%E0%B8%81%E0%B8%A1%E0%B9%80%E0%B8%94%E0%B8%B4%E0%B8%A1%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%8A%E0%B8%B5%E0%B8%A7%E0%B8%B4%E0%B8%95-e1795758611544.png",
-    "videoUrl": "https://weplayhls.xyz/embed/XtzUd-E_ctRGl",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ The Mosquito Bowl (2026) เกมเดิมพันชีวิต หลังเหตุการณ์เพิร์ลฮาร์เบอร์ นักฟุตบอลดาวเด่นจากวิทยาลัย 4 คนเข้าร่วมกองทัพนาวิกโยธิน",
-    "rating": 7.0,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "7.0⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/CPFkLjHfKoc",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/XtzUd-E_ctRGl"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103692",
-    "postId": "103692",
-    "originalUrl": "https://24-hdx.net/the-mosquito-bowl-2026/"
-  },
-  {
     "titleTh": "Rob Lowe The Outsider (2026) ร็อบ โลว์ คนนอก",
     "titleEn": "Rob Lowe The Outsider (2026) ร็อบ โลว์ คนนอก",
     "year": 2026,
@@ -2158,168 +5151,6 @@ window.movies = [
     "id": "24hdtoday-136740",
     "postId": "136740",
     "originalUrl": "https://www.24hd.today/the-good-lawyer-2026"
-  },
-  {
-    "titleTh": "ไร้ผู้ปกป้อง ฆาตกรรมในกาลิเซีย Unprotected Murder in Galicia (2026)",
-    "titleEn": "ไร้ผู้ปกป้อง ฆาตกรรมในกาลิเซีย Unprotected Murder in Galicia (2026)",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/11/Unprotected-Murder-in-Galicia-2026-%E0%B9%84%E0%B8%A3%E0%B9%89%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%9B%E0%B8%81%E0%B8%9B%E0%B9%89%E0%B8%AD%E0%B8%87-%E0%B8%86%E0%B8%B2%E0%B8%95%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B9%83%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A5%E0%B8%B4%E0%B9%80%E0%B8%8B%E0%B8%B5%E0%B8%A2-e1794369540794.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/11/Unprotected-Murder-in-Galicia-2026-%E0%B9%84%E0%B8%A3%E0%B9%89%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%9B%E0%B8%81%E0%B8%9B%E0%B9%89%E0%B8%AD%E0%B8%87-%E0%B8%86%E0%B8%B2%E0%B8%95%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B9%83%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A5%E0%B8%B4%E0%B9%80%E0%B8%8B%E0%B8%B5%E0%B8%A2-e1794369540794.png",
-    "videoUrl": "https://weplayhls.xyz/embed/fou-SBl_ZnJCV",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ ไร้ผู้ปกป้อง ฆาตกรรมในกาลิเซีย Unprotected Murder in Galicia  ในปี 2015 กลุ่มโจรได้ทำร้ายอิซาเบล ฟูเอนเตสจนเกือบเสียชีวิตในบ้านของเธอเอง",
-    "rating": 6.2,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "6.2⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/V7qdKH-USL8",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/fou-SBl_ZnJCV"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103611",
-    "postId": "103611",
-    "originalUrl": "https://24-hdx.net/unprotected-murder-in-galicia-2026/"
-  },
-  {
-    "titleTh": "Possible Love (2026) รักเป็นไปได้",
-    "titleEn": "Possible Love (2026) รักเป็นไปได้",
-    "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/Possible-Love-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/Possible-Love-2026.webp",
-    "videoUrl": "https://player77hdfree.xyz/embed/Jn7f_kDL-Ij4h",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ เรื่อง Possible Love (2026) รักเป็นไปได้ ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
-    "rating": 7.9,
-    "genres": [
-      "24HD.TODAY",
-      "พากย์ไทย",
-      "7.9⭐"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "24HD.TODAY",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://player77hdfree.xyz/embed/Jn7f_kDL-Ij4h"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdtoday-136645",
-    "postId": "136645",
-    "originalUrl": "https://www.24hd.today/possible-love-2026"
-  },
-  {
-    "titleTh": "Ninho Fame Ain T Worth It (2026) ดังเท่าไหร่ก็ไม่คุ้ม",
-    "titleEn": "Ninho Fame Ain T Worth It (2026) ดังเท่าไหร่ก็ไม่คุ้ม",
-    "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/Ninho-Fame-Ain-t-Worth-It-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/Ninho-Fame-Ain-t-Worth-It-2026.webp",
-    "videoUrl": "https://player77hdfree.xyz/embed/Vmh-g_aWMTWAv",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ เรื่อง Ninho Fame Ain t Worth It (2026) ดังเท่าไหร่ก็ไม่คุ้ม ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
-    "rating": 7.0,
-    "genres": [
-      "24HD.TODAY",
-      "พากย์ไทย",
-      "7.0⭐"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "24HD.TODAY",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://player77hdfree.xyz/embed/Vmh-g_aWMTWAv"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdtoday-136646",
-    "postId": "136646",
-    "originalUrl": "https://www.24hd.today/ninho-fame-ain-t-worth-it-2026"
-  },
-  {
-    "titleTh": "One Year to Live Buy a Man (2026) ซื้อผู้ชาย เพราะอยู่ได้อีกปี",
-    "titleEn": "One Year to Live Buy a Man (2026) ซื้อผู้ชาย เพราะอยู่ได้อีกปี",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/11/One-Year-to-Live-Buy-a-Man-2026-%E0%B8%8B%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%8A%E0%B8%B2%E0%B8%A2-%E0%B9%80%E0%B8%9E%E0%B8%A3%E0%B8%B2%E0%B8%B0%E0%B8%AD%E0%B8%A2%E0%B8%B9%E0%B9%88%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%AD%E0%B8%B5%E0%B8%81%E0%B8%9B%E0%B8%B5-e1793945636759.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/11/One-Year-to-Live-Buy-a-Man-2026-%E0%B8%8B%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%8A%E0%B8%B2%E0%B8%A2-%E0%B9%80%E0%B8%9E%E0%B8%A3%E0%B8%B2%E0%B8%B0%E0%B8%AD%E0%B8%A2%E0%B8%B9%E0%B9%88%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%AD%E0%B8%B5%E0%B8%81%E0%B8%9B%E0%B8%B5-e1793945636759.png",
-    "videoUrl": "https://weplayhls.xyz/embed/pOlW_mc-AD6ut",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ One Year to Live Buy a Man (2026) ซื้อผู้ชาย เพราะอยู่ได้อีกปี ยูอิ คาตาคุระ หญิงสาววัย 40 ปีผู้ระมัดระวังตัว",
-    "rating": 6.7,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "6.7⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/WH-RRKQGdJ8",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/pOlW_mc-AD6ut"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103570",
-    "postId": "103570",
-    "originalUrl": "https://24-hdx.net/one-year-to-live-buy-a-man-2026/"
-  },
-  {
-    "titleTh": "A Dog S Perfect Christmas (2026) คริสต์มาสไร้ที่ติของเจ้าตูบ",
-    "titleEn": "A Dog S Perfect Christmas (2026) คริสต์มาสไร้ที่ติของเจ้าตูบ",
-    "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/A-Dog-s-Perfect-Christmas-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/A-Dog-s-Perfect-Christmas-2026.webp",
-    "videoUrl": "https://player77hdfree.xyz/embed/i-u_84InOidLG",
-    "sourceType": "embed",
-    "description": "ดูหนังออนไลน์ เรื่อง A Dog s Perfect Christmas (2026) คริสต์มาสไร้ที่ติของเจ้าตูบ ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
-    "rating": 6.2,
-    "genres": [
-      "24HD.TODAY",
-      "พากย์ไทย",
-      "6.2⭐"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "24HD.TODAY",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://player77hdfree.xyz/embed/i-u_84InOidLG"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdtoday-136501",
-    "postId": "136501",
-    "originalUrl": "https://www.24hd.today/a-dog-s-perfect-christmas-2026"
   },
   {
     "titleTh": "My Best Friend (2026) เพื่อนรัก",
@@ -2645,71 +5476,6 @@ window.movies = [
     "id": "wow-111926",
     "postId": "111926",
     "originalUrl": "https://wow-drama.com/oxytoxin-2026/"
-  },
-  {
-    "titleTh": "The Hidden Shadows (2026) แรงเงา",
-    "titleEn": "The Hidden Shadows (2026) แรงเงา",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-110311.jpg",
-    "backdrop": "images/clean_posters/wow-110311.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/c9f6f48897638df3da1f14755fa39371",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ไทย The Hidden Shadows (2026) แรงเงา นางเอกในตอนนี้นั้นตัดสินใจสวมบทบาทมาเป็นน้องสาวฝาแฝดของตัวเองเพื่อทวงคืนความยุติธรรมให้ได้",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ละครไทย",
-      "ละครไทย ย้อนหลัง",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 17 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8",
-      "ตอนที่ 9",
-      "ตอนที่ 10",
-      "ตอนที่ 11",
-      "ตอนที่ 12",
-      "ตอนที่ 13",
-      "ตอนที่ 14",
-      "ตอนที่ 15",
-      "ตอนที่ 16",
-      "ตอนที่ 17"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/c9f6f48897638df3da1f14755fa39371",
-      "2": "https://getplay-cdn.com/embed/62cf31a761c80293aa7360beb06903a4",
-      "3": "https://getplay-cdn.com/embed/c6190887de211571dc14c622bdc9cc5c",
-      "4": "https://getplay-cdn.com/embed/08b7c089be5b048613576fa088cdd252",
-      "5": "https://getplay-cdn.com/embed/18194212304cac3004083307c715111a",
-      "6": "https://getplay-cdn.com/embed/88e8c75455e94a0797ac331da21cca5e",
-      "7": "https://getplay-cdn.com/embed/79cde8dcf9515127fe6b69e07a70a182",
-      "8": "https://getplay-cdn.com/embed/9721c807595fbeb17978089c9c91e49b",
-      "9": "https://getplay-cdn.com/embed/779c7fe1a14a8326d3e1ae9b6d825d94",
-      "10": "https://getplay-cdn.com/embed/d1357c4cf1e422bcf5898346809f0c59",
-      "11": "https://getplay-cdn.com/embed/529321c6da116ef54a7d6008e6a22bfc",
-      "12": "https://getplay-cdn.com/embed/ddad48f89d32de746850313e1daa2627",
-      "13": "https://getplay-cdn.com/embed/f9ffe39f99b60f66450356bed99a984e",
-      "14": "https://getplay-cdn.com/embed/023fa5a23d56529635a013a89b0684b7",
-      "15": "https://getplay-cdn.com/embed/85dcdf8b81bcc405ae966db0819590a6",
-      "16": "https://getplay-cdn.com/embed/7f0cb4a06e83b658d32ae371edc9ffec",
-      "17": "https://getplay-cdn.com/embed/9f8a25d9e8342e2dc4d1ff4e79dd7844"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-110311",
-    "postId": "110311",
-    "originalUrl": "https://wow-drama.com/the-hidden-shadows-2026/"
   },
   {
     "titleTh": "เลิฟรัก ฮักข้าวซอย Love @ Fifty First Bite (2026)",
@@ -3561,53 +6327,6 @@ window.movies = [
     "id": "wow-108726",
     "postId": "108726",
     "originalUrl": "https://wow-drama.com/fool-in-love-2026/"
-  },
-  {
-    "titleTh": "The Rules (2026) กฎหลังเที่ยงคืน",
-    "titleEn": "The Rules (2026) กฎหลังเที่ยงคืน",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-110779.jpg",
-    "backdrop": "images/clean_posters/wow-110779.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/9d1c37ffda3e911cb17738fdfd606e5f",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ไทย The Rules (2026) กฎหลังเที่ยงคืน นางเอกในตอนนี้นั้นพยายามทำทุกอย่างเพื่อออกตามหาพี่ชายตัวเองที่ตอนนี้นั้นหายตัวไปอย่างไร้ร่องรอย",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ละครไทย",
-      "ละครไทย ย้อนหลัง",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 8 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/9d1c37ffda3e911cb17738fdfd606e5f",
-      "2": "https://getplay-cdn.com/embed/14af26373ef376d9964a8295cf726926",
-      "3": "https://getplay-cdn.com/embed/02fd7111ceaf96618152af0d00f44df1",
-      "4": "https://getplay-cdn.com/embed/6d7eb59b3174d3d1caa88ef54fe5cd4d",
-      "5": "https://getplay-cdn.com/embed/9c7f12e87359cfa1b9928d69a0ddbb7c",
-      "6": "https://getplay-cdn.com/embed/1fd1eb5e5983e128df520613241e017a",
-      "7": "https://getplay-cdn.com/embed/0503351217efa1311c06fe3e14d2061b",
-      "8": "https://getplay-cdn.com/embed/5a2a8b1641fe09378f51e59ee89a0076"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-110779",
-    "postId": "110779",
-    "originalUrl": "https://wow-drama.com/the-rules-2026/"
   },
   {
     "titleTh": "หอตัวดี The D Dorm (2026) ( )",
@@ -5094,97 +7813,6 @@ window.movies = [
     "id": "wow-111434",
     "postId": "111434",
     "originalUrl": "https://wow-drama.com/the-story-of-minglan-2019/"
-  },
-  {
-    "titleTh": "Where the Mask Ends (2026) ปลดหน้ากาก",
-    "titleEn": "Where the Mask Ends (2026) ปลดหน้ากาก",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-109607.jpg",
-    "backdrop": "images/clean_posters/wow-109607.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/e5a1232e0273d7039c4fe2b00ccc4a3a",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ Where the Mask Ends (2026) ปลดหน้ากาก นางเอกในตอนนี้นั้นพยายามเอาตัวเองให้รอดจากจวนตระกูลพระเอกเพราะทุกอย่างเต็มไปด้วยการแข่งขัน",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ซีรีส์จีน",
-      "ซีรีส์จีน พากย์ไทย",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 30 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8",
-      "ตอนที่ 9",
-      "ตอนที่ 10",
-      "ตอนที่ 11",
-      "ตอนที่ 12",
-      "ตอนที่ 13",
-      "ตอนที่ 14",
-      "ตอนที่ 15",
-      "ตอนที่ 16",
-      "ตอนที่ 17",
-      "ตอนที่ 18",
-      "ตอนที่ 19",
-      "ตอนที่ 20",
-      "ตอนที่ 21",
-      "ตอนที่ 22",
-      "ตอนที่ 23",
-      "ตอนที่ 24",
-      "ตอนที่ 25",
-      "ตอนที่ 26",
-      "ตอนที่ 27",
-      "ตอนที่ 28",
-      "ตอนที่ 29",
-      "ตอนที่ 30"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/e5a1232e0273d7039c4fe2b00ccc4a3a",
-      "2": "https://getplay-cdn.com/embed/3185bfbd2130c2092857bc03a2782a4f",
-      "3": "https://getplay-cdn.com/embed/bd754969b8604447ef257fa17723034e",
-      "4": "https://getplay-cdn.com/embed/80d242ffaad76b891d4f3863741356b6",
-      "5": "https://getplay-cdn.com/embed/93fa0c6100bdc6595a402b2f5f61c76f",
-      "6": "https://getplay-cdn.com/embed/b9ae3e0471a5abbbcebfaefbc076571b",
-      "7": "https://getplay-cdn.com/embed/e75de7ca2550c3fa4c7319fef5ef2b8d",
-      "8": "https://getplay-cdn.com/embed/b196a658858ef66198dc0058a66214e4",
-      "9": "https://getplay-cdn.com/embed/c1822c7f7d8ee9a81136902084a6593d",
-      "10": "https://getplay-cdn.com/embed/8ffffa0d5e259904170dbc820fb6cf1a",
-      "11": "https://getplay-cdn.com/embed/34353c4efaae3ff67411e6dbfde5516a",
-      "12": "https://getplay-cdn.com/embed/9b7d975010392e73dcfa804adb810a61",
-      "13": "https://getplay-cdn.com/embed/424ff0db3c30a4bdd315069645f86994",
-      "14": "https://getplay-cdn.com/embed/0d8c0fc05e14c84c6596679be959ba30",
-      "15": "https://getplay-cdn.com/embed/f2688aa5f24254ca0f60753a70d8d3f5",
-      "16": "https://getplay-cdn.com/embed/32d80277735c89cf37cb81c769051a10",
-      "17": "https://getplay-cdn.com/embed/c6a16413993c76531baa854320c5ba1a",
-      "18": "https://getplay-cdn.com/embed/1d0928d3927a44d5e1915a618e720b61",
-      "19": "https://getplay-cdn.com/embed/555e98da02c7a66f0b125452f8bf07d4",
-      "20": "https://getplay-cdn.com/embed/80182ed680bd91c9814284925fe04f5b",
-      "21": "https://getplay-cdn.com/embed/bfb68fc6b05ecd2b8808568937991d02",
-      "22": "https://getplay-cdn.com/embed/7eaf90eb6c6d8f7d159bde9e0ac759d1",
-      "23": "https://getplay-cdn.com/embed/b1eb9642e555d2805796a2191cc95752",
-      "24": "https://getplay-cdn.com/embed/b4082816b8765bdd98fba708af02e6f6",
-      "25": "https://getplay-cdn.com/embed/630e4ae4b58ddfb2366cc56e577aa404",
-      "26": "https://getplay-cdn.com/embed/29a44355227fe4b308270bc788ea0e3d",
-      "27": "https://getplay-cdn.com/embed/0e6c4b0d27581bebcf19277f344be9ba",
-      "28": "https://getplay-cdn.com/embed/26e7a399d7ecabc7b66622ac21ffb5b0",
-      "29": "https://getplay-cdn.com/embed/37b43a228417f9b8132ad0bca76d6aa5",
-      "30": "https://getplay-cdn.com/embed/7d4f854735cce7c66429053132b95358"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-109607",
-    "postId": "109607",
-    "originalUrl": "https://wow-drama.com/where-the-mask-ends-2026/"
   },
   {
     "titleTh": "บินสู่กลางใจฉัน HD",
@@ -15253,2067 +17881,6 @@ window.movies = [
     "originalUrl": "https://goseries4k.com/bloodhounds-season-2/"
   },
   {
-    "titleTh": "Her in Frame (2026) เธอในภาพนั้น",
-    "titleEn": "Her in Frame (2026) เธอในภาพนั้น",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/11/Her-in-Frame-2026-%E0%B9%80%E0%B8%98%E0%B8%AD%E0%B9%83%E0%B8%99%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%99%E0%B8%B1%E0%B9%89%E0%B8%99-e1794369652465.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/11/Her-in-Frame-2026-%E0%B9%80%E0%B8%98%E0%B8%AD%E0%B9%83%E0%B8%99%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%99%E0%B8%B1%E0%B9%89%E0%B8%99-e1794369652465.png",
-    "videoUrl": "https://weplayhls.xyz/embed/h_2C5wJW-BhKK",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Her in Frame (2026) เธอในภาพนั้น ภาพถ่ายเก่าแก่ภาพหนึ่งเชื่อมโยงชีวิตในอดีตและความเป็นจริง",
-    "rating": 7.7,
-    "genres": [
-      "ยอดนิยม 2026",
-      "24HDX",
-      "พากย์ไทย",
-      "7.7⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/fp3DWGXeTjQ",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/h_2C5wJW-BhKK"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103606",
-    "postId": "103606",
-    "originalUrl": "https://24-hdx.net/her-in-frame-2026/"
-  },
-  {
-    "titleTh": "รามายานา Ramayana Rise of a Legend (2026)",
-    "titleEn": "รามายานา Ramayana Rise of a Legend (2026)",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/11/%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B8%B2-Ramayana-Rise-of-a-Legend-2026-e1795758635202.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/11/%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B8%B2-Ramayana-Rise-of-a-Legend-2026-e1795758635202.png",
-    "videoUrl": "https://weplayhls.xyz/embed/8-7dWLsC_bseg",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ รามายานา Ramayana Rise of a Legend",
-    "rating": 8.4,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "8.4⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/1mcWaOQAc1s",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/8-7dWLsC_bseg"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103690",
-    "postId": "103690",
-    "originalUrl": "https://24-hdx.net/ramayana-rise-of-a-legend-2026/"
-  },
-  {
-    "titleTh": "High End The Watch Theft Ring (2026) เจาะขบวนการโจรกรรมนาฬิกาหรู",
-    "titleEn": "High End The Watch Theft Ring (2026) เจาะขบวนการโจรกรรมนาฬิกาหรู",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/11/High-End-The-Watch-Theft-Ring-2026-%E0%B9%80%E0%B8%88%E0%B8%B2%E0%B8%B0%E0%B8%82%E0%B8%9A%E0%B8%A7%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%82%E0%B8%88%E0%B8%A3%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%99%E0%B8%B2%E0%B8%AC%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%AB%E0%B8%A3%E0%B8%B9-e1794369624581.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/11/High-End-The-Watch-Theft-Ring-2026-%E0%B9%80%E0%B8%88%E0%B8%B2%E0%B8%B0%E0%B8%82%E0%B8%9A%E0%B8%A7%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%82%E0%B8%88%E0%B8%A3%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%99%E0%B8%B2%E0%B8%AC%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%AB%E0%B8%A3%E0%B8%B9-e1794369624581.png",
-    "videoUrl": "https://weplayhls.xyz/embed/2QS_ylwf06-e1",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ High End The Watch Theft Ring (2026) เจาะขบวนการโจรกรรมนาฬิกาหรู ตรวจสอบคดีอื้อฉาว &quot;Caso Relojes&quot; (&quot;กระเป๋าใส่นาฬิกา&quot;) ที่โด่งดังในชิลี",
-    "rating": 4.4,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "4.4⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/2InihTUI880",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/2QS_ylwf06-e1"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103630",
-    "postId": "103630",
-    "originalUrl": "https://24-hdx.net/high-end-the-watch-theft-ring-2026/"
-  },
-  {
-    "titleTh": "Drive The Pretenders (2026) แกล้งรัก หักพวงมาลัย",
-    "titleEn": "Drive The Pretenders (2026) แกล้งรัก หักพวงมาลัย",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/11/Drive-The-Pretenders-2026-%E0%B9%81%E0%B8%81%E0%B8%A5%E0%B9%89%E0%B8%87%E0%B8%A3%E0%B8%B1%E0%B8%81-%E0%B8%AB%E0%B8%B1%E0%B8%81%E0%B8%9E%E0%B8%A7%E0%B8%87%E0%B8%A1%E0%B8%B2%E0%B8%A5%E0%B8%B1%E0%B8%A2-e1794369585192.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/11/Drive-The-Pretenders-2026-%E0%B9%81%E0%B8%81%E0%B8%A5%E0%B9%89%E0%B8%87%E0%B8%A3%E0%B8%B1%E0%B8%81-%E0%B8%AB%E0%B8%B1%E0%B8%81%E0%B8%9E%E0%B8%A7%E0%B8%87%E0%B8%A1%E0%B8%B2%E0%B8%A5%E0%B8%B1%E0%B8%A2-e1794369585192.png",
-    "videoUrl": "https://weplayhls.xyz/embed/EE_Dy3IF3O-eB",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Drive The Pretenders (2026) แกล้งรัก หักพวงมาลัย ช่างซ่อมรถแข่งสาวคนหนึ่งแสร้งทำเป็นว่าหมั้นหมายกับนักแข่งรถชื่อดังที่ฉาวโฉ่ที่สุดในวงการ",
-    "rating": 5.6,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "5.6⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/sV69CJwUwU",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/EE_Dy3IF3O-eB"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103628",
-    "postId": "103628",
-    "originalUrl": "https://24-hdx.net/drive-the-pretenders-2026/"
-  },
-  {
-    "titleTh": "Apocalypse Z New World อะโพคาลิปซิส เซต้า โลกใหม่ (2026)",
-    "titleEn": "ฝรั่ง Apocalypse Z: New World อะโพคาลิปซิส เซต้า: โลกใหม่ (2026)",
-    "year": 2026,
-    "poster": "https://myserieshd.com/wp-content/uploads/2026/11/%E0%B8%AD%E0%B8%B0%E0%B9%82%E0%B8%9E%E0%B8%84%E0%B8%B2%E0%B8%A5%E0%B8%B4%E0%B8%9B%E0%B8%8B%E0%B8%B4%E0%B8%AA-%E0%B9%80%E0%B8%8B%E0%B8%95%E0%B9%89%E0%B8%B2-%E0%B9%82%E0%B8%A5%E0%B8%81%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88-11.jpg",
-    "backdrop": "https://myserieshd.com/wp-content/uploads/2026/11/%E0%B8%AD%E0%B8%B0%E0%B9%82%E0%B8%9E%E0%B8%84%E0%B8%B2%E0%B8%A5%E0%B8%B4%E0%B8%9B%E0%B8%8B%E0%B8%B4%E0%B8%AA-%E0%B9%80%E0%B8%8B%E0%B8%95%E0%B9%89%E0%B8%B2-%E0%B9%82%E0%B8%A5%E0%B8%81%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88-11.jpg",
-    "videoUrl": "https://ok-hd.com/play/041f964752bdb5cb8dbbb65ce58937a4",
-    "sourceType": "embed",
-    "description": "ดูหนังฝรั่ง Apocalypse Z: New World อะโพคาลิปซิส เซต้า: โลกใหม่ (2026) พากย์ไทย เมื่อโลกถูกฝูงซอมบี้เข้ายึดครอง พระเอกและกลุ่มเพื่อนต้องร่วมกันปกป้องผู้รอดชีวิต แต่เมื่อเสบียงอาหารเริ่มขาดแคลน พวกเขาจ...",
-    "rating": 8.8,
-    "genres": [
-      "ดูซีรี่ย์พากย์ไทย",
-      "ซีรีส์ใหม่ 2026",
-      "พากย์ไทย",
-      "ซีรีส์จีน",
-      "ซีรีส์จีน พากย์ไทย"
-    ],
-    "duration": "ภาพยนตร์เต็มเรื่อง",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "MYSERIESHD",
-    "episodes": [
-      "ตอนที่ 1"
-    ],
-    "episodeUrls": {
-      "1": "https://ok-hd.com/play/041f964752bdb5cb8dbbb65ce58937a4"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "mshd-19880",
-    "postId": "19880",
-    "originalUrl": "https://myserieshd.com/apocalypse-z-new-world-2026/"
-  },
-  {
-    "titleTh": "Collision Course (2026) ดับเครื่องชน เกมปล้นลวง",
-    "titleEn": "Collision Course (2026) ดับเครื่องชน เกมปล้นลวง",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/11/Collision-Course-2026-%E0%B8%94%E0%B8%B1%E0%B8%9A%E0%B9%80%E0%B8%84%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%8A%E0%B8%99-%E0%B9%80%E0%B8%81%E0%B8%A1%E0%B8%9B%E0%B8%A5%E0%B9%89%E0%B8%99%E0%B8%A5%E0%B8%A7%E0%B8%87-e1793671928794.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/11/Collision-Course-2026-%E0%B8%94%E0%B8%B1%E0%B8%9A%E0%B9%80%E0%B8%84%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%8A%E0%B8%99-%E0%B9%80%E0%B8%81%E0%B8%A1%E0%B8%9B%E0%B8%A5%E0%B9%89%E0%B8%99%E0%B8%A5%E0%B8%A7%E0%B8%87-e1793671928794.png",
-    "videoUrl": "https://weplayhls.xyz/embed/PdB7uV-b_iV4C",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Collision Course (2026) ดับเครื่องชน เกมปล้นลวง ในช่วงวิกฤตเศรษฐกิจ โจรกลุ่มหนึ่งบุกโจมตีธนาคารในกรุงมาดริด",
-    "rating": 5.8,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "5.8⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/8hVLhaK619k",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/PdB7uV-b_iV4C"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103448",
-    "postId": "103448",
-    "originalUrl": "https://24-hdx.net/collision-course-2026/"
-  },
-  {
-    "titleTh": "โทนี่ Tony (2026)",
-    "titleEn": "โทนี่ Tony (2026)",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/11/%E0%B9%82%E0%B8%97%E0%B8%99%E0%B8%B5%E0%B9%88-Tony-2026-e1793671894289.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/11/%E0%B9%82%E0%B8%97%E0%B8%99%E0%B8%B5%E0%B9%88-Tony-2026-e1793671894289.png",
-    "videoUrl": "https://weplayhls.xyz/embed/uoow_xC-ApPMm",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Tony (2026) แอนโทนี บอร์เดน วัย 19 ปี เดินทางไปยังเมืองโพรวินซ์ทาวน์ และบังเอิญเข้าไปพัวพันกับโลกที่วุ่นวายของห้องครัวร้านอาหาร",
-    "rating": 7.5,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "7.5⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/k1MVnzd2aVc",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/uoow_xC-ApPMm"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103442",
-    "postId": "103442",
-    "originalUrl": "https://24-hdx.net/tony-2026/"
-  },
-  {
-    "titleTh": "Chiikawa the Movie The Secret of Mermaid Island (2026) จิคาวะ เดอะมูฟวี่ ความลับของเกาะนางเงือก",
-    "titleEn": "Chiikawa the Movie The Secret of Mermaid Island (2026) จิคาวะ เดอะมูฟวี่ ความลับของเกาะนางเงือก",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/11/Chiikawa-the-Movie-The-Secret-of-Mermaid-Island-2026-%E0%B8%88%E0%B8%B4%E0%B8%84%E0%B8%B2%E0%B8%A7%E0%B8%B0-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88-%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%A5%E0%B8%B1%E0%B8%9A%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%81%E0%B8%B2%E0%B8%B0%E0%B8%99%E0%B8%B2%E0%B8%87%E0%B9%80%E0%B8%87%E0%B8%B7%E0%B8%AD%E0%B8%81-e1793671820394.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/11/Chiikawa-the-Movie-The-Secret-of-Mermaid-Island-2026-%E0%B8%88%E0%B8%B4%E0%B8%84%E0%B8%B2%E0%B8%A7%E0%B8%B0-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88-%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%A5%E0%B8%B1%E0%B8%9A%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%81%E0%B8%B2%E0%B8%B0%E0%B8%99%E0%B8%B2%E0%B8%87%E0%B9%80%E0%B8%87%E0%B8%B7%E0%B8%AD%E0%B8%81-e1793671820394.png",
-    "videoUrl": "https://weplayhls.xyz/embed/74-DqNvEkr_Nd",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Chiikawa the Movie The Secret of Mermaid Island (2026) จิคาวะ เดอะมูฟวี่ ความลับของเกาะนางเงือก ชิอิคาวะและผองเพื่อนพบคำเชิญไปยัง &quot;เกาะพิเศษ&quot;",
-    "rating": 7.6,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "7.6⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/bqN9wLOsKdM",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/74-DqNvEkr_Nd"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103447",
-    "postId": "103447",
-    "originalUrl": "https://24-hdx.net/chiikawa-the-movie-the-secret-of-mermaid-island-2026/"
-  },
-  {
-    "titleTh": "The Birthday Gift (2026) สุขสันต์วันป่วน",
-    "titleEn": "The Birthday Gift (2026) สุขสันต์วันป่วน",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/11/The-Birthday-Gift-2026-%E0%B8%AA%E0%B8%B8%E0%B8%82%E0%B8%AA%E0%B8%B1%E0%B8%99%E0%B8%95%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%9B%E0%B9%88%E0%B8%A7%E0%B8%99-e1793671725819.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/11/The-Birthday-Gift-2026-%E0%B8%AA%E0%B8%B8%E0%B8%82%E0%B8%AA%E0%B8%B1%E0%B8%99%E0%B8%95%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%9B%E0%B9%88%E0%B8%A7%E0%B8%99-e1793671725819.png",
-    "videoUrl": "https://weplayhls.xyz/embed/1ThPv-A35t_48",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ The Birthday Gift (2026) สุขสันต์วันป่วน งานเลี้ยงวันเกิดเด็กที่จัดเตรียมไว้อย่างดีกลับกลายเป็นเรื่องวุ่นวาย",
-    "rating": 5.4,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "5.4⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/1Gl0_XDd78M",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/1ThPv-A35t_48"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103446",
-    "postId": "103446",
-    "originalUrl": "https://24-hdx.net/the-birthday-gift-2026/"
-  },
-  {
-    "titleTh": "มืดค่ำ อย่า! ย่างกราย Never After Dark (2026)",
-    "titleEn": "มืดค่ำ อย่า! ย่างกราย Never After Dark (2026)",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/11/%E0%B8%A1%E0%B8%B7%E0%B8%94%E0%B8%84%E0%B9%88%E0%B8%B3-%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2-%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%A3%E0%B8%B2%E0%B8%A2-Never-After-Dark-2026-e1793671649944.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/11/%E0%B8%A1%E0%B8%B7%E0%B8%94%E0%B8%84%E0%B9%88%E0%B8%B3-%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2-%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%A3%E0%B8%B2%E0%B8%A2-Never-After-Dark-2026-e1793671649944.png",
-    "videoUrl": "https://weplayhls.xyz/embed/ipnp0_zLS-HeC",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Never After Dark (2026) มืดค่ำ อย่า! ย่างกราย หมอดูเร่ร่อนที่ช่วยเหลือวิญญาณที่หลงทางให้ข้ามภพภูมิอื่น",
-    "rating": 6.8,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "6.8⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/fu33xTw654A",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/ipnp0_zLS-HeC"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103444",
-    "postId": "103444",
-    "originalUrl": "https://24-hdx.net/never-after-dark-2026/"
-  },
-  {
-    "titleTh": "ClayFace (2026) เคลย์เฟซ",
-    "titleEn": "ClayFace (2026) เคลย์เฟซ",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/ClayFace-2026-%E0%B9%80%E0%B8%84%E0%B8%A5%E0%B8%A2%E0%B9%8C%E0%B9%80%E0%B8%9F%E0%B8%8B-e1793412473731.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/ClayFace-2026-%E0%B9%80%E0%B8%84%E0%B8%A5%E0%B8%A2%E0%B9%8C%E0%B9%80%E0%B8%9F%E0%B8%8B-e1793412473731.png",
-    "videoUrl": "https://weplayhls.xyz/embed/LeTCP_wvG-v4B",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ ClayFace (2026) เคลย์เฟซ แมตต์ ฮาเกน ดาวรุ่งแห่งฮอลลีวูด กลายร่างเป็นปีศาจร้ายที่เต็มไปด้วยความแค้น",
-    "rating": 7.8,
-    "genres": [
-      "ยอดนิยม 2026",
-      "24HDX",
-      "พากย์ไทย",
-      "7.8⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/XbARXxtAXds",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/LeTCP_wvG-v4B"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103431",
-    "postId": "103431",
-    "originalUrl": "https://24-hdx.net/clayface-2026/"
-  },
-  {
-    "titleTh": "Ali G Who Iz I. (2026) อาลี จี นี่ใครอะ",
-    "titleEn": "Ali G Who Iz I. (2026) อาลี จี นี่ใครอะ",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Ali-G-Who-Iz-I.-2026-%E0%B8%AD%E0%B8%B2%E0%B8%A5%E0%B8%B5-%E0%B8%88%E0%B8%B5-%E0%B8%99%E0%B8%B5%E0%B9%88%E0%B9%83%E0%B8%84%E0%B8%A3%E0%B8%AD%E0%B8%B0-e1793412301525.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Ali-G-Who-Iz-I.-2026-%E0%B8%AD%E0%B8%B2%E0%B8%A5%E0%B8%B5-%E0%B8%88%E0%B8%B5-%E0%B8%99%E0%B8%B5%E0%B9%88%E0%B9%83%E0%B8%84%E0%B8%A3%E0%B8%AD%E0%B8%B0-e1793412301525.png",
-    "videoUrl": "https://weplayhls.xyz/embed/b-Bvo7_DIhVdv",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Ali G Who Iz I. (2026) อาลี จี นี่ใครอะ เมื่ออาลี จี รู้ว่าแฟนสาวที่คบกันมานานตั้งครรภ์ได้ 8 เดือน เขาจึงตัดสินใจยุติการพักผ่อน 20 ปี",
-    "rating": 5.5,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "5.5⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/6t7C4qaHihE",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/b-Bvo7_DIhVdv"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103432",
-    "postId": "103432",
-    "originalUrl": "https://24-hdx.net/ali-g-who-iz-i-2026/"
-  },
-  {
-    "titleTh": "สุกดุแลน Sukdulan (2026)",
-    "titleEn": "สุกดุแลน Sukdulan (2026)",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%AA%E0%B8%B8%E0%B8%81%E0%B8%94%E0%B8%B8%E0%B9%81%E0%B8%A5%E0%B8%99-Sukdulan-2026-e1793158464412.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%AA%E0%B8%B8%E0%B8%81%E0%B8%94%E0%B8%B8%E0%B9%81%E0%B8%A5%E0%B8%99-Sukdulan-2026-e1793158464412.png",
-    "videoUrl": "https://weplayhls.xyz/embed/M0Uc_hwFB-dvL",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ สุกดุแลน Sukdulan  เอเลนซึ่งติดอยู่ในชีวิตทางเพศที่ไม่ราบรื่นกับออร์ลี ค้นพบความตื่นเต้นในความสัมพันธ์ลับๆ กับมิเกลหนุ่มเจ้าชู้",
-    "rating": 6.6,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "6.6⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/B-yGDMsYsRo",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/M0Uc_hwFB-dvL"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103394",
-    "postId": "103394",
-    "originalUrl": "https://24-hdx.net/sukdulan-2026/"
-  },
-  {
-    "titleTh": "เดอะ ด็อก สตาร์ The Dog Stars (2026)",
-    "titleEn": "เดอะ ด็อก สตาร์ The Dog Stars (2026)",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%94%E0%B9%87%E0%B8%AD%E0%B8%81-%E0%B8%AA%E0%B8%95%E0%B8%B2%E0%B8%A3%E0%B9%8C-The-Dog-Stars-2026-e1793158424448.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%94%E0%B9%87%E0%B8%AD%E0%B8%81-%E0%B8%AA%E0%B8%95%E0%B8%B2%E0%B8%A3%E0%B9%8C-The-Dog-Stars-2026-e1793158424448.png",
-    "videoUrl": "https://weplayhls.xyz/embed/n9-Jjal_xY2vo",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ เดอะ ด็อก สตาร์ The Dog Stars ในโลกหลังวันสิ้นโลก ไวรัสได้เขียนชีวิตในสมัยโบราณไปจนหมดสิ้นผู้มีอำนาจต้องอาศัยความนักล่าซากดึกดำบรรพ์และรีเปอร์",
-    "rating": 6.5,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "6.5⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/-xSxaE1ClEE",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/n9-Jjal_xY2vo"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103393",
-    "postId": "103393",
-    "originalUrl": "https://24-hdx.net/the-dog-stars-2026/"
-  },
-  {
-    "titleTh": "เดอะ พาราไดซ์ The Paradise (2026)",
-    "titleEn": "เดอะ พาราไดซ์ The Paradise (2026)",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%9E%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B9%84%E0%B8%94%E0%B8%8B%E0%B9%8C-The-Paradise-2026-e1793158395936.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%9E%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B9%84%E0%B8%94%E0%B8%8B%E0%B9%8C-The-Paradise-2026-e1793158395936.png",
-    "videoUrl": "https://weplayhls.xyz/embed/t-dkCiLyq_Gfn",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ เดอะ พาราไดซ์ The Paradise  ในเซคันเดอราบาดช่วงทศวรรษ 1980",
-    "rating": 6.0,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "6.0⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/YyUOobkX4QU",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/t-dkCiLyq_Gfn"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103392",
-    "postId": "103392",
-    "originalUrl": "https://24-hdx.net/the-paradise-2026/"
-  },
-  {
-    "titleTh": "Schumacher 94 The Birth of a Legend ชูมัคเกอร์ 1994 กำเนิดตำนาน (2026)",
-    "titleEn": "Schumacher 94 The Birth of a Legend ชูมัคเกอร์ 1994 กำเนิดตำนาน (2026)",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Schumacher-94-The-Birth-of-a-Legend-2026-%E0%B8%8A%E0%B8%B9%E0%B8%A1%E0%B8%B1%E0%B8%84%E0%B9%80%E0%B8%81%E0%B8%AD%E0%B8%A3%E0%B9%8C-1994-%E0%B8%81%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B8%B3%E0%B8%99%E0%B8%B2%E0%B8%99-e1793158363205.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Schumacher-94-The-Birth-of-a-Legend-2026-%E0%B8%8A%E0%B8%B9%E0%B8%A1%E0%B8%B1%E0%B8%84%E0%B9%80%E0%B8%81%E0%B8%AD%E0%B8%A3%E0%B9%8C-1994-%E0%B8%81%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B8%B3%E0%B8%99%E0%B8%B2%E0%B8%99-e1793158363205.png",
-    "videoUrl": "https://weplayhls.xyz/embed/1rx3SI-k_9fud",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Schumacher 94 The Birth of a Legend ชูมัคเกอร์ 1994 กำเนิดตำนาน เรื่องราวติดตามฤดูกาลแจ้งเกิดของไมเคิล ชูมาเคอร์ในวัย 25 ปีในปี 1994",
-    "rating": 7.5,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "7.5⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/7fDrlNje1iU",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/1rx3SI-k_9fud"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103391",
-    "postId": "103391",
-    "originalUrl": "https://24-hdx.net/schumacher-94-the-birth-of-a-legend-2026/"
-  },
-  {
-    "titleTh": "Detective Conan The Counterfeit Case of Ultra 30 (2026) ยอดนักสืบจิ๋วโคนัน คดีฆาตกรรมหมายเลข 30",
-    "titleEn": "Detective Conan The Counterfeit Case of Ultra 30 (2026) ยอดนักสืบจิ๋วโคนัน คดีฆาตกรรมหมายเลข 30",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Detective-Conan-The-Counterfeit-Case-of-Ultra-30-2026-%E0%B8%A2%E0%B8%AD%E0%B8%94%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%AA%E0%B8%B7%E0%B8%9A%E0%B8%88%E0%B8%B4%E0%B9%8B%E0%B8%A7%E0%B9%82%E0%B8%84%E0%B8%99%E0%B8%B1%E0%B8%99-%E0%B8%84%E0%B8%94%E0%B8%B5%E0%B8%86%E0%B8%B2%E0%B8%95%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%A5%E0%B8%82-30-e1793158333111.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Detective-Conan-The-Counterfeit-Case-of-Ultra-30-2026-%E0%B8%A2%E0%B8%AD%E0%B8%94%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%AA%E0%B8%B7%E0%B8%9A%E0%B8%88%E0%B8%B4%E0%B9%8B%E0%B8%A7%E0%B9%82%E0%B8%84%E0%B8%99%E0%B8%B1%E0%B8%99-%E0%B8%84%E0%B8%94%E0%B8%B5%E0%B8%86%E0%B8%B2%E0%B8%95%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%A5%E0%B8%82-30-e1793158333111.png",
-    "videoUrl": "https://weplayhls.xyz/embed/v-A8y_dbNKQRj",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ ยอดนักสืบจิ๋วโคนัน คดีฆาตกรรมหมายเลข 30 โคนัน กลุ่มเด็กนักสืบ และผองเพื่อน เดินทางไปเยี่ยมชมโรงงานผลิตธนบัตรที่นากาโนะ ในช่วงที่มีการเปิดตัวธนบัตร",
-    "rating": 7.8,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "7.8⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/WWNZGCffhj4",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/v-A8y_dbNKQRj"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103390",
-    "postId": "103390",
-    "originalUrl": "https://24-hdx.net/detective-conan-the-counterfeit-case-of-ultra-30-2026/"
-  },
-  {
-    "titleTh": "Night Patrol (2026) ไนท์เพอโทรว",
-    "titleEn": "Night Patrol (2026) ไนท์เพอโทรว",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Night-Patrol-2026-%E0%B9%84%E0%B8%99%E0%B8%97%E0%B9%8C%E0%B9%80%E0%B8%9E%E0%B8%AD%E0%B9%82%E0%B8%97%E0%B8%A3%E0%B8%A7-e1792967854426.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Night-Patrol-2026-%E0%B9%84%E0%B8%99%E0%B8%97%E0%B9%8C%E0%B9%80%E0%B8%9E%E0%B8%AD%E0%B9%82%E0%B8%97%E0%B8%A3%E0%B8%A7-e1792967854426.png",
-    "videoUrl": "https://weplayhls.xyz/embed/sU-iPzLO_b4xH",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Night Patrol (2026) ไนท์เพอโทรว",
-    "rating": 4.5,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "4.5⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/8J_pMGZScB8",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/sU-iPzLO_b4xH"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103327",
-    "postId": "103327",
-    "originalUrl": "https://24-hdx.net/night-patrol-2026/"
-  },
-  {
-    "titleTh": "Gajab Raat (2026) คืนพลิกชะตา",
-    "titleEn": "Gajab Raat (2026) คืนพลิกชะตา",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Gajab-Raat-2026-%E0%B8%84%E0%B8%B7%E0%B8%99%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%81%E0%B8%8A%E0%B8%B0%E0%B8%95%E0%B8%B2-e1792967827384.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Gajab-Raat-2026-%E0%B8%84%E0%B8%B7%E0%B8%99%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%81%E0%B8%8A%E0%B8%B0%E0%B8%95%E0%B8%B2-e1792967827384.png",
-    "videoUrl": "https://weplayhls.xyz/embed/k-KM9jO_jd1Uv",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Gajab Raat (2026) คืนพลิกชะตา แผนการหาเงินในคืนนั้นของตำรวจฉ้อฉลคนหนึ่งต้องหยุดชะงักลง",
-    "rating": 6.5,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "6.5⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/BwFuJbHNE4o",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/k-KM9jO_jd1Uv"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103325",
-    "postId": "103325",
-    "originalUrl": "https://24-hdx.net/gajab-raat-2026/"
-  },
-  {
-    "titleTh": "ผู้หลบหนีตัวจิ๋ว Tiny Fugitives (2026)",
-    "titleEn": "ผู้หลบหนีตัวจิ๋ว Tiny Fugitives (2026)",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%AB%E0%B8%A5%E0%B8%9A%E0%B8%AB%E0%B8%99%E0%B8%B5%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B8%88%E0%B8%B4%E0%B9%8B%E0%B8%A7-Tiny-Fugitives-2026-e1792967798442.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%AB%E0%B8%A5%E0%B8%9A%E0%B8%AB%E0%B8%99%E0%B8%B5%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B8%88%E0%B8%B4%E0%B9%8B%E0%B8%A7-Tiny-Fugitives-2026-e1792967798442.png",
-    "videoUrl": "https://weplayhls.xyz/embed/B_MMQTyp-ILwg",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ ผู้หลบหนีตัวจิ๋ว Tiny Fugitives กลุ่มเด็กอายุสิบสองขวบสุดบ้าบิ่นออกเดินทางไปเข้าค่ายพักแรมเพื่อใช้ชีวิตที่เหลืออยู่ พวกเขาจะต้องเอาชนะบ็อบ",
-    "rating": 5.4,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "5.4⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/QICrtSs26c0",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/B_MMQTyp-ILwg"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103323",
-    "postId": "103323",
-    "originalUrl": "https://24-hdx.net/tiny-fugitives-2026/"
-  },
-  {
-    "titleTh": "ไฟล์พลังจิต The Psychic Files (2026)",
-    "titleEn": "ไฟล์พลังจิต The Psychic Files (2026)",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%84%E0%B8%9F%E0%B8%A5%E0%B9%8C%E0%B8%9E%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%88%E0%B8%B4%E0%B8%95-The-Psychic-Files-2026-e1792967689266.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%84%E0%B8%9F%E0%B8%A5%E0%B9%8C%E0%B8%9E%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%88%E0%B8%B4%E0%B8%95-The-Psychic-Files-2026-e1792967689266.png",
-    "videoUrl": "https://weplayhls.xyz/embed/QD-jziUWg_i4X",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ ไฟล์พลังจิต The Psychic Files  สตรีมเมอร์สองคนที่ชอบความตื่นเต้นบุกเข้าไปในบ้านของหมอดูระดับตำนานเพื่อสร้างชื่อเสียง",
-    "rating": 3.0,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "3.0⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/FbRgWT1jJnk",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/QD-jziUWg_i4X"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103309",
-    "postId": "103309",
-    "originalUrl": "https://24-hdx.net/the-psychic-files-2026/"
-  },
-  {
-    "titleTh": "เรื่องราวลิลา Cerita Lila (2026)",
-    "titleEn": "เรื่องราวลิลา Cerita Lila (2026)",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%A3%E0%B8%B2%E0%B8%A7%E0%B8%A5%E0%B8%B4%E0%B8%A5%E0%B8%B2-Cerita-Lila-2026-e1792967761998.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%A3%E0%B8%B2%E0%B8%A7%E0%B8%A5%E0%B8%B4%E0%B8%A5%E0%B8%B2-Cerita-Lila-2026-e1792967761998.png",
-    "videoUrl": "https://weplayhls.xyz/embed/zV_lrt41vM-xO",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ เรื่องราวลิลา Cerita Lila เมื่อเนียและแม่ย้ายเข้าไปอยู่ในบ้านหลังใหม่ เนียได้ผูกมิตรกับไลลา วิญญาณที่กำลังตามหาฝาแฝดที่หายไป",
-    "rating": 7.1,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "7.1⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/kY2XUULjXPo",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/zV_lrt41vM-xO"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103315",
-    "postId": "103315",
-    "originalUrl": "https://24-hdx.net/cerita-lila-2026/"
-  },
-  {
-    "titleTh": "The Terminal List 2 เดอะ เทอร์มินอล ลิสต์ ดับมือสังหาร 2 (2026)",
-    "titleEn": "The Terminal List 2 เดอะ เทอร์มินอล ลิสต์: ดับมือสังหาร 2 (2026) พากย์ไทย",
-    "year": 2026,
-    "poster": "images/clean_posters/gs-134403.jpg",
-    "backdrop": "images/clean_posters/gs-134403.jpg",
-    "videoUrl": "https://dohd007.com/embed/9fd22b298ddbf55c7d1c8d940a15cedb",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ-เดอะ เทอร์มินอล ลิสต์: ดับมือสังหาร 2💥\r\n บอกเล่าเรื่องราวของ เจมส์ รีช ผู้บังคับบัญชาหน่วย ที่ต้องพยายามเอาตัวรอดจากการตายในครั้งก่อน จากแผนการปฏิบัติการลับในครั้งก่อน แต่แล้วเขาต้องจับลูกทีมขึ้นมาอีกครั้ง เมื่อการเดินทางกลับย้านเกิด รีช ต้องเริ่มเจาะตัวเองขึ้นมาแบบลึกลับ จนกระทั่งทุกอย่างเริ่มเผยหลักฐานมากขึ้นเรื่อยและเบื้องหลังแผนสมคบคิดระดับชาติ ที่พร้อมเชื่อมโยงถึงแก๊งอาชญากรรมข้ามชาติ และทหารช้นสูงในกระทรวง ต่างกันนั้นกลับมีศัตรูในเงามืดได้ออกมาตามฆ่าล้างครอบครัว พร้อมเอาตัวเขาเองเป็นประกันครั้งใหญ่อีกครั้ง เมื่อการตัดสินใจที่เขาจึงเขียนรายชื่อคนที่มีส่วนเกี่ยวข้องทั้งหมดลงในหลังรูปภาพของลูกสาว จนกระทั่งเรื่องราวทุกอย่างคือการออกตามล่าฆ่าล้างแค้นทุกคน พร้อมการจดร้ายชื่อออกมาอย่างโหดเหี้ยม และนี่เองจึงเป็นความสนุกของซีซั่นสองที่จะมาถึง\r\n",
-    "rating": 8.8,
-    "genres": [
-      "ดูซีรี่ย์พากย์ไทย",
-      "ซีรีส์แนะนำใหม่ 2026",
-      "พากย์ไทย"
-    ],
-    "duration": "ซีรีส์ 8 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "GOSERIES4K",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8"
-    ],
-    "episodeUrls": {
-      "1": "https://dohd007.com/embed/9fd22b298ddbf55c7d1c8d940a15cedb",
-      "2": "https://dohd007.com/embed/4afe6a10e70ad11423e4fe921ec9077a",
-      "3": "https://dohd007.com/embed/76baf4ab2cebb7b20f90a8567617a938",
-      "4": "https://dohd007.com/embed/973f961450df54080127f142dee70a24",
-      "5": "https://dohd007.com/embed/dd8eb6d9a4119c4466d98d725de0a85b",
-      "6": "https://dohd007.com/embed/fd9289a0a23a484e58c20f006479a562",
-      "7": "https://dohd007.com/embed/c2ccc7c90f56eaaca706e8179271365e",
-      "8": "https://dohd007.com/embed/0005e9c3c12e9b5df206790b7209eddc"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "gs-134403",
-    "postId": "134403",
-    "originalUrl": "https://goseries4k.com/the-terminal-list/"
-  },
-  {
-    "titleTh": "Surviving Hurricane Otis (2026) ฝ่าเฮอร์ริเคนคลั่ง กลางทะเล",
-    "titleEn": "Surviving Hurricane Otis (2026) ฝ่าเฮอร์ริเคนคลั่ง กลางทะเล",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Surviving-Hurricane-Otis-2026-%E0%B8%9D%E0%B9%88%E0%B8%B2%E0%B9%80%E0%B8%AE%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A3%E0%B8%B4%E0%B9%80%E0%B8%84%E0%B8%99%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B9%88%E0%B8%87-%E0%B8%81%E0%B8%A5%E0%B8%B2%E0%B8%87%E0%B8%97%E0%B8%B0%E0%B9%80%E0%B8%A5-e1792766060435.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Surviving-Hurricane-Otis-2026-%E0%B8%9D%E0%B9%88%E0%B8%B2%E0%B9%80%E0%B8%AE%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A3%E0%B8%B4%E0%B9%80%E0%B8%84%E0%B8%99%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B9%88%E0%B8%87-%E0%B8%81%E0%B8%A5%E0%B8%B2%E0%B8%87%E0%B8%97%E0%B8%B0%E0%B9%80%E0%B8%A5-e1792766060435.png",
-    "videoUrl": "https://weplayhls.xyz/embed/Q_cxHf-PCJEzn",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Surviving Hurricane Otis (2026) ฝ่าเฮอร์ริเคนคลั่ง กลางทะเล กลางทะเล วอร์ลพูลและแคนดี้ น้องชายต่างแม่ของเขา ต้องดิ้นรนเพื่อเอาชีวิตรอด",
-    "rating": 7.2,
-    "genres": [
-      "ยอดนิยม 2026",
-      "24HDX",
-      "พากย์ไทย",
-      "7.2⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/l8_2puoMa-Q",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/Q_cxHf-PCJEzn"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103271",
-    "postId": "103271",
-    "originalUrl": "https://24-hdx.net/surviving-hurricane-otis-2026/"
-  },
-  {
-    "titleTh": "เดอะ ฟลอลิส The Florist (2026)",
-    "titleEn": "เดอะ ฟลอลิส The Florist (2026)",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%9F%E0%B8%A5%E0%B8%AD%E0%B8%A5%E0%B8%B4%E0%B8%AA-The-Florist-2026-e1792698890402.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%9F%E0%B8%A5%E0%B8%AD%E0%B8%A5%E0%B8%B4%E0%B8%AA-The-Florist-2026-e1792698890402.png",
-    "videoUrl": "https://weplayhls.xyz/embed/WwuNo_HV-yxIv",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ เดอะ ฟลอลิส The Florist นักจัดสวนผู้เงียบขรึมซึ่งซ่อนชีวิตลับในฐานะมือที่อาจเป็นอันตรายสุด",
-    "rating": 4.8,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "4.8⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/yCVm-eftbos",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/WwuNo_HV-yxIv"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103237",
-    "postId": "103237",
-    "originalUrl": "https://24-hdx.net/the-florist-2026/"
-  },
-  {
-    "titleTh": "Thai Fighters (2026) สิงห์เหนือ เสือใต้",
-    "titleEn": "Thai Fighters (2026) สิงห์เหนือ เสือใต้",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Thai-Fighters-2026-%E0%B8%AA%E0%B8%B4%E0%B8%87%E0%B8%AB%E0%B9%8C%E0%B9%80%E0%B8%AB%E0%B8%99%E0%B8%B7%E0%B8%AD-%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B8%AD%E0%B9%83%E0%B8%95%E0%B9%89-e1792698752425.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Thai-Fighters-2026-%E0%B8%AA%E0%B8%B4%E0%B8%87%E0%B8%AB%E0%B9%8C%E0%B9%80%E0%B8%AB%E0%B8%99%E0%B8%B7%E0%B8%AD-%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B8%AD%E0%B9%83%E0%B8%95%E0%B9%89-e1792698752425.png",
-    "videoUrl": "https://weplayhls.xyz/embed/mhHEjdy_K-meL",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Thai Fighters (2026) สิงห์เหนือ เสือใต้ ภาพยนตร์แอ็คชั่นสุดมันส์เรื่องนี้มีฉากหลังอยู่ในภาคกลางของประเทศไทย",
-    "rating": 4.5,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "4.5⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/gnJPdwvNY3U",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/mhHEjdy_K-meL"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103233",
-    "postId": "103233",
-    "originalUrl": "https://24-hdx.net/thai-fighters-2026/"
-  },
-  {
-    "titleTh": "Bad Apples (2025) แอปเปิ้ลเน่า",
-    "titleEn": "Bad Apples (2025) แอปเปิ้ลเน่า",
-    "year": 2025,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Bad-Apples-2025-%E0%B9%81%E0%B8%AD%E0%B8%9B%E0%B9%80%E0%B8%9B%E0%B8%B4%E0%B9%89%E0%B8%A5%E0%B9%80%E0%B8%99%E0%B9%88%E0%B8%B2-e1792698788746.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Bad-Apples-2025-%E0%B9%81%E0%B8%AD%E0%B8%9B%E0%B9%80%E0%B8%9B%E0%B8%B4%E0%B9%89%E0%B8%A5%E0%B9%80%E0%B8%99%E0%B9%88%E0%B8%B2-e1792698788746.png",
-    "videoUrl": "https://weplayhls.xyz/embed/5V-KHqCmb_BDa",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ ภาพยนตร์เรื่อง Bad Apples (2025) เล่าเรื่องราวของมาเรีย สเปนเซอร์ (รับบทโดย เซอร์ชา โรแนน) ครูประถมที่เหนื่อยล้า ซึ่งบังเอิญลักพาตัวและขังแดนนี่",
-    "rating": 5.5,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "5.5⭐",
-      "หนังปี 2025"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/4nhu80EmVQE",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/5V-KHqCmb_BDa"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103234",
-    "postId": "103234",
-    "originalUrl": "https://24-hdx.net/bad-apples-2025/"
-  },
-  {
-    "titleTh": "The Don’s Hired Muscle Stepmom (2026) แม่เลี้ยงจอมพลังมัดใจเจ้าพ่อ",
-    "titleEn": "The Don’s Hired Muscle Stepmom (2026) แม่เลี้ยงจอมพลังมัดใจเจ้าพ่อ",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/The-Dons-Hired-Muscle-Stepmom-2026-%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B9%80%E0%B8%A5%E0%B8%B5%E0%B9%89%E0%B8%A2%E0%B8%87%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%9E%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%A1%E0%B8%B1%E0%B8%94%E0%B9%83%E0%B8%88%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%9E%E0%B9%88%E0%B8%AD-e1792698857742.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/The-Dons-Hired-Muscle-Stepmom-2026-%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B9%80%E0%B8%A5%E0%B8%B5%E0%B9%89%E0%B8%A2%E0%B8%87%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%9E%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%A1%E0%B8%B1%E0%B8%94%E0%B9%83%E0%B8%88%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%9E%E0%B9%88%E0%B8%AD-e1792698857742.png",
-    "videoUrl": "https://weplayhls.xyz/embed/mjCJ_rIs-3RUK",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ The Don’s Hired Muscle Stepmom (2026) แม่เลี้ยงจอมพลังมัดใจเจ้าพ่อ ข้อตกลง: มีอาเซ็นสัญญาหนึ่งปีกับซามูเอล หัวหน้าแก๊งอาชญากรผู้ทรงอิทธิพล",
-    "rating": 7.1,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "7.1⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/zFuEFj-EzQ8",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/mjCJ_rIs-3RUK"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103236",
-    "postId": "103236",
-    "originalUrl": "https://24-hdx.net/the-dons-hired-muscle-stepmom-2026/"
-  },
-  {
-    "titleTh": "Household Waste Disposal Expert (2026) นักกำจัดขยะครัวเรือน",
-    "titleEn": "Household Waste Disposal Expert (2026) นักกำจัดขยะครัวเรือน",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Household-Waste-Disposal-Expert-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%81%E0%B8%B3%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%82%E0%B8%A2%E0%B8%B0%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B8%A7%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B8%99-e1792698830391.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Household-Waste-Disposal-Expert-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%81%E0%B8%B3%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%82%E0%B8%A2%E0%B8%B0%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B8%A7%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B8%99-e1792698830391.png",
-    "videoUrl": "https://weplayhls.xyz/embed/n_ufdbosr-j7t",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Household Waste Disposal Expert (2026) นักกำจัดขยะครัวเรือน เรื่องย่อ: ภายนอกแล้ว เอเลน่าดูเหมือนจะเป็นแม่บ้านธรรมดาๆ ที่เรียบร้อย แต่เบื้องหลัง",
-    "rating": 6.2,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "6.2⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/n_ufdbosr-j7t"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103235",
-    "postId": "103235",
-    "originalUrl": "https://24-hdx.net/household-waste-disposal-expert-2026/"
-  },
-  {
-    "titleTh": "Time Traveling Stylist (2026) ดีไซเนอร์ย้อนเวลา",
-    "titleEn": "Time Traveling Stylist (2026) ดีไซเนอร์ย้อนเวลา",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Time-Traveling-Stylist-2026-%E0%B8%94%E0%B8%B5%E0%B9%84%E0%B8%8B%E0%B9%80%E0%B8%99%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A2%E0%B9%89%E0%B8%AD%E0%B8%99%E0%B9%80%E0%B8%A7%E0%B8%A5%E0%B8%B2-e1792698928971.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Time-Traveling-Stylist-2026-%E0%B8%94%E0%B8%B5%E0%B9%84%E0%B8%8B%E0%B9%80%E0%B8%99%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A2%E0%B9%89%E0%B8%AD%E0%B8%99%E0%B9%80%E0%B8%A7%E0%B8%A5%E0%B8%B2-e1792698928971.png",
-    "videoUrl": "https://weplayhls.xyz/embed/9Dte-vCWR_Ywy",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Time Traveling Stylist (2026) ดีไซเนอร์ย้อนเวลา เป็นหนังสั้นแนวโรแมนติกเกี่ยวกับการเดินทางข้ามเวลา",
-    "rating": 3.8,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "3.8⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/Rj8gs8qu2Dg",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/9Dte-vCWR_Ywy"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103238",
-    "postId": "103238",
-    "originalUrl": "https://24-hdx.net/time-traveling-stylist-2026/"
-  },
-  {
-    "titleTh": "Therapy Done Right (2026) นักบำบัดนอกตำรา",
-    "titleEn": "Therapy Done Right (2026) นักบำบัดนอกตำรา",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Therapy-Done-Right-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%9A%E0%B8%B3%E0%B8%9A%E0%B8%B1%E0%B8%94%E0%B8%99%E0%B8%AD%E0%B8%81%E0%B8%95%E0%B8%B3%E0%B8%A3%E0%B8%B2-e1792595590271.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Therapy-Done-Right-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%9A%E0%B8%B3%E0%B8%9A%E0%B8%B1%E0%B8%94%E0%B8%99%E0%B8%AD%E0%B8%81%E0%B8%95%E0%B8%B3%E0%B8%A3%E0%B8%B2-e1792595590271.png",
-    "videoUrl": "https://weplayhls.xyz/embed/QCxU-NWJ8k_w1",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Therapy Done Right (2026) นักบำบัดนอกตำรา นักจิตวิเคราะห์ชื่อดังผู้ผิดหวังกับการบำบัดแบบดั้งเดิม เริ่มเข้าไปแทรกแซงชีวิตของคนไข้โดยไม่ให้ใครรู้",
-    "rating": 6.2,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "6.2⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/vZN90Dx2Ctk",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/QCxU-NWJ8k_w1"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103116",
-    "postId": "103116",
-    "originalUrl": "https://24-hdx.net/therapy-done-right-2026/"
-  },
-  {
-    "titleTh": "Seriously Single Too (2026) สาวโสดสนิทเหมือนกัน",
-    "titleEn": "Seriously Single Too (2026) สาวโสดสนิทเหมือนกัน",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Seriously-Single-Too-2026-%E0%B8%AA%E0%B8%B2%E0%B8%A7%E0%B9%82%E0%B8%AA%E0%B8%94%E0%B8%AA%E0%B8%99%E0%B8%B4%E0%B8%97%E0%B9%80%E0%B8%AB%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%99%E0%B8%81%E0%B8%B1%E0%B8%99-e1792595636362.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Seriously-Single-Too-2026-%E0%B8%AA%E0%B8%B2%E0%B8%A7%E0%B9%82%E0%B8%AA%E0%B8%94%E0%B8%AA%E0%B8%99%E0%B8%B4%E0%B8%97%E0%B9%80%E0%B8%AB%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%99%E0%B8%81%E0%B8%B1%E0%B8%99-e1792595636362.png",
-    "videoUrl": "https://weplayhls.xyz/embed/hqhaHP-7_uu8Z",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Seriously Single Too (2026) สาวโสดสนิทเหมือนกัน ดีเนโอและโนนี เพื่อนสนิทวางแผนที่จะไปปาร์ตี้ด้วยกัน",
-    "rating": 3.4,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "3.4⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/YnsY_9q7m6U",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/hqhaHP-7_uu8Z"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103114",
-    "postId": "103114",
-    "originalUrl": "https://24-hdx.net/seriously-single-too-2026/"
-  },
-  {
-    "titleTh": "The Silent Shock (2026) ขอโง่ต่อไม่ได้หรือไง",
-    "titleEn": "The Silent Shock (2026) ขอโง่ต่อไม่ได้หรือไง",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/The-Silent-Shock-2026-%E0%B8%82%E0%B8%AD%E0%B9%82%E0%B8%87%E0%B9%88%E0%B8%95%E0%B9%88%E0%B8%AD%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%AB%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B9%84%E0%B8%87-e1792595567596.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/The-Silent-Shock-2026-%E0%B8%82%E0%B8%AD%E0%B9%82%E0%B8%87%E0%B9%88%E0%B8%95%E0%B9%88%E0%B8%AD%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%AB%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B9%84%E0%B8%87-e1792595567596.png",
-    "videoUrl": "https://weplayhls.xyz/embed/4-sjpQI1UA_8y",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ The Silent Shock (2026) ขอโง่ต่อไม่ได้หรือไง นักจิตวิเคราะห์ชื่อดังผู้ผิดหวังกับการบำบัดแบบดั้งเดิม เริ่มเข้าไปแทรกแซงชีวิตของคนไข้โดยไม่ให้ใครรู้",
-    "rating": 7.2,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "7.2⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/wV62CYRfPCA",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/4-sjpQI1UA_8y"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103117",
-    "postId": "103117",
-    "originalUrl": "https://24-hdx.net/the-silent-shock-2026/"
-  },
-  {
-    "titleTh": "เดอะ เวท The Weight (2026)",
-    "titleEn": "เดอะ เวท The Weight (2026)",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B9%80%E0%B8%A7%E0%B8%97-The-Weight-2026-e1792595613493.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B9%80%E0%B8%A7%E0%B8%97-The-Weight-2026-e1792595613493.png",
-    "videoUrl": "https://weplayhls.xyz/embed/yhoT1-9i2_qTX",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ เดอะ เวท The Weight",
-    "rating": 6.9,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "6.9⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/7YpuMymmiJ8",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/yhoT1-9i2_qTX"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103115",
-    "postId": "103115",
-    "originalUrl": "https://24-hdx.net/the-weight-2026/"
-  },
-  {
-    "titleTh": "Love of Your Life (2026) ให้หัวใจได้รักอีกครั้ง",
-    "titleEn": "Love of Your Life (2026) ให้หัวใจได้รักอีกครั้ง",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Love-of-Your-Life-2026-%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B9%83%E0%B8%88%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%AD%E0%B8%B5%E0%B8%81%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B9%89%E0%B8%87-e1792595657542.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Love-of-Your-Life-2026-%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B9%83%E0%B8%88%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%AD%E0%B8%B5%E0%B8%81%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B9%89%E0%B8%87-e1792595657542.png",
-    "videoUrl": "https://weplayhls.xyz/embed/KlUyFI-nRF_Sf",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Love of Your Life (2026) ให้หัวใจได้รักอีกครั้ง มายา พยาบาลสาวฉลาดและมีอารมณ์ขัน ถูกดึงดูดเข้าสู่ความรักที่ลึกซึ้ง",
-    "rating": 6.9,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "6.9⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/3CfrxV2GyZ0",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/KlUyFI-nRF_Sf"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103113",
-    "postId": "103113",
-    "originalUrl": "https://24-hdx.net/love-of-your-life-2026/"
-  },
-  {
-    "titleTh": "ล้างมือให้สะอาด Clean Hands (2026)",
-    "titleEn": "ล้างมือให้สะอาด Clean Hands (2026)",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%A5%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%AA%E0%B8%B0%E0%B8%AD%E0%B8%B2%E0%B8%94-Clean-Hands-2026-e1792595677600.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%A5%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%AA%E0%B8%B0%E0%B8%AD%E0%B8%B2%E0%B8%94-Clean-Hands-2026-e1792595677600.png",
-    "videoUrl": "https://weplayhls.xyz/embed/J5_y-fMBbx18t",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ ล้างมือให้สะอาด Clean Hands เรื่องนี้บอกเล่าเรื่องราวที่เกิดขึ้นในชีวิตจริงของเควิน",
-    "rating": 6.0,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "6.0⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/ym6pyc4r3xc",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/J5_y-fMBbx18t"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103112",
-    "postId": "103112",
-    "originalUrl": "https://24-hdx.net/clean-hands-2026/"
-  },
-  {
-    "titleTh": "Hot Wheels Let’s Race Attack of the T Rex (2026) ซิ่งสุดใจให้ถึงฝัน!",
-    "titleEn": "Hot Wheels Let’s Race Attack of the T-Rex (2026) ซิ่งสุดใจให้ถึงฝัน!",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Hot-Wheels-Lets-Race-Attack-of-the-T-Rex-2026-%E0%B8%8B%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B9%83%E0%B8%88%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%96%E0%B8%B6%E0%B8%87%E0%B8%9D%E0%B8%B1%E0%B8%99-e1792595699364.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Hot-Wheels-Lets-Race-Attack-of-the-T-Rex-2026-%E0%B8%8B%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B9%83%E0%B8%88%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%96%E0%B8%B6%E0%B8%87%E0%B8%9D%E0%B8%B1%E0%B8%99-e1792595699364.png",
-    "videoUrl": "https://weplayhls.xyz/embed/2Tl-oIJ7_sQkp",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Hot Wheels Let’s Race Attack of the T-Rex (2026) ซิ่งสุดใจให้ถึงฝัน! ทีเร็กซ์ยักษ์เริ่มตื่นขึ้นมาใต้โรงจอดรถ Ultimate Garage และคุกคามเมือง Hot",
-    "rating": 7.5,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "7.5⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/EnDez_YpcHY",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/2Tl-oIJ7_sQkp"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103111",
-    "postId": "103111",
-    "originalUrl": "https://24-hdx.net/hot-wheels-lets-race-attack-of-the-t-rex-2026/"
-  },
-  {
-    "titleTh": "Lego Friends Heartlake the Musical (2026) เลโก้ เฟรนส์ ฮาร์ทเลค เดอะมิวสิคัล",
-    "titleEn": "Lego Friends Heartlake the Musical (2026) เลโก้ เฟรนส์ ฮาร์ทเลค เดอะมิวสิคัล",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Lego-Friends-Heartlake-the-Musical-2026-%E0%B9%80%E0%B8%A5%E0%B9%82%E0%B8%81%E0%B9%89-%E0%B9%80%E0%B8%9F%E0%B8%A3%E0%B8%99%E0%B8%AA%E0%B9%8C-%E0%B8%AE%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%97%E0%B9%80%E0%B8%A5%E0%B8%84-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%B4%E0%B8%A7%E0%B8%AA%E0%B8%B4%E0%B8%84%E0%B8%B1%E0%B8%A5-e1792512464496.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Lego-Friends-Heartlake-the-Musical-2026-%E0%B9%80%E0%B8%A5%E0%B9%82%E0%B8%81%E0%B9%89-%E0%B9%80%E0%B8%9F%E0%B8%A3%E0%B8%99%E0%B8%AA%E0%B9%8C-%E0%B8%AE%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%97%E0%B9%80%E0%B8%A5%E0%B8%84-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%B4%E0%B8%A7%E0%B8%AA%E0%B8%B4%E0%B8%84%E0%B8%B1%E0%B8%A5-e1792512464496.png",
-    "videoUrl": "https://weplayhls.xyz/embed/T-vTDOT5A_DUn",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Lego Friends Heartlake the Musical (2026) เลโก้ เฟรนส์ ฮาร์ทเลค เดอะมิวสิคัล เรื่องราวเล่าถึงเด็กหญิงคนหนึ่งที่สร้างโลกขึ้นมาจากตัวต่อเลโก้",
-    "rating": 8.2,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "8.2⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/sHOPsEww7yg",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/T-vTDOT5A_DUn"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103036",
-    "postId": "103036",
-    "originalUrl": "https://24-hdx.net/lego-friends-heartlake-the-musical-2026/"
-  },
-  {
-    "titleTh": "Runner (2026) พี่บึ้ก…โคตรคน ชนนรก",
-    "titleEn": "Runner (2026) พี่บึ้ก…โคตรคน ชนนรก",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Runner-2026-%E0%B8%9E%E0%B8%B5%E0%B9%88%E0%B8%9A%E0%B8%B6%E0%B9%89%E0%B8%81%E2%80%A6%E0%B9%82%E0%B8%84%E0%B8%95%E0%B8%A3%E0%B8%84%E0%B8%99-%E0%B8%8A%E0%B8%99%E0%B8%99%E0%B8%A3%E0%B8%81-e1792512498137.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Runner-2026-%E0%B8%9E%E0%B8%B5%E0%B9%88%E0%B8%9A%E0%B8%B6%E0%B9%89%E0%B8%81%E2%80%A6%E0%B9%82%E0%B8%84%E0%B8%95%E0%B8%A3%E0%B8%84%E0%B8%99-%E0%B8%8A%E0%B8%99%E0%B8%99%E0%B8%A3%E0%B8%81-e1792512498137.png",
-    "videoUrl": "https://weplayhls.xyz/embed/qT1-FwH_u0ADD",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Runner (2026) พี่บึ้ก…โคตรคน ชนนรก ที่กองทหารและคู่หูที่เล่าเรื่องราวของเขาที่มาถึงเป้าหมายของแก๊งค้ายาสีแดงมีการเร่งดำเนินการดำเนินการต่างๆ",
-    "rating": 6.5,
-    "genres": [
-      "ยอดนิยม 2026",
-      "24HDX",
-      "พากย์ไทย",
-      "6.5⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/NYRmqfxTS7E",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/qT1-FwH_u0ADD"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103038",
-    "postId": "103038",
-    "originalUrl": "https://24-hdx.net/runner-2026/"
-  },
-  {
-    "titleTh": "เดอะ สตรอม The Storm (2026)",
-    "titleEn": "เดอะ สตรอม The Storm (2026)",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%AA%E0%B8%95%E0%B8%A3%E0%B8%AD%E0%B8%A1-The-Storm-2026-e1792512534896.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%AA%E0%B8%95%E0%B8%A3%E0%B8%AD%E0%B8%A1-The-Storm-2026-e1792512534896.png",
-    "videoUrl": "https://weplayhls.xyz/embed/Hn_1OY-nOZOT5",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ เดอะ สตรอม The Storm เมื่อพายุพัดกระหน่ำจนทำให้เพื่อนเก่าสมัยมหาวิทยาลัยติดอยู่ที่รีสอร์ตหรู",
-    "rating": 5.2,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "5.2⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/Zfb-62tjT_Y",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/Hn_1OY-nOZOT5"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103040",
-    "postId": "103040",
-    "originalUrl": "https://24-hdx.net/the-storm-2026/"
-  },
-  {
-    "titleTh": "Norm The Tale of Norm MacDonald (2026) นอร์ม เรื่องเล่าของนอร์ม แม็คโดนัลด์",
-    "titleEn": "Norm The Tale of Norm MacDonald (2026) นอร์ม เรื่องเล่าของนอร์ม แม็คโดนัลด์",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Norm-The-Tale-of-Norm-MacDonald-2026-%E0%B8%99%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A1-%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A5%E0%B9%88%E0%B8%B2%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%99%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A1-%E0%B9%81%E0%B8%A1%E0%B9%87%E0%B8%84%E0%B9%82%E0%B8%94%E0%B8%99%E0%B8%B1%E0%B8%A5%E0%B8%94%E0%B9%8C-e1792512652124.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Norm-The-Tale-of-Norm-MacDonald-2026-%E0%B8%99%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A1-%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A5%E0%B9%88%E0%B8%B2%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%99%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A1-%E0%B9%81%E0%B8%A1%E0%B9%87%E0%B8%84%E0%B9%82%E0%B8%94%E0%B8%99%E0%B8%B1%E0%B8%A5%E0%B8%94%E0%B9%8C-e1792512652124.png",
-    "videoUrl": "https://weplayhls.xyz/embed/mV3_vvG0n-Ixj",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Norm The Tale of Norm MacDonald (2026) นอร์ม เรื่องเล่าของนอร์ม แม็คโดนัลด์ สารคดีของ Judd Apatow เกี่ยวกับ Norm Macdonald ใช้ฟุตเทจจากคลังภาพ",
-    "rating": 8.0,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "8.0⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/dIBNCBAzBos",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/mV3_vvG0n-Ixj"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103042",
-    "postId": "103042",
-    "originalUrl": "https://24-hdx.net/norm-the-tale-of-norm-macdonald-2026/"
-  },
-  {
-    "titleTh": "ดัท ดอท Dutdot (2026)",
-    "titleEn": "ดัท ดอท Dutdot (2026)",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%94%E0%B8%B1%E0%B8%97-%E0%B8%94%E0%B8%AD%E0%B8%97-Dutdot-2026-e1792512617308.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%94%E0%B8%B1%E0%B8%97-%E0%B8%94%E0%B8%AD%E0%B8%97-Dutdot-2026-e1792512617308.png",
-    "videoUrl": "https://weplayhls.xyz/embed/6y-CygJ1_3dtX",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Dutdot รักแรกพบและความหลงใหล: เธอตกหลุมรักช่างสักของเธออย่างรวดเร็ว นำพาเธอไปสู่การเดินทางอันน่าตื่นเต้นของความรักครั้งแรก ความใกล้ชิด",
-    "rating": 4.0,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "4.0⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/v6feiF3iEZA",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/6y-CygJ1_3dtX"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103043",
-    "postId": "103043",
-    "originalUrl": "https://24-hdx.net/dutdot-2026/"
-  },
-  {
-    "titleTh": "เทนซิง Tenzing (2026)",
-    "titleEn": "เทนซิง Tenzing (2026)",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%97%E0%B8%99%E0%B8%8B%E0%B8%B4%E0%B8%87-Tenzing-2026-e1792416129885.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%97%E0%B8%99%E0%B8%8B%E0%B8%B4%E0%B8%87-Tenzing-2026-e1792416129885.png",
-    "videoUrl": "https://weplayhls.xyz/embed/YN_JPntJfX-NB",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ เทนซิง Tenzing “เทนซิง” สร้างจากเรื่องจริง เล่าเรื่องราวที่ไม่ค่อยมีใครรู้จักของเทนซิง นอร์เกย์ นักปีนเขาชาวหิมาลัยผู้มากความสามารถ",
-    "rating": 7.7,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "7.7⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/KkYCY5YR12U",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/YN_JPntJfX-NB"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102961",
-    "postId": "102961",
-    "originalUrl": "https://24-hdx.net/tenzing-2026/"
-  },
-  {
-    "titleTh": "Digger (2026) ดิกเกอร์",
-    "titleEn": "Digger (2026) ดิกเกอร์",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Digger-2026-%E0%B8%94%E0%B8%B4%E0%B8%81%E0%B9%80%E0%B8%81%E0%B8%AD%E0%B8%A3%E0%B9%8C-e1792418346454.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Digger-2026-%E0%B8%94%E0%B8%B4%E0%B8%81%E0%B9%80%E0%B8%81%E0%B8%AD%E0%B8%A3%E0%B9%8C-e1792418346454.png",
-    "videoUrl": "https://weplayhls.xyz/embed/G-1yYG_TRWsnX",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Digger (2026) ดิกเกอร์ ชายผู้ทรงอำนาจที่สุดในโลกเริ่มภารกิจสุดกำลังเพื่อพิสูจน์ว่าตนเองคือผู้กอบกู้มวลมนุษยชาติ",
-    "rating": 7.7,
-    "genres": [
-      "ยอดนิยม 2026",
-      "24HDX",
-      "พากย์ไทย",
-      "7.7⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/job8V254NAE",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/G-1yYG_TRWsnX"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102957",
-    "postId": "102957",
-    "originalUrl": "https://24-hdx.net/digger-2026/"
-  },
-  {
-    "titleTh": "The Last Mecha Tempest (2026) เทมเพสต์ หุ่นรบสุดท้าย",
-    "titleEn": "The Last Mecha Tempest (2026) เทมเพสต์ หุ่นรบสุดท้าย",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/The-Last-Mecha-Tempest-2026-%E0%B9%80%E0%B8%97%E0%B8%A1%E0%B9%80%E0%B8%9E%E0%B8%AA%E0%B8%95%E0%B9%8C-%E0%B8%AB%E0%B8%B8%E0%B9%88%E0%B8%99%E0%B8%A3%E0%B8%9A%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B8%97%E0%B9%89%E0%B8%B2%E0%B8%A2-e1792418521387.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/The-Last-Mecha-Tempest-2026-%E0%B9%80%E0%B8%97%E0%B8%A1%E0%B9%80%E0%B8%9E%E0%B8%AA%E0%B8%95%E0%B9%8C-%E0%B8%AB%E0%B8%B8%E0%B9%88%E0%B8%99%E0%B8%A3%E0%B8%9A%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B8%97%E0%B9%89%E0%B8%B2%E0%B8%A2-e1792418521387.png",
-    "videoUrl": "https://weplayhls.xyz/embed/YzX_1hq-Jxnoy",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ The Last Mecha Tempest (2026) เทมเพสต์ หุ่นรบสุดท้าย เป็นภาพยนตร์ดราม่าไซไฟสุดเข้มข้นที่เล่าเรื่องราวของโคลท์ ธอร์น",
-    "rating": 6.8,
-    "genres": [
-      "ยอดนิยม 2026",
-      "24HDX",
-      "พากย์ไทย",
-      "6.8⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/aAqTsAFZeL0",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/YzX_1hq-Jxnoy"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102955",
-    "postId": "102955",
-    "originalUrl": "https://24-hdx.net/the-last-mecha-tempest-2026/"
-  },
-  {
-    "titleTh": "Definitely Not The Dragon God (2026) ปริศนาสายเลือดมังกร",
-    "titleEn": "Definitely Not The Dragon God (2026) ปริศนาสายเลือดมังกร",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Definitely-Not-The-Dragon-God-2026-%E0%B8%9B%E0%B8%A3%E0%B8%B4%E0%B8%A8%E0%B8%99%E0%B8%B2%E0%B8%AA%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%A5%E0%B8%B7%E0%B8%AD%E0%B8%94%E0%B8%A1%E0%B8%B1%E0%B8%87%E0%B8%81%E0%B8%A3-e1792418586311.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Definitely-Not-The-Dragon-God-2026-%E0%B8%9B%E0%B8%A3%E0%B8%B4%E0%B8%A8%E0%B8%99%E0%B8%B2%E0%B8%AA%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%A5%E0%B8%B7%E0%B8%AD%E0%B8%94%E0%B8%A1%E0%B8%B1%E0%B8%87%E0%B8%81%E0%B8%A3-e1792418586311.png",
-    "videoUrl": "https://weplayhls.xyz/embed/vR-z7_Za2k6Rl",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Definitely Not The Dragon God (2026) ปริศนาสายเลือดมังกร อาริสใช้ชีวิตเป็นผู้รับใช้ที่ต่ำต้อยที่สุดของสถาบัน",
-    "rating": 7.1,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "7.1⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/LuPcqhNQQnQ",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/vR-z7_Za2k6Rl"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102959",
-    "postId": "102959",
-    "originalUrl": "https://24-hdx.net/definitely-not-the-dragon-god-2026/"
-  },
-  {
-    "titleTh": "The Weak Ice Wolf Girl Who Became Dragon Queen (2026) ราชินีหมาป่าน้ำแข็ง",
-    "titleEn": "The Weak Ice Wolf Girl Who Became Dragon Queen (2026) ราชินีหมาป่าน้ำแข็ง",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/The-Weak-Ice-Wolf-Girl-Who-Became-Dragon-Queen-2026-%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%B4%E0%B8%99%E0%B8%B5%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%9B%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B9%81%E0%B8%82%E0%B9%87%E0%B8%87-e1792418622218.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/The-Weak-Ice-Wolf-Girl-Who-Became-Dragon-Queen-2026-%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%B4%E0%B8%99%E0%B8%B5%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%9B%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B9%81%E0%B8%82%E0%B9%87%E0%B8%87-e1792418622218.png",
-    "videoUrl": "https://weplayhls.xyz/embed/l_w-f1A64O3Rv",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ The Weak Ice Wolf Girl Who Became Dragon Queen (2026) ราชินีหมาป่าน้ำแข็ง หลังจากที่เผ่าหมาป่ากำจัดเผ่ามังกรและเข้ายึดครองอาณาจักรได้แล้ว",
-    "rating": 7.5,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "7.5⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/dAuCWhqe0cg",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/l_w-f1A64O3Rv"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102965",
-    "postId": "102965",
-    "originalUrl": "https://24-hdx.net/the-weak-ice-wolf-girl-who-became-dragon-queen-2026/"
-  },
-  {
-    "titleTh": "The Boss Who Lost His Shield (2026) วันที่เขา เสียเธอไป",
-    "titleEn": "The Boss Who Lost His Shield (2026) วันที่เขา เสียเธอไป",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/The-Boss-Who-Lost-His-Shield-2026-%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%80%E0%B8%82%E0%B8%B2-%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B8%A2%E0%B9%80%E0%B8%98%E0%B8%AD%E0%B9%84%E0%B8%9B-e1792418661933.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/The-Boss-Who-Lost-His-Shield-2026-%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%80%E0%B8%82%E0%B8%B2-%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B8%A2%E0%B9%80%E0%B8%98%E0%B8%AD%E0%B9%84%E0%B8%9B-e1792418661933.png",
-    "videoUrl": "https://weplayhls.xyz/embed/iHa-u2A0a_9Us",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ The Boss Who Lost His Shield (2026) วันที่เขา เสียเธอไป",
-    "rating": 7.4,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "7.4⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/yCJe876yimM",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/iHa-u2A0a_9Us"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102967",
-    "postId": "102967",
-    "originalUrl": "https://24-hdx.net/the-boss-who-lost-his-shield-2026/"
-  },
-  {
-    "titleTh": "The Mortal I Married Made Heaven Bow (2026) สามีมนุษย์ ผู้ทำสวรรค์สยบ",
-    "titleEn": "The Mortal I Married Made Heaven Bow (2026) สามีมนุษย์ ผู้ทำสวรรค์สยบ",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/The-Mortal-I-Married-Made-Heaven-Bow-2026-%E0%B8%AA%E0%B8%B2%E0%B8%A1%E0%B8%B5%E0%B8%A1%E0%B8%99%E0%B8%B8%E0%B8%A9%E0%B8%A2%E0%B9%8C-%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%97%E0%B8%B3%E0%B8%AA%E0%B8%A7%E0%B8%A3%E0%B8%A3%E0%B8%84%E0%B9%8C%E0%B8%AA%E0%B8%A2%E0%B8%9A-e1792418698292.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/The-Mortal-I-Married-Made-Heaven-Bow-2026-%E0%B8%AA%E0%B8%B2%E0%B8%A1%E0%B8%B5%E0%B8%A1%E0%B8%99%E0%B8%B8%E0%B8%A9%E0%B8%A2%E0%B9%8C-%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%97%E0%B8%B3%E0%B8%AA%E0%B8%A7%E0%B8%A3%E0%B8%A3%E0%B8%84%E0%B9%8C%E0%B8%AA%E0%B8%A2%E0%B8%9A-e1792418698292.png",
-    "videoUrl": "https://weplayhls.xyz/embed/X-2OXv_WHh3YY",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ The Mortal I Married Made Heaven Bow (2026) สามีมนุษย์ ผู้ทำสวรรค์สยบ",
-    "rating": 7.3,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "7.3⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/08wDLfYznbc",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/X-2OXv_WHh3YY"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102969",
-    "postId": "102969",
-    "originalUrl": "https://24-hdx.net/the-mortal-i-married-made-heaven-bow-2026/"
-  },
-  {
-    "titleTh": "I Am the Hidden Boss (2026) นักสู้กู้สังเวียน",
-    "titleEn": "I Am the Hidden Boss (2026) นักสู้กู้สังเวียน",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/I-Am-the-Hidden-Boss-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%AA%E0%B8%B9%E0%B9%89%E0%B8%81%E0%B8%B9%E0%B9%89%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%A7%E0%B8%B5%E0%B8%A2%E0%B8%99-e1792418738755.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/I-Am-the-Hidden-Boss-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%AA%E0%B8%B9%E0%B9%89%E0%B8%81%E0%B8%B9%E0%B9%89%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%A7%E0%B8%B5%E0%B8%A2%E0%B8%99-e1792418738755.png",
-    "videoUrl": "https://weplayhls.xyz/embed/B-B84sC_cUT7i",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ I Am the Hidden Boss (2026) นักสู้กู้สังเวียน การเปิดเผยและการแก้แค้น: เพ็กกี้ปล่อยให้ตัวร้ายเผยความโหดร้ายและความเย่อหยิ่งของตนเองออกมาอย่างเงียบๆ",
-    "rating": 7.2,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "7.2⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/OtGOXyqh4L4",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/B-B84sC_cUT7i"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102971",
-    "postId": "102971",
-    "originalUrl": "https://24-hdx.net/i-am-the-hidden-boss-2026/"
-  },
-  {
-    "titleTh": "street fighter 2026 สตรีทไฟท์เตอร์",
-    "titleEn": "street fighter 2026 สตรีทไฟท์เตอร์",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/street-fighter-2026-%E0%B8%AA%E0%B8%95%E0%B8%A3%E0%B8%B5%E0%B8%97%E0%B9%84%E0%B8%9F%E0%B8%97%E0%B9%8C%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C-e1792420026234.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/street-fighter-2026-%E0%B8%AA%E0%B8%95%E0%B8%A3%E0%B8%B5%E0%B8%97%E0%B9%84%E0%B8%9F%E0%B8%97%E0%B9%8C%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C-e1792420026234.png",
-    "videoUrl": "https://weplayhls.xyz/embed/X1bKg_O-afrtI",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ street fighter 2026 สตรีทไฟท์เตอร์ ริวและเคน สองนักสู้จาก Street Fighter กลับมาพบกันอีกครั้งเมื่อชุนลี่ชักชวนพวกเขาเข้าร่วมการแข่งขัน World Warrior",
-    "rating": 6.0,
-    "genres": [
-      "ยอดนิยม 2026",
-      "24HDX",
-      "พากย์ไทย",
-      "6.0⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/U6sbm1OaJb8",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/X1bKg_O-afrtI"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103010",
-    "postId": "103010",
-    "originalUrl": "https://24-hdx.net/street-fighter-2026/"
-  },
-  {
-    "titleTh": "Madam Commander The Captain Surrenders (2026) ผู้การหญิง กัปตันขอยอมแพ้",
-    "titleEn": "Madam Commander The Captain Surrenders (2026) ผู้การหญิง กัปตันขอยอมแพ้",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Madam-Commander-The-Captain-Surrenders-2026-%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AB%E0%B8%8D%E0%B8%B4%E0%B8%87-%E0%B8%81%E0%B8%B1%E0%B8%9B%E0%B8%95%E0%B8%B1%E0%B8%99%E0%B8%82%E0%B8%AD%E0%B8%A2%E0%B8%AD%E0%B8%A1%E0%B9%81%E0%B8%9E%E0%B9%89-e1792418779804.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Madam-Commander-The-Captain-Surrenders-2026-%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AB%E0%B8%8D%E0%B8%B4%E0%B8%87-%E0%B8%81%E0%B8%B1%E0%B8%9B%E0%B8%95%E0%B8%B1%E0%B8%99%E0%B8%82%E0%B8%AD%E0%B8%A2%E0%B8%AD%E0%B8%A1%E0%B9%81%E0%B8%9E%E0%B9%89-e1792418779804.png",
-    "videoUrl": "https://weplayhls.xyz/embed/n5-tDI_2UQjhO",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Madam Commander The Captain Surrenders (2026) ผู้การหญิง กัปตันขอยอมแพ้ เฟลลา อดีตนักบินกองทัพอากาศ",
-    "rating": 7.2,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "7.2⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/kJ4gqou6NZo",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/n5-tDI_2UQjhO"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102973",
-    "postId": "102973",
-    "originalUrl": "https://24-hdx.net/madam-commander-the-captain-surrenders-2026/"
-  },
-  {
-    "titleTh": "Our Linked Senses (2026) สัมผัสเชื่อมสองเรา",
-    "titleEn": "Our Linked Senses (2026) สัมผัสเชื่อมสองเรา",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Our-Linked-Senses-2026-%E0%B8%AA%E0%B8%B1%E0%B8%A1%E0%B8%9C%E0%B8%B1%E0%B8%AA%E0%B9%80%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A1%E0%B8%AA%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B2-e1792418812219.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Our-Linked-Senses-2026-%E0%B8%AA%E0%B8%B1%E0%B8%A1%E0%B8%9C%E0%B8%B1%E0%B8%AA%E0%B9%80%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A1%E0%B8%AA%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B2-e1792418812219.png",
-    "videoUrl": "https://weplayhls.xyz/embed/jOmUlZ_P-JUyi",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Our Linked Senses (2026) สัมผัสเชื่อมสองเรา จาก Focus Features และ Working Title สู่ภาพยนตร์ที่น่าหลงใหลซึ่งดัดแปลงมาจากนวนิยายเรื่อง Sense and",
-    "rating": 7.1,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "7.1⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/e3VCRfsbjDM",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/jOmUlZ_P-JUyi"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102975",
-    "postId": "102975",
-    "originalUrl": "https://24-hdx.net/our-linked-senses-2026/"
-  },
-  {
-    "titleTh": "The Zero Talent Nanny Raised Beast Kings (2026) สู้สุดใจเพื่ออสูรน้อยทั้งห้า",
-    "titleEn": "The Zero Talent Nanny Raised Beast Kings (2026) สู้สุดใจเพื่ออสูรน้อยทั้งห้า",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/The-Zero-Talent-Nanny-Raised-Beast-Kings-2026-%E0%B8%AA%E0%B8%B9%E0%B9%89%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B9%83%E0%B8%88%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%AD%E0%B8%AA%E0%B8%B9%E0%B8%A3%E0%B8%99%E0%B9%89%E0%B8%AD%E0%B8%A2%E0%B8%97%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B8%AB%E0%B9%89%E0%B8%B2-e1792170831863.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/The-Zero-Talent-Nanny-Raised-Beast-Kings-2026-%E0%B8%AA%E0%B8%B9%E0%B9%89%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B9%83%E0%B8%88%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%AD%E0%B8%AA%E0%B8%B9%E0%B8%A3%E0%B8%99%E0%B9%89%E0%B8%AD%E0%B8%A2%E0%B8%97%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B8%AB%E0%B9%89%E0%B8%B2-e1792170831863.png",
-    "videoUrl": "https://weplayhls.xyz/embed/D-g_aT3NhIF7n",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ The Zero Talent Nanny Raised Beast Kings สู้สุดใจเพื่ออสูรน้อยทั้งห้า เรื่องย่อ: เรื่องราวติดตามชีวิตของมีอา ฮาร์เปอร์",
-    "rating": 7.5,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "7.5⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/dNw0owVJOcI",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/D-g_aT3NhIF7n"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102925",
-    "postId": "102925",
-    "originalUrl": "https://24-hdx.net/the-zero-talent-nanny-raised-beast-kings/"
-  },
-  {
-    "titleTh": "The Charming Beast Tamer (2026) นักฝึกอสูรเสน่ห์ล้น",
-    "titleEn": "The Charming Beast Tamer (2026) นักฝึกอสูรเสน่ห์ล้น",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/The-Charming-Beast-Tamer-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%9D%E0%B8%B6%E0%B8%81%E0%B8%AD%E0%B8%AA%E0%B8%B9%E0%B8%A3%E0%B9%80%E0%B8%AA%E0%B8%99%E0%B9%88%E0%B8%AB%E0%B9%8C%E0%B8%A5%E0%B9%89%E0%B8%99-e1792170773297.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/The-Charming-Beast-Tamer-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%9D%E0%B8%B6%E0%B8%81%E0%B8%AD%E0%B8%AA%E0%B8%B9%E0%B8%A3%E0%B9%80%E0%B8%AA%E0%B8%99%E0%B9%88%E0%B8%AB%E0%B9%8C%E0%B8%A5%E0%B9%89%E0%B8%99-e1792170773297.png",
-    "videoUrl": "https://weplayhls.xyz/embed/nbOpR_DI1-P2d",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ The Charming Beast Tamer นักฝึกอสูรเสน่ห์ล้น เรื่องย่อ: เรน นักฝึกสัตว์อสูร ถูกขับออกจากกลุ่มของเหล่าฮีโร่ เพราะพวกเขาเห็นว่าทักษะของเขาอ่อนแอ",
-    "rating": 7.4,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "7.4⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/hPmO5vPMC8M",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/nbOpR_DI1-P2d"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102924",
-    "postId": "102924",
-    "originalUrl": "https://24-hdx.net/the-charming-beast-tamer-2026/"
-  },
-  {
-    "titleTh": "บัดดี้ Buddy (2026)",
-    "titleEn": "บัดดี้ Buddy (2026)",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%9A%E0%B8%B1%E0%B8%94%E0%B8%94%E0%B8%B5%E0%B9%89-Buddy-2026-e1792170716717.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%9A%E0%B8%B1%E0%B8%94%E0%B8%94%E0%B8%B5%E0%B9%89-Buddy-2026-e1792170716717.png",
-    "videoUrl": "https://weplayhls.xyz/embed/XDVqN_eJIx-hs",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ บัดดี้ Buddy เด็กหญิงผู้กล้าหาญและเพื่อนๆ ของเธอต้องหนีออกจากรายการโทรทัศน์สำหรับเด็กรายการหนึ่ง",
-    "rating": 7.2,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "7.2⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/i4wFMteQwWY",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/XDVqN_eJIx-hs"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102923",
-    "postId": "102923",
-    "originalUrl": "https://24-hdx.net/buddy-2026/"
-  },
-  {
-    "titleTh": "Khlung (2026) คลึง ( )",
-    "titleEn": "Khlung (2026) คลึง ตอนที่ 1-8 (เต็มเรื่อง)",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-107718.jpg",
-    "backdrop": "images/clean_posters/wow-107718.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/1d531eb762dee09ce7afd8f29b787c28",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ไทย Khlung (2026) คลึง นางเอกหญิงสาวที่พยายามใช้ชีวิตต่อหลังสูญเสียครอบครัวต้องกลับมาเผชิญหน้ากับตงหยางชายผู้เชื่อมโยงกับเหตุการณ์ใน",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ละครไทย",
-      "ละครไทย ย้อนหลัง",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 8 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/1d531eb762dee09ce7afd8f29b787c28",
-      "2": "https://getplay-cdn.com/embed/b428d6f61bcf78075d6fca14731536ac",
-      "3": "https://getplay-cdn.com/embed/7fc8eb73ea2ec1e5eb52e889a9a3d225",
-      "4": "https://getplay-cdn.com/embed/8afa5b015e911bbc50e557b02a0a8221",
-      "5": "https://getplay-cdn.com/embed/783da2aef0303687ac66a0934810d17b",
-      "6": "https://getplay-cdn.com/embed/d45732288b9e1f0d62c21d2feb697d7b",
-      "7": "https://getplay-cdn.com/embed/cb451a1cdbda0944f006e087ea82d69f",
-      "8": "https://getplay-cdn.com/embed/9eccbe4288281fce9fc5dd0f81acbc85"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-107718",
-    "postId": "107718",
-    "originalUrl": "https://wow-drama.com/khlung-2026/"
-  },
-  {
-    "titleTh": "VisionQuest วิกฤตวิชั่น (2026)",
-    "titleEn": "VisionQuest วิกฤตวิชั่น (2026) พากย์ไทย EP.1-8",
-    "year": 2026,
-    "poster": "images/clean_posters/gs-134058.jpg",
-    "backdrop": "images/clean_posters/gs-134058.jpg",
-    "videoUrl": "https://torbo007.com/embed/ca1d6ee9488c56827c7d4f17b7027dcd",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ-วิกฤตวิชั่น👥🖤\r\n เรื่องราวหลังจากได้รับการประกอบร่างขึ้นมาใหม่ วิชั่น หรือ ไวต์วิชั่น (White Vision) ต้องใช้ชีวิตหลบซ่อนจากผู้ที่ต้องการจับตัวเขาไปเป็นอาวุธ ท่ามกลางความทรงจำที่ยังหลงเหลืออยู่ เขาพยายามค้นหาคำตอบว่าตัวเองเป็นใคร และควรมีชีวิตอยู่ต่อไปเพื่อจุดประสงค์ใด วิชั่นจึงหันไปสำรวจระบบปัญญาประดิษฐ์ที่ฝังอยู่ภายในตัวเอง ไม่ว่าจะเป็น F.R.I.D.A.Y., E.D.I.T.H. และ J.A.R.V.I.S. รวมถึงอัลตรอน (Ultron) ศัตรูเก่าที่เต็มไปด้วยความอันตราย แต่ชีวิตที่เคยสงบกลับพังทลาย เมื่อมีค่าหัวถูกตั้งขึ้นเพื่อตามล่าตัวเขา วิชั่นจึงต้องหลบหนีไปพร้อมกับโทมัส เชพเพิร์ด (Thomas Shepherd) เด็กหนุ่มปริศนาที่อาจเกี่ยวข้องกับทอมมี่ ลูกชายของเขาในอดีต ระหว่างการเดินทาง วิชั่นต้องเผชิญหน้ากับความจริงเกี่ยวกับตัวตนของตัวเอง พร้อมต่อสู้กับอิทธิพลของอัลตรอนที่อาจเปลี่ยนแปลงความคิดและการตัดสินใจของเขาไปตลอดกาล การเดินทางครั้งนี้จึงไม่ใช่เพียงการเอาชีวิตรอดจากผู้ไล่ล่า แต่เป็นการค้นหาความหมายของการมีชีวิต ความทรงจำ และความเป็นมนุษย์ ท่ามกลางปริศนาที่อาจเชื่อมโยงเขากับครอบครัวที่สูญเสียไป วิชั่นจะสามารถค้นพบตัวตนที่แท้จริงของตัวเองได้หรือไม่ ต้องติดตามในซีรี่ย์ซูเปอร์ฮีโร่จาก Marvel\r\n",
-    "rating": 8.8,
-    "genres": [
-      "ดูซีรี่ย์พากย์ไทย",
-      "ซีรีส์แนะนำใหม่ 2026",
-      "พากย์ไทย"
-    ],
-    "duration": "ซีรีส์ 8 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "GOSERIES4K",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8"
-    ],
-    "episodeUrls": {
-      "1": "https://torbo007.com/embed/ca1d6ee9488c56827c7d4f17b7027dcd",
-      "2": "https://torbo007.com/embed/9cb1ebdb19e7c18c02645aad26bad93d",
-      "3": "https://torbo007.com/embed/2005d31f5ab5a0efd0f16a2c5869b7ae",
-      "4": "https://torbo007.com/embed/b8a34314c9efbc8a5acab5f9ac5eba73",
-      "5": "https://torbo007.com/embed/079ef5d998ac182f648e42f30a96948c",
-      "6": "https://torbo007.com/embed/7cf7550bca4b2b7325e0b97b1ec4a49d",
-      "7": "https://torbo007.com/embed/0a1a8042fef0dd7a3cc6af8c6e2d0ac3",
-      "8": "https://torbo007.com/embed/11bc7540cfc9e3dc1d892c902c558e28"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "gs-134058",
-    "postId": "134058",
-    "originalUrl": "https://goseries4k.com/visionquest/"
-  },
-  {
-    "titleTh": "Onslaught แม่คลั่ง ล้างหน่วยนรก (2026)",
-    "titleEn": "Onslaught แม่คลั่ง ล้างหน่วยนรก (2026)",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Onslaught-%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B9%88%E0%B8%87-%E0%B8%A5%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%AB%E0%B8%99%E0%B9%88%E0%B8%A7%E0%B8%A2%E0%B8%99%E0%B8%A3%E0%B8%81-2026-e1792091985902.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Onslaught-%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B9%88%E0%B8%87-%E0%B8%A5%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%AB%E0%B8%99%E0%B9%88%E0%B8%A7%E0%B8%A2%E0%B8%99%E0%B8%A3%E0%B8%81-2026-e1792091985902.png",
-    "videoUrl": "https://weplayhls.xyz/embed/Zi-8kTnX8J_h3",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Onslaught แม่คลั่ง ล้างหน่วยนรก เมื่อหน่วยทหารสุดยอดที่ได้รับการดัดแปลงพันธุกรรมหลุดออกมาอาละวาดในทะเลทราย",
-    "rating": 5.4,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "5.4⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/L24CYVpQ-LI",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/Zi-8kTnX8J_h3"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102871",
-    "postId": "102871",
-    "originalUrl": "https://24-hdx.net/onslaught-2026/"
-  },
-  {
-    "titleTh": "แฟนสาวเฮนไทของฉัน My Hentai Girlfriend (2026)",
-    "titleEn": "แฟนสาวเฮนไทของฉัน My Hentai Girlfriend (2026)",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%81%E0%B8%9F%E0%B8%99%E0%B8%AA%E0%B8%B2%E0%B8%A7%E0%B9%80%E0%B8%AE%E0%B8%99%E0%B9%84%E0%B8%97%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%89%E0%B8%B1%E0%B8%99-My-Hentai-Girlfriend-2026-e1792092170140.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%81%E0%B8%9F%E0%B8%99%E0%B8%AA%E0%B8%B2%E0%B8%A7%E0%B9%80%E0%B8%AE%E0%B8%99%E0%B9%84%E0%B8%97%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%89%E0%B8%B1%E0%B8%99-My-Hentai-Girlfriend-2026-e1792092170140.png",
-    "videoUrl": "https://weplayhls.xyz/embed/xHY-LO_ZzeFG1",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ แฟนสาวเฮนไทของฉัน My Hentai Girlfriend  อากิระ ทาคามูระ คือคอสเพลเยอร์สาวสุดเย้ายวนที่เข้ามาแทรกกลางระหว่างพวกเขา",
-    "rating": 4.3,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "4.3⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/H1UC2_MHXl0",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/xHY-LO_ZzeFG1"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102870",
-    "postId": "102870",
-    "originalUrl": "https://24-hdx.net/my-hentai-girlfriend-2026/"
-  },
-  {
-    "titleTh": "Renegade Immortal Slaying the Blood Progenitor (2026) ฝืนลิขิตฟ้าข้าขอเป็นเซียน เดอะมูฟวี่ ศึกสังหารเซียน",
-    "titleEn": "Renegade Immortal Slaying the Blood Progenitor (2026) ฝืนลิขิตฟ้าข้าขอเป็นเซียน เดอะมูฟวี่ ศึกสังหารเซียน",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Renegade-Immortal-Slaying-the-Blood-Progenitor-2026-%E0%B8%9D%E0%B8%B7%E0%B8%99%E0%B8%A5%E0%B8%B4%E0%B8%82%E0%B8%B4%E0%B8%95%E0%B8%9F%E0%B9%89%E0%B8%B2%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%82%E0%B8%AD%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B9%80%E0%B8%8B%E0%B8%B5%E0%B8%A2%E0%B8%99-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88-%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%8B%E0%B8%B5%E0%B8%A2%E0%B8%99-e1792092140212.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Renegade-Immortal-Slaying-the-Blood-Progenitor-2026-%E0%B8%9D%E0%B8%B7%E0%B8%99%E0%B8%A5%E0%B8%B4%E0%B8%82%E0%B8%B4%E0%B8%95%E0%B8%9F%E0%B9%89%E0%B8%B2%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%82%E0%B8%AD%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B9%80%E0%B8%8B%E0%B8%B5%E0%B8%A2%E0%B8%99-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88-%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%8B%E0%B8%B5%E0%B8%A2%E0%B8%99-e1792092140212.png",
-    "videoUrl": "https://weplayhls.xyz/embed/FXqs-4jy_xO8F",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ Renegade Immortal Slaying the Blood Progenitor (2026) ฝืนลิขิตฟ้าข้าขอเป็นเซียน เดอะมูฟวี่ ศึกสังหารเซียน ความขัดแย้ง: หวังหลิน ตัวเอกของเรื่อง",
-    "rating": 7.2,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "7.2⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/HM2gbOnFNfw",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/FXqs-4jy_xO8F"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102839",
-    "postId": "102839",
-    "originalUrl": "https://24-hdx.net/renegade-immortal-slaying-the-blood-progenitor-2026/"
-  },
-  {
     "titleTh": "Infinite Mana The Peerless Rank F (2026) แรงก์เอฟไร้เทียมทาน",
     "titleEn": "Infinite Mana The Peerless Rank F (2026) แรงก์เอฟไร้เทียมทาน",
     "year": 2026,
@@ -17886,39 +18453,6 @@ window.movies = [
     "id": "24hdx-102556",
     "postId": "102556",
     "originalUrl": "https://24-hdx.net/siping-2026/"
-  },
-  {
-    "titleTh": "แก๊งโอเวอร์ GangOver 2026",
-    "titleEn": "แก๊งโอเวอร์ GangOver 2026",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%81%E0%B8%81%E0%B9%8A%E0%B8%87%E0%B9%82%E0%B8%AD%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B9%8C-GangOver-2026-e1791918989386.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%81%E0%B8%81%E0%B9%8A%E0%B8%87%E0%B9%82%E0%B8%AD%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B9%8C-GangOver-2026-e1791918989386.png",
-    "videoUrl": "https://weplayhls.xyz/embed/hqHa_D6p7z-on",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ แก๊งโอเวอร์ GangOver 2026 เมื่ออดีตตำรวจความจำเสื่อม ลาออกไปแล้วกลับมาคิดว่าตำเองยังเป็นตำรวจตื่นมาทำงานทุกวันจะเกิดอะไรขึ้นมาดูกัน",
-    "rating": 7.4,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "7.4⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/a28p9c4zTdI",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/hqHa_D6p7z-on"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-102766",
-    "postId": "102766",
-    "originalUrl": "https://24-hdx.net/gangover-2026/"
   },
   {
     "titleTh": "The Monkey Goes West (1966) ไซอิ๋ว ตอน กำเนิดเห้งเจีย",
@@ -18543,105 +19077,6 @@ window.movies = [
     "originalUrl": "https://wow-drama.com/murder-in-the-kitchen-2026/"
   },
   {
-    "titleTh": "ก็อดซิลล่า ลบศูนย์ Godzilla Minus Zero (2026)",
-    "titleEn": "ก็อดซิลล่า ลบศูนย์ Godzilla Minus Zero (2026)",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/11/%E0%B8%81%E0%B9%87%E0%B8%AD%E0%B8%94%E0%B8%8B%E0%B8%B4%E0%B8%A5%E0%B8%A5%E0%B9%88%E0%B8%B2-%E0%B8%A5%E0%B8%9A%E0%B8%A8%E0%B8%B9%E0%B8%99%E0%B8%A2%E0%B9%8C-Godzilla-Minus-Zero-2026-e1794369251433.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/11/%E0%B8%81%E0%B9%87%E0%B8%AD%E0%B8%94%E0%B8%8B%E0%B8%B4%E0%B8%A5%E0%B8%A5%E0%B9%88%E0%B8%B2-%E0%B8%A5%E0%B8%9A%E0%B8%A8%E0%B8%B9%E0%B8%99%E0%B8%A2%E0%B9%8C-Godzilla-Minus-Zero-2026-e1794369251433.png",
-    "videoUrl": "https://weplayhls.xyz/embed/idq_Ab-LRDqk9",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ ก็อดซิลล่า ลบศูนย์ Godzilla Minus Zero เรื่องราวเกิดขึ้นในปี 1949",
-    "rating": 8.2,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "8.2⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/qAT9VyapKnw",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/idq_Ab-LRDqk9"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103610",
-    "postId": "103610",
-    "originalUrl": "https://24-hdx.net/godzilla-minus-zero-2026/"
-  },
-  {
-    "titleTh": "The Intern (2026) อินเทิร์น",
-    "titleEn": "The Intern (2026) อินเทิร์น",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/11/The-Intern-2026-%E0%B8%AD%E0%B8%B4%E0%B8%99%E0%B9%80%E0%B8%97%E0%B8%B4%E0%B8%A3%E0%B9%8C%E0%B8%99-e1793945667616.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/11/The-Intern-2026-%E0%B8%AD%E0%B8%B4%E0%B8%99%E0%B9%80%E0%B8%97%E0%B8%B4%E0%B8%A3%E0%B9%8C%E0%B8%99-e1793945667616.png",
-    "videoUrl": "https://weplayhls.xyz/embed/LsgT1C-6t9_3b",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ The Intern อินเทิร์น พนักงานฝึกงานรุ่นพี่เริ่มทำงานในสตาร์ทอัพด้านแฟชั่นที่นำโดยผู้ประกอบการรุ่นใหม่",
-    "rating": 7.0,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "7.0⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/dHYn67WEsZI",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/LsgT1C-6t9_3b"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103571",
-    "postId": "103571",
-    "originalUrl": "https://24-hdx.net/the-intern-2026/"
-  },
-  {
-    "titleTh": "เรื่องราวของเมืองเดอร์รี A Story of Derry (2026)",
-    "titleEn": "เรื่องราวของเมืองเดอร์รี A Story of Derry (2026)",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/11/%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%A3%E0%B8%B2%E0%B8%A7%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A3%E0%B8%B5-A-Story-of-Derry-2026-e1793672001120.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/11/%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%A3%E0%B8%B2%E0%B8%A7%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A3%E0%B8%B5-A-Story-of-Derry-2026-e1793672001120.png",
-    "videoUrl": "https://weplayhls.xyz/embed/0n_j-cN7YvX8G",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ เรื่องราวของเมืองเดอร์รี A Story of Derry  ในปี 1962 คู่สามีภรรยาคู่หนึ่งพร้อมลูกชายย้ายมาอยู่ที่เมืองเดอร์รี รัฐเมน",
-    "rating": 7.9,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "7.9⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/7tyYZ9l0yoQ",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/0n_j-cN7YvX8G"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-103445",
-    "postId": "103445",
-    "originalUrl": "https://24-hdx.net/a-story-of-derry-2026/"
-  },
-  {
     "titleTh": "The Mentalist Season 3 (2010) เจาะจิตผ่าปริศนา ซีซั่น 3",
     "titleEn": "The Mentalist Season 3 (2010) เจาะจิตผ่าปริศนา ซีซั่น 3 EP.1-24",
     "year": 2010,
@@ -18815,39 +19250,6 @@ window.movies = [
     "id": "wow-98013",
     "postId": "98013",
     "originalUrl": "https://wow-drama.com/always-meet-again-%e0%b8%9e%e0%b8%b2%e0%b8%81%e0%b8%a2%e0%b9%8c%e0%b9%84%e0%b8%97%e0%b8%a2/"
-  },
-  {
-    "titleTh": "อเวนเจอร์ส เผด็จศึก อังกอร์ Avengers 4 Endgame Encore 2026",
-    "titleEn": "อเวนเจอร์ส เผด็จศึก อังกอร์ Avengers 4 Endgame Encore 2026",
-    "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/09/%E0%B8%AD%E0%B9%80%E0%B8%A7%E0%B8%99%E0%B9%80%E0%B8%88%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%AA-%E0%B9%80%E0%B8%9C%E0%B8%94%E0%B9%87%E0%B8%88%E0%B8%A8%E0%B8%B6%E0%B8%81-%E0%B8%AD%E0%B8%B1%E0%B8%87%E0%B8%81%E0%B8%AD%E0%B8%A3%E0%B9%8C-Avengers-4-Endgame-Encore-2026-e1789857728412.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/09/%E0%B8%AD%E0%B9%80%E0%B8%A7%E0%B8%99%E0%B9%80%E0%B8%88%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%AA-%E0%B9%80%E0%B8%9C%E0%B8%94%E0%B9%87%E0%B8%88%E0%B8%A8%E0%B8%B6%E0%B8%81-%E0%B8%AD%E0%B8%B1%E0%B8%87%E0%B8%81%E0%B8%AD%E0%B8%A3%E0%B9%8C-Avengers-4-Endgame-Encore-2026-e1789857728412.png",
-    "videoUrl": "https://weplayhls.xyz/embed/k0_UKBCat0-4V",
-    "sourceType": "embed",
-    "description": "เรื่องย่อ อเวนเจอร์ส เผด็จศึก อังกอร์ Avengers 4 Endgame Encore 2026 หลังจากเหตุการณ์ร้ายแรงใน Avengers: Infinity War (2018) จักรวาลก็ตกอยู่ในสภาพพังพินาศ",
-    "rating": 8.4,
-    "genres": [
-      "24HDX",
-      "พากย์ไทย",
-      "8.4⭐",
-      "หนังปี 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "https://www.youtube.com/embed/L2NAh3CIdig",
-    "cast": [],
-    "source": "24HDX",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://weplayhls.xyz/embed/k0_UKBCat0-4V"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "24hdx-101772",
-    "postId": "101772",
-    "originalUrl": "https://24-hdx.net/avengers-4-endgame-encore-2026/"
   },
   {
     "titleTh": "She Said เสียงเงียบของเธอ (2022)",
@@ -21707,40 +22109,6 @@ window.movies = [
     "id": "24hdtoday-132990",
     "postId": "132990",
     "originalUrl": "https://www.24hd.today/turning-point-generation-9-11-2026"
-  },
-  {
-    "titleTh": "หวัดดีครับ รับกระทืบ Brawlers (2026)",
-    "titleEn": "ฝรั่ง หวัดดีครับ รับกระทืบ Brawlers (2026) พากย์ไทย",
-    "year": 2026,
-    "poster": "https://myserieshd.com/wp-content/uploads/2026/11/%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%94%E0%B8%B5%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B8%9A-%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%B7%E0%B8%9A-11.jpg",
-    "backdrop": "https://myserieshd.com/wp-content/uploads/2026/11/%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%94%E0%B8%B5%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B8%9A-%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%B7%E0%B8%9A-11.jpg",
-    "videoUrl": "https://ok-hd.com/play/e2324c3824bc1f69df40929f8f4a9afa",
-    "sourceType": "embed",
-    "description": "ดูหนังฝรั่ง หวัดดีครับ รับกระทืบ Brawlers (2026) พากย์ไทย นาอิม ชายหนุ่มที่ต้องการช่วยชีวิตสุนัขคู่ใจ จึงจำเป็นต้องหาเงินก้อนใหญ่ด้วยการเข้าสู่วงการนักสู้ใต้ดินในเมืองมาร์กเซย รับงานใช้กำลังแลกค่าจ้าง...",
-    "rating": 8.8,
-    "genres": [
-      "ดูซีรี่ย์พากย์ไทย",
-      "ซีรีส์ใหม่ 2026",
-      "พากย์ไทย",
-      "ซีรีส์จีน",
-      "ซีรีส์จีน พากย์ไทย"
-    ],
-    "duration": "ภาพยนตร์เต็มเรื่อง",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "MYSERIESHD",
-    "episodes": [
-      "ตอนที่ 1"
-    ],
-    "episodeUrls": {
-      "1": "https://ok-hd.com/play/e2324c3824bc1f69df40929f8f4a9afa"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "mshd-20214",
-    "postId": "20214",
-    "originalUrl": "https://myserieshd.com/brawlers-2026/"
   },
   {
     "titleTh": "Greenland 2 Migration (2026) กรีนแลนด์ 2 ฝ่าชะตา โลกาวินาศ",
@@ -32458,41 +32826,6 @@ window.movies = [
     "id": "mshd-19381",
     "postId": "19381",
     "originalUrl": "https://myserieshd.com/almost-human-2026/"
-  },
-  {
-    "titleTh": "Spider Man Brand New Day (2026) สไปเดอร์แมน แบรนด์ นิว เดย์",
-    "titleEn": "ฝรั่ง Spider Man Brand New Day (2026) สไปเดอร์แมน แบรนด์ นิว เดย์",
-    "year": 2026,
-    "poster": "https://myserieshd.com/wp-content/uploads/2026/10/%E0%B8%AA%E0%B9%84%E0%B8%9B%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B9%81%E0%B8%A1%E0%B8%99-%E0%B9%81%E0%B8%9A%E0%B8%A3%E0%B8%99%E0%B8%94%E0%B9%8C-%E0%B8%99%E0%B8%B4%E0%B8%A7-%E0%B9%80%E0%B8%94%E0%B8%A2%E0%B9%8C-11.jpg",
-    "backdrop": "https://myserieshd.com/wp-content/uploads/2026/10/%E0%B8%AA%E0%B9%84%E0%B8%9B%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B9%81%E0%B8%A1%E0%B8%99-%E0%B9%81%E0%B8%9A%E0%B8%A3%E0%B8%99%E0%B8%94%E0%B9%8C-%E0%B8%99%E0%B8%B4%E0%B8%A7-%E0%B9%80%E0%B8%94%E0%B8%A2%E0%B9%8C-11.jpg",
-    "videoUrl": "https://ok-hd.com/play/91846f6da28d4526f4d9f914111cdfc9",
-    "sourceType": "embed",
-    "description": "ดูหนังฝรั่ง Spider Man Brand New Day (2026) สไปเดอร์แมน แบรนด์ นิว เดย์ พากย์ไทย หลังจากทุกคนลืมตัวตนที่แท้จริงของเขา สไปเดอร์แมนจึงใช้ชีวิตอย่างโดดเดี่ยวและคอยช่วยเหลือผู้คนในเมืองอย่างเงียบ ๆ แต่เมื...",
-    "rating": 8.8,
-    "genres": [
-      "ยอดนิยม 2026",
-      "ดูซีรี่ย์พากย์ไทย",
-      "ซีรีส์ใหม่ 2026",
-      "พากย์ไทย",
-      "ซีรีส์จีน",
-      "ซีรีส์จีน พากย์ไทย"
-    ],
-    "duration": "ภาพยนตร์เต็มเรื่อง",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "MYSERIESHD",
-    "episodes": [
-      "ตอนที่ 1"
-    ],
-    "episodeUrls": {
-      "1": "https://ok-hd.com/play/91846f6da28d4526f4d9f914111cdfc9"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "mshd-19467",
-    "postId": "19467",
-    "originalUrl": "https://myserieshd.com/spider-man-brand-new-day-2026/"
   },
   {
     "titleTh": "The Cruel Tribunal รอยรักรอยอาญา (2026)",
