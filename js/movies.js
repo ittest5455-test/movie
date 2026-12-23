@@ -4,8 +4,8 @@ window.movies = [
     "titleTh": "อเวนเจอร์ส ดูมส์เดย์ Avenger Doom Day 2026",
     "titleEn": "อเวนเจอร์ส ดูมส์เดย์ Avenger Doom Day 2026",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/12/%E0%B8%AD%E0%B9%80%E0%B8%A7%E0%B8%99%E0%B9%80%E0%B8%88%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%AA-%E0%B8%94%E0%B8%B9%E0%B8%A1%E0%B8%AA%E0%B9%8C%E0%B9%80%E0%B8%94%E0%B8%A2%E0%B9%8C-Avenger-Doom-Day-2026-e1796830934882.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/12/%E0%B8%AD%E0%B9%80%E0%B8%A7%E0%B8%99%E0%B9%80%E0%B8%88%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%AA-%E0%B8%94%E0%B8%B9%E0%B8%A1%E0%B8%AA%E0%B9%8C%E0%B9%80%E0%B8%94%E0%B8%A2%E0%B9%8C-Avenger-Doom-Day-2026-e1796830934882.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/12/%E0%B8%AD%E0%B9%80%E0%B8%A7%E0%B8%99%E0%B9%80%E0%B8%88%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%AA-%E0%B8%94%E0%B8%B9%E0%B8%A1%E0%B8%AA%E0%B9%8C%E0%B9%80%E0%B8%94%E0%B8%A2%E0%B9%8C-Avenger-Doom-Day-2026-e1796830934882.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/12/%E0%B8%AD%E0%B9%80%E0%B8%A7%E0%B8%99%E0%B9%80%E0%B8%88%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%AA-%E0%B8%94%E0%B8%B9%E0%B8%A1%E0%B8%AA%E0%B9%8C%E0%B9%80%E0%B8%94%E0%B8%A2%E0%B9%8C-Avenger-Doom-Day-2026-e1796830934882.png",
     "videoUrl": "https://weplayhls.xyz/embed/Qh_CcK0pif-gA",
     "sourceType": "embed",
     "description": "เรื่องย่อ Avengers: Doomsday เป็นภาพยนตร์ซูเปอร์ฮีโร่ปี 2026 กำกับโดย แอนโทนี และ โจ รัสโซ เขียนบทโดย สตีเฟน แมคฟีลี และ ไมเคิล วอลดรอน",
@@ -31,14 +31,14 @@ window.movies = [
     ],
     "id": "24hdx-103677",
     "postId": "103677",
-    "originalUrl": "https://24-hd.io/avenger-doom-day-2026/"
+    "originalUrl": "https://24-hdc.net/avenger-doom-day-2026/"
   },
   {
     "titleTh": "ไวโอเลนท์ ไนท์ 2 Violent Night 2 (2026)",
     "titleEn": "ไวโอเลนท์ ไนท์ 2 Violent Night 2 (2026)",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/12/%E0%B9%84%E0%B8%A7%E0%B9%82%E0%B8%AD%E0%B9%80%E0%B8%A5%E0%B8%99%E0%B8%97%E0%B9%8C-%E0%B9%84%E0%B8%99%E0%B8%97%E0%B9%8C-2-Violent-Night-2-2026-e1796830521555.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/12/%E0%B9%84%E0%B8%A7%E0%B9%82%E0%B8%AD%E0%B9%80%E0%B8%A5%E0%B8%99%E0%B8%97%E0%B9%8C-%E0%B9%84%E0%B8%99%E0%B8%97%E0%B9%8C-2-Violent-Night-2-2026-e1796830521555.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/12/%E0%B9%84%E0%B8%A7%E0%B9%82%E0%B8%AD%E0%B9%80%E0%B8%A5%E0%B8%99%E0%B8%97%E0%B9%8C-%E0%B9%84%E0%B8%99%E0%B8%97%E0%B9%8C-2-Violent-Night-2-2026-e1796830521555.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/12/%E0%B9%84%E0%B8%A7%E0%B9%82%E0%B8%AD%E0%B9%80%E0%B8%A5%E0%B8%99%E0%B8%97%E0%B9%8C-%E0%B9%84%E0%B8%99%E0%B8%97%E0%B9%8C-2-Violent-Night-2-2026-e1796830521555.png",
     "videoUrl": "https://weplayhls.xyz/embed/T9jXs-Yfk_8jJ",
     "sourceType": "embed",
     "description": "เรื่องย่อ ไวโอเลนท์ ไนท์ 2 Violent Night 2 ซานตาคลอสติดอยู่ในห้างสรรพสินค้าที่ทรุดโทรมในรัฐนิวเจอร์ซีย์ และถูกตัดขาดจากขั้วโลกเหนือ",
@@ -64,14 +64,14 @@ window.movies = [
     ],
     "id": "24hdx-103751",
     "postId": "103751",
-    "originalUrl": "https://24-hd.io/violent-night-2-2026/"
+    "originalUrl": "https://24-hdc.net/violent-night-2-2026/"
   },
   {
     "titleTh": "อเวนเจอร์ส เผด็จศึก อังกอร์ Avengers 4 Endgame Encore 2026",
     "titleEn": "อเวนเจอร์ส เผด็จศึก อังกอร์ Avengers 4 Endgame Encore 2026",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/09/%E0%B8%AD%E0%B9%80%E0%B8%A7%E0%B8%99%E0%B9%80%E0%B8%88%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%AA-%E0%B9%80%E0%B8%9C%E0%B8%94%E0%B9%87%E0%B8%88%E0%B8%A8%E0%B8%B6%E0%B8%81-%E0%B8%AD%E0%B8%B1%E0%B8%87%E0%B8%81%E0%B8%AD%E0%B8%A3%E0%B9%8C-Avengers-4-Endgame-Encore-2026-e1789857728412.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/09/%E0%B8%AD%E0%B9%80%E0%B8%A7%E0%B8%99%E0%B9%80%E0%B8%88%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%AA-%E0%B9%80%E0%B8%9C%E0%B8%94%E0%B9%87%E0%B8%88%E0%B8%A8%E0%B8%B6%E0%B8%81-%E0%B8%AD%E0%B8%B1%E0%B8%87%E0%B8%81%E0%B8%AD%E0%B8%A3%E0%B9%8C-Avengers-4-Endgame-Encore-2026-e1789857728412.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/09/%E0%B8%AD%E0%B9%80%E0%B8%A7%E0%B8%99%E0%B9%80%E0%B8%88%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%AA-%E0%B9%80%E0%B8%9C%E0%B8%94%E0%B9%87%E0%B8%88%E0%B8%A8%E0%B8%B6%E0%B8%81-%E0%B8%AD%E0%B8%B1%E0%B8%87%E0%B8%81%E0%B8%AD%E0%B8%A3%E0%B9%8C-Avengers-4-Endgame-Encore-2026-e1789857728412.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/09/%E0%B8%AD%E0%B9%80%E0%B8%A7%E0%B8%99%E0%B9%80%E0%B8%88%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%AA-%E0%B9%80%E0%B8%9C%E0%B8%94%E0%B9%87%E0%B8%88%E0%B8%A8%E0%B8%B6%E0%B8%81-%E0%B8%AD%E0%B8%B1%E0%B8%87%E0%B8%81%E0%B8%AD%E0%B8%A3%E0%B9%8C-Avengers-4-Endgame-Encore-2026-e1789857728412.png",
     "videoUrl": "https://weplayhls.xyz/embed/k0_UKBCat0-4V",
     "sourceType": "embed",
     "description": "เรื่องย่อ อเวนเจอร์ส เผด็จศึก อังกอร์ Avengers 4 Endgame Encore 2026 หลังจากเหตุการณ์ร้ายแรงใน Avengers: Infinity War (2018) จักรวาลก็ตกอยู่ในสภาพพังพินาศ",
@@ -97,7 +97,7 @@ window.movies = [
     ],
     "id": "24hdx-101772",
     "postId": "101772",
-    "originalUrl": "https://24-hd.io/avengers-4-endgame-encore-2026/"
+    "originalUrl": "https://24-hdc.net/avengers-4-endgame-encore-2026/"
   },
   {
     "titleTh": "The Rules (2026) กฎหลังเที่ยงคืน",
@@ -185,8 +185,8 @@ window.movies = [
     "titleTh": "มฤตยูแหวกโลก Worldbreaker (2025)",
     "titleEn": "มฤตยูแหวกโลก Worldbreaker (2025)",
     "year": 2025,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/03/-2569-03-24-%E0%B9%80%E0%B8%A7%E0%B8%A5%E0%B8%B2-17.20.23-e1774347986628.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/03/-2569-03-24-%E0%B9%80%E0%B8%A7%E0%B8%A5%E0%B8%B2-17.20.23-e1774347986628.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/03/-2569-03-24-%E0%B9%80%E0%B8%A7%E0%B8%A5%E0%B8%B2-17.20.23-e1774347986628.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/03/-2569-03-24-%E0%B9%80%E0%B8%A7%E0%B8%A5%E0%B8%B2-17.20.23-e1774347986628.png",
     "videoUrl": "https://weplayhls.xyz/embed/Bn-wlh4nAb_h6",
     "sourceType": "embed",
     "description": "เรื่องย่อ หากคุณกำลังมองหาภาพยนตร์แอ็กชันไซไฟที่เต็มไปด้วยความมันส์ระดับโลก “มฤตยูแหวกโลก Worldbreaker (2025)” คือหนึ่งในเรื่องที่ไม่ควรมองข้าม",
@@ -212,14 +212,14 @@ window.movies = [
     ],
     "id": "24hdx-97782",
     "postId": "97782",
-    "originalUrl": "https://24-hd.io/%e0%b8%a1%e0%b8%a4%e0%b8%95%e0%b8%a2%e0%b8%b9%e0%b9%81%e0%b8%ab%e0%b8%a7%e0%b8%81%e0%b9%82%e0%b8%a5%e0%b8%81-worldbreaker-2025/"
+    "originalUrl": "https://24-hdc.net/%e0%b8%a1%e0%b8%a4%e0%b8%95%e0%b8%a2%e0%b8%b9%e0%b9%81%e0%b8%ab%e0%b8%a7%e0%b8%81%e0%b9%82%e0%b8%a5%e0%b8%81-worldbreaker-2025/"
   },
   {
     "titleTh": "แก๊งโอเวอร์ GangOver 2026",
     "titleEn": "แก๊งโอเวอร์ GangOver 2026",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B9%81%E0%B8%81%E0%B9%8A%E0%B8%87%E0%B9%82%E0%B8%AD%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B9%8C-GangOver-2026-e1791918989386.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B9%81%E0%B8%81%E0%B9%8A%E0%B8%87%E0%B9%82%E0%B8%AD%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B9%8C-GangOver-2026-e1791918989386.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/%E0%B9%81%E0%B8%81%E0%B9%8A%E0%B8%87%E0%B9%82%E0%B8%AD%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B9%8C-GangOver-2026-e1791918989386.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/%E0%B9%81%E0%B8%81%E0%B9%8A%E0%B8%87%E0%B9%82%E0%B8%AD%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B9%8C-GangOver-2026-e1791918989386.png",
     "videoUrl": "https://weplayhls.xyz/embed/hqHa_D6p7z-on",
     "sourceType": "embed",
     "description": "เรื่องย่อ แก๊งโอเวอร์ GangOver 2026 เมื่ออดีตตำรวจความจำเสื่อม ลาออกไปแล้วกลับมาคิดว่าตำเองยังเป็นตำรวจตื่นมาทำงานทุกวันจะเกิดอะไรขึ้นมาดูกัน",
@@ -245,14 +245,14 @@ window.movies = [
     ],
     "id": "24hdx-102766",
     "postId": "102766",
-    "originalUrl": "https://24-hd.io/gangover-2026/"
+    "originalUrl": "https://24-hdc.net/gangover-2026/"
   },
   {
     "titleTh": "One Year to Live Buy a Man (2026) ซื้อผู้ชาย เพราะอยู่ได้อีกปี",
     "titleEn": "One Year to Live Buy a Man (2026) ซื้อผู้ชาย เพราะอยู่ได้อีกปี",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/11/One-Year-to-Live-Buy-a-Man-2026-%E0%B8%8B%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%8A%E0%B8%B2%E0%B8%A2-%E0%B9%80%E0%B8%9E%E0%B8%A3%E0%B8%B2%E0%B8%B0%E0%B8%AD%E0%B8%A2%E0%B8%B9%E0%B9%88%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%AD%E0%B8%B5%E0%B8%81%E0%B8%9B%E0%B8%B5-e1793945636759.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/11/One-Year-to-Live-Buy-a-Man-2026-%E0%B8%8B%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%8A%E0%B8%B2%E0%B8%A2-%E0%B9%80%E0%B8%9E%E0%B8%A3%E0%B8%B2%E0%B8%B0%E0%B8%AD%E0%B8%A2%E0%B8%B9%E0%B9%88%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%AD%E0%B8%B5%E0%B8%81%E0%B8%9B%E0%B8%B5-e1793945636759.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/11/One-Year-to-Live-Buy-a-Man-2026-%E0%B8%8B%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%8A%E0%B8%B2%E0%B8%A2-%E0%B9%80%E0%B8%9E%E0%B8%A3%E0%B8%B2%E0%B8%B0%E0%B8%AD%E0%B8%A2%E0%B8%B9%E0%B9%88%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%AD%E0%B8%B5%E0%B8%81%E0%B8%9B%E0%B8%B5-e1793945636759.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/11/One-Year-to-Live-Buy-a-Man-2026-%E0%B8%8B%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%8A%E0%B8%B2%E0%B8%A2-%E0%B9%80%E0%B8%9E%E0%B8%A3%E0%B8%B2%E0%B8%B0%E0%B8%AD%E0%B8%A2%E0%B8%B9%E0%B9%88%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%AD%E0%B8%B5%E0%B8%81%E0%B8%9B%E0%B8%B5-e1793945636759.png",
     "videoUrl": "https://weplayhls.xyz/embed/pOlW_mc-AD6ut",
     "sourceType": "embed",
     "description": "เรื่องย่อ One Year to Live Buy a Man (2026) ซื้อผู้ชาย เพราะอยู่ได้อีกปี ยูอิ คาตาคุระ หญิงสาววัย 40 ปีผู้ระมัดระวังตัว",
@@ -278,14 +278,14 @@ window.movies = [
     ],
     "id": "24hdx-103570",
     "postId": "103570",
-    "originalUrl": "https://24-hd.io/one-year-to-live-buy-a-man-2026/"
+    "originalUrl": "https://24-hdc.net/one-year-to-live-buy-a-man-2026/"
   },
   {
     "titleTh": "คริสต์มาสแบบเดนมาร์ก A Danish Christmas (2026)",
     "titleEn": "คริสต์มาสแบบเดนมาร์ก A Danish Christmas (2026)",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/12/%E0%B8%84%E0%B8%A3%E0%B8%B4%E0%B8%AA%E0%B8%95%E0%B9%8C%E0%B8%A1%E0%B8%B2%E0%B8%AA%E0%B9%81%E0%B8%9A%E0%B8%9A%E0%B9%80%E0%B8%94%E0%B8%99%E0%B8%A1%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%81-A-Danish-Christmas-2026-e1796830995731.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/12/%E0%B8%84%E0%B8%A3%E0%B8%B4%E0%B8%AA%E0%B8%95%E0%B9%8C%E0%B8%A1%E0%B8%B2%E0%B8%AA%E0%B9%81%E0%B8%9A%E0%B8%9A%E0%B9%80%E0%B8%94%E0%B8%99%E0%B8%A1%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%81-A-Danish-Christmas-2026-e1796830995731.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/12/%E0%B8%84%E0%B8%A3%E0%B8%B4%E0%B8%AA%E0%B8%95%E0%B9%8C%E0%B8%A1%E0%B8%B2%E0%B8%AA%E0%B9%81%E0%B8%9A%E0%B8%9A%E0%B9%80%E0%B8%94%E0%B8%99%E0%B8%A1%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%81-A-Danish-Christmas-2026-e1796830995731.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/12/%E0%B8%84%E0%B8%A3%E0%B8%B4%E0%B8%AA%E0%B8%95%E0%B9%8C%E0%B8%A1%E0%B8%B2%E0%B8%AA%E0%B9%81%E0%B8%9A%E0%B8%9A%E0%B9%80%E0%B8%94%E0%B8%99%E0%B8%A1%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%81-A-Danish-Christmas-2026-e1796830995731.png",
     "videoUrl": "https://weplayhls.xyz/embed/H8_b5-fwVSWaD",
     "sourceType": "embed",
     "description": "เรื่องย่อ คริสต์มาสแบบเดนมาร์ก A Danish Christmas (2026) มารี (อุลเลอรัป) เป็นผู้บริหารด้านเทคโนโลยีโรงแรมที่อาศัยอยู่ในชิคาโก",
@@ -311,14 +311,14 @@ window.movies = [
     ],
     "id": "24hdx-103624",
     "postId": "103624",
-    "originalUrl": "https://24-hd.io/a-danish-christmas-2026/"
+    "originalUrl": "https://24-hdc.net/a-danish-christmas-2026/"
   },
   {
     "titleTh": "Possible Love (2026) รักเป็นไปได้",
     "titleEn": "Possible Love (2026) รักเป็นไปได้",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/12/Possible-Love-2026-%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B9%84%E0%B8%9B%E0%B9%84%E0%B8%94%E0%B9%89-e1796831025409.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/12/Possible-Love-2026-%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B9%84%E0%B8%9B%E0%B9%84%E0%B8%94%E0%B9%89-e1796831025409.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/12/Possible-Love-2026-%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B9%84%E0%B8%9B%E0%B9%84%E0%B8%94%E0%B9%89-e1796831025409.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/12/Possible-Love-2026-%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B9%84%E0%B8%9B%E0%B9%84%E0%B8%94%E0%B9%89-e1796831025409.png",
     "videoUrl": "https://weplayhls.xyz/embed/u_DJOb2b-jzeC",
     "sourceType": "embed",
     "description": "เรื่องย่อ Possible Love (2026) รักเป็นไปได้ เส้นทางชีวิตของคนแปลกหน้าสี่คนมาบรรจบกันโดยบังเอิญ นำไปสู่ความผูกพันทางอารมณ์ที่ซับซ้อน",
@@ -344,14 +344,14 @@ window.movies = [
     ],
     "id": "24hdx-103621",
     "postId": "103621",
-    "originalUrl": "https://24-hd.io/possible-love-2026/"
+    "originalUrl": "https://24-hdc.net/possible-love-2026/"
   },
   {
     "titleTh": "A Dog s Perfect Christmas (2026) คริสต์มาสไร้ที่ติของเจ้าตูบ",
     "titleEn": "A Dog s Perfect Christmas (2026) คริสต์มาสไร้ที่ติของเจ้าตูบ",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/12/A-Dog-s-Perfect-Christmas-2026-%E0%B8%84%E0%B8%A3%E0%B8%B4%E0%B8%AA%E0%B8%95%E0%B9%8C%E0%B8%A1%E0%B8%B2%E0%B8%AA%E0%B9%84%E0%B8%A3%E0%B9%89%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%95%E0%B8%B4%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%95%E0%B8%B9%E0%B8%9A-e1796831063487.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/12/A-Dog-s-Perfect-Christmas-2026-%E0%B8%84%E0%B8%A3%E0%B8%B4%E0%B8%AA%E0%B8%95%E0%B9%8C%E0%B8%A1%E0%B8%B2%E0%B8%AA%E0%B9%84%E0%B8%A3%E0%B9%89%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%95%E0%B8%B4%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%95%E0%B8%B9%E0%B8%9A-e1796831063487.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/12/A-Dog-s-Perfect-Christmas-2026-%E0%B8%84%E0%B8%A3%E0%B8%B4%E0%B8%AA%E0%B8%95%E0%B9%8C%E0%B8%A1%E0%B8%B2%E0%B8%AA%E0%B9%84%E0%B8%A3%E0%B9%89%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%95%E0%B8%B4%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%95%E0%B8%B9%E0%B8%9A-e1796831063487.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/12/A-Dog-s-Perfect-Christmas-2026-%E0%B8%84%E0%B8%A3%E0%B8%B4%E0%B8%AA%E0%B8%95%E0%B9%8C%E0%B8%A1%E0%B8%B2%E0%B8%AA%E0%B9%84%E0%B8%A3%E0%B9%89%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%95%E0%B8%B4%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%95%E0%B8%B9%E0%B8%9A-e1796831063487.png",
     "videoUrl": "https://weplayhls.xyz/embed/MRh-xw31r_Xsp",
     "sourceType": "embed",
     "description": "เรื่องย่อ A Dog s Perfect Christmas (2026) คริสต์มาสไร้ที่ติของเจ้าตูบ",
@@ -377,14 +377,14 @@ window.movies = [
     ],
     "id": "24hdx-103619",
     "postId": "103619",
-    "originalUrl": "https://24-hd.io/a-dog-s-perfect-christmas-2026/"
+    "originalUrl": "https://24-hdc.net/a-dog-s-perfect-christmas-2026/"
   },
   {
     "titleTh": "Crawlers (2026) ฝูงขยุ้มแมงมุมคลั่ง",
     "titleEn": "Crawlers (2026) ฝูงขยุ้มแมงมุมคลั่ง",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/12/Crawlers-2026-%E0%B8%9D%E0%B8%B9%E0%B8%87%E0%B8%82%E0%B8%A2%E0%B8%B8%E0%B9%89%E0%B8%A1%E0%B9%81%E0%B8%A1%E0%B8%87%E0%B8%A1%E0%B8%B8%E0%B8%A1%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B9%88%E0%B8%87-e1796831094943.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/12/Crawlers-2026-%E0%B8%9D%E0%B8%B9%E0%B8%87%E0%B8%82%E0%B8%A2%E0%B8%B8%E0%B9%89%E0%B8%A1%E0%B9%81%E0%B8%A1%E0%B8%87%E0%B8%A1%E0%B8%B8%E0%B8%A1%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B9%88%E0%B8%87-e1796831094943.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/12/Crawlers-2026-%E0%B8%9D%E0%B8%B9%E0%B8%87%E0%B8%82%E0%B8%A2%E0%B8%B8%E0%B9%89%E0%B8%A1%E0%B9%81%E0%B8%A1%E0%B8%87%E0%B8%A1%E0%B8%B8%E0%B8%A1%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B9%88%E0%B8%87-e1796831094943.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/12/Crawlers-2026-%E0%B8%9D%E0%B8%B9%E0%B8%87%E0%B8%82%E0%B8%A2%E0%B8%B8%E0%B9%89%E0%B8%A1%E0%B9%81%E0%B8%A1%E0%B8%87%E0%B8%A1%E0%B8%B8%E0%B8%A1%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B9%88%E0%B8%87-e1796831094943.png",
     "videoUrl": "https://weplayhls.xyz/embed/81_j6L0TaO-Uu",
     "sourceType": "embed",
     "description": "เรื่องย่อ Crawlers (2026) ฝูงขยุ้มแมงมุมคลั่ง ผู้เช่าในอพาร์ตเมนต์พาราดีโซ",
@@ -410,14 +410,14 @@ window.movies = [
     ],
     "id": "24hdx-103618",
     "postId": "103618",
-    "originalUrl": "https://24-hd.io/crawlers-2026/"
+    "originalUrl": "https://24-hdc.net/crawlers-2026/"
   },
   {
     "titleTh": "A Marriage Beyond Control (2026) สมรสฉันฉันคุมเอง",
     "titleEn": "A Marriage Beyond Control (2026) สมรสฉันฉันคุมเอง",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/12/A-Marriage-Beyond-Control-2026-%E0%B8%AA%E0%B8%A1%E0%B8%A3%E0%B8%AA%E0%B8%89%E0%B8%B1%E0%B8%99%E0%B8%89%E0%B8%B1%E0%B8%99%E0%B8%84%E0%B8%B8%E0%B8%A1%E0%B9%80%E0%B8%AD%E0%B8%87-e1796831162741.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/12/A-Marriage-Beyond-Control-2026-%E0%B8%AA%E0%B8%A1%E0%B8%A3%E0%B8%AA%E0%B8%89%E0%B8%B1%E0%B8%99%E0%B8%89%E0%B8%B1%E0%B8%99%E0%B8%84%E0%B8%B8%E0%B8%A1%E0%B9%80%E0%B8%AD%E0%B8%87-e1796831162741.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/12/A-Marriage-Beyond-Control-2026-%E0%B8%AA%E0%B8%A1%E0%B8%A3%E0%B8%AA%E0%B8%89%E0%B8%B1%E0%B8%99%E0%B8%89%E0%B8%B1%E0%B8%99%E0%B8%84%E0%B8%B8%E0%B8%A1%E0%B9%80%E0%B8%AD%E0%B8%87-e1796831162741.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/12/A-Marriage-Beyond-Control-2026-%E0%B8%AA%E0%B8%A1%E0%B8%A3%E0%B8%AA%E0%B8%89%E0%B8%B1%E0%B8%99%E0%B8%89%E0%B8%B1%E0%B8%99%E0%B8%84%E0%B8%B8%E0%B8%A1%E0%B9%80%E0%B8%AD%E0%B8%87-e1796831162741.png",
     "videoUrl": "https://weplayhls.xyz/embed/V7kG_onIYY-sF",
     "sourceType": "embed",
     "description": "เรื่องย่อ A Marriage Beyond Control (2026) สมรสฉันฉันคุมเอง หลังจากใช้ชีวิตแต่งงานแบบคลุมถุงชนที่อยู่ห่างไกลกันมาสามปี แพทย์นิติเวช มู่ซีวาน",
@@ -443,14 +443,14 @@ window.movies = [
     ],
     "id": "24hdx-103612",
     "postId": "103612",
-    "originalUrl": "https://24-hd.io/a-marriage-beyond-control-2026/"
+    "originalUrl": "https://24-hdc.net/a-marriage-beyond-control-2026/"
   },
   {
     "titleTh": "Verity (2026) เงื่อนวิปลาส",
     "titleEn": "Verity (2026) เงื่อนวิปลาส",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/12/Verity-2026-%E0%B9%80%E0%B8%87%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%A7%E0%B8%B4%E0%B8%9B%E0%B8%A5%E0%B8%B2%E0%B8%AA-e1796830733520.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/12/Verity-2026-%E0%B9%80%E0%B8%87%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%A7%E0%B8%B4%E0%B8%9B%E0%B8%A5%E0%B8%B2%E0%B8%AA-e1796830733520.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/12/Verity-2026-%E0%B9%80%E0%B8%87%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%A7%E0%B8%B4%E0%B8%9B%E0%B8%A5%E0%B8%B2%E0%B8%AA-e1796830733520.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/12/Verity-2026-%E0%B9%80%E0%B8%87%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%A7%E0%B8%B4%E0%B8%9B%E0%B8%A5%E0%B8%B2%E0%B8%AA-e1796830733520.png",
     "videoUrl": "https://weplayhls.xyz/embed/2q-Lsm9zf_2jb",
     "sourceType": "embed",
     "description": "เรื่องย่อ Verity (2026) เงื่อนวิปลาส โลเวน แอชลีย์ ผู้ได้รับการว่าจ้างให้เขียนหนังสือแทนเวริตี ครอว์ฟอร์ด นักเขียนขายดี ได้ค้นพบบันทึกอัตชีวประวัติของเวริตี",
@@ -476,14 +476,14 @@ window.movies = [
     ],
     "id": "24hdx-103609",
     "postId": "103609",
-    "originalUrl": "https://24-hd.io/verity-2026/"
+    "originalUrl": "https://24-hdc.net/verity-2026/"
   },
   {
     "titleTh": "นินโญ่ ดังเท่าไหร่ก็ไม่คุ้ม Ninho Fame Ain&#8217;t Worth It (2026)",
     "titleEn": "นินโญ่ ดังเท่าไหร่ก็ไม่คุ้ม Ninho Fame Ain&#8217;t Worth It (2026)",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/12/%E0%B8%94%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%97%E0%B9%88%E0%B8%B2%E0%B9%84%E0%B8%AB%E0%B8%A3%E0%B9%88%E0%B8%81%E0%B9%87%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B8%84%E0%B8%B8%E0%B9%89%E0%B8%A1-Ninho-Fame-Aint-Worth-It-2026-e1796830702991.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/12/%E0%B8%94%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%97%E0%B9%88%E0%B8%B2%E0%B9%84%E0%B8%AB%E0%B8%A3%E0%B9%88%E0%B8%81%E0%B9%87%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B8%84%E0%B8%B8%E0%B9%89%E0%B8%A1-Ninho-Fame-Aint-Worth-It-2026-e1796830702991.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/12/%E0%B8%94%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%97%E0%B9%88%E0%B8%B2%E0%B9%84%E0%B8%AB%E0%B8%A3%E0%B9%88%E0%B8%81%E0%B9%87%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B8%84%E0%B8%B8%E0%B9%89%E0%B8%A1-Ninho-Fame-Aint-Worth-It-2026-e1796830702991.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/12/%E0%B8%94%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%97%E0%B9%88%E0%B8%B2%E0%B9%84%E0%B8%AB%E0%B8%A3%E0%B9%88%E0%B8%81%E0%B9%87%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B8%84%E0%B8%B8%E0%B9%89%E0%B8%A1-Ninho-Fame-Aint-Worth-It-2026-e1796830702991.png",
     "videoUrl": "https://weplayhls.xyz/embed/NXhwN-Eqx_12o",
     "sourceType": "embed",
     "description": "เรื่องย่อ นินโญ่ ดังเท่าไหร่ก็ไม่คุ้ม Ninho Fame Ain&#039;t Worth It (2026) สารคดีเรื่องนี้บอกเล่าเรื่องราวอาชีพที่เข้มข้นยาวนานนับทศวรรษของนินโญ่",
@@ -509,14 +509,14 @@ window.movies = [
     ],
     "id": "24hdx-103607",
     "postId": "103607",
-    "originalUrl": "https://24-hd.io/ninho-fame-aint-worth-it-2026/"
+    "originalUrl": "https://24-hdc.net/ninho-fame-aint-worth-it-2026/"
   },
   {
     "titleTh": "คองยักษ์ปะทะโคตรอสูร Omega (2026)",
     "titleEn": "คองยักษ์ปะทะโคตรอสูร Omega (2026)",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/12/%E0%B8%84%E0%B8%AD%E0%B8%87%E0%B8%A2%E0%B8%B1%E0%B8%81%E0%B8%A9%E0%B9%8C%E0%B8%9B%E0%B8%B0%E0%B8%97%E0%B8%B0%E0%B9%82%E0%B8%84%E0%B8%95%E0%B8%A3%E0%B8%AD%E0%B8%AA%E0%B8%B9%E0%B8%A3-Omega-2026-e1796830674175.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/12/%E0%B8%84%E0%B8%AD%E0%B8%87%E0%B8%A2%E0%B8%B1%E0%B8%81%E0%B8%A9%E0%B9%8C%E0%B8%9B%E0%B8%B0%E0%B8%97%E0%B8%B0%E0%B9%82%E0%B8%84%E0%B8%95%E0%B8%A3%E0%B8%AD%E0%B8%AA%E0%B8%B9%E0%B8%A3-Omega-2026-e1796830674175.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/12/%E0%B8%84%E0%B8%AD%E0%B8%87%E0%B8%A2%E0%B8%B1%E0%B8%81%E0%B8%A9%E0%B9%8C%E0%B8%9B%E0%B8%B0%E0%B8%97%E0%B8%B0%E0%B9%82%E0%B8%84%E0%B8%95%E0%B8%A3%E0%B8%AD%E0%B8%AA%E0%B8%B9%E0%B8%A3-Omega-2026-e1796830674175.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/12/%E0%B8%84%E0%B8%AD%E0%B8%87%E0%B8%A2%E0%B8%B1%E0%B8%81%E0%B8%A9%E0%B9%8C%E0%B8%9B%E0%B8%B0%E0%B8%97%E0%B8%B0%E0%B9%82%E0%B8%84%E0%B8%95%E0%B8%A3%E0%B8%AD%E0%B8%AA%E0%B8%B9%E0%B8%A3-Omega-2026-e1796830674175.png",
     "videoUrl": "https://weplayhls.xyz/embed/md_l8h75Kc-xl",
     "sourceType": "embed",
     "description": "เรื่องย่อ คองยักษ์ปะทะโคตรอสูร Omega หลังจากรอดชีวิตจากสึนามิครั้งร้ายแรง",
@@ -542,14 +542,14 @@ window.movies = [
     ],
     "id": "24hdx-103745",
     "postId": "103745",
-    "originalUrl": "https://24-hd.io/omega-2026/"
+    "originalUrl": "https://24-hdc.net/omega-2026/"
   },
   {
     "titleTh": "วาฬตก Whalefall (2026)",
     "titleEn": "วาฬตก Whalefall (2026)",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/12/%E0%B8%A7%E0%B8%B2%E0%B8%AC%E0%B8%95%E0%B8%81-Whalefall-2026-e1796830563314.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/12/%E0%B8%A7%E0%B8%B2%E0%B8%AC%E0%B8%95%E0%B8%81-Whalefall-2026-e1796830563314.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/12/%E0%B8%A7%E0%B8%B2%E0%B8%AC%E0%B8%95%E0%B8%81-Whalefall-2026-e1796830563314.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/12/%E0%B8%A7%E0%B8%B2%E0%B8%AC%E0%B8%95%E0%B8%81-Whalefall-2026-e1796830563314.png",
     "videoUrl": "https://weplayhls.xyz/embed/1LZhJ_9DZ-Q1f",
     "sourceType": "embed",
     "description": "เรื่องย่อ วาฬตก Whalefall (2026) ภาพยนตร์เรื่องนี้ติดตามเรื่องราวของนักดำน้ำคนหนึ่งที่กำลังค้นหาซากศพของพ่อ แต่กลับถูกวาฬสเปิร์มขนาด 80 ฟุต หนัก 60 ตัน",
@@ -575,7 +575,7 @@ window.movies = [
     ],
     "id": "24hdx-103749",
     "postId": "103749",
-    "originalUrl": "https://24-hd.io/whalefall-2026/"
+    "originalUrl": "https://24-hdc.net/whalefall-2026/"
   },
   {
     "titleTh": "หวัดดีครับ รับกระทืบ Brawlers (2026)",
@@ -615,8 +615,8 @@ window.movies = [
     "titleTh": "Battle Through the Heavens The Battle of Two Emperors (2026) สัประยุทธ์ทะลุฟ้าเดอะมูฟวี่ สงครามสองจักรพรรดิ",
     "titleEn": "Battle Through the Heavens The Battle of Two Emperors (2026) สัประยุทธ์ทะลุฟ้าเดอะมูฟวี่ สงครามสองจักรพรรดิ",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/12/Battle-Through-the-Heavens-The-Battle-of-Two-Emperors-2026-%E0%B8%AA%E0%B8%B1%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B9%8C%E0%B8%97%E0%B8%B0%E0%B8%A5%E0%B8%B8%E0%B8%9F%E0%B9%89%E0%B8%B2%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88-%E0%B8%AA%E0%B8%87%E0%B8%84%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%AA%E0%B8%AD%E0%B8%87%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%9E%E0%B8%A3%E0%B8%A3%E0%B8%94%E0%B8%B4-e1796830493485.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/12/Battle-Through-the-Heavens-The-Battle-of-Two-Emperors-2026-%E0%B8%AA%E0%B8%B1%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B9%8C%E0%B8%97%E0%B8%B0%E0%B8%A5%E0%B8%B8%E0%B8%9F%E0%B9%89%E0%B8%B2%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88-%E0%B8%AA%E0%B8%87%E0%B8%84%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%AA%E0%B8%AD%E0%B8%87%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%9E%E0%B8%A3%E0%B8%A3%E0%B8%94%E0%B8%B4-e1796830493485.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/12/Battle-Through-the-Heavens-The-Battle-of-Two-Emperors-2026-%E0%B8%AA%E0%B8%B1%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B9%8C%E0%B8%97%E0%B8%B0%E0%B8%A5%E0%B8%B8%E0%B8%9F%E0%B9%89%E0%B8%B2%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88-%E0%B8%AA%E0%B8%87%E0%B8%84%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%AA%E0%B8%AD%E0%B8%87%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%9E%E0%B8%A3%E0%B8%A3%E0%B8%94%E0%B8%B4-e1796830493485.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/12/Battle-Through-the-Heavens-The-Battle-of-Two-Emperors-2026-%E0%B8%AA%E0%B8%B1%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A2%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B9%8C%E0%B8%97%E0%B8%B0%E0%B8%A5%E0%B8%B8%E0%B8%9F%E0%B9%89%E0%B8%B2%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88-%E0%B8%AA%E0%B8%87%E0%B8%84%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%AA%E0%B8%AD%E0%B8%87%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%9E%E0%B8%A3%E0%B8%A3%E0%B8%94%E0%B8%B4-e1796830493485.png",
     "videoUrl": "https://weplayhls.xyz/embed/ooBshH-qNh_Gm",
     "sourceType": "embed",
     "description": "เรื่องย่อ Battle Through the Heavens The Battle of Two Emperors (2026) สัประยุทธ์ทะลุฟ้าเดอะมูฟวี่ สงครามสองจักรพรรดิ เหนือโรงเรียนคานาอัน",
@@ -642,14 +642,14 @@ window.movies = [
     ],
     "id": "24hdx-103753",
     "postId": "103753",
-    "originalUrl": "https://24-hd.io/battle-through-the-heavens-the-battle-of-two-emperors-2026/"
+    "originalUrl": "https://24-hdc.net/battle-through-the-heavens-the-battle-of-two-emperors-2026/"
   },
   {
     "titleTh": "The Mosquito Bowl (2026) เกมเดิมพันชีวิต",
     "titleEn": "The Mosquito Bowl (2026) เกมเดิมพันชีวิต",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/11/The-Mosquito-Bowl-2026-%E0%B9%80%E0%B8%81%E0%B8%A1%E0%B9%80%E0%B8%94%E0%B8%B4%E0%B8%A1%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%8A%E0%B8%B5%E0%B8%A7%E0%B8%B4%E0%B8%95-e1795758611544.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/11/The-Mosquito-Bowl-2026-%E0%B9%80%E0%B8%81%E0%B8%A1%E0%B9%80%E0%B8%94%E0%B8%B4%E0%B8%A1%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%8A%E0%B8%B5%E0%B8%A7%E0%B8%B4%E0%B8%95-e1795758611544.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/11/The-Mosquito-Bowl-2026-%E0%B9%80%E0%B8%81%E0%B8%A1%E0%B9%80%E0%B8%94%E0%B8%B4%E0%B8%A1%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%8A%E0%B8%B5%E0%B8%A7%E0%B8%B4%E0%B8%95-e1795758611544.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/11/The-Mosquito-Bowl-2026-%E0%B9%80%E0%B8%81%E0%B8%A1%E0%B9%80%E0%B8%94%E0%B8%B4%E0%B8%A1%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%8A%E0%B8%B5%E0%B8%A7%E0%B8%B4%E0%B8%95-e1795758611544.png",
     "videoUrl": "https://weplayhls.xyz/embed/XtzUd-E_ctRGl",
     "sourceType": "embed",
     "description": "เรื่องย่อ The Mosquito Bowl (2026) เกมเดิมพันชีวิต หลังเหตุการณ์เพิร์ลฮาร์เบอร์ นักฟุตบอลดาวเด่นจากวิทยาลัย 4 คนเข้าร่วมกองทัพนาวิกโยธิน",
@@ -675,14 +675,14 @@ window.movies = [
     ],
     "id": "24hdx-103692",
     "postId": "103692",
-    "originalUrl": "https://24-hd.io/the-mosquito-bowl-2026/"
+    "originalUrl": "https://24-hdc.net/the-mosquito-bowl-2026/"
   },
   {
     "titleTh": "Her in Frame (2026) เธอในภาพนั้น",
     "titleEn": "Her in Frame (2026) เธอในภาพนั้น",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/11/Her-in-Frame-2026-%E0%B9%80%E0%B8%98%E0%B8%AD%E0%B9%83%E0%B8%99%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%99%E0%B8%B1%E0%B9%89%E0%B8%99-e1794369652465.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/11/Her-in-Frame-2026-%E0%B9%80%E0%B8%98%E0%B8%AD%E0%B9%83%E0%B8%99%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%99%E0%B8%B1%E0%B9%89%E0%B8%99-e1794369652465.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/11/Her-in-Frame-2026-%E0%B9%80%E0%B8%98%E0%B8%AD%E0%B9%83%E0%B8%99%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%99%E0%B8%B1%E0%B9%89%E0%B8%99-e1794369652465.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/11/Her-in-Frame-2026-%E0%B9%80%E0%B8%98%E0%B8%AD%E0%B9%83%E0%B8%99%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%99%E0%B8%B1%E0%B9%89%E0%B8%99-e1794369652465.png",
     "videoUrl": "https://weplayhls.xyz/embed/h_2C5wJW-BhKK",
     "sourceType": "embed",
     "description": "เรื่องย่อ Her in Frame (2026) เธอในภาพนั้น ภาพถ่ายเก่าแก่ภาพหนึ่งเชื่อมโยงชีวิตในอดีตและความเป็นจริง",
@@ -709,14 +709,14 @@ window.movies = [
     ],
     "id": "24hdx-103606",
     "postId": "103606",
-    "originalUrl": "https://24-hd.io/her-in-frame-2026/"
+    "originalUrl": "https://24-hdc.net/her-in-frame-2026/"
   },
   {
     "titleTh": "รามายานา Ramayana Rise of a Legend (2026)",
     "titleEn": "รามายานา Ramayana Rise of a Legend (2026)",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/11/%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B8%B2-Ramayana-Rise-of-a-Legend-2026-e1795758635202.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/11/%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B8%B2-Ramayana-Rise-of-a-Legend-2026-e1795758635202.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/11/%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B8%B2-Ramayana-Rise-of-a-Legend-2026-e1795758635202.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/11/%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B8%B2-Ramayana-Rise-of-a-Legend-2026-e1795758635202.png",
     "videoUrl": "https://weplayhls.xyz/embed/8-7dWLsC_bseg",
     "sourceType": "embed",
     "description": "เรื่องย่อ รามายานา Ramayana Rise of a Legend",
@@ -742,14 +742,14 @@ window.movies = [
     ],
     "id": "24hdx-103690",
     "postId": "103690",
-    "originalUrl": "https://24-hd.io/ramayana-rise-of-a-legend-2026/"
+    "originalUrl": "https://24-hdc.net/ramayana-rise-of-a-legend-2026/"
   },
   {
     "titleTh": "High End The Watch Theft Ring (2026) เจาะขบวนการโจรกรรมนาฬิกาหรู",
     "titleEn": "High End The Watch Theft Ring (2026) เจาะขบวนการโจรกรรมนาฬิกาหรู",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/11/High-End-The-Watch-Theft-Ring-2026-%E0%B9%80%E0%B8%88%E0%B8%B2%E0%B8%B0%E0%B8%82%E0%B8%9A%E0%B8%A7%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%82%E0%B8%88%E0%B8%A3%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%99%E0%B8%B2%E0%B8%AC%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%AB%E0%B8%A3%E0%B8%B9-e1794369624581.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/11/High-End-The-Watch-Theft-Ring-2026-%E0%B9%80%E0%B8%88%E0%B8%B2%E0%B8%B0%E0%B8%82%E0%B8%9A%E0%B8%A7%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%82%E0%B8%88%E0%B8%A3%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%99%E0%B8%B2%E0%B8%AC%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%AB%E0%B8%A3%E0%B8%B9-e1794369624581.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/11/High-End-The-Watch-Theft-Ring-2026-%E0%B9%80%E0%B8%88%E0%B8%B2%E0%B8%B0%E0%B8%82%E0%B8%9A%E0%B8%A7%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%82%E0%B8%88%E0%B8%A3%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%99%E0%B8%B2%E0%B8%AC%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%AB%E0%B8%A3%E0%B8%B9-e1794369624581.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/11/High-End-The-Watch-Theft-Ring-2026-%E0%B9%80%E0%B8%88%E0%B8%B2%E0%B8%B0%E0%B8%82%E0%B8%9A%E0%B8%A7%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%82%E0%B8%88%E0%B8%A3%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%99%E0%B8%B2%E0%B8%AC%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%AB%E0%B8%A3%E0%B8%B9-e1794369624581.png",
     "videoUrl": "https://weplayhls.xyz/embed/2QS_ylwf06-e1",
     "sourceType": "embed",
     "description": "เรื่องย่อ High End The Watch Theft Ring (2026) เจาะขบวนการโจรกรรมนาฬิกาหรู ตรวจสอบคดีอื้อฉาว &quot;Caso Relojes&quot; (&quot;กระเป๋าใส่นาฬิกา&quot;) ที่โด่งดังในชิลี",
@@ -775,14 +775,14 @@ window.movies = [
     ],
     "id": "24hdx-103630",
     "postId": "103630",
-    "originalUrl": "https://24-hd.io/high-end-the-watch-theft-ring-2026/"
+    "originalUrl": "https://24-hdc.net/high-end-the-watch-theft-ring-2026/"
   },
   {
     "titleTh": "Drive The Pretenders (2026) แกล้งรัก หักพวงมาลัย",
     "titleEn": "Drive The Pretenders (2026) แกล้งรัก หักพวงมาลัย",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/11/Drive-The-Pretenders-2026-%E0%B9%81%E0%B8%81%E0%B8%A5%E0%B9%89%E0%B8%87%E0%B8%A3%E0%B8%B1%E0%B8%81-%E0%B8%AB%E0%B8%B1%E0%B8%81%E0%B8%9E%E0%B8%A7%E0%B8%87%E0%B8%A1%E0%B8%B2%E0%B8%A5%E0%B8%B1%E0%B8%A2-e1794369585192.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/11/Drive-The-Pretenders-2026-%E0%B9%81%E0%B8%81%E0%B8%A5%E0%B9%89%E0%B8%87%E0%B8%A3%E0%B8%B1%E0%B8%81-%E0%B8%AB%E0%B8%B1%E0%B8%81%E0%B8%9E%E0%B8%A7%E0%B8%87%E0%B8%A1%E0%B8%B2%E0%B8%A5%E0%B8%B1%E0%B8%A2-e1794369585192.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/11/Drive-The-Pretenders-2026-%E0%B9%81%E0%B8%81%E0%B8%A5%E0%B9%89%E0%B8%87%E0%B8%A3%E0%B8%B1%E0%B8%81-%E0%B8%AB%E0%B8%B1%E0%B8%81%E0%B8%9E%E0%B8%A7%E0%B8%87%E0%B8%A1%E0%B8%B2%E0%B8%A5%E0%B8%B1%E0%B8%A2-e1794369585192.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/11/Drive-The-Pretenders-2026-%E0%B9%81%E0%B8%81%E0%B8%A5%E0%B9%89%E0%B8%87%E0%B8%A3%E0%B8%B1%E0%B8%81-%E0%B8%AB%E0%B8%B1%E0%B8%81%E0%B8%9E%E0%B8%A7%E0%B8%87%E0%B8%A1%E0%B8%B2%E0%B8%A5%E0%B8%B1%E0%B8%A2-e1794369585192.png",
     "videoUrl": "https://weplayhls.xyz/embed/EE_Dy3IF3O-eB",
     "sourceType": "embed",
     "description": "เรื่องย่อ Drive The Pretenders (2026) แกล้งรัก หักพวงมาลัย ช่างซ่อมรถแข่งสาวคนหนึ่งแสร้งทำเป็นว่าหมั้นหมายกับนักแข่งรถชื่อดังที่ฉาวโฉ่ที่สุดในวงการ",
@@ -808,14 +808,14 @@ window.movies = [
     ],
     "id": "24hdx-103628",
     "postId": "103628",
-    "originalUrl": "https://24-hd.io/drive-the-pretenders-2026/"
+    "originalUrl": "https://24-hdc.net/drive-the-pretenders-2026/"
   },
   {
     "titleTh": "ไร้ผู้ปกป้อง ฆาตกรรมในกาลิเซีย Unprotected Murder in Galicia (2026)",
     "titleEn": "ไร้ผู้ปกป้อง ฆาตกรรมในกาลิเซีย Unprotected Murder in Galicia (2026)",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/11/Unprotected-Murder-in-Galicia-2026-%E0%B9%84%E0%B8%A3%E0%B9%89%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%9B%E0%B8%81%E0%B8%9B%E0%B9%89%E0%B8%AD%E0%B8%87-%E0%B8%86%E0%B8%B2%E0%B8%95%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B9%83%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A5%E0%B8%B4%E0%B9%80%E0%B8%8B%E0%B8%B5%E0%B8%A2-e1794369540794.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/11/Unprotected-Murder-in-Galicia-2026-%E0%B9%84%E0%B8%A3%E0%B9%89%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%9B%E0%B8%81%E0%B8%9B%E0%B9%89%E0%B8%AD%E0%B8%87-%E0%B8%86%E0%B8%B2%E0%B8%95%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B9%83%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A5%E0%B8%B4%E0%B9%80%E0%B8%8B%E0%B8%B5%E0%B8%A2-e1794369540794.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/11/Unprotected-Murder-in-Galicia-2026-%E0%B9%84%E0%B8%A3%E0%B9%89%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%9B%E0%B8%81%E0%B8%9B%E0%B9%89%E0%B8%AD%E0%B8%87-%E0%B8%86%E0%B8%B2%E0%B8%95%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B9%83%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A5%E0%B8%B4%E0%B9%80%E0%B8%8B%E0%B8%B5%E0%B8%A2-e1794369540794.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/11/Unprotected-Murder-in-Galicia-2026-%E0%B9%84%E0%B8%A3%E0%B9%89%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%9B%E0%B8%81%E0%B8%9B%E0%B9%89%E0%B8%AD%E0%B8%87-%E0%B8%86%E0%B8%B2%E0%B8%95%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B9%83%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A5%E0%B8%B4%E0%B9%80%E0%B8%8B%E0%B8%B5%E0%B8%A2-e1794369540794.png",
     "videoUrl": "https://weplayhls.xyz/embed/fou-SBl_ZnJCV",
     "sourceType": "embed",
     "description": "เรื่องย่อ ไร้ผู้ปกป้อง ฆาตกรรมในกาลิเซีย Unprotected Murder in Galicia  ในปี 2015 กลุ่มโจรได้ทำร้ายอิซาเบล ฟูเอนเตสจนเกือบเสียชีวิตในบ้านของเธอเอง",
@@ -841,14 +841,14 @@ window.movies = [
     ],
     "id": "24hdx-103611",
     "postId": "103611",
-    "originalUrl": "https://24-hd.io/unprotected-murder-in-galicia-2026/"
+    "originalUrl": "https://24-hdc.net/unprotected-murder-in-galicia-2026/"
   },
   {
     "titleTh": "ก็อดซิลล่า ลบศูนย์ Godzilla Minus Zero (2026)",
     "titleEn": "ก็อดซิลล่า ลบศูนย์ Godzilla Minus Zero (2026)",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/11/%E0%B8%81%E0%B9%87%E0%B8%AD%E0%B8%94%E0%B8%8B%E0%B8%B4%E0%B8%A5%E0%B8%A5%E0%B9%88%E0%B8%B2-%E0%B8%A5%E0%B8%9A%E0%B8%A8%E0%B8%B9%E0%B8%99%E0%B8%A2%E0%B9%8C-Godzilla-Minus-Zero-2026-e1794369251433.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/11/%E0%B8%81%E0%B9%87%E0%B8%AD%E0%B8%94%E0%B8%8B%E0%B8%B4%E0%B8%A5%E0%B8%A5%E0%B9%88%E0%B8%B2-%E0%B8%A5%E0%B8%9A%E0%B8%A8%E0%B8%B9%E0%B8%99%E0%B8%A2%E0%B9%8C-Godzilla-Minus-Zero-2026-e1794369251433.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/11/%E0%B8%81%E0%B9%87%E0%B8%AD%E0%B8%94%E0%B8%8B%E0%B8%B4%E0%B8%A5%E0%B8%A5%E0%B9%88%E0%B8%B2-%E0%B8%A5%E0%B8%9A%E0%B8%A8%E0%B8%B9%E0%B8%99%E0%B8%A2%E0%B9%8C-Godzilla-Minus-Zero-2026-e1794369251433.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/11/%E0%B8%81%E0%B9%87%E0%B8%AD%E0%B8%94%E0%B8%8B%E0%B8%B4%E0%B8%A5%E0%B8%A5%E0%B9%88%E0%B8%B2-%E0%B8%A5%E0%B8%9A%E0%B8%A8%E0%B8%B9%E0%B8%99%E0%B8%A2%E0%B9%8C-Godzilla-Minus-Zero-2026-e1794369251433.png",
     "videoUrl": "https://weplayhls.xyz/embed/idq_Ab-LRDqk9",
     "sourceType": "embed",
     "description": "เรื่องย่อ ก็อดซิลล่า ลบศูนย์ Godzilla Minus Zero เรื่องราวเกิดขึ้นในปี 1949",
@@ -874,14 +874,14 @@ window.movies = [
     ],
     "id": "24hdx-103610",
     "postId": "103610",
-    "originalUrl": "https://24-hd.io/godzilla-minus-zero-2026/"
+    "originalUrl": "https://24-hdc.net/godzilla-minus-zero-2026/"
   },
   {
     "titleTh": "The Intern (2026) อินเทิร์น",
     "titleEn": "The Intern (2026) อินเทิร์น",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/11/The-Intern-2026-%E0%B8%AD%E0%B8%B4%E0%B8%99%E0%B9%80%E0%B8%97%E0%B8%B4%E0%B8%A3%E0%B9%8C%E0%B8%99-e1793945667616.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/11/The-Intern-2026-%E0%B8%AD%E0%B8%B4%E0%B8%99%E0%B9%80%E0%B8%97%E0%B8%B4%E0%B8%A3%E0%B9%8C%E0%B8%99-e1793945667616.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/11/The-Intern-2026-%E0%B8%AD%E0%B8%B4%E0%B8%99%E0%B9%80%E0%B8%97%E0%B8%B4%E0%B8%A3%E0%B9%8C%E0%B8%99-e1793945667616.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/11/The-Intern-2026-%E0%B8%AD%E0%B8%B4%E0%B8%99%E0%B9%80%E0%B8%97%E0%B8%B4%E0%B8%A3%E0%B9%8C%E0%B8%99-e1793945667616.png",
     "videoUrl": "https://weplayhls.xyz/embed/LsgT1C-6t9_3b",
     "sourceType": "embed",
     "description": "เรื่องย่อ The Intern อินเทิร์น พนักงานฝึกงานรุ่นพี่เริ่มทำงานในสตาร์ทอัพด้านแฟชั่นที่นำโดยผู้ประกอบการรุ่นใหม่",
@@ -907,14 +907,14 @@ window.movies = [
     ],
     "id": "24hdx-103571",
     "postId": "103571",
-    "originalUrl": "https://24-hd.io/the-intern-2026/"
+    "originalUrl": "https://24-hdc.net/the-intern-2026/"
   },
   {
     "titleTh": "Possessed (2026) ผีเข้า",
     "titleEn": "Possessed (2026) ผีเข้า",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/11/%E0%B8%9C%E0%B8%B5%E0%B9%80%E0%B8%82%E0%B9%89%E0%B8%B2-e1793768423200.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/11/%E0%B8%9C%E0%B8%B5%E0%B9%80%E0%B8%82%E0%B9%89%E0%B8%B2-e1793768423200.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/11/%E0%B8%9C%E0%B8%B5%E0%B9%80%E0%B8%82%E0%B9%89%E0%B8%B2-e1793768423200.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/11/%E0%B8%9C%E0%B8%B5%E0%B9%80%E0%B8%82%E0%B9%89%E0%B8%B2-e1793768423200.png",
     "videoUrl": "https://weplayhls.xyz/embed/J-qCfm_UDn4ZE",
     "sourceType": "embed",
     "description": "เรื่องย่อ Possessed (2026) ผีเข้า นัท พยาบาลสาว กลับไปยังบ้านเกิดเพื่อดูแลแม่ที่กำลังพักฟื้น แต่เธอกลับต้องเผชิญกับคดีสุดสยองที่เกี่ยวข้องกับแม็ค",
@@ -940,7 +940,7 @@ window.movies = [
     ],
     "id": "24hdx-103495",
     "postId": "103495",
-    "originalUrl": "https://24-hd.io/possessed-2026/"
+    "originalUrl": "https://24-hdc.net/possessed-2026/"
   },
   {
     "titleTh": "Lupin จอมโจรลูแปง ซีซั่น 4 (2026)",
@@ -1026,8 +1026,8 @@ window.movies = [
     "titleTh": "เรื่องราวของเมืองเดอร์รี A Story of Derry (2026)",
     "titleEn": "เรื่องราวของเมืองเดอร์รี A Story of Derry (2026)",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/11/%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%A3%E0%B8%B2%E0%B8%A7%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A3%E0%B8%B5-A-Story-of-Derry-2026-e1793672001120.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/11/%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%A3%E0%B8%B2%E0%B8%A7%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A3%E0%B8%B5-A-Story-of-Derry-2026-e1793672001120.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/11/%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%A3%E0%B8%B2%E0%B8%A7%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A3%E0%B8%B5-A-Story-of-Derry-2026-e1793672001120.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/11/%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%A3%E0%B8%B2%E0%B8%A7%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A3%E0%B8%B5-A-Story-of-Derry-2026-e1793672001120.png",
     "videoUrl": "https://weplayhls.xyz/embed/0n_j-cN7YvX8G",
     "sourceType": "embed",
     "description": "เรื่องย่อ เรื่องราวของเมืองเดอร์รี A Story of Derry  ในปี 1962 คู่สามีภรรยาคู่หนึ่งพร้อมลูกชายย้ายมาอยู่ที่เมืองเดอร์รี รัฐเมน",
@@ -1053,14 +1053,14 @@ window.movies = [
     ],
     "id": "24hdx-103445",
     "postId": "103445",
-    "originalUrl": "https://24-hd.io/a-story-of-derry-2026/"
+    "originalUrl": "https://24-hdc.net/a-story-of-derry-2026/"
   },
   {
     "titleTh": "Collision Course (2026) ดับเครื่องชน เกมปล้นลวง",
     "titleEn": "Collision Course (2026) ดับเครื่องชน เกมปล้นลวง",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/11/Collision-Course-2026-%E0%B8%94%E0%B8%B1%E0%B8%9A%E0%B9%80%E0%B8%84%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%8A%E0%B8%99-%E0%B9%80%E0%B8%81%E0%B8%A1%E0%B8%9B%E0%B8%A5%E0%B9%89%E0%B8%99%E0%B8%A5%E0%B8%A7%E0%B8%87-e1793671928794.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/11/Collision-Course-2026-%E0%B8%94%E0%B8%B1%E0%B8%9A%E0%B9%80%E0%B8%84%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%8A%E0%B8%99-%E0%B9%80%E0%B8%81%E0%B8%A1%E0%B8%9B%E0%B8%A5%E0%B9%89%E0%B8%99%E0%B8%A5%E0%B8%A7%E0%B8%87-e1793671928794.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/11/Collision-Course-2026-%E0%B8%94%E0%B8%B1%E0%B8%9A%E0%B9%80%E0%B8%84%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%8A%E0%B8%99-%E0%B9%80%E0%B8%81%E0%B8%A1%E0%B8%9B%E0%B8%A5%E0%B9%89%E0%B8%99%E0%B8%A5%E0%B8%A7%E0%B8%87-e1793671928794.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/11/Collision-Course-2026-%E0%B8%94%E0%B8%B1%E0%B8%9A%E0%B9%80%E0%B8%84%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%8A%E0%B8%99-%E0%B9%80%E0%B8%81%E0%B8%A1%E0%B8%9B%E0%B8%A5%E0%B9%89%E0%B8%99%E0%B8%A5%E0%B8%A7%E0%B8%87-e1793671928794.png",
     "videoUrl": "https://weplayhls.xyz/embed/PdB7uV-b_iV4C",
     "sourceType": "embed",
     "description": "เรื่องย่อ Collision Course (2026) ดับเครื่องชน เกมปล้นลวง ในช่วงวิกฤตเศรษฐกิจ โจรกลุ่มหนึ่งบุกโจมตีธนาคารในกรุงมาดริด",
@@ -1086,14 +1086,14 @@ window.movies = [
     ],
     "id": "24hdx-103448",
     "postId": "103448",
-    "originalUrl": "https://24-hd.io/collision-course-2026/"
+    "originalUrl": "https://24-hdc.net/collision-course-2026/"
   },
   {
     "titleTh": "โทนี่ Tony (2026)",
     "titleEn": "โทนี่ Tony (2026)",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/11/%E0%B9%82%E0%B8%97%E0%B8%99%E0%B8%B5%E0%B9%88-Tony-2026-e1793671894289.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/11/%E0%B9%82%E0%B8%97%E0%B8%99%E0%B8%B5%E0%B9%88-Tony-2026-e1793671894289.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/11/%E0%B9%82%E0%B8%97%E0%B8%99%E0%B8%B5%E0%B9%88-Tony-2026-e1793671894289.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/11/%E0%B9%82%E0%B8%97%E0%B8%99%E0%B8%B5%E0%B9%88-Tony-2026-e1793671894289.png",
     "videoUrl": "https://weplayhls.xyz/embed/uoow_xC-ApPMm",
     "sourceType": "embed",
     "description": "เรื่องย่อ Tony (2026) แอนโทนี บอร์เดน วัย 19 ปี เดินทางไปยังเมืองโพรวินซ์ทาวน์ และบังเอิญเข้าไปพัวพันกับโลกที่วุ่นวายของห้องครัวร้านอาหาร",
@@ -1119,14 +1119,14 @@ window.movies = [
     ],
     "id": "24hdx-103442",
     "postId": "103442",
-    "originalUrl": "https://24-hd.io/tony-2026/"
+    "originalUrl": "https://24-hdc.net/tony-2026/"
   },
   {
     "titleTh": "Chiikawa the Movie The Secret of Mermaid Island (2026) จิคาวะ เดอะมูฟวี่ ความลับของเกาะนางเงือก",
     "titleEn": "Chiikawa the Movie The Secret of Mermaid Island (2026) จิคาวะ เดอะมูฟวี่ ความลับของเกาะนางเงือก",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/11/Chiikawa-the-Movie-The-Secret-of-Mermaid-Island-2026-%E0%B8%88%E0%B8%B4%E0%B8%84%E0%B8%B2%E0%B8%A7%E0%B8%B0-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88-%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%A5%E0%B8%B1%E0%B8%9A%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%81%E0%B8%B2%E0%B8%B0%E0%B8%99%E0%B8%B2%E0%B8%87%E0%B9%80%E0%B8%87%E0%B8%B7%E0%B8%AD%E0%B8%81-e1793671820394.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/11/Chiikawa-the-Movie-The-Secret-of-Mermaid-Island-2026-%E0%B8%88%E0%B8%B4%E0%B8%84%E0%B8%B2%E0%B8%A7%E0%B8%B0-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88-%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%A5%E0%B8%B1%E0%B8%9A%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%81%E0%B8%B2%E0%B8%B0%E0%B8%99%E0%B8%B2%E0%B8%87%E0%B9%80%E0%B8%87%E0%B8%B7%E0%B8%AD%E0%B8%81-e1793671820394.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/11/Chiikawa-the-Movie-The-Secret-of-Mermaid-Island-2026-%E0%B8%88%E0%B8%B4%E0%B8%84%E0%B8%B2%E0%B8%A7%E0%B8%B0-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88-%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%A5%E0%B8%B1%E0%B8%9A%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%81%E0%B8%B2%E0%B8%B0%E0%B8%99%E0%B8%B2%E0%B8%87%E0%B9%80%E0%B8%87%E0%B8%B7%E0%B8%AD%E0%B8%81-e1793671820394.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/11/Chiikawa-the-Movie-The-Secret-of-Mermaid-Island-2026-%E0%B8%88%E0%B8%B4%E0%B8%84%E0%B8%B2%E0%B8%A7%E0%B8%B0-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88-%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%A5%E0%B8%B1%E0%B8%9A%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%81%E0%B8%B2%E0%B8%B0%E0%B8%99%E0%B8%B2%E0%B8%87%E0%B9%80%E0%B8%87%E0%B8%B7%E0%B8%AD%E0%B8%81-e1793671820394.png",
     "videoUrl": "https://weplayhls.xyz/embed/74-DqNvEkr_Nd",
     "sourceType": "embed",
     "description": "เรื่องย่อ Chiikawa the Movie The Secret of Mermaid Island (2026) จิคาวะ เดอะมูฟวี่ ความลับของเกาะนางเงือก ชิอิคาวะและผองเพื่อนพบคำเชิญไปยัง &quot;เกาะพิเศษ&quot;",
@@ -1152,14 +1152,14 @@ window.movies = [
     ],
     "id": "24hdx-103447",
     "postId": "103447",
-    "originalUrl": "https://24-hd.io/chiikawa-the-movie-the-secret-of-mermaid-island-2026/"
+    "originalUrl": "https://24-hdc.net/chiikawa-the-movie-the-secret-of-mermaid-island-2026/"
   },
   {
     "titleTh": "The Birthday Gift (2026) สุขสันต์วันป่วน",
     "titleEn": "The Birthday Gift (2026) สุขสันต์วันป่วน",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/11/The-Birthday-Gift-2026-%E0%B8%AA%E0%B8%B8%E0%B8%82%E0%B8%AA%E0%B8%B1%E0%B8%99%E0%B8%95%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%9B%E0%B9%88%E0%B8%A7%E0%B8%99-e1793671725819.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/11/The-Birthday-Gift-2026-%E0%B8%AA%E0%B8%B8%E0%B8%82%E0%B8%AA%E0%B8%B1%E0%B8%99%E0%B8%95%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%9B%E0%B9%88%E0%B8%A7%E0%B8%99-e1793671725819.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/11/The-Birthday-Gift-2026-%E0%B8%AA%E0%B8%B8%E0%B8%82%E0%B8%AA%E0%B8%B1%E0%B8%99%E0%B8%95%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%9B%E0%B9%88%E0%B8%A7%E0%B8%99-e1793671725819.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/11/The-Birthday-Gift-2026-%E0%B8%AA%E0%B8%B8%E0%B8%82%E0%B8%AA%E0%B8%B1%E0%B8%99%E0%B8%95%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%9B%E0%B9%88%E0%B8%A7%E0%B8%99-e1793671725819.png",
     "videoUrl": "https://weplayhls.xyz/embed/1ThPv-A35t_48",
     "sourceType": "embed",
     "description": "เรื่องย่อ The Birthday Gift (2026) สุขสันต์วันป่วน งานเลี้ยงวันเกิดเด็กที่จัดเตรียมไว้อย่างดีกลับกลายเป็นเรื่องวุ่นวาย",
@@ -1185,14 +1185,14 @@ window.movies = [
     ],
     "id": "24hdx-103446",
     "postId": "103446",
-    "originalUrl": "https://24-hd.io/the-birthday-gift-2026/"
+    "originalUrl": "https://24-hdc.net/the-birthday-gift-2026/"
   },
   {
     "titleTh": "มืดค่ำ อย่า! ย่างกราย Never After Dark (2026)",
     "titleEn": "มืดค่ำ อย่า! ย่างกราย Never After Dark (2026)",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/11/%E0%B8%A1%E0%B8%B7%E0%B8%94%E0%B8%84%E0%B9%88%E0%B8%B3-%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2-%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%A3%E0%B8%B2%E0%B8%A2-Never-After-Dark-2026-e1793671649944.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/11/%E0%B8%A1%E0%B8%B7%E0%B8%94%E0%B8%84%E0%B9%88%E0%B8%B3-%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2-%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%A3%E0%B8%B2%E0%B8%A2-Never-After-Dark-2026-e1793671649944.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/11/%E0%B8%A1%E0%B8%B7%E0%B8%94%E0%B8%84%E0%B9%88%E0%B8%B3-%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2-%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%A3%E0%B8%B2%E0%B8%A2-Never-After-Dark-2026-e1793671649944.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/11/%E0%B8%A1%E0%B8%B7%E0%B8%94%E0%B8%84%E0%B9%88%E0%B8%B3-%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2-%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%A3%E0%B8%B2%E0%B8%A2-Never-After-Dark-2026-e1793671649944.png",
     "videoUrl": "https://weplayhls.xyz/embed/ipnp0_zLS-HeC",
     "sourceType": "embed",
     "description": "เรื่องย่อ Never After Dark (2026) มืดค่ำ อย่า! ย่างกราย หมอดูเร่ร่อนที่ช่วยเหลือวิญญาณที่หลงทางให้ข้ามภพภูมิอื่น",
@@ -1218,14 +1218,14 @@ window.movies = [
     ],
     "id": "24hdx-103444",
     "postId": "103444",
-    "originalUrl": "https://24-hd.io/never-after-dark-2026/"
+    "originalUrl": "https://24-hdc.net/never-after-dark-2026/"
   },
   {
     "titleTh": "ClayFace (2026) เคลย์เฟซ",
     "titleEn": "ClayFace (2026) เคลย์เฟซ",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/10/ClayFace-2026-%E0%B9%80%E0%B8%84%E0%B8%A5%E0%B8%A2%E0%B9%8C%E0%B9%80%E0%B8%9F%E0%B8%8B-e1793412473731.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/ClayFace-2026-%E0%B9%80%E0%B8%84%E0%B8%A5%E0%B8%A2%E0%B9%8C%E0%B9%80%E0%B8%9F%E0%B8%8B-e1793412473731.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/ClayFace-2026-%E0%B9%80%E0%B8%84%E0%B8%A5%E0%B8%A2%E0%B9%8C%E0%B9%80%E0%B8%9F%E0%B8%8B-e1793412473731.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/ClayFace-2026-%E0%B9%80%E0%B8%84%E0%B8%A5%E0%B8%A2%E0%B9%8C%E0%B9%80%E0%B8%9F%E0%B8%8B-e1793412473731.png",
     "videoUrl": "https://weplayhls.xyz/embed/LeTCP_wvG-v4B",
     "sourceType": "embed",
     "description": "เรื่องย่อ ClayFace (2026) เคลย์เฟซ แมตต์ ฮาเกน ดาวรุ่งแห่งฮอลลีวูด กลายร่างเป็นปีศาจร้ายที่เต็มไปด้วยความแค้น",
@@ -1252,14 +1252,14 @@ window.movies = [
     ],
     "id": "24hdx-103431",
     "postId": "103431",
-    "originalUrl": "https://24-hd.io/clayface-2026/"
+    "originalUrl": "https://24-hdc.net/clayface-2026/"
   },
   {
     "titleTh": "Ali G Who Iz I. (2026) อาลี จี นี่ใครอะ",
     "titleEn": "Ali G Who Iz I. (2026) อาลี จี นี่ใครอะ",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/10/Ali-G-Who-Iz-I.-2026-%E0%B8%AD%E0%B8%B2%E0%B8%A5%E0%B8%B5-%E0%B8%88%E0%B8%B5-%E0%B8%99%E0%B8%B5%E0%B9%88%E0%B9%83%E0%B8%84%E0%B8%A3%E0%B8%AD%E0%B8%B0-e1793412301525.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/Ali-G-Who-Iz-I.-2026-%E0%B8%AD%E0%B8%B2%E0%B8%A5%E0%B8%B5-%E0%B8%88%E0%B8%B5-%E0%B8%99%E0%B8%B5%E0%B9%88%E0%B9%83%E0%B8%84%E0%B8%A3%E0%B8%AD%E0%B8%B0-e1793412301525.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/Ali-G-Who-Iz-I.-2026-%E0%B8%AD%E0%B8%B2%E0%B8%A5%E0%B8%B5-%E0%B8%88%E0%B8%B5-%E0%B8%99%E0%B8%B5%E0%B9%88%E0%B9%83%E0%B8%84%E0%B8%A3%E0%B8%AD%E0%B8%B0-e1793412301525.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/Ali-G-Who-Iz-I.-2026-%E0%B8%AD%E0%B8%B2%E0%B8%A5%E0%B8%B5-%E0%B8%88%E0%B8%B5-%E0%B8%99%E0%B8%B5%E0%B9%88%E0%B9%83%E0%B8%84%E0%B8%A3%E0%B8%AD%E0%B8%B0-e1793412301525.png",
     "videoUrl": "https://weplayhls.xyz/embed/b-Bvo7_DIhVdv",
     "sourceType": "embed",
     "description": "เรื่องย่อ Ali G Who Iz I. (2026) อาลี จี นี่ใครอะ เมื่ออาลี จี รู้ว่าแฟนสาวที่คบกันมานานตั้งครรภ์ได้ 8 เดือน เขาจึงตัดสินใจยุติการพักผ่อน 20 ปี",
@@ -1285,14 +1285,14 @@ window.movies = [
     ],
     "id": "24hdx-103432",
     "postId": "103432",
-    "originalUrl": "https://24-hd.io/ali-g-who-iz-i-2026/"
+    "originalUrl": "https://24-hdc.net/ali-g-who-iz-i-2026/"
   },
   {
     "titleTh": "สุกดุแลน Sukdulan (2026)",
     "titleEn": "สุกดุแลน Sukdulan (2026)",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B8%AA%E0%B8%B8%E0%B8%81%E0%B8%94%E0%B8%B8%E0%B9%81%E0%B8%A5%E0%B8%99-Sukdulan-2026-e1793158464412.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B8%AA%E0%B8%B8%E0%B8%81%E0%B8%94%E0%B8%B8%E0%B9%81%E0%B8%A5%E0%B8%99-Sukdulan-2026-e1793158464412.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/%E0%B8%AA%E0%B8%B8%E0%B8%81%E0%B8%94%E0%B8%B8%E0%B9%81%E0%B8%A5%E0%B8%99-Sukdulan-2026-e1793158464412.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/%E0%B8%AA%E0%B8%B8%E0%B8%81%E0%B8%94%E0%B8%B8%E0%B9%81%E0%B8%A5%E0%B8%99-Sukdulan-2026-e1793158464412.png",
     "videoUrl": "https://weplayhls.xyz/embed/M0Uc_hwFB-dvL",
     "sourceType": "embed",
     "description": "เรื่องย่อ สุกดุแลน Sukdulan  เอเลนซึ่งติดอยู่ในชีวิตทางเพศที่ไม่ราบรื่นกับออร์ลี ค้นพบความตื่นเต้นในความสัมพันธ์ลับๆ กับมิเกลหนุ่มเจ้าชู้",
@@ -1318,14 +1318,14 @@ window.movies = [
     ],
     "id": "24hdx-103394",
     "postId": "103394",
-    "originalUrl": "https://24-hd.io/sukdulan-2026/"
+    "originalUrl": "https://24-hdc.net/sukdulan-2026/"
   },
   {
     "titleTh": "เดอะ ด็อก สตาร์ The Dog Stars (2026)",
     "titleEn": "เดอะ ด็อก สตาร์ The Dog Stars (2026)",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%94%E0%B9%87%E0%B8%AD%E0%B8%81-%E0%B8%AA%E0%B8%95%E0%B8%B2%E0%B8%A3%E0%B9%8C-The-Dog-Stars-2026-e1793158424448.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%94%E0%B9%87%E0%B8%AD%E0%B8%81-%E0%B8%AA%E0%B8%95%E0%B8%B2%E0%B8%A3%E0%B9%8C-The-Dog-Stars-2026-e1793158424448.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%94%E0%B9%87%E0%B8%AD%E0%B8%81-%E0%B8%AA%E0%B8%95%E0%B8%B2%E0%B8%A3%E0%B9%8C-The-Dog-Stars-2026-e1793158424448.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%94%E0%B9%87%E0%B8%AD%E0%B8%81-%E0%B8%AA%E0%B8%95%E0%B8%B2%E0%B8%A3%E0%B9%8C-The-Dog-Stars-2026-e1793158424448.png",
     "videoUrl": "https://weplayhls.xyz/embed/n9-Jjal_xY2vo",
     "sourceType": "embed",
     "description": "เรื่องย่อ เดอะ ด็อก สตาร์ The Dog Stars ในโลกหลังวันสิ้นโลก ไวรัสได้เขียนชีวิตในสมัยโบราณไปจนหมดสิ้นผู้มีอำนาจต้องอาศัยความนักล่าซากดึกดำบรรพ์และรีเปอร์",
@@ -1351,14 +1351,14 @@ window.movies = [
     ],
     "id": "24hdx-103393",
     "postId": "103393",
-    "originalUrl": "https://24-hd.io/the-dog-stars-2026/"
+    "originalUrl": "https://24-hdc.net/the-dog-stars-2026/"
   },
   {
     "titleTh": "เดอะ พาราไดซ์ The Paradise (2026)",
     "titleEn": "เดอะ พาราไดซ์ The Paradise (2026)",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%9E%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B9%84%E0%B8%94%E0%B8%8B%E0%B9%8C-The-Paradise-2026-e1793158395936.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%9E%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B9%84%E0%B8%94%E0%B8%8B%E0%B9%8C-The-Paradise-2026-e1793158395936.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%9E%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B9%84%E0%B8%94%E0%B8%8B%E0%B9%8C-The-Paradise-2026-e1793158395936.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%9E%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B9%84%E0%B8%94%E0%B8%8B%E0%B9%8C-The-Paradise-2026-e1793158395936.png",
     "videoUrl": "https://weplayhls.xyz/embed/t-dkCiLyq_Gfn",
     "sourceType": "embed",
     "description": "เรื่องย่อ เดอะ พาราไดซ์ The Paradise  ในเซคันเดอราบาดช่วงทศวรรษ 1980",
@@ -1384,14 +1384,14 @@ window.movies = [
     ],
     "id": "24hdx-103392",
     "postId": "103392",
-    "originalUrl": "https://24-hd.io/the-paradise-2026/"
+    "originalUrl": "https://24-hdc.net/the-paradise-2026/"
   },
   {
     "titleTh": "Schumacher 94 The Birth of a Legend ชูมัคเกอร์ 1994 กำเนิดตำนาน (2026)",
     "titleEn": "Schumacher 94 The Birth of a Legend ชูมัคเกอร์ 1994 กำเนิดตำนาน (2026)",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/10/Schumacher-94-The-Birth-of-a-Legend-2026-%E0%B8%8A%E0%B8%B9%E0%B8%A1%E0%B8%B1%E0%B8%84%E0%B9%80%E0%B8%81%E0%B8%AD%E0%B8%A3%E0%B9%8C-1994-%E0%B8%81%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B8%B3%E0%B8%99%E0%B8%B2%E0%B8%99-e1793158363205.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/Schumacher-94-The-Birth-of-a-Legend-2026-%E0%B8%8A%E0%B8%B9%E0%B8%A1%E0%B8%B1%E0%B8%84%E0%B9%80%E0%B8%81%E0%B8%AD%E0%B8%A3%E0%B9%8C-1994-%E0%B8%81%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B8%B3%E0%B8%99%E0%B8%B2%E0%B8%99-e1793158363205.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/Schumacher-94-The-Birth-of-a-Legend-2026-%E0%B8%8A%E0%B8%B9%E0%B8%A1%E0%B8%B1%E0%B8%84%E0%B9%80%E0%B8%81%E0%B8%AD%E0%B8%A3%E0%B9%8C-1994-%E0%B8%81%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B8%B3%E0%B8%99%E0%B8%B2%E0%B8%99-e1793158363205.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/Schumacher-94-The-Birth-of-a-Legend-2026-%E0%B8%8A%E0%B8%B9%E0%B8%A1%E0%B8%B1%E0%B8%84%E0%B9%80%E0%B8%81%E0%B8%AD%E0%B8%A3%E0%B9%8C-1994-%E0%B8%81%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B8%B3%E0%B8%99%E0%B8%B2%E0%B8%99-e1793158363205.png",
     "videoUrl": "https://weplayhls.xyz/embed/1rx3SI-k_9fud",
     "sourceType": "embed",
     "description": "เรื่องย่อ Schumacher 94 The Birth of a Legend ชูมัคเกอร์ 1994 กำเนิดตำนาน เรื่องราวติดตามฤดูกาลแจ้งเกิดของไมเคิล ชูมาเคอร์ในวัย 25 ปีในปี 1994",
@@ -1417,14 +1417,14 @@ window.movies = [
     ],
     "id": "24hdx-103391",
     "postId": "103391",
-    "originalUrl": "https://24-hd.io/schumacher-94-the-birth-of-a-legend-2026/"
+    "originalUrl": "https://24-hdc.net/schumacher-94-the-birth-of-a-legend-2026/"
   },
   {
     "titleTh": "Detective Conan The Counterfeit Case of Ultra 30 (2026) ยอดนักสืบจิ๋วโคนัน คดีฆาตกรรมหมายเลข 30",
     "titleEn": "Detective Conan The Counterfeit Case of Ultra 30 (2026) ยอดนักสืบจิ๋วโคนัน คดีฆาตกรรมหมายเลข 30",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/10/Detective-Conan-The-Counterfeit-Case-of-Ultra-30-2026-%E0%B8%A2%E0%B8%AD%E0%B8%94%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%AA%E0%B8%B7%E0%B8%9A%E0%B8%88%E0%B8%B4%E0%B9%8B%E0%B8%A7%E0%B9%82%E0%B8%84%E0%B8%99%E0%B8%B1%E0%B8%99-%E0%B8%84%E0%B8%94%E0%B8%B5%E0%B8%86%E0%B8%B2%E0%B8%95%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%A5%E0%B8%82-30-e1793158333111.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/Detective-Conan-The-Counterfeit-Case-of-Ultra-30-2026-%E0%B8%A2%E0%B8%AD%E0%B8%94%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%AA%E0%B8%B7%E0%B8%9A%E0%B8%88%E0%B8%B4%E0%B9%8B%E0%B8%A7%E0%B9%82%E0%B8%84%E0%B8%99%E0%B8%B1%E0%B8%99-%E0%B8%84%E0%B8%94%E0%B8%B5%E0%B8%86%E0%B8%B2%E0%B8%95%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%A5%E0%B8%82-30-e1793158333111.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/Detective-Conan-The-Counterfeit-Case-of-Ultra-30-2026-%E0%B8%A2%E0%B8%AD%E0%B8%94%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%AA%E0%B8%B7%E0%B8%9A%E0%B8%88%E0%B8%B4%E0%B9%8B%E0%B8%A7%E0%B9%82%E0%B8%84%E0%B8%99%E0%B8%B1%E0%B8%99-%E0%B8%84%E0%B8%94%E0%B8%B5%E0%B8%86%E0%B8%B2%E0%B8%95%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%A5%E0%B8%82-30-e1793158333111.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/Detective-Conan-The-Counterfeit-Case-of-Ultra-30-2026-%E0%B8%A2%E0%B8%AD%E0%B8%94%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%AA%E0%B8%B7%E0%B8%9A%E0%B8%88%E0%B8%B4%E0%B9%8B%E0%B8%A7%E0%B9%82%E0%B8%84%E0%B8%99%E0%B8%B1%E0%B8%99-%E0%B8%84%E0%B8%94%E0%B8%B5%E0%B8%86%E0%B8%B2%E0%B8%95%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%A5%E0%B8%82-30-e1793158333111.png",
     "videoUrl": "https://weplayhls.xyz/embed/v-A8y_dbNKQRj",
     "sourceType": "embed",
     "description": "เรื่องย่อ ยอดนักสืบจิ๋วโคนัน คดีฆาตกรรมหมายเลข 30 โคนัน กลุ่มเด็กนักสืบ และผองเพื่อน เดินทางไปเยี่ยมชมโรงงานผลิตธนบัตรที่นากาโนะ ในช่วงที่มีการเปิดตัวธนบัตร",
@@ -1450,7 +1450,7 @@ window.movies = [
     ],
     "id": "24hdx-103390",
     "postId": "103390",
-    "originalUrl": "https://24-hd.io/detective-conan-the-counterfeit-case-of-ultra-30-2026/"
+    "originalUrl": "https://24-hdc.net/detective-conan-the-counterfeit-case-of-ultra-30-2026/"
   },
   {
     "titleTh": "The Hidden Shadows (2026) แรงเงา",
@@ -1521,8 +1521,8 @@ window.movies = [
     "titleTh": "Night Patrol (2026) ไนท์เพอโทรว",
     "titleEn": "Night Patrol (2026) ไนท์เพอโทรว",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/10/Night-Patrol-2026-%E0%B9%84%E0%B8%99%E0%B8%97%E0%B9%8C%E0%B9%80%E0%B8%9E%E0%B8%AD%E0%B9%82%E0%B8%97%E0%B8%A3%E0%B8%A7-e1792967854426.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/Night-Patrol-2026-%E0%B9%84%E0%B8%99%E0%B8%97%E0%B9%8C%E0%B9%80%E0%B8%9E%E0%B8%AD%E0%B9%82%E0%B8%97%E0%B8%A3%E0%B8%A7-e1792967854426.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/Night-Patrol-2026-%E0%B9%84%E0%B8%99%E0%B8%97%E0%B9%8C%E0%B9%80%E0%B8%9E%E0%B8%AD%E0%B9%82%E0%B8%97%E0%B8%A3%E0%B8%A7-e1792967854426.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/Night-Patrol-2026-%E0%B9%84%E0%B8%99%E0%B8%97%E0%B9%8C%E0%B9%80%E0%B8%9E%E0%B8%AD%E0%B9%82%E0%B8%97%E0%B8%A3%E0%B8%A7-e1792967854426.png",
     "videoUrl": "https://weplayhls.xyz/embed/sU-iPzLO_b4xH",
     "sourceType": "embed",
     "description": "เรื่องย่อ Night Patrol (2026) ไนท์เพอโทรว",
@@ -1548,14 +1548,14 @@ window.movies = [
     ],
     "id": "24hdx-103327",
     "postId": "103327",
-    "originalUrl": "https://24-hd.io/night-patrol-2026/"
+    "originalUrl": "https://24-hdc.net/night-patrol-2026/"
   },
   {
     "titleTh": "Gajab Raat (2026) คืนพลิกชะตา",
     "titleEn": "Gajab Raat (2026) คืนพลิกชะตา",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/10/Gajab-Raat-2026-%E0%B8%84%E0%B8%B7%E0%B8%99%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%81%E0%B8%8A%E0%B8%B0%E0%B8%95%E0%B8%B2-e1792967827384.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/Gajab-Raat-2026-%E0%B8%84%E0%B8%B7%E0%B8%99%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%81%E0%B8%8A%E0%B8%B0%E0%B8%95%E0%B8%B2-e1792967827384.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/Gajab-Raat-2026-%E0%B8%84%E0%B8%B7%E0%B8%99%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%81%E0%B8%8A%E0%B8%B0%E0%B8%95%E0%B8%B2-e1792967827384.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/Gajab-Raat-2026-%E0%B8%84%E0%B8%B7%E0%B8%99%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%81%E0%B8%8A%E0%B8%B0%E0%B8%95%E0%B8%B2-e1792967827384.png",
     "videoUrl": "https://weplayhls.xyz/embed/k-KM9jO_jd1Uv",
     "sourceType": "embed",
     "description": "เรื่องย่อ Gajab Raat (2026) คืนพลิกชะตา แผนการหาเงินในคืนนั้นของตำรวจฉ้อฉลคนหนึ่งต้องหยุดชะงักลง",
@@ -1581,14 +1581,14 @@ window.movies = [
     ],
     "id": "24hdx-103325",
     "postId": "103325",
-    "originalUrl": "https://24-hd.io/gajab-raat-2026/"
+    "originalUrl": "https://24-hdc.net/gajab-raat-2026/"
   },
   {
     "titleTh": "ผู้หลบหนีตัวจิ๋ว Tiny Fugitives (2026)",
     "titleEn": "ผู้หลบหนีตัวจิ๋ว Tiny Fugitives (2026)",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%AB%E0%B8%A5%E0%B8%9A%E0%B8%AB%E0%B8%99%E0%B8%B5%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B8%88%E0%B8%B4%E0%B9%8B%E0%B8%A7-Tiny-Fugitives-2026-e1792967798442.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%AB%E0%B8%A5%E0%B8%9A%E0%B8%AB%E0%B8%99%E0%B8%B5%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B8%88%E0%B8%B4%E0%B9%8B%E0%B8%A7-Tiny-Fugitives-2026-e1792967798442.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%AB%E0%B8%A5%E0%B8%9A%E0%B8%AB%E0%B8%99%E0%B8%B5%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B8%88%E0%B8%B4%E0%B9%8B%E0%B8%A7-Tiny-Fugitives-2026-e1792967798442.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%AB%E0%B8%A5%E0%B8%9A%E0%B8%AB%E0%B8%99%E0%B8%B5%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B8%88%E0%B8%B4%E0%B9%8B%E0%B8%A7-Tiny-Fugitives-2026-e1792967798442.png",
     "videoUrl": "https://weplayhls.xyz/embed/B_MMQTyp-ILwg",
     "sourceType": "embed",
     "description": "เรื่องย่อ ผู้หลบหนีตัวจิ๋ว Tiny Fugitives กลุ่มเด็กอายุสิบสองขวบสุดบ้าบิ่นออกเดินทางไปเข้าค่ายพักแรมเพื่อใช้ชีวิตที่เหลืออยู่ พวกเขาจะต้องเอาชนะบ็อบ",
@@ -1614,14 +1614,14 @@ window.movies = [
     ],
     "id": "24hdx-103323",
     "postId": "103323",
-    "originalUrl": "https://24-hd.io/tiny-fugitives-2026/"
+    "originalUrl": "https://24-hdc.net/tiny-fugitives-2026/"
   },
   {
     "titleTh": "ไฟล์พลังจิต The Psychic Files (2026)",
     "titleEn": "ไฟล์พลังจิต The Psychic Files (2026)",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B9%84%E0%B8%9F%E0%B8%A5%E0%B9%8C%E0%B8%9E%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%88%E0%B8%B4%E0%B8%95-The-Psychic-Files-2026-e1792967689266.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B9%84%E0%B8%9F%E0%B8%A5%E0%B9%8C%E0%B8%9E%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%88%E0%B8%B4%E0%B8%95-The-Psychic-Files-2026-e1792967689266.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/%E0%B9%84%E0%B8%9F%E0%B8%A5%E0%B9%8C%E0%B8%9E%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%88%E0%B8%B4%E0%B8%95-The-Psychic-Files-2026-e1792967689266.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/%E0%B9%84%E0%B8%9F%E0%B8%A5%E0%B9%8C%E0%B8%9E%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%88%E0%B8%B4%E0%B8%95-The-Psychic-Files-2026-e1792967689266.png",
     "videoUrl": "https://weplayhls.xyz/embed/QD-jziUWg_i4X",
     "sourceType": "embed",
     "description": "เรื่องย่อ ไฟล์พลังจิต The Psychic Files  สตรีมเมอร์สองคนที่ชอบความตื่นเต้นบุกเข้าไปในบ้านของหมอดูระดับตำนานเพื่อสร้างชื่อเสียง",
@@ -1647,14 +1647,14 @@ window.movies = [
     ],
     "id": "24hdx-103309",
     "postId": "103309",
-    "originalUrl": "https://24-hd.io/the-psychic-files-2026/"
+    "originalUrl": "https://24-hdc.net/the-psychic-files-2026/"
   },
   {
     "titleTh": "เรื่องราวลิลา Cerita Lila (2026)",
     "titleEn": "เรื่องราวลิลา Cerita Lila (2026)",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%A3%E0%B8%B2%E0%B8%A7%E0%B8%A5%E0%B8%B4%E0%B8%A5%E0%B8%B2-Cerita-Lila-2026-e1792967761998.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%A3%E0%B8%B2%E0%B8%A7%E0%B8%A5%E0%B8%B4%E0%B8%A5%E0%B8%B2-Cerita-Lila-2026-e1792967761998.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%A3%E0%B8%B2%E0%B8%A7%E0%B8%A5%E0%B8%B4%E0%B8%A5%E0%B8%B2-Cerita-Lila-2026-e1792967761998.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%A3%E0%B8%B2%E0%B8%A7%E0%B8%A5%E0%B8%B4%E0%B8%A5%E0%B8%B2-Cerita-Lila-2026-e1792967761998.png",
     "videoUrl": "https://weplayhls.xyz/embed/zV_lrt41vM-xO",
     "sourceType": "embed",
     "description": "เรื่องย่อ เรื่องราวลิลา Cerita Lila เมื่อเนียและแม่ย้ายเข้าไปอยู่ในบ้านหลังใหม่ เนียได้ผูกมิตรกับไลลา วิญญาณที่กำลังตามหาฝาแฝดที่หายไป",
@@ -1680,7 +1680,7 @@ window.movies = [
     ],
     "id": "24hdx-103315",
     "postId": "103315",
-    "originalUrl": "https://24-hd.io/cerita-lila-2026/"
+    "originalUrl": "https://24-hdc.net/cerita-lila-2026/"
   },
   {
     "titleTh": "The Terminal List 2 เดอะ เทอร์มินอล ลิสต์ ดับมือสังหาร 2 (2026)",
@@ -1732,8 +1732,8 @@ window.movies = [
     "titleTh": "Surviving Hurricane Otis (2026) ฝ่าเฮอร์ริเคนคลั่ง กลางทะเล",
     "titleEn": "Surviving Hurricane Otis (2026) ฝ่าเฮอร์ริเคนคลั่ง กลางทะเล",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/10/Surviving-Hurricane-Otis-2026-%E0%B8%9D%E0%B9%88%E0%B8%B2%E0%B9%80%E0%B8%AE%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A3%E0%B8%B4%E0%B9%80%E0%B8%84%E0%B8%99%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B9%88%E0%B8%87-%E0%B8%81%E0%B8%A5%E0%B8%B2%E0%B8%87%E0%B8%97%E0%B8%B0%E0%B9%80%E0%B8%A5-e1792766060435.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/Surviving-Hurricane-Otis-2026-%E0%B8%9D%E0%B9%88%E0%B8%B2%E0%B9%80%E0%B8%AE%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A3%E0%B8%B4%E0%B9%80%E0%B8%84%E0%B8%99%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B9%88%E0%B8%87-%E0%B8%81%E0%B8%A5%E0%B8%B2%E0%B8%87%E0%B8%97%E0%B8%B0%E0%B9%80%E0%B8%A5-e1792766060435.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/Surviving-Hurricane-Otis-2026-%E0%B8%9D%E0%B9%88%E0%B8%B2%E0%B9%80%E0%B8%AE%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A3%E0%B8%B4%E0%B9%80%E0%B8%84%E0%B8%99%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B9%88%E0%B8%87-%E0%B8%81%E0%B8%A5%E0%B8%B2%E0%B8%87%E0%B8%97%E0%B8%B0%E0%B9%80%E0%B8%A5-e1792766060435.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/Surviving-Hurricane-Otis-2026-%E0%B8%9D%E0%B9%88%E0%B8%B2%E0%B9%80%E0%B8%AE%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A3%E0%B8%B4%E0%B9%80%E0%B8%84%E0%B8%99%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B9%88%E0%B8%87-%E0%B8%81%E0%B8%A5%E0%B8%B2%E0%B8%87%E0%B8%97%E0%B8%B0%E0%B9%80%E0%B8%A5-e1792766060435.png",
     "videoUrl": "https://weplayhls.xyz/embed/Q_cxHf-PCJEzn",
     "sourceType": "embed",
     "description": "เรื่องย่อ Surviving Hurricane Otis (2026) ฝ่าเฮอร์ริเคนคลั่ง กลางทะเล กลางทะเล วอร์ลพูลและแคนดี้ น้องชายต่างแม่ของเขา ต้องดิ้นรนเพื่อเอาชีวิตรอด",
@@ -1760,14 +1760,14 @@ window.movies = [
     ],
     "id": "24hdx-103271",
     "postId": "103271",
-    "originalUrl": "https://24-hd.io/surviving-hurricane-otis-2026/"
+    "originalUrl": "https://24-hdc.net/surviving-hurricane-otis-2026/"
   },
   {
     "titleTh": "เดอะ ฟลอลิส The Florist (2026)",
     "titleEn": "เดอะ ฟลอลิส The Florist (2026)",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%9F%E0%B8%A5%E0%B8%AD%E0%B8%A5%E0%B8%B4%E0%B8%AA-The-Florist-2026-e1792698890402.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%9F%E0%B8%A5%E0%B8%AD%E0%B8%A5%E0%B8%B4%E0%B8%AA-The-Florist-2026-e1792698890402.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%9F%E0%B8%A5%E0%B8%AD%E0%B8%A5%E0%B8%B4%E0%B8%AA-The-Florist-2026-e1792698890402.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%9F%E0%B8%A5%E0%B8%AD%E0%B8%A5%E0%B8%B4%E0%B8%AA-The-Florist-2026-e1792698890402.png",
     "videoUrl": "https://weplayhls.xyz/embed/WwuNo_HV-yxIv",
     "sourceType": "embed",
     "description": "เรื่องย่อ เดอะ ฟลอลิส The Florist นักจัดสวนผู้เงียบขรึมซึ่งซ่อนชีวิตลับในฐานะมือที่อาจเป็นอันตรายสุด",
@@ -1793,14 +1793,14 @@ window.movies = [
     ],
     "id": "24hdx-103237",
     "postId": "103237",
-    "originalUrl": "https://24-hd.io/the-florist-2026/"
+    "originalUrl": "https://24-hdc.net/the-florist-2026/"
   },
   {
     "titleTh": "Thai Fighters (2026) สิงห์เหนือ เสือใต้",
     "titleEn": "Thai Fighters (2026) สิงห์เหนือ เสือใต้",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/10/Thai-Fighters-2026-%E0%B8%AA%E0%B8%B4%E0%B8%87%E0%B8%AB%E0%B9%8C%E0%B9%80%E0%B8%AB%E0%B8%99%E0%B8%B7%E0%B8%AD-%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B8%AD%E0%B9%83%E0%B8%95%E0%B9%89-e1792698752425.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/Thai-Fighters-2026-%E0%B8%AA%E0%B8%B4%E0%B8%87%E0%B8%AB%E0%B9%8C%E0%B9%80%E0%B8%AB%E0%B8%99%E0%B8%B7%E0%B8%AD-%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B8%AD%E0%B9%83%E0%B8%95%E0%B9%89-e1792698752425.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/Thai-Fighters-2026-%E0%B8%AA%E0%B8%B4%E0%B8%87%E0%B8%AB%E0%B9%8C%E0%B9%80%E0%B8%AB%E0%B8%99%E0%B8%B7%E0%B8%AD-%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B8%AD%E0%B9%83%E0%B8%95%E0%B9%89-e1792698752425.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/Thai-Fighters-2026-%E0%B8%AA%E0%B8%B4%E0%B8%87%E0%B8%AB%E0%B9%8C%E0%B9%80%E0%B8%AB%E0%B8%99%E0%B8%B7%E0%B8%AD-%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B8%AD%E0%B9%83%E0%B8%95%E0%B9%89-e1792698752425.png",
     "videoUrl": "https://weplayhls.xyz/embed/mhHEjdy_K-meL",
     "sourceType": "embed",
     "description": "เรื่องย่อ Thai Fighters (2026) สิงห์เหนือ เสือใต้ ภาพยนตร์แอ็คชั่นสุดมันส์เรื่องนี้มีฉากหลังอยู่ในภาคกลางของประเทศไทย",
@@ -1826,14 +1826,14 @@ window.movies = [
     ],
     "id": "24hdx-103233",
     "postId": "103233",
-    "originalUrl": "https://24-hd.io/thai-fighters-2026/"
+    "originalUrl": "https://24-hdc.net/thai-fighters-2026/"
   },
   {
     "titleTh": "Bad Apples (2025) แอปเปิ้ลเน่า",
     "titleEn": "Bad Apples (2025) แอปเปิ้ลเน่า",
     "year": 2025,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/10/Bad-Apples-2025-%E0%B9%81%E0%B8%AD%E0%B8%9B%E0%B9%80%E0%B8%9B%E0%B8%B4%E0%B9%89%E0%B8%A5%E0%B9%80%E0%B8%99%E0%B9%88%E0%B8%B2-e1792698788746.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/Bad-Apples-2025-%E0%B9%81%E0%B8%AD%E0%B8%9B%E0%B9%80%E0%B8%9B%E0%B8%B4%E0%B9%89%E0%B8%A5%E0%B9%80%E0%B8%99%E0%B9%88%E0%B8%B2-e1792698788746.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/Bad-Apples-2025-%E0%B9%81%E0%B8%AD%E0%B8%9B%E0%B9%80%E0%B8%9B%E0%B8%B4%E0%B9%89%E0%B8%A5%E0%B9%80%E0%B8%99%E0%B9%88%E0%B8%B2-e1792698788746.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/Bad-Apples-2025-%E0%B9%81%E0%B8%AD%E0%B8%9B%E0%B9%80%E0%B8%9B%E0%B8%B4%E0%B9%89%E0%B8%A5%E0%B9%80%E0%B8%99%E0%B9%88%E0%B8%B2-e1792698788746.png",
     "videoUrl": "https://weplayhls.xyz/embed/5V-KHqCmb_BDa",
     "sourceType": "embed",
     "description": "เรื่องย่อ ภาพยนตร์เรื่อง Bad Apples (2025) เล่าเรื่องราวของมาเรีย สเปนเซอร์ (รับบทโดย เซอร์ชา โรแนน) ครูประถมที่เหนื่อยล้า ซึ่งบังเอิญลักพาตัวและขังแดนนี่",
@@ -1859,14 +1859,14 @@ window.movies = [
     ],
     "id": "24hdx-103234",
     "postId": "103234",
-    "originalUrl": "https://24-hd.io/bad-apples-2025/"
+    "originalUrl": "https://24-hdc.net/bad-apples-2025/"
   },
   {
     "titleTh": "The Don’s Hired Muscle Stepmom (2026) แม่เลี้ยงจอมพลังมัดใจเจ้าพ่อ",
     "titleEn": "The Don’s Hired Muscle Stepmom (2026) แม่เลี้ยงจอมพลังมัดใจเจ้าพ่อ",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/10/The-Dons-Hired-Muscle-Stepmom-2026-%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B9%80%E0%B8%A5%E0%B8%B5%E0%B9%89%E0%B8%A2%E0%B8%87%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%9E%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%A1%E0%B8%B1%E0%B8%94%E0%B9%83%E0%B8%88%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%9E%E0%B9%88%E0%B8%AD-e1792698857742.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/The-Dons-Hired-Muscle-Stepmom-2026-%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B9%80%E0%B8%A5%E0%B8%B5%E0%B9%89%E0%B8%A2%E0%B8%87%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%9E%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%A1%E0%B8%B1%E0%B8%94%E0%B9%83%E0%B8%88%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%9E%E0%B9%88%E0%B8%AD-e1792698857742.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/The-Dons-Hired-Muscle-Stepmom-2026-%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B9%80%E0%B8%A5%E0%B8%B5%E0%B9%89%E0%B8%A2%E0%B8%87%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%9E%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%A1%E0%B8%B1%E0%B8%94%E0%B9%83%E0%B8%88%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%9E%E0%B9%88%E0%B8%AD-e1792698857742.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/The-Dons-Hired-Muscle-Stepmom-2026-%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B9%80%E0%B8%A5%E0%B8%B5%E0%B9%89%E0%B8%A2%E0%B8%87%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%9E%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%A1%E0%B8%B1%E0%B8%94%E0%B9%83%E0%B8%88%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%9E%E0%B9%88%E0%B8%AD-e1792698857742.png",
     "videoUrl": "https://weplayhls.xyz/embed/mjCJ_rIs-3RUK",
     "sourceType": "embed",
     "description": "เรื่องย่อ The Don’s Hired Muscle Stepmom (2026) แม่เลี้ยงจอมพลังมัดใจเจ้าพ่อ ข้อตกลง: มีอาเซ็นสัญญาหนึ่งปีกับซามูเอล หัวหน้าแก๊งอาชญากรผู้ทรงอิทธิพล",
@@ -1892,14 +1892,14 @@ window.movies = [
     ],
     "id": "24hdx-103236",
     "postId": "103236",
-    "originalUrl": "https://24-hd.io/the-dons-hired-muscle-stepmom-2026/"
+    "originalUrl": "https://24-hdc.net/the-dons-hired-muscle-stepmom-2026/"
   },
   {
     "titleTh": "Household Waste Disposal Expert (2026) นักกำจัดขยะครัวเรือน",
     "titleEn": "Household Waste Disposal Expert (2026) นักกำจัดขยะครัวเรือน",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/10/Household-Waste-Disposal-Expert-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%81%E0%B8%B3%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%82%E0%B8%A2%E0%B8%B0%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B8%A7%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B8%99-e1792698830391.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/Household-Waste-Disposal-Expert-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%81%E0%B8%B3%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%82%E0%B8%A2%E0%B8%B0%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B8%A7%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B8%99-e1792698830391.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/Household-Waste-Disposal-Expert-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%81%E0%B8%B3%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%82%E0%B8%A2%E0%B8%B0%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B8%A7%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B8%99-e1792698830391.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/Household-Waste-Disposal-Expert-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%81%E0%B8%B3%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%82%E0%B8%A2%E0%B8%B0%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B8%A7%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B8%99-e1792698830391.png",
     "videoUrl": "https://weplayhls.xyz/embed/n_ufdbosr-j7t",
     "sourceType": "embed",
     "description": "เรื่องย่อ Household Waste Disposal Expert (2026) นักกำจัดขยะครัวเรือน เรื่องย่อ: ภายนอกแล้ว เอเลน่าดูเหมือนจะเป็นแม่บ้านธรรมดาๆ ที่เรียบร้อย แต่เบื้องหลัง",
@@ -1925,14 +1925,14 @@ window.movies = [
     ],
     "id": "24hdx-103235",
     "postId": "103235",
-    "originalUrl": "https://24-hd.io/household-waste-disposal-expert-2026/"
+    "originalUrl": "https://24-hdc.net/household-waste-disposal-expert-2026/"
   },
   {
     "titleTh": "Time Traveling Stylist (2026) ดีไซเนอร์ย้อนเวลา",
     "titleEn": "Time Traveling Stylist (2026) ดีไซเนอร์ย้อนเวลา",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/10/Time-Traveling-Stylist-2026-%E0%B8%94%E0%B8%B5%E0%B9%84%E0%B8%8B%E0%B9%80%E0%B8%99%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A2%E0%B9%89%E0%B8%AD%E0%B8%99%E0%B9%80%E0%B8%A7%E0%B8%A5%E0%B8%B2-e1792698928971.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/Time-Traveling-Stylist-2026-%E0%B8%94%E0%B8%B5%E0%B9%84%E0%B8%8B%E0%B9%80%E0%B8%99%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A2%E0%B9%89%E0%B8%AD%E0%B8%99%E0%B9%80%E0%B8%A7%E0%B8%A5%E0%B8%B2-e1792698928971.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/Time-Traveling-Stylist-2026-%E0%B8%94%E0%B8%B5%E0%B9%84%E0%B8%8B%E0%B9%80%E0%B8%99%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A2%E0%B9%89%E0%B8%AD%E0%B8%99%E0%B9%80%E0%B8%A7%E0%B8%A5%E0%B8%B2-e1792698928971.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/Time-Traveling-Stylist-2026-%E0%B8%94%E0%B8%B5%E0%B9%84%E0%B8%8B%E0%B9%80%E0%B8%99%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A2%E0%B9%89%E0%B8%AD%E0%B8%99%E0%B9%80%E0%B8%A7%E0%B8%A5%E0%B8%B2-e1792698928971.png",
     "videoUrl": "https://weplayhls.xyz/embed/9Dte-vCWR_Ywy",
     "sourceType": "embed",
     "description": "เรื่องย่อ Time Traveling Stylist (2026) ดีไซเนอร์ย้อนเวลา เป็นหนังสั้นแนวโรแมนติกเกี่ยวกับการเดินทางข้ามเวลา",
@@ -1958,14 +1958,14 @@ window.movies = [
     ],
     "id": "24hdx-103238",
     "postId": "103238",
-    "originalUrl": "https://24-hd.io/time-traveling-stylist-2026/"
+    "originalUrl": "https://24-hdc.net/time-traveling-stylist-2026/"
   },
   {
     "titleTh": "Therapy Done Right (2026) นักบำบัดนอกตำรา",
     "titleEn": "Therapy Done Right (2026) นักบำบัดนอกตำรา",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/10/Therapy-Done-Right-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%9A%E0%B8%B3%E0%B8%9A%E0%B8%B1%E0%B8%94%E0%B8%99%E0%B8%AD%E0%B8%81%E0%B8%95%E0%B8%B3%E0%B8%A3%E0%B8%B2-e1792595590271.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/Therapy-Done-Right-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%9A%E0%B8%B3%E0%B8%9A%E0%B8%B1%E0%B8%94%E0%B8%99%E0%B8%AD%E0%B8%81%E0%B8%95%E0%B8%B3%E0%B8%A3%E0%B8%B2-e1792595590271.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/Therapy-Done-Right-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%9A%E0%B8%B3%E0%B8%9A%E0%B8%B1%E0%B8%94%E0%B8%99%E0%B8%AD%E0%B8%81%E0%B8%95%E0%B8%B3%E0%B8%A3%E0%B8%B2-e1792595590271.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/Therapy-Done-Right-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%9A%E0%B8%B3%E0%B8%9A%E0%B8%B1%E0%B8%94%E0%B8%99%E0%B8%AD%E0%B8%81%E0%B8%95%E0%B8%B3%E0%B8%A3%E0%B8%B2-e1792595590271.png",
     "videoUrl": "https://weplayhls.xyz/embed/QCxU-NWJ8k_w1",
     "sourceType": "embed",
     "description": "เรื่องย่อ Therapy Done Right (2026) นักบำบัดนอกตำรา นักจิตวิเคราะห์ชื่อดังผู้ผิดหวังกับการบำบัดแบบดั้งเดิม เริ่มเข้าไปแทรกแซงชีวิตของคนไข้โดยไม่ให้ใครรู้",
@@ -1991,14 +1991,14 @@ window.movies = [
     ],
     "id": "24hdx-103116",
     "postId": "103116",
-    "originalUrl": "https://24-hd.io/therapy-done-right-2026/"
+    "originalUrl": "https://24-hdc.net/therapy-done-right-2026/"
   },
   {
     "titleTh": "Seriously Single Too (2026) สาวโสดสนิทเหมือนกัน",
     "titleEn": "Seriously Single Too (2026) สาวโสดสนิทเหมือนกัน",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/10/Seriously-Single-Too-2026-%E0%B8%AA%E0%B8%B2%E0%B8%A7%E0%B9%82%E0%B8%AA%E0%B8%94%E0%B8%AA%E0%B8%99%E0%B8%B4%E0%B8%97%E0%B9%80%E0%B8%AB%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%99%E0%B8%81%E0%B8%B1%E0%B8%99-e1792595636362.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/Seriously-Single-Too-2026-%E0%B8%AA%E0%B8%B2%E0%B8%A7%E0%B9%82%E0%B8%AA%E0%B8%94%E0%B8%AA%E0%B8%99%E0%B8%B4%E0%B8%97%E0%B9%80%E0%B8%AB%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%99%E0%B8%81%E0%B8%B1%E0%B8%99-e1792595636362.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/Seriously-Single-Too-2026-%E0%B8%AA%E0%B8%B2%E0%B8%A7%E0%B9%82%E0%B8%AA%E0%B8%94%E0%B8%AA%E0%B8%99%E0%B8%B4%E0%B8%97%E0%B9%80%E0%B8%AB%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%99%E0%B8%81%E0%B8%B1%E0%B8%99-e1792595636362.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/Seriously-Single-Too-2026-%E0%B8%AA%E0%B8%B2%E0%B8%A7%E0%B9%82%E0%B8%AA%E0%B8%94%E0%B8%AA%E0%B8%99%E0%B8%B4%E0%B8%97%E0%B9%80%E0%B8%AB%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%99%E0%B8%81%E0%B8%B1%E0%B8%99-e1792595636362.png",
     "videoUrl": "https://weplayhls.xyz/embed/hqhaHP-7_uu8Z",
     "sourceType": "embed",
     "description": "เรื่องย่อ Seriously Single Too (2026) สาวโสดสนิทเหมือนกัน ดีเนโอและโนนี เพื่อนสนิทวางแผนที่จะไปปาร์ตี้ด้วยกัน",
@@ -2024,14 +2024,14 @@ window.movies = [
     ],
     "id": "24hdx-103114",
     "postId": "103114",
-    "originalUrl": "https://24-hd.io/seriously-single-too-2026/"
+    "originalUrl": "https://24-hdc.net/seriously-single-too-2026/"
   },
   {
     "titleTh": "The Silent Shock (2026) ขอโง่ต่อไม่ได้หรือไง",
     "titleEn": "The Silent Shock (2026) ขอโง่ต่อไม่ได้หรือไง",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/10/The-Silent-Shock-2026-%E0%B8%82%E0%B8%AD%E0%B9%82%E0%B8%87%E0%B9%88%E0%B8%95%E0%B9%88%E0%B8%AD%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%AB%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B9%84%E0%B8%87-e1792595567596.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/The-Silent-Shock-2026-%E0%B8%82%E0%B8%AD%E0%B9%82%E0%B8%87%E0%B9%88%E0%B8%95%E0%B9%88%E0%B8%AD%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%AB%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B9%84%E0%B8%87-e1792595567596.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/The-Silent-Shock-2026-%E0%B8%82%E0%B8%AD%E0%B9%82%E0%B8%87%E0%B9%88%E0%B8%95%E0%B9%88%E0%B8%AD%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%AB%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B9%84%E0%B8%87-e1792595567596.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/The-Silent-Shock-2026-%E0%B8%82%E0%B8%AD%E0%B9%82%E0%B8%87%E0%B9%88%E0%B8%95%E0%B9%88%E0%B8%AD%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%AB%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B9%84%E0%B8%87-e1792595567596.png",
     "videoUrl": "https://weplayhls.xyz/embed/4-sjpQI1UA_8y",
     "sourceType": "embed",
     "description": "เรื่องย่อ The Silent Shock (2026) ขอโง่ต่อไม่ได้หรือไง นักจิตวิเคราะห์ชื่อดังผู้ผิดหวังกับการบำบัดแบบดั้งเดิม เริ่มเข้าไปแทรกแซงชีวิตของคนไข้โดยไม่ให้ใครรู้",
@@ -2057,14 +2057,14 @@ window.movies = [
     ],
     "id": "24hdx-103117",
     "postId": "103117",
-    "originalUrl": "https://24-hd.io/the-silent-shock-2026/"
+    "originalUrl": "https://24-hdc.net/the-silent-shock-2026/"
   },
   {
     "titleTh": "เดอะ เวท The Weight (2026)",
     "titleEn": "เดอะ เวท The Weight (2026)",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B9%80%E0%B8%A7%E0%B8%97-The-Weight-2026-e1792595613493.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B9%80%E0%B8%A7%E0%B8%97-The-Weight-2026-e1792595613493.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B9%80%E0%B8%A7%E0%B8%97-The-Weight-2026-e1792595613493.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B9%80%E0%B8%A7%E0%B8%97-The-Weight-2026-e1792595613493.png",
     "videoUrl": "https://weplayhls.xyz/embed/yhoT1-9i2_qTX",
     "sourceType": "embed",
     "description": "เรื่องย่อ เดอะ เวท The Weight",
@@ -2090,14 +2090,14 @@ window.movies = [
     ],
     "id": "24hdx-103115",
     "postId": "103115",
-    "originalUrl": "https://24-hd.io/the-weight-2026/"
+    "originalUrl": "https://24-hdc.net/the-weight-2026/"
   },
   {
     "titleTh": "Love of Your Life (2026) ให้หัวใจได้รักอีกครั้ง",
     "titleEn": "Love of Your Life (2026) ให้หัวใจได้รักอีกครั้ง",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/10/Love-of-Your-Life-2026-%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B9%83%E0%B8%88%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%AD%E0%B8%B5%E0%B8%81%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B9%89%E0%B8%87-e1792595657542.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/Love-of-Your-Life-2026-%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B9%83%E0%B8%88%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%AD%E0%B8%B5%E0%B8%81%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B9%89%E0%B8%87-e1792595657542.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/Love-of-Your-Life-2026-%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B9%83%E0%B8%88%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%AD%E0%B8%B5%E0%B8%81%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B9%89%E0%B8%87-e1792595657542.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/Love-of-Your-Life-2026-%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B9%83%E0%B8%88%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%AD%E0%B8%B5%E0%B8%81%E0%B8%84%E0%B8%A3%E0%B8%B1%E0%B9%89%E0%B8%87-e1792595657542.png",
     "videoUrl": "https://weplayhls.xyz/embed/KlUyFI-nRF_Sf",
     "sourceType": "embed",
     "description": "เรื่องย่อ Love of Your Life (2026) ให้หัวใจได้รักอีกครั้ง มายา พยาบาลสาวฉลาดและมีอารมณ์ขัน ถูกดึงดูดเข้าสู่ความรักที่ลึกซึ้ง",
@@ -2123,14 +2123,14 @@ window.movies = [
     ],
     "id": "24hdx-103113",
     "postId": "103113",
-    "originalUrl": "https://24-hd.io/love-of-your-life-2026/"
+    "originalUrl": "https://24-hdc.net/love-of-your-life-2026/"
   },
   {
     "titleTh": "ล้างมือให้สะอาด Clean Hands (2026)",
     "titleEn": "ล้างมือให้สะอาด Clean Hands (2026)",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B8%A5%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%AA%E0%B8%B0%E0%B8%AD%E0%B8%B2%E0%B8%94-Clean-Hands-2026-e1792595677600.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B8%A5%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%AA%E0%B8%B0%E0%B8%AD%E0%B8%B2%E0%B8%94-Clean-Hands-2026-e1792595677600.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/%E0%B8%A5%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%AA%E0%B8%B0%E0%B8%AD%E0%B8%B2%E0%B8%94-Clean-Hands-2026-e1792595677600.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/%E0%B8%A5%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%AA%E0%B8%B0%E0%B8%AD%E0%B8%B2%E0%B8%94-Clean-Hands-2026-e1792595677600.png",
     "videoUrl": "https://weplayhls.xyz/embed/J5_y-fMBbx18t",
     "sourceType": "embed",
     "description": "เรื่องย่อ ล้างมือให้สะอาด Clean Hands เรื่องนี้บอกเล่าเรื่องราวที่เกิดขึ้นในชีวิตจริงของเควิน",
@@ -2156,14 +2156,14 @@ window.movies = [
     ],
     "id": "24hdx-103112",
     "postId": "103112",
-    "originalUrl": "https://24-hd.io/clean-hands-2026/"
+    "originalUrl": "https://24-hdc.net/clean-hands-2026/"
   },
   {
     "titleTh": "Hot Wheels Let’s Race Attack of the T Rex (2026) ซิ่งสุดใจให้ถึงฝัน!",
     "titleEn": "Hot Wheels Let’s Race Attack of the T-Rex (2026) ซิ่งสุดใจให้ถึงฝัน!",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/10/Hot-Wheels-Lets-Race-Attack-of-the-T-Rex-2026-%E0%B8%8B%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B9%83%E0%B8%88%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%96%E0%B8%B6%E0%B8%87%E0%B8%9D%E0%B8%B1%E0%B8%99-e1792595699364.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/Hot-Wheels-Lets-Race-Attack-of-the-T-Rex-2026-%E0%B8%8B%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B9%83%E0%B8%88%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%96%E0%B8%B6%E0%B8%87%E0%B8%9D%E0%B8%B1%E0%B8%99-e1792595699364.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/Hot-Wheels-Lets-Race-Attack-of-the-T-Rex-2026-%E0%B8%8B%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B9%83%E0%B8%88%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%96%E0%B8%B6%E0%B8%87%E0%B8%9D%E0%B8%B1%E0%B8%99-e1792595699364.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/Hot-Wheels-Lets-Race-Attack-of-the-T-Rex-2026-%E0%B8%8B%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B9%83%E0%B8%88%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%96%E0%B8%B6%E0%B8%87%E0%B8%9D%E0%B8%B1%E0%B8%99-e1792595699364.png",
     "videoUrl": "https://weplayhls.xyz/embed/2Tl-oIJ7_sQkp",
     "sourceType": "embed",
     "description": "เรื่องย่อ Hot Wheels Let’s Race Attack of the T-Rex (2026) ซิ่งสุดใจให้ถึงฝัน! ทีเร็กซ์ยักษ์เริ่มตื่นขึ้นมาใต้โรงจอดรถ Ultimate Garage และคุกคามเมือง Hot",
@@ -2189,7 +2189,7 @@ window.movies = [
     ],
     "id": "24hdx-103111",
     "postId": "103111",
-    "originalUrl": "https://24-hd.io/hot-wheels-lets-race-attack-of-the-t-rex-2026/"
+    "originalUrl": "https://24-hdc.net/hot-wheels-lets-race-attack-of-the-t-rex-2026/"
   },
   {
     "titleTh": "Where the Mask Ends (2026) ปลดหน้ากาก",
@@ -2286,8 +2286,8 @@ window.movies = [
     "titleTh": "Lego Friends Heartlake the Musical (2026) เลโก้ เฟรนส์ ฮาร์ทเลค เดอะมิวสิคัล",
     "titleEn": "Lego Friends Heartlake the Musical (2026) เลโก้ เฟรนส์ ฮาร์ทเลค เดอะมิวสิคัล",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/10/Lego-Friends-Heartlake-the-Musical-2026-%E0%B9%80%E0%B8%A5%E0%B9%82%E0%B8%81%E0%B9%89-%E0%B9%80%E0%B8%9F%E0%B8%A3%E0%B8%99%E0%B8%AA%E0%B9%8C-%E0%B8%AE%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%97%E0%B9%80%E0%B8%A5%E0%B8%84-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%B4%E0%B8%A7%E0%B8%AA%E0%B8%B4%E0%B8%84%E0%B8%B1%E0%B8%A5-e1792512464496.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/Lego-Friends-Heartlake-the-Musical-2026-%E0%B9%80%E0%B8%A5%E0%B9%82%E0%B8%81%E0%B9%89-%E0%B9%80%E0%B8%9F%E0%B8%A3%E0%B8%99%E0%B8%AA%E0%B9%8C-%E0%B8%AE%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%97%E0%B9%80%E0%B8%A5%E0%B8%84-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%B4%E0%B8%A7%E0%B8%AA%E0%B8%B4%E0%B8%84%E0%B8%B1%E0%B8%A5-e1792512464496.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/Lego-Friends-Heartlake-the-Musical-2026-%E0%B9%80%E0%B8%A5%E0%B9%82%E0%B8%81%E0%B9%89-%E0%B9%80%E0%B8%9F%E0%B8%A3%E0%B8%99%E0%B8%AA%E0%B9%8C-%E0%B8%AE%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%97%E0%B9%80%E0%B8%A5%E0%B8%84-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%B4%E0%B8%A7%E0%B8%AA%E0%B8%B4%E0%B8%84%E0%B8%B1%E0%B8%A5-e1792512464496.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/Lego-Friends-Heartlake-the-Musical-2026-%E0%B9%80%E0%B8%A5%E0%B9%82%E0%B8%81%E0%B9%89-%E0%B9%80%E0%B8%9F%E0%B8%A3%E0%B8%99%E0%B8%AA%E0%B9%8C-%E0%B8%AE%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%97%E0%B9%80%E0%B8%A5%E0%B8%84-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%B4%E0%B8%A7%E0%B8%AA%E0%B8%B4%E0%B8%84%E0%B8%B1%E0%B8%A5-e1792512464496.png",
     "videoUrl": "https://weplayhls.xyz/embed/T-vTDOT5A_DUn",
     "sourceType": "embed",
     "description": "เรื่องย่อ Lego Friends Heartlake the Musical (2026) เลโก้ เฟรนส์ ฮาร์ทเลค เดอะมิวสิคัล เรื่องราวเล่าถึงเด็กหญิงคนหนึ่งที่สร้างโลกขึ้นมาจากตัวต่อเลโก้",
@@ -2313,14 +2313,14 @@ window.movies = [
     ],
     "id": "24hdx-103036",
     "postId": "103036",
-    "originalUrl": "https://24-hd.io/lego-friends-heartlake-the-musical-2026/"
+    "originalUrl": "https://24-hdc.net/lego-friends-heartlake-the-musical-2026/"
   },
   {
     "titleTh": "Runner (2026) พี่บึ้ก…โคตรคน ชนนรก",
     "titleEn": "Runner (2026) พี่บึ้ก…โคตรคน ชนนรก",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/10/Runner-2026-%E0%B8%9E%E0%B8%B5%E0%B9%88%E0%B8%9A%E0%B8%B6%E0%B9%89%E0%B8%81%E2%80%A6%E0%B9%82%E0%B8%84%E0%B8%95%E0%B8%A3%E0%B8%84%E0%B8%99-%E0%B8%8A%E0%B8%99%E0%B8%99%E0%B8%A3%E0%B8%81-e1792512498137.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/Runner-2026-%E0%B8%9E%E0%B8%B5%E0%B9%88%E0%B8%9A%E0%B8%B6%E0%B9%89%E0%B8%81%E2%80%A6%E0%B9%82%E0%B8%84%E0%B8%95%E0%B8%A3%E0%B8%84%E0%B8%99-%E0%B8%8A%E0%B8%99%E0%B8%99%E0%B8%A3%E0%B8%81-e1792512498137.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/Runner-2026-%E0%B8%9E%E0%B8%B5%E0%B9%88%E0%B8%9A%E0%B8%B6%E0%B9%89%E0%B8%81%E2%80%A6%E0%B9%82%E0%B8%84%E0%B8%95%E0%B8%A3%E0%B8%84%E0%B8%99-%E0%B8%8A%E0%B8%99%E0%B8%99%E0%B8%A3%E0%B8%81-e1792512498137.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/Runner-2026-%E0%B8%9E%E0%B8%B5%E0%B9%88%E0%B8%9A%E0%B8%B6%E0%B9%89%E0%B8%81%E2%80%A6%E0%B9%82%E0%B8%84%E0%B8%95%E0%B8%A3%E0%B8%84%E0%B8%99-%E0%B8%8A%E0%B8%99%E0%B8%99%E0%B8%A3%E0%B8%81-e1792512498137.png",
     "videoUrl": "https://weplayhls.xyz/embed/qT1-FwH_u0ADD",
     "sourceType": "embed",
     "description": "เรื่องย่อ Runner (2026) พี่บึ้ก…โคตรคน ชนนรก ที่กองทหารและคู่หูที่เล่าเรื่องราวของเขาที่มาถึงเป้าหมายของแก๊งค้ายาสีแดงมีการเร่งดำเนินการดำเนินการต่างๆ",
@@ -2347,14 +2347,14 @@ window.movies = [
     ],
     "id": "24hdx-103038",
     "postId": "103038",
-    "originalUrl": "https://24-hd.io/runner-2026/"
+    "originalUrl": "https://24-hdc.net/runner-2026/"
   },
   {
     "titleTh": "เดอะ สตรอม The Storm (2026)",
     "titleEn": "เดอะ สตรอม The Storm (2026)",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%AA%E0%B8%95%E0%B8%A3%E0%B8%AD%E0%B8%A1-The-Storm-2026-e1792512534896.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%AA%E0%B8%95%E0%B8%A3%E0%B8%AD%E0%B8%A1-The-Storm-2026-e1792512534896.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%AA%E0%B8%95%E0%B8%A3%E0%B8%AD%E0%B8%A1-The-Storm-2026-e1792512534896.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%AA%E0%B8%95%E0%B8%A3%E0%B8%AD%E0%B8%A1-The-Storm-2026-e1792512534896.png",
     "videoUrl": "https://weplayhls.xyz/embed/Hn_1OY-nOZOT5",
     "sourceType": "embed",
     "description": "เรื่องย่อ เดอะ สตรอม The Storm เมื่อพายุพัดกระหน่ำจนทำให้เพื่อนเก่าสมัยมหาวิทยาลัยติดอยู่ที่รีสอร์ตหรู",
@@ -2380,14 +2380,14 @@ window.movies = [
     ],
     "id": "24hdx-103040",
     "postId": "103040",
-    "originalUrl": "https://24-hd.io/the-storm-2026/"
+    "originalUrl": "https://24-hdc.net/the-storm-2026/"
   },
   {
     "titleTh": "Norm The Tale of Norm MacDonald (2026) นอร์ม เรื่องเล่าของนอร์ม แม็คโดนัลด์",
     "titleEn": "Norm The Tale of Norm MacDonald (2026) นอร์ม เรื่องเล่าของนอร์ม แม็คโดนัลด์",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/10/Norm-The-Tale-of-Norm-MacDonald-2026-%E0%B8%99%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A1-%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A5%E0%B9%88%E0%B8%B2%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%99%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A1-%E0%B9%81%E0%B8%A1%E0%B9%87%E0%B8%84%E0%B9%82%E0%B8%94%E0%B8%99%E0%B8%B1%E0%B8%A5%E0%B8%94%E0%B9%8C-e1792512652124.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/Norm-The-Tale-of-Norm-MacDonald-2026-%E0%B8%99%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A1-%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A5%E0%B9%88%E0%B8%B2%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%99%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A1-%E0%B9%81%E0%B8%A1%E0%B9%87%E0%B8%84%E0%B9%82%E0%B8%94%E0%B8%99%E0%B8%B1%E0%B8%A5%E0%B8%94%E0%B9%8C-e1792512652124.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/Norm-The-Tale-of-Norm-MacDonald-2026-%E0%B8%99%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A1-%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A5%E0%B9%88%E0%B8%B2%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%99%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A1-%E0%B9%81%E0%B8%A1%E0%B9%87%E0%B8%84%E0%B9%82%E0%B8%94%E0%B8%99%E0%B8%B1%E0%B8%A5%E0%B8%94%E0%B9%8C-e1792512652124.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/Norm-The-Tale-of-Norm-MacDonald-2026-%E0%B8%99%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A1-%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A5%E0%B9%88%E0%B8%B2%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%99%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A1-%E0%B9%81%E0%B8%A1%E0%B9%87%E0%B8%84%E0%B9%82%E0%B8%94%E0%B8%99%E0%B8%B1%E0%B8%A5%E0%B8%94%E0%B9%8C-e1792512652124.png",
     "videoUrl": "https://weplayhls.xyz/embed/mV3_vvG0n-Ixj",
     "sourceType": "embed",
     "description": "เรื่องย่อ Norm The Tale of Norm MacDonald (2026) นอร์ม เรื่องเล่าของนอร์ม แม็คโดนัลด์ สารคดีของ Judd Apatow เกี่ยวกับ Norm Macdonald ใช้ฟุตเทจจากคลังภาพ",
@@ -2413,14 +2413,14 @@ window.movies = [
     ],
     "id": "24hdx-103042",
     "postId": "103042",
-    "originalUrl": "https://24-hd.io/norm-the-tale-of-norm-macdonald-2026/"
+    "originalUrl": "https://24-hdc.net/norm-the-tale-of-norm-macdonald-2026/"
   },
   {
     "titleTh": "ดัท ดอท Dutdot (2026)",
     "titleEn": "ดัท ดอท Dutdot (2026)",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B8%94%E0%B8%B1%E0%B8%97-%E0%B8%94%E0%B8%AD%E0%B8%97-Dutdot-2026-e1792512617308.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B8%94%E0%B8%B1%E0%B8%97-%E0%B8%94%E0%B8%AD%E0%B8%97-Dutdot-2026-e1792512617308.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/%E0%B8%94%E0%B8%B1%E0%B8%97-%E0%B8%94%E0%B8%AD%E0%B8%97-Dutdot-2026-e1792512617308.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/%E0%B8%94%E0%B8%B1%E0%B8%97-%E0%B8%94%E0%B8%AD%E0%B8%97-Dutdot-2026-e1792512617308.png",
     "videoUrl": "https://weplayhls.xyz/embed/6y-CygJ1_3dtX",
     "sourceType": "embed",
     "description": "เรื่องย่อ Dutdot รักแรกพบและความหลงใหล: เธอตกหลุมรักช่างสักของเธออย่างรวดเร็ว นำพาเธอไปสู่การเดินทางอันน่าตื่นเต้นของความรักครั้งแรก ความใกล้ชิด",
@@ -2446,14 +2446,14 @@ window.movies = [
     ],
     "id": "24hdx-103043",
     "postId": "103043",
-    "originalUrl": "https://24-hd.io/dutdot-2026/"
+    "originalUrl": "https://24-hdc.net/dutdot-2026/"
   },
   {
     "titleTh": "เทนซิง Tenzing (2026)",
     "titleEn": "เทนซิง Tenzing (2026)",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%97%E0%B8%99%E0%B8%8B%E0%B8%B4%E0%B8%87-Tenzing-2026-e1792416129885.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%97%E0%B8%99%E0%B8%8B%E0%B8%B4%E0%B8%87-Tenzing-2026-e1792416129885.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%97%E0%B8%99%E0%B8%8B%E0%B8%B4%E0%B8%87-Tenzing-2026-e1792416129885.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%97%E0%B8%99%E0%B8%8B%E0%B8%B4%E0%B8%87-Tenzing-2026-e1792416129885.png",
     "videoUrl": "https://weplayhls.xyz/embed/YN_JPntJfX-NB",
     "sourceType": "embed",
     "description": "เรื่องย่อ เทนซิง Tenzing “เทนซิง” สร้างจากเรื่องจริง เล่าเรื่องราวที่ไม่ค่อยมีใครรู้จักของเทนซิง นอร์เกย์ นักปีนเขาชาวหิมาลัยผู้มากความสามารถ",
@@ -2479,14 +2479,14 @@ window.movies = [
     ],
     "id": "24hdx-102961",
     "postId": "102961",
-    "originalUrl": "https://24-hd.io/tenzing-2026/"
+    "originalUrl": "https://24-hdc.net/tenzing-2026/"
   },
   {
     "titleTh": "Digger (2026) ดิกเกอร์",
     "titleEn": "Digger (2026) ดิกเกอร์",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/10/Digger-2026-%E0%B8%94%E0%B8%B4%E0%B8%81%E0%B9%80%E0%B8%81%E0%B8%AD%E0%B8%A3%E0%B9%8C-e1792418346454.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/Digger-2026-%E0%B8%94%E0%B8%B4%E0%B8%81%E0%B9%80%E0%B8%81%E0%B8%AD%E0%B8%A3%E0%B9%8C-e1792418346454.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/Digger-2026-%E0%B8%94%E0%B8%B4%E0%B8%81%E0%B9%80%E0%B8%81%E0%B8%AD%E0%B8%A3%E0%B9%8C-e1792418346454.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/Digger-2026-%E0%B8%94%E0%B8%B4%E0%B8%81%E0%B9%80%E0%B8%81%E0%B8%AD%E0%B8%A3%E0%B9%8C-e1792418346454.png",
     "videoUrl": "https://weplayhls.xyz/embed/G-1yYG_TRWsnX",
     "sourceType": "embed",
     "description": "เรื่องย่อ Digger (2026) ดิกเกอร์ ชายผู้ทรงอำนาจที่สุดในโลกเริ่มภารกิจสุดกำลังเพื่อพิสูจน์ว่าตนเองคือผู้กอบกู้มวลมนุษยชาติ",
@@ -2513,14 +2513,14 @@ window.movies = [
     ],
     "id": "24hdx-102957",
     "postId": "102957",
-    "originalUrl": "https://24-hd.io/digger-2026/"
+    "originalUrl": "https://24-hdc.net/digger-2026/"
   },
   {
     "titleTh": "The Last Mecha Tempest (2026) เทมเพสต์ หุ่นรบสุดท้าย",
     "titleEn": "The Last Mecha Tempest (2026) เทมเพสต์ หุ่นรบสุดท้าย",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/10/The-Last-Mecha-Tempest-2026-%E0%B9%80%E0%B8%97%E0%B8%A1%E0%B9%80%E0%B8%9E%E0%B8%AA%E0%B8%95%E0%B9%8C-%E0%B8%AB%E0%B8%B8%E0%B9%88%E0%B8%99%E0%B8%A3%E0%B8%9A%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B8%97%E0%B9%89%E0%B8%B2%E0%B8%A2-e1792418521387.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/The-Last-Mecha-Tempest-2026-%E0%B9%80%E0%B8%97%E0%B8%A1%E0%B9%80%E0%B8%9E%E0%B8%AA%E0%B8%95%E0%B9%8C-%E0%B8%AB%E0%B8%B8%E0%B9%88%E0%B8%99%E0%B8%A3%E0%B8%9A%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B8%97%E0%B9%89%E0%B8%B2%E0%B8%A2-e1792418521387.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/The-Last-Mecha-Tempest-2026-%E0%B9%80%E0%B8%97%E0%B8%A1%E0%B9%80%E0%B8%9E%E0%B8%AA%E0%B8%95%E0%B9%8C-%E0%B8%AB%E0%B8%B8%E0%B9%88%E0%B8%99%E0%B8%A3%E0%B8%9A%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B8%97%E0%B9%89%E0%B8%B2%E0%B8%A2-e1792418521387.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/The-Last-Mecha-Tempest-2026-%E0%B9%80%E0%B8%97%E0%B8%A1%E0%B9%80%E0%B8%9E%E0%B8%AA%E0%B8%95%E0%B9%8C-%E0%B8%AB%E0%B8%B8%E0%B9%88%E0%B8%99%E0%B8%A3%E0%B8%9A%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B8%97%E0%B9%89%E0%B8%B2%E0%B8%A2-e1792418521387.png",
     "videoUrl": "https://weplayhls.xyz/embed/YzX_1hq-Jxnoy",
     "sourceType": "embed",
     "description": "เรื่องย่อ The Last Mecha Tempest (2026) เทมเพสต์ หุ่นรบสุดท้าย เป็นภาพยนตร์ดราม่าไซไฟสุดเข้มข้นที่เล่าเรื่องราวของโคลท์ ธอร์น",
@@ -2547,14 +2547,14 @@ window.movies = [
     ],
     "id": "24hdx-102955",
     "postId": "102955",
-    "originalUrl": "https://24-hd.io/the-last-mecha-tempest-2026/"
+    "originalUrl": "https://24-hdc.net/the-last-mecha-tempest-2026/"
   },
   {
     "titleTh": "Definitely Not The Dragon God (2026) ปริศนาสายเลือดมังกร",
     "titleEn": "Definitely Not The Dragon God (2026) ปริศนาสายเลือดมังกร",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/10/Definitely-Not-The-Dragon-God-2026-%E0%B8%9B%E0%B8%A3%E0%B8%B4%E0%B8%A8%E0%B8%99%E0%B8%B2%E0%B8%AA%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%A5%E0%B8%B7%E0%B8%AD%E0%B8%94%E0%B8%A1%E0%B8%B1%E0%B8%87%E0%B8%81%E0%B8%A3-e1792418586311.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/Definitely-Not-The-Dragon-God-2026-%E0%B8%9B%E0%B8%A3%E0%B8%B4%E0%B8%A8%E0%B8%99%E0%B8%B2%E0%B8%AA%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%A5%E0%B8%B7%E0%B8%AD%E0%B8%94%E0%B8%A1%E0%B8%B1%E0%B8%87%E0%B8%81%E0%B8%A3-e1792418586311.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/Definitely-Not-The-Dragon-God-2026-%E0%B8%9B%E0%B8%A3%E0%B8%B4%E0%B8%A8%E0%B8%99%E0%B8%B2%E0%B8%AA%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%A5%E0%B8%B7%E0%B8%AD%E0%B8%94%E0%B8%A1%E0%B8%B1%E0%B8%87%E0%B8%81%E0%B8%A3-e1792418586311.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/Definitely-Not-The-Dragon-God-2026-%E0%B8%9B%E0%B8%A3%E0%B8%B4%E0%B8%A8%E0%B8%99%E0%B8%B2%E0%B8%AA%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%A5%E0%B8%B7%E0%B8%AD%E0%B8%94%E0%B8%A1%E0%B8%B1%E0%B8%87%E0%B8%81%E0%B8%A3-e1792418586311.png",
     "videoUrl": "https://weplayhls.xyz/embed/vR-z7_Za2k6Rl",
     "sourceType": "embed",
     "description": "เรื่องย่อ Definitely Not The Dragon God (2026) ปริศนาสายเลือดมังกร อาริสใช้ชีวิตเป็นผู้รับใช้ที่ต่ำต้อยที่สุดของสถาบัน",
@@ -2580,14 +2580,14 @@ window.movies = [
     ],
     "id": "24hdx-102959",
     "postId": "102959",
-    "originalUrl": "https://24-hd.io/definitely-not-the-dragon-god-2026/"
+    "originalUrl": "https://24-hdc.net/definitely-not-the-dragon-god-2026/"
   },
   {
     "titleTh": "The Weak Ice Wolf Girl Who Became Dragon Queen (2026) ราชินีหมาป่าน้ำแข็ง",
     "titleEn": "The Weak Ice Wolf Girl Who Became Dragon Queen (2026) ราชินีหมาป่าน้ำแข็ง",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/10/The-Weak-Ice-Wolf-Girl-Who-Became-Dragon-Queen-2026-%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%B4%E0%B8%99%E0%B8%B5%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%9B%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B9%81%E0%B8%82%E0%B9%87%E0%B8%87-e1792418622218.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/The-Weak-Ice-Wolf-Girl-Who-Became-Dragon-Queen-2026-%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%B4%E0%B8%99%E0%B8%B5%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%9B%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B9%81%E0%B8%82%E0%B9%87%E0%B8%87-e1792418622218.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/The-Weak-Ice-Wolf-Girl-Who-Became-Dragon-Queen-2026-%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%B4%E0%B8%99%E0%B8%B5%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%9B%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B9%81%E0%B8%82%E0%B9%87%E0%B8%87-e1792418622218.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/The-Weak-Ice-Wolf-Girl-Who-Became-Dragon-Queen-2026-%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%B4%E0%B8%99%E0%B8%B5%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%9B%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B9%81%E0%B8%82%E0%B9%87%E0%B8%87-e1792418622218.png",
     "videoUrl": "https://weplayhls.xyz/embed/l_w-f1A64O3Rv",
     "sourceType": "embed",
     "description": "เรื่องย่อ The Weak Ice Wolf Girl Who Became Dragon Queen (2026) ราชินีหมาป่าน้ำแข็ง หลังจากที่เผ่าหมาป่ากำจัดเผ่ามังกรและเข้ายึดครองอาณาจักรได้แล้ว",
@@ -2613,14 +2613,14 @@ window.movies = [
     ],
     "id": "24hdx-102965",
     "postId": "102965",
-    "originalUrl": "https://24-hd.io/the-weak-ice-wolf-girl-who-became-dragon-queen-2026/"
+    "originalUrl": "https://24-hdc.net/the-weak-ice-wolf-girl-who-became-dragon-queen-2026/"
   },
   {
     "titleTh": "The Boss Who Lost His Shield (2026) วันที่เขา เสียเธอไป",
     "titleEn": "The Boss Who Lost His Shield (2026) วันที่เขา เสียเธอไป",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/10/The-Boss-Who-Lost-His-Shield-2026-%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%80%E0%B8%82%E0%B8%B2-%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B8%A2%E0%B9%80%E0%B8%98%E0%B8%AD%E0%B9%84%E0%B8%9B-e1792418661933.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/The-Boss-Who-Lost-His-Shield-2026-%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%80%E0%B8%82%E0%B8%B2-%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B8%A2%E0%B9%80%E0%B8%98%E0%B8%AD%E0%B9%84%E0%B8%9B-e1792418661933.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/The-Boss-Who-Lost-His-Shield-2026-%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%80%E0%B8%82%E0%B8%B2-%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B8%A2%E0%B9%80%E0%B8%98%E0%B8%AD%E0%B9%84%E0%B8%9B-e1792418661933.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/The-Boss-Who-Lost-His-Shield-2026-%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%80%E0%B8%82%E0%B8%B2-%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B8%A2%E0%B9%80%E0%B8%98%E0%B8%AD%E0%B9%84%E0%B8%9B-e1792418661933.png",
     "videoUrl": "https://weplayhls.xyz/embed/iHa-u2A0a_9Us",
     "sourceType": "embed",
     "description": "เรื่องย่อ The Boss Who Lost His Shield (2026) วันที่เขา เสียเธอไป",
@@ -2646,14 +2646,14 @@ window.movies = [
     ],
     "id": "24hdx-102967",
     "postId": "102967",
-    "originalUrl": "https://24-hd.io/the-boss-who-lost-his-shield-2026/"
+    "originalUrl": "https://24-hdc.net/the-boss-who-lost-his-shield-2026/"
   },
   {
     "titleTh": "The Mortal I Married Made Heaven Bow (2026) สามีมนุษย์ ผู้ทำสวรรค์สยบ",
     "titleEn": "The Mortal I Married Made Heaven Bow (2026) สามีมนุษย์ ผู้ทำสวรรค์สยบ",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/10/The-Mortal-I-Married-Made-Heaven-Bow-2026-%E0%B8%AA%E0%B8%B2%E0%B8%A1%E0%B8%B5%E0%B8%A1%E0%B8%99%E0%B8%B8%E0%B8%A9%E0%B8%A2%E0%B9%8C-%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%97%E0%B8%B3%E0%B8%AA%E0%B8%A7%E0%B8%A3%E0%B8%A3%E0%B8%84%E0%B9%8C%E0%B8%AA%E0%B8%A2%E0%B8%9A-e1792418698292.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/The-Mortal-I-Married-Made-Heaven-Bow-2026-%E0%B8%AA%E0%B8%B2%E0%B8%A1%E0%B8%B5%E0%B8%A1%E0%B8%99%E0%B8%B8%E0%B8%A9%E0%B8%A2%E0%B9%8C-%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%97%E0%B8%B3%E0%B8%AA%E0%B8%A7%E0%B8%A3%E0%B8%A3%E0%B8%84%E0%B9%8C%E0%B8%AA%E0%B8%A2%E0%B8%9A-e1792418698292.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/The-Mortal-I-Married-Made-Heaven-Bow-2026-%E0%B8%AA%E0%B8%B2%E0%B8%A1%E0%B8%B5%E0%B8%A1%E0%B8%99%E0%B8%B8%E0%B8%A9%E0%B8%A2%E0%B9%8C-%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%97%E0%B8%B3%E0%B8%AA%E0%B8%A7%E0%B8%A3%E0%B8%A3%E0%B8%84%E0%B9%8C%E0%B8%AA%E0%B8%A2%E0%B8%9A-e1792418698292.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/The-Mortal-I-Married-Made-Heaven-Bow-2026-%E0%B8%AA%E0%B8%B2%E0%B8%A1%E0%B8%B5%E0%B8%A1%E0%B8%99%E0%B8%B8%E0%B8%A9%E0%B8%A2%E0%B9%8C-%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%97%E0%B8%B3%E0%B8%AA%E0%B8%A7%E0%B8%A3%E0%B8%A3%E0%B8%84%E0%B9%8C%E0%B8%AA%E0%B8%A2%E0%B8%9A-e1792418698292.png",
     "videoUrl": "https://weplayhls.xyz/embed/X-2OXv_WHh3YY",
     "sourceType": "embed",
     "description": "เรื่องย่อ The Mortal I Married Made Heaven Bow (2026) สามีมนุษย์ ผู้ทำสวรรค์สยบ",
@@ -2679,14 +2679,14 @@ window.movies = [
     ],
     "id": "24hdx-102969",
     "postId": "102969",
-    "originalUrl": "https://24-hd.io/the-mortal-i-married-made-heaven-bow-2026/"
+    "originalUrl": "https://24-hdc.net/the-mortal-i-married-made-heaven-bow-2026/"
   },
   {
     "titleTh": "I Am the Hidden Boss (2026) นักสู้กู้สังเวียน",
     "titleEn": "I Am the Hidden Boss (2026) นักสู้กู้สังเวียน",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/10/I-Am-the-Hidden-Boss-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%AA%E0%B8%B9%E0%B9%89%E0%B8%81%E0%B8%B9%E0%B9%89%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%A7%E0%B8%B5%E0%B8%A2%E0%B8%99-e1792418738755.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/I-Am-the-Hidden-Boss-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%AA%E0%B8%B9%E0%B9%89%E0%B8%81%E0%B8%B9%E0%B9%89%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%A7%E0%B8%B5%E0%B8%A2%E0%B8%99-e1792418738755.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/I-Am-the-Hidden-Boss-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%AA%E0%B8%B9%E0%B9%89%E0%B8%81%E0%B8%B9%E0%B9%89%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%A7%E0%B8%B5%E0%B8%A2%E0%B8%99-e1792418738755.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/I-Am-the-Hidden-Boss-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%AA%E0%B8%B9%E0%B9%89%E0%B8%81%E0%B8%B9%E0%B9%89%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%A7%E0%B8%B5%E0%B8%A2%E0%B8%99-e1792418738755.png",
     "videoUrl": "https://weplayhls.xyz/embed/B-B84sC_cUT7i",
     "sourceType": "embed",
     "description": "เรื่องย่อ I Am the Hidden Boss (2026) นักสู้กู้สังเวียน การเปิดเผยและการแก้แค้น: เพ็กกี้ปล่อยให้ตัวร้ายเผยความโหดร้ายและความเย่อหยิ่งของตนเองออกมาอย่างเงียบๆ",
@@ -2712,14 +2712,14 @@ window.movies = [
     ],
     "id": "24hdx-102971",
     "postId": "102971",
-    "originalUrl": "https://24-hd.io/i-am-the-hidden-boss-2026/"
+    "originalUrl": "https://24-hdc.net/i-am-the-hidden-boss-2026/"
   },
   {
     "titleTh": "street fighter 2026 สตรีทไฟท์เตอร์",
     "titleEn": "street fighter 2026 สตรีทไฟท์เตอร์",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/10/street-fighter-2026-%E0%B8%AA%E0%B8%95%E0%B8%A3%E0%B8%B5%E0%B8%97%E0%B9%84%E0%B8%9F%E0%B8%97%E0%B9%8C%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C-e1792420026234.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/street-fighter-2026-%E0%B8%AA%E0%B8%95%E0%B8%A3%E0%B8%B5%E0%B8%97%E0%B9%84%E0%B8%9F%E0%B8%97%E0%B9%8C%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C-e1792420026234.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/street-fighter-2026-%E0%B8%AA%E0%B8%95%E0%B8%A3%E0%B8%B5%E0%B8%97%E0%B9%84%E0%B8%9F%E0%B8%97%E0%B9%8C%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C-e1792420026234.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/street-fighter-2026-%E0%B8%AA%E0%B8%95%E0%B8%A3%E0%B8%B5%E0%B8%97%E0%B9%84%E0%B8%9F%E0%B8%97%E0%B9%8C%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C-e1792420026234.png",
     "videoUrl": "https://weplayhls.xyz/embed/X1bKg_O-afrtI",
     "sourceType": "embed",
     "description": "เรื่องย่อ street fighter 2026 สตรีทไฟท์เตอร์ ริวและเคน สองนักสู้จาก Street Fighter กลับมาพบกันอีกครั้งเมื่อชุนลี่ชักชวนพวกเขาเข้าร่วมการแข่งขัน World Warrior",
@@ -2746,14 +2746,14 @@ window.movies = [
     ],
     "id": "24hdx-103010",
     "postId": "103010",
-    "originalUrl": "https://24-hd.io/street-fighter-2026/"
+    "originalUrl": "https://24-hdc.net/street-fighter-2026/"
   },
   {
     "titleTh": "Madam Commander The Captain Surrenders (2026) ผู้การหญิง กัปตันขอยอมแพ้",
     "titleEn": "Madam Commander The Captain Surrenders (2026) ผู้การหญิง กัปตันขอยอมแพ้",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/10/Madam-Commander-The-Captain-Surrenders-2026-%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AB%E0%B8%8D%E0%B8%B4%E0%B8%87-%E0%B8%81%E0%B8%B1%E0%B8%9B%E0%B8%95%E0%B8%B1%E0%B8%99%E0%B8%82%E0%B8%AD%E0%B8%A2%E0%B8%AD%E0%B8%A1%E0%B9%81%E0%B8%9E%E0%B9%89-e1792418779804.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/Madam-Commander-The-Captain-Surrenders-2026-%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AB%E0%B8%8D%E0%B8%B4%E0%B8%87-%E0%B8%81%E0%B8%B1%E0%B8%9B%E0%B8%95%E0%B8%B1%E0%B8%99%E0%B8%82%E0%B8%AD%E0%B8%A2%E0%B8%AD%E0%B8%A1%E0%B9%81%E0%B8%9E%E0%B9%89-e1792418779804.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/Madam-Commander-The-Captain-Surrenders-2026-%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AB%E0%B8%8D%E0%B8%B4%E0%B8%87-%E0%B8%81%E0%B8%B1%E0%B8%9B%E0%B8%95%E0%B8%B1%E0%B8%99%E0%B8%82%E0%B8%AD%E0%B8%A2%E0%B8%AD%E0%B8%A1%E0%B9%81%E0%B8%9E%E0%B9%89-e1792418779804.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/Madam-Commander-The-Captain-Surrenders-2026-%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AB%E0%B8%8D%E0%B8%B4%E0%B8%87-%E0%B8%81%E0%B8%B1%E0%B8%9B%E0%B8%95%E0%B8%B1%E0%B8%99%E0%B8%82%E0%B8%AD%E0%B8%A2%E0%B8%AD%E0%B8%A1%E0%B9%81%E0%B8%9E%E0%B9%89-e1792418779804.png",
     "videoUrl": "https://weplayhls.xyz/embed/n5-tDI_2UQjhO",
     "sourceType": "embed",
     "description": "เรื่องย่อ Madam Commander The Captain Surrenders (2026) ผู้การหญิง กัปตันขอยอมแพ้ เฟลลา อดีตนักบินกองทัพอากาศ",
@@ -2779,14 +2779,14 @@ window.movies = [
     ],
     "id": "24hdx-102973",
     "postId": "102973",
-    "originalUrl": "https://24-hd.io/madam-commander-the-captain-surrenders-2026/"
+    "originalUrl": "https://24-hdc.net/madam-commander-the-captain-surrenders-2026/"
   },
   {
     "titleTh": "Our Linked Senses (2026) สัมผัสเชื่อมสองเรา",
     "titleEn": "Our Linked Senses (2026) สัมผัสเชื่อมสองเรา",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/10/Our-Linked-Senses-2026-%E0%B8%AA%E0%B8%B1%E0%B8%A1%E0%B8%9C%E0%B8%B1%E0%B8%AA%E0%B9%80%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A1%E0%B8%AA%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B2-e1792418812219.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/Our-Linked-Senses-2026-%E0%B8%AA%E0%B8%B1%E0%B8%A1%E0%B8%9C%E0%B8%B1%E0%B8%AA%E0%B9%80%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A1%E0%B8%AA%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B2-e1792418812219.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/Our-Linked-Senses-2026-%E0%B8%AA%E0%B8%B1%E0%B8%A1%E0%B8%9C%E0%B8%B1%E0%B8%AA%E0%B9%80%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A1%E0%B8%AA%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B2-e1792418812219.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/Our-Linked-Senses-2026-%E0%B8%AA%E0%B8%B1%E0%B8%A1%E0%B8%9C%E0%B8%B1%E0%B8%AA%E0%B9%80%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A1%E0%B8%AA%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B2-e1792418812219.png",
     "videoUrl": "https://weplayhls.xyz/embed/jOmUlZ_P-JUyi",
     "sourceType": "embed",
     "description": "เรื่องย่อ Our Linked Senses (2026) สัมผัสเชื่อมสองเรา จาก Focus Features และ Working Title สู่ภาพยนตร์ที่น่าหลงใหลซึ่งดัดแปลงมาจากนวนิยายเรื่อง Sense and",
@@ -2812,14 +2812,14 @@ window.movies = [
     ],
     "id": "24hdx-102975",
     "postId": "102975",
-    "originalUrl": "https://24-hd.io/our-linked-senses-2026/"
+    "originalUrl": "https://24-hdc.net/our-linked-senses-2026/"
   },
   {
     "titleTh": "The Zero Talent Nanny Raised Beast Kings (2026) สู้สุดใจเพื่ออสูรน้อยทั้งห้า",
     "titleEn": "The Zero Talent Nanny Raised Beast Kings (2026) สู้สุดใจเพื่ออสูรน้อยทั้งห้า",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/10/The-Zero-Talent-Nanny-Raised-Beast-Kings-2026-%E0%B8%AA%E0%B8%B9%E0%B9%89%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B9%83%E0%B8%88%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%AD%E0%B8%AA%E0%B8%B9%E0%B8%A3%E0%B8%99%E0%B9%89%E0%B8%AD%E0%B8%A2%E0%B8%97%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B8%AB%E0%B9%89%E0%B8%B2-e1792170831863.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/The-Zero-Talent-Nanny-Raised-Beast-Kings-2026-%E0%B8%AA%E0%B8%B9%E0%B9%89%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B9%83%E0%B8%88%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%AD%E0%B8%AA%E0%B8%B9%E0%B8%A3%E0%B8%99%E0%B9%89%E0%B8%AD%E0%B8%A2%E0%B8%97%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B8%AB%E0%B9%89%E0%B8%B2-e1792170831863.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/The-Zero-Talent-Nanny-Raised-Beast-Kings-2026-%E0%B8%AA%E0%B8%B9%E0%B9%89%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B9%83%E0%B8%88%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%AD%E0%B8%AA%E0%B8%B9%E0%B8%A3%E0%B8%99%E0%B9%89%E0%B8%AD%E0%B8%A2%E0%B8%97%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B8%AB%E0%B9%89%E0%B8%B2-e1792170831863.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/The-Zero-Talent-Nanny-Raised-Beast-Kings-2026-%E0%B8%AA%E0%B8%B9%E0%B9%89%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B9%83%E0%B8%88%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%AD%E0%B8%AA%E0%B8%B9%E0%B8%A3%E0%B8%99%E0%B9%89%E0%B8%AD%E0%B8%A2%E0%B8%97%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B8%AB%E0%B9%89%E0%B8%B2-e1792170831863.png",
     "videoUrl": "https://weplayhls.xyz/embed/D-g_aT3NhIF7n",
     "sourceType": "embed",
     "description": "เรื่องย่อ The Zero Talent Nanny Raised Beast Kings สู้สุดใจเพื่ออสูรน้อยทั้งห้า เรื่องย่อ: เรื่องราวติดตามชีวิตของมีอา ฮาร์เปอร์",
@@ -2845,14 +2845,14 @@ window.movies = [
     ],
     "id": "24hdx-102925",
     "postId": "102925",
-    "originalUrl": "https://24-hd.io/the-zero-talent-nanny-raised-beast-kings/"
+    "originalUrl": "https://24-hdc.net/the-zero-talent-nanny-raised-beast-kings/"
   },
   {
     "titleTh": "The Charming Beast Tamer (2026) นักฝึกอสูรเสน่ห์ล้น",
     "titleEn": "The Charming Beast Tamer (2026) นักฝึกอสูรเสน่ห์ล้น",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/10/The-Charming-Beast-Tamer-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%9D%E0%B8%B6%E0%B8%81%E0%B8%AD%E0%B8%AA%E0%B8%B9%E0%B8%A3%E0%B9%80%E0%B8%AA%E0%B8%99%E0%B9%88%E0%B8%AB%E0%B9%8C%E0%B8%A5%E0%B9%89%E0%B8%99-e1792170773297.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/The-Charming-Beast-Tamer-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%9D%E0%B8%B6%E0%B8%81%E0%B8%AD%E0%B8%AA%E0%B8%B9%E0%B8%A3%E0%B9%80%E0%B8%AA%E0%B8%99%E0%B9%88%E0%B8%AB%E0%B9%8C%E0%B8%A5%E0%B9%89%E0%B8%99-e1792170773297.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/The-Charming-Beast-Tamer-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%9D%E0%B8%B6%E0%B8%81%E0%B8%AD%E0%B8%AA%E0%B8%B9%E0%B8%A3%E0%B9%80%E0%B8%AA%E0%B8%99%E0%B9%88%E0%B8%AB%E0%B9%8C%E0%B8%A5%E0%B9%89%E0%B8%99-e1792170773297.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/The-Charming-Beast-Tamer-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%9D%E0%B8%B6%E0%B8%81%E0%B8%AD%E0%B8%AA%E0%B8%B9%E0%B8%A3%E0%B9%80%E0%B8%AA%E0%B8%99%E0%B9%88%E0%B8%AB%E0%B9%8C%E0%B8%A5%E0%B9%89%E0%B8%99-e1792170773297.png",
     "videoUrl": "https://weplayhls.xyz/embed/nbOpR_DI1-P2d",
     "sourceType": "embed",
     "description": "เรื่องย่อ The Charming Beast Tamer นักฝึกอสูรเสน่ห์ล้น เรื่องย่อ: เรน นักฝึกสัตว์อสูร ถูกขับออกจากกลุ่มของเหล่าฮีโร่ เพราะพวกเขาเห็นว่าทักษะของเขาอ่อนแอ",
@@ -2878,14 +2878,14 @@ window.movies = [
     ],
     "id": "24hdx-102924",
     "postId": "102924",
-    "originalUrl": "https://24-hd.io/the-charming-beast-tamer-2026/"
+    "originalUrl": "https://24-hdc.net/the-charming-beast-tamer-2026/"
   },
   {
     "titleTh": "บัดดี้ Buddy (2026)",
     "titleEn": "บัดดี้ Buddy (2026)",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B8%9A%E0%B8%B1%E0%B8%94%E0%B8%94%E0%B8%B5%E0%B9%89-Buddy-2026-e1792170716717.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B8%9A%E0%B8%B1%E0%B8%94%E0%B8%94%E0%B8%B5%E0%B9%89-Buddy-2026-e1792170716717.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/%E0%B8%9A%E0%B8%B1%E0%B8%94%E0%B8%94%E0%B8%B5%E0%B9%89-Buddy-2026-e1792170716717.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/%E0%B8%9A%E0%B8%B1%E0%B8%94%E0%B8%94%E0%B8%B5%E0%B9%89-Buddy-2026-e1792170716717.png",
     "videoUrl": "https://weplayhls.xyz/embed/XDVqN_eJIx-hs",
     "sourceType": "embed",
     "description": "เรื่องย่อ บัดดี้ Buddy เด็กหญิงผู้กล้าหาญและเพื่อนๆ ของเธอต้องหนีออกจากรายการโทรทัศน์สำหรับเด็กรายการหนึ่ง",
@@ -2911,7 +2911,7 @@ window.movies = [
     ],
     "id": "24hdx-102923",
     "postId": "102923",
-    "originalUrl": "https://24-hd.io/buddy-2026/"
+    "originalUrl": "https://24-hdc.net/buddy-2026/"
   },
   {
     "titleTh": "Khlung (2026) คลึง ( )",
@@ -3010,8 +3010,8 @@ window.movies = [
     "titleTh": "Onslaught แม่คลั่ง ล้างหน่วยนรก (2026)",
     "titleEn": "Onslaught แม่คลั่ง ล้างหน่วยนรก (2026)",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/10/Onslaught-%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B9%88%E0%B8%87-%E0%B8%A5%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%AB%E0%B8%99%E0%B9%88%E0%B8%A7%E0%B8%A2%E0%B8%99%E0%B8%A3%E0%B8%81-2026-e1792091985902.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/Onslaught-%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B9%88%E0%B8%87-%E0%B8%A5%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%AB%E0%B8%99%E0%B9%88%E0%B8%A7%E0%B8%A2%E0%B8%99%E0%B8%A3%E0%B8%81-2026-e1792091985902.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/Onslaught-%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B9%88%E0%B8%87-%E0%B8%A5%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%AB%E0%B8%99%E0%B9%88%E0%B8%A7%E0%B8%A2%E0%B8%99%E0%B8%A3%E0%B8%81-2026-e1792091985902.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/Onslaught-%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B9%88%E0%B8%87-%E0%B8%A5%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%AB%E0%B8%99%E0%B9%88%E0%B8%A7%E0%B8%A2%E0%B8%99%E0%B8%A3%E0%B8%81-2026-e1792091985902.png",
     "videoUrl": "https://weplayhls.xyz/embed/Zi-8kTnX8J_h3",
     "sourceType": "embed",
     "description": "เรื่องย่อ Onslaught แม่คลั่ง ล้างหน่วยนรก เมื่อหน่วยทหารสุดยอดที่ได้รับการดัดแปลงพันธุกรรมหลุดออกมาอาละวาดในทะเลทราย",
@@ -3037,14 +3037,14 @@ window.movies = [
     ],
     "id": "24hdx-102871",
     "postId": "102871",
-    "originalUrl": "https://24-hd.io/onslaught-2026/"
+    "originalUrl": "https://24-hdc.net/onslaught-2026/"
   },
   {
     "titleTh": "แฟนสาวเฮนไทของฉัน My Hentai Girlfriend (2026)",
     "titleEn": "แฟนสาวเฮนไทของฉัน My Hentai Girlfriend (2026)",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B9%81%E0%B8%9F%E0%B8%99%E0%B8%AA%E0%B8%B2%E0%B8%A7%E0%B9%80%E0%B8%AE%E0%B8%99%E0%B9%84%E0%B8%97%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%89%E0%B8%B1%E0%B8%99-My-Hentai-Girlfriend-2026-e1792092170140.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/%E0%B9%81%E0%B8%9F%E0%B8%99%E0%B8%AA%E0%B8%B2%E0%B8%A7%E0%B9%80%E0%B8%AE%E0%B8%99%E0%B9%84%E0%B8%97%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%89%E0%B8%B1%E0%B8%99-My-Hentai-Girlfriend-2026-e1792092170140.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/%E0%B9%81%E0%B8%9F%E0%B8%99%E0%B8%AA%E0%B8%B2%E0%B8%A7%E0%B9%80%E0%B8%AE%E0%B8%99%E0%B9%84%E0%B8%97%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%89%E0%B8%B1%E0%B8%99-My-Hentai-Girlfriend-2026-e1792092170140.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/%E0%B9%81%E0%B8%9F%E0%B8%99%E0%B8%AA%E0%B8%B2%E0%B8%A7%E0%B9%80%E0%B8%AE%E0%B8%99%E0%B9%84%E0%B8%97%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%89%E0%B8%B1%E0%B8%99-My-Hentai-Girlfriend-2026-e1792092170140.png",
     "videoUrl": "https://weplayhls.xyz/embed/xHY-LO_ZzeFG1",
     "sourceType": "embed",
     "description": "เรื่องย่อ แฟนสาวเฮนไทของฉัน My Hentai Girlfriend  อากิระ ทาคามูระ คือคอสเพลเยอร์สาวสุดเย้ายวนที่เข้ามาแทรกกลางระหว่างพวกเขา",
@@ -3070,14 +3070,14 @@ window.movies = [
     ],
     "id": "24hdx-102870",
     "postId": "102870",
-    "originalUrl": "https://24-hd.io/my-hentai-girlfriend-2026/"
+    "originalUrl": "https://24-hdc.net/my-hentai-girlfriend-2026/"
   },
   {
     "titleTh": "Renegade Immortal Slaying the Blood Progenitor (2026) ฝืนลิขิตฟ้าข้าขอเป็นเซียน เดอะมูฟวี่ ศึกสังหารเซียน",
     "titleEn": "Renegade Immortal Slaying the Blood Progenitor (2026) ฝืนลิขิตฟ้าข้าขอเป็นเซียน เดอะมูฟวี่ ศึกสังหารเซียน",
     "year": 2026,
-    "poster": "https://24-hd.io/wp-content/uploads/2026/10/Renegade-Immortal-Slaying-the-Blood-Progenitor-2026-%E0%B8%9D%E0%B8%B7%E0%B8%99%E0%B8%A5%E0%B8%B4%E0%B8%82%E0%B8%B4%E0%B8%95%E0%B8%9F%E0%B9%89%E0%B8%B2%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%82%E0%B8%AD%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B9%80%E0%B8%8B%E0%B8%B5%E0%B8%A2%E0%B8%99-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88-%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%8B%E0%B8%B5%E0%B8%A2%E0%B8%99-e1792092140212.png",
-    "backdrop": "https://24-hd.io/wp-content/uploads/2026/10/Renegade-Immortal-Slaying-the-Blood-Progenitor-2026-%E0%B8%9D%E0%B8%B7%E0%B8%99%E0%B8%A5%E0%B8%B4%E0%B8%82%E0%B8%B4%E0%B8%95%E0%B8%9F%E0%B9%89%E0%B8%B2%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%82%E0%B8%AD%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B9%80%E0%B8%8B%E0%B8%B5%E0%B8%A2%E0%B8%99-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88-%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%8B%E0%B8%B5%E0%B8%A2%E0%B8%99-e1792092140212.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/Renegade-Immortal-Slaying-the-Blood-Progenitor-2026-%E0%B8%9D%E0%B8%B7%E0%B8%99%E0%B8%A5%E0%B8%B4%E0%B8%82%E0%B8%B4%E0%B8%95%E0%B8%9F%E0%B9%89%E0%B8%B2%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%82%E0%B8%AD%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B9%80%E0%B8%8B%E0%B8%B5%E0%B8%A2%E0%B8%99-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88-%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%8B%E0%B8%B5%E0%B8%A2%E0%B8%99-e1792092140212.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/Renegade-Immortal-Slaying-the-Blood-Progenitor-2026-%E0%B8%9D%E0%B8%B7%E0%B8%99%E0%B8%A5%E0%B8%B4%E0%B8%82%E0%B8%B4%E0%B8%95%E0%B8%9F%E0%B9%89%E0%B8%B2%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%82%E0%B8%AD%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B9%80%E0%B8%8B%E0%B8%B5%E0%B8%A2%E0%B8%99-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88-%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%8B%E0%B8%B5%E0%B8%A2%E0%B8%99-e1792092140212.png",
     "videoUrl": "https://weplayhls.xyz/embed/FXqs-4jy_xO8F",
     "sourceType": "embed",
     "description": "เรื่องย่อ Renegade Immortal Slaying the Blood Progenitor (2026) ฝืนลิขิตฟ้าข้าขอเป็นเซียน เดอะมูฟวี่ ศึกสังหารเซียน ความขัดแย้ง: หวังหลิน ตัวเอกของเรื่อง",
@@ -3103,14 +3103,14 @@ window.movies = [
     ],
     "id": "24hdx-102839",
     "postId": "102839",
-    "originalUrl": "https://24-hd.io/renegade-immortal-slaying-the-blood-progenitor-2026/"
+    "originalUrl": "https://24-hdc.net/renegade-immortal-slaying-the-blood-progenitor-2026/"
   },
   {
     "titleTh": "Ray Gunn (2026) เรย์ กันน์",
     "titleEn": "Ray Gunn (2026) เรย์ กันน์",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/Ray-Gunn-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/Ray-Gunn-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/12/Ray-Gunn-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/12/Ray-Gunn-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/ix7_noZ2-2NJc",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Ray Gunn (2026) เรย์ กันน์ ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -3135,14 +3135,14 @@ window.movies = [
     ],
     "id": "24hdtoday-139403",
     "postId": "139403",
-    "originalUrl": "https://www.24hd.today/ray-gunn-2026"
+    "originalUrl": "https://www.24hd.fun/ray-gunn-2026"
   },
   {
     "titleTh": "Family Matters Season 2 (2026)",
     "titleEn": "Family Matters Season 2 (2026) EP.1-8",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/Family-Matters-Season-2-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/Family-Matters-Season-2-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/12/Family-Matters-Season-2-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/12/Family-Matters-Season-2-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/cibgoR_vmJ-l7",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Family Matters Season 2 (2026) EP.1-8 ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -3168,14 +3168,14 @@ window.movies = [
     ],
     "id": "24hdtoday-139383",
     "postId": "139383",
-    "originalUrl": "https://www.24hd.today/family-matters-season-2-2026"
+    "originalUrl": "https://www.24hd.fun/family-matters-season-2-2026"
   },
   {
     "titleTh": "V (2026) ปืนเปล่าท้าชะตา",
     "titleEn": "V (2026) ปืนเปล่าท้าชะตา",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/V-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/V-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/12/V-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/12/V-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/bbSy-hY_R3nNQ",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง V (2026) ปืนเปล่าท้าชะตา ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -3200,7 +3200,7 @@ window.movies = [
     ],
     "id": "24hdtoday-138478",
     "postId": "138478",
-    "originalUrl": "https://www.24hd.today/v-2026"
+    "originalUrl": "https://www.24hd.fun/v-2026"
   },
   {
     "titleTh": "Empress of Flames (2026) เพลิงพระนาง",
@@ -3467,8 +3467,8 @@ window.movies = [
     "titleTh": "Chor Nikal Ke Bhaga 2 (2026) ปล้นกลางสมุทร 2",
     "titleEn": "Chor Nikal Ke Bhaga 2 (2026) ปล้นกลางสมุทร 2",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/Chor-Nikal-Ke-Bhaga-2-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/Chor-Nikal-Ke-Bhaga-2-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/12/Chor-Nikal-Ke-Bhaga-2-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/12/Chor-Nikal-Ke-Bhaga-2-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/tXP-j_b1MFXD8",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Chor Nikal Ke Bhaga 2 (2026) ปล้นกลางสมุทร 2 ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -3493,14 +3493,14 @@ window.movies = [
     ],
     "id": "24hdtoday-139304",
     "postId": "139304",
-    "originalUrl": "https://www.24hd.today/chor-nikal-ke-bhaga-2-2026"
+    "originalUrl": "https://www.24hd.fun/chor-nikal-ke-bhaga-2-2026"
   },
   {
     "titleTh": "Marshals A Yellowstone Story Season 2 (2026)",
     "titleEn": "Marshals A Yellowstone Story Season 2 (2026) EP.1-10",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/Marshals-A-Yellowstone-Story-Season-2-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/Marshals-A-Yellowstone-Story-Season-2-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/12/Marshals-A-Yellowstone-Story-Season-2-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/12/Marshals-A-Yellowstone-Story-Season-2-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/cqbgE_YR-vtBE",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Marshals A Yellowstone Story Season 2 (2026) EP.1-10 ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -3526,14 +3526,14 @@ window.movies = [
     ],
     "id": "24hdtoday-139293",
     "postId": "139293",
-    "originalUrl": "https://www.24hd.today/marshals-a-yellowstone-story-season-2-2026"
+    "originalUrl": "https://www.24hd.fun/marshals-a-yellowstone-story-season-2-2026"
   },
   {
     "titleTh": "Give Me Some Sugah (2026) ขอน้ำตาลเติมใจหน่อย",
     "titleEn": "Give Me Some Sugah (2026) ขอน้ำตาลเติมใจหน่อย",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/Give-Me-Some-Sugah-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/Give-Me-Some-Sugah-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/12/Give-Me-Some-Sugah-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/12/Give-Me-Some-Sugah-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/n_VWRv8jkI-QZ",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Give Me Some Sugah (2026) ขอน้ำตาลเติมใจหน่อย ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -3558,14 +3558,14 @@ window.movies = [
     ],
     "id": "24hdtoday-139221",
     "postId": "139221",
-    "originalUrl": "https://www.24hd.today/give-me-some-sugah-2026"
+    "originalUrl": "https://www.24hd.fun/give-me-some-sugah-2026"
   },
   {
     "titleTh": "Morte Cucina (2026) ครัวสาว",
     "titleEn": "Morte Cucina (2026) ครัวสาว",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/Morte-Cucina-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/Morte-Cucina-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/12/Morte-Cucina-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/12/Morte-Cucina-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/Fq8d93o1-n_Wj",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Morte Cucina (2026) ครัวสาว ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -3590,7 +3590,7 @@ window.movies = [
     ],
     "id": "24hdtoday-139218",
     "postId": "139218",
-    "originalUrl": "https://www.24hd.today/morte-cucina-2026"
+    "originalUrl": "https://www.24hd.fun/morte-cucina-2026"
   },
   {
     "titleTh": "Sacred Jewel (2026) ศึกชิงมณีศักดิ์สิทธิ์",
@@ -3768,8 +3768,8 @@ window.movies = [
     "titleTh": "Beast Games Season 3 (2026) บีสต์เกมส์ ซีซั่น 3",
     "titleEn": "Beast Games Season 3 (2026) บีสต์เกมส์ ซีซั่น 3 EP.1-10",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/Beast-Games-Season-3-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/Beast-Games-Season-3-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/12/Beast-Games-Season-3-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/12/Beast-Games-Season-3-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/lG-b_QaYaMfZ0",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Beast Games Season 3 (2026) บีสต์เกมส์ ซีซั่น 3 EP.1-10 ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -3795,14 +3795,14 @@ window.movies = [
     ],
     "id": "24hdtoday-139198",
     "postId": "139198",
-    "originalUrl": "https://www.24hd.today/beast-games-season-3-2026"
+    "originalUrl": "https://www.24hd.fun/beast-games-season-3-2026"
   },
   {
     "titleTh": "Bridgerton Season 3 (2024) บริดเจอร์ตัน วังวนรัก เกมไฮโซ ซีซั่น 3",
     "titleEn": "Bridgerton Season 3 (2024) บริดเจอร์ตัน วังวนรัก เกมไฮโซ ซีซั่น 3 EP.1-8",
     "year": 2024,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/Bridgerton-Season-3-2024.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/Bridgerton-Season-3-2024.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/12/Bridgerton-Season-3-2024.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/12/Bridgerton-Season-3-2024.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/S4ilg7Q-rO_WL",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Bridgerton Season 3 (2024) บริดเจอร์ตัน วังวนรัก เกมไฮโซ ซีซั่น 3 EP.1-8 ปีที่ฉาย 2024 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -3828,7 +3828,7 @@ window.movies = [
     ],
     "id": "24hdtoday-138978",
     "postId": "138978",
-    "originalUrl": "https://www.24hd.today/bridgerton-season-3-2024"
+    "originalUrl": "https://www.24hd.fun/bridgerton-season-3-2024"
   },
   {
     "titleTh": "The Forgotten Concubine's Revenge แค้นเลือดล้างบัลลังก์",
@@ -4168,14 +4168,14 @@ window.movies = [
     ],
     "id": "24hdx-40445",
     "postId": "40445",
-    "originalUrl": "https://www.24-hda.com/confessions-of-a-shaman/"
+    "originalUrl": "https://www.24-hdr.com/confessions-of-a-shaman/"
   },
   {
     "titleTh": "Haunted Universities 4 (2026) เทอม 4",
     "titleEn": "Haunted Universities 4 (2026) เทอม 4",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/07/Haunted-Universities-4-2026-%E0%B9%80%E0%B8%97%E0%B8%AD%E0%B8%A1-4.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/07/Haunted-Universities-4-2026-%E0%B9%80%E0%B8%97%E0%B8%AD%E0%B8%A1-4.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/07/Haunted-Universities-4-2026-%E0%B9%80%E0%B8%97%E0%B8%AD%E0%B8%A1-4.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/07/Haunted-Universities-4-2026-%E0%B9%80%E0%B8%97%E0%B8%AD%E0%B8%A1-4.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=0795a41ba3c27b1ab6916f7d&b=6860",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Haunted Universities 4 (2026) เทอม 4 (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -4197,14 +4197,14 @@ window.movies = [
     ],
     "id": "24hdx-40152",
     "postId": "40152",
-    "originalUrl": "https://www.24-hda.com/haunted-universities-4/"
+    "originalUrl": "https://www.24-hdr.com/haunted-universities-4/"
   },
   {
     "titleTh": "Tell The World I Love You (2022) บอกโลกให้รู้ว่า กูรักมึง",
     "titleEn": "Tell The World I Love You (2022) บอกโลกให้รู้ว่า กูรักมึง",
     "year": 2022,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/09/Tell-the-World-I-Love-You-2022-e1788402796490.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/09/Tell-the-World-I-Love-You-2022-e1788402796490.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/09/Tell-the-World-I-Love-You-2022-e1788402796490.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/09/Tell-the-World-I-Love-You-2022-e1788402796490.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/wf-E_BqJICDsU",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Tell the World I Love You (2022) บอกโลกให้รู้ว่า กูรักมึง ปีที่ฉาย 2022 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -4229,14 +4229,14 @@ window.movies = [
     ],
     "id": "24hdtoday-132920",
     "postId": "132920",
-    "originalUrl": "https://www.24hd.today/tell-the-world-i-love-you-2022"
+    "originalUrl": "https://www.24hd.fun/tell-the-world-i-love-you-2022"
   },
   {
     "titleTh": "Gohan (2026) โกฮัง..หัวใจโกโฮม",
     "titleEn": "Gohan (2026) โกฮัง..หัวใจโกโฮม",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/08/Gohan-2026-%E0%B9%82%E0%B8%81%E0%B8%AE%E0%B8%B1%E0%B8%87.%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B9%83%E0%B8%88%E0%B9%82%E0%B8%81%E0%B9%82%E0%B8%AE%E0%B8%A1.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/08/Gohan-2026-%E0%B9%82%E0%B8%81%E0%B8%AE%E0%B8%B1%E0%B8%87.%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B9%83%E0%B8%88%E0%B9%82%E0%B8%81%E0%B9%82%E0%B8%AE%E0%B8%A1.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/08/Gohan-2026-%E0%B9%82%E0%B8%81%E0%B8%AE%E0%B8%B1%E0%B8%87.%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B9%83%E0%B8%88%E0%B9%82%E0%B8%81%E0%B9%82%E0%B8%AE%E0%B8%A1.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/08/Gohan-2026-%E0%B9%82%E0%B8%81%E0%B8%AE%E0%B8%B1%E0%B8%87.%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B9%83%E0%B8%88%E0%B9%82%E0%B8%81%E0%B9%82%E0%B8%AE%E0%B8%A1.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=095cb8755971f5e2bdc300d4&b=7762",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Gohan (2026) โกฮัง..หัวใจโกโฮม (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -4258,14 +4258,14 @@ window.movies = [
     ],
     "id": "24hdx-40523",
     "postId": "40523",
-    "originalUrl": "https://www.24-hda.com/gohan/"
+    "originalUrl": "https://www.24-hdr.com/gohan/"
   },
   {
     "titleTh": "Happiness Of Kati (2009) ความสุขของกะทิ",
     "titleEn": "Happiness Of Kati (2009) ความสุขของกะทิ",
     "year": 2009,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/08/Happiness-of-kati-2009.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/08/Happiness-of-kati-2009.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/08/Happiness-of-kati-2009.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/08/Happiness-of-kati-2009.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/umKZk_Wfg-z7l",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Happiness of kati (2009) ความสุขของกะทิ ปีที่ฉาย 2009 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -4290,14 +4290,14 @@ window.movies = [
     ],
     "id": "24hdtoday-132173",
     "postId": "132173",
-    "originalUrl": "https://www.24hd.today/happiness-of-kati-2009"
+    "originalUrl": "https://www.24hd.fun/happiness-of-kati-2009"
   },
   {
     "titleTh": "Dangerous Years (1996) เด็กเสเพล",
     "titleEn": "Dangerous Years (1996) เด็กเสเพล",
     "year": 1996,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/07/Dangerous-Years-1996-e1785466534283.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/07/Dangerous-Years-1996-e1785466534283.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/07/Dangerous-Years-1996-e1785466534283.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/07/Dangerous-Years-1996-e1785466534283.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/LVXtf6k-d_qmT",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Dangerous Years (1996) เด็กเสเพล ปีที่ฉาย 1996 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -4322,14 +4322,14 @@ window.movies = [
     ],
     "id": "24hdtoday-130900",
     "postId": "130900",
-    "originalUrl": "https://www.24hd.today/dangerous-years-1996"
+    "originalUrl": "https://www.24hd.fun/dangerous-years-1996"
   },
   {
     "titleTh": "Ghost Board กล่องผีสุ่มวิญญาณ (2026)",
     "titleEn": "Ghost Board กล่องผีสุ่มวิญญาณ (2026)",
     "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Ghost-Board-%E0%B8%81%E0%B8%A5%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%9C%E0%B8%B5%E0%B8%AA%E0%B8%B8%E0%B9%88%E0%B8%A1%E0%B8%A7%E0%B8%B4%E0%B8%8D%E0%B8%8D%E0%B8%B2%E0%B8%93-2026-e1791646093583.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Ghost-Board-%E0%B8%81%E0%B8%A5%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%9C%E0%B8%B5%E0%B8%AA%E0%B8%B8%E0%B9%88%E0%B8%A1%E0%B8%A7%E0%B8%B4%E0%B8%8D%E0%B8%8D%E0%B8%B2%E0%B8%93-2026-e1791646093583.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/Ghost-Board-%E0%B8%81%E0%B8%A5%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%9C%E0%B8%B5%E0%B8%AA%E0%B8%B8%E0%B9%88%E0%B8%A1%E0%B8%A7%E0%B8%B4%E0%B8%8D%E0%B8%8D%E0%B8%B2%E0%B8%93-2026-e1791646093583.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/Ghost-Board-%E0%B8%81%E0%B8%A5%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%9C%E0%B8%B5%E0%B8%AA%E0%B8%B8%E0%B9%88%E0%B8%A1%E0%B8%A7%E0%B8%B4%E0%B8%8D%E0%B8%8D%E0%B8%B2%E0%B8%93-2026-e1791646093583.png",
     "videoUrl": "https://weplayhls.xyz/embed/L2TX3_q-GxYWl",
     "sourceType": "embed",
     "description": "เรื่องย่อ Ghost Board กล่องผีสุ่มวิญญาณ เด็กๆ กลุ่มหนึ่งบังเอิญไปพบเกมกระดานโบราณที่ซ่อนอยู่ในวัดห่างไกล เมื่อทอยลูกเต๋า วิญญาณอาฆาตก็ถูกปลดปล่อยออกมา",
@@ -4355,14 +4355,14 @@ window.movies = [
     ],
     "id": "24hdx-102524",
     "postId": "102524",
-    "originalUrl": "https://24-hdx.net/ghost-board-2026/"
+    "originalUrl": "https://24-hdc.net/ghost-board-2026/"
   },
   {
     "titleTh": "The Undertaker 2 Afterlife (2026) สัปเหร่อ 2",
     "titleEn": "The Undertaker 2 Afterlife (2026) สัปเหร่อ 2",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/07/The-Undertaker-2-Afterlife-2026-%E0%B8%AA%E0%B8%B1%E0%B8%9B%E0%B9%80%E0%B8%AB%E0%B8%A3%E0%B9%88%E0%B8%AD-2.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/07/The-Undertaker-2-Afterlife-2026-%E0%B8%AA%E0%B8%B1%E0%B8%9B%E0%B9%80%E0%B8%AB%E0%B8%A3%E0%B9%88%E0%B8%AD-2.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/07/The-Undertaker-2-Afterlife-2026-%E0%B8%AA%E0%B8%B1%E0%B8%9B%E0%B9%80%E0%B8%AB%E0%B8%A3%E0%B9%88%E0%B8%AD-2.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/07/The-Undertaker-2-Afterlife-2026-%E0%B8%AA%E0%B8%B1%E0%B8%9B%E0%B9%80%E0%B8%AB%E0%B8%A3%E0%B9%88%E0%B8%AD-2.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=3bf54f6a1faad5ab77b6c114&b=7709",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี The Undertaker 2 Afterlife (2026) สัปเหร่อ 2 (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -4384,14 +4384,14 @@ window.movies = [
     ],
     "id": "24hdx-40046",
     "postId": "40046",
-    "originalUrl": "https://www.24-hda.com/the-undertaker-2-afterlife/"
+    "originalUrl": "https://www.24-hdr.com/the-undertaker-2-afterlife/"
   },
   {
     "titleTh": "The Elephant Boy 2 (2004) ช้างเพื่อนแก้ว 2",
     "titleEn": "The Elephant Boy 2 (2004) ช้างเพื่อนแก้ว 2",
     "year": 2004,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/07/The-Elephant-Boy-2-2004-e1783655546882.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/07/The-Elephant-Boy-2-2004-e1783655546882.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/07/The-Elephant-Boy-2-2004-e1783655546882.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/07/The-Elephant-Boy-2-2004-e1783655546882.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/Qha-32_FPN3p6",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง The Elephant Boy 2 (2004) ช้างเพื่อนแก้ว 2 ปีที่ฉาย 2004 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -4417,14 +4417,14 @@ window.movies = [
     ],
     "id": "24hdtoday-129694",
     "postId": "129694",
-    "originalUrl": "https://www.24hd.today/the-elephant-boy-2-2004"
+    "originalUrl": "https://www.24hd.fun/the-elephant-boy-2-2004"
   },
   {
     "titleTh": "The Debt Collector (2026) คนเดือดทวงแค้น",
     "titleEn": "The Debt Collector (2026) คนเดือดทวงแค้น",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/07/The-Debt-Collector-2026-%E0%B8%84%E0%B8%99%E0%B9%80%E0%B8%94%E0%B8%B7%E0%B8%AD%E0%B8%94%E0%B8%97%E0%B8%A7%E0%B8%87%E0%B9%81%E0%B8%84%E0%B9%89%E0%B8%99.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/07/The-Debt-Collector-2026-%E0%B8%84%E0%B8%99%E0%B9%80%E0%B8%94%E0%B8%B7%E0%B8%AD%E0%B8%94%E0%B8%97%E0%B8%A7%E0%B8%87%E0%B9%81%E0%B8%84%E0%B9%89%E0%B8%99.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/07/The-Debt-Collector-2026-%E0%B8%84%E0%B8%99%E0%B9%80%E0%B8%94%E0%B8%B7%E0%B8%AD%E0%B8%94%E0%B8%97%E0%B8%A7%E0%B8%87%E0%B9%81%E0%B8%84%E0%B9%89%E0%B8%99.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/07/The-Debt-Collector-2026-%E0%B8%84%E0%B8%99%E0%B9%80%E0%B8%94%E0%B8%B7%E0%B8%AD%E0%B8%94%E0%B8%97%E0%B8%A7%E0%B8%87%E0%B9%81%E0%B8%84%E0%B9%89%E0%B8%99.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=96a98ccc33777b8e9a6570ec&b=5791",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี The Debt Collector (2026) คนเดือดทวงแค้น (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -4445,14 +4445,14 @@ window.movies = [
     ],
     "id": "24hdx-40147",
     "postId": "40147",
-    "originalUrl": "https://www.24-hda.com/the-debt-collector/"
+    "originalUrl": "https://www.24-hdr.com/the-debt-collector/"
   },
   {
     "titleTh": "Stolen Love And Moo Deng (2025) ฟู้ดทรัค รักหมูเด้ง",
     "titleEn": "Stolen Love And Moo Deng (2025) ฟู้ดทรัค รักหมูเด้ง",
     "year": 2025,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/05/Stolen-Love-and-Moo-Deng-2025.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/05/Stolen-Love-and-Moo-Deng-2025.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/05/Stolen-Love-and-Moo-Deng-2025.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/05/Stolen-Love-and-Moo-Deng-2025.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/7-vRpeJ_ee1Ju",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Stolen Love and Moo Deng (2025) ฟู้ดทรัค รักหมูเด้ง ปีที่ฉาย 2025 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -4477,14 +4477,14 @@ window.movies = [
     ],
     "id": "24hdtoday-126987",
     "postId": "126987",
-    "originalUrl": "https://www.24hd.today/stolen-love-and-moo-deng-2025"
+    "originalUrl": "https://www.24hd.fun/stolen-love-and-moo-deng-2025"
   },
   {
     "titleTh": "Art Of The Devil Rebirth (2026) พนอ 2",
     "titleEn": "Art Of The Devil Rebirth (2026) พนอ 2",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/05/Art-of-the-Devil-Rebirth-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/05/Art-of-the-Devil-Rebirth-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/05/Art-of-the-Devil-Rebirth-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/05/Art-of-the-Devil-Rebirth-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/jDYiN_qtge-vI",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Art of the Devil Rebirth (2026) พนอ 2 ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -4509,14 +4509,14 @@ window.movies = [
     ],
     "id": "24hdtoday-126555",
     "postId": "126555",
-    "originalUrl": "https://www.24hd.today/art-of-the-devil-rebirth-2026"
+    "originalUrl": "https://www.24hd.fun/art-of-the-devil-rebirth-2026"
   },
   {
     "titleTh": "Omukade (2026) โอมุคาเดะ",
     "titleEn": "Omukade (2026) โอมุคาเดะ",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/05/Omukade-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/05/Omukade-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/05/Omukade-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/05/Omukade-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/iNK_nNq-QEtKS",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Omukade (2026) โอมุคาเดะ ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -4541,14 +4541,14 @@ window.movies = [
     ],
     "id": "24hdtoday-126489",
     "postId": "126489",
-    "originalUrl": "https://www.24hd.today/omukade-2026"
+    "originalUrl": "https://www.24hd.fun/omukade-2026"
   },
   {
     "titleTh": "Human Resource (2026) พนักงานใหม่ (โปรดรับไว้พิจารณา)",
     "titleEn": "Human Resource (2026) พนักงานใหม่ (โปรดรับไว้พิจารณา)",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/05/Human-Resource-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/05/Human-Resource-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/05/Human-Resource-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/05/Human-Resource-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/OoQf-nnLyI_nh",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Human Resource (2026) พนักงานใหม่ (โปรดรับไว้พิจารณา) ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -4573,14 +4573,14 @@ window.movies = [
     ],
     "id": "24hdtoday-125766",
     "postId": "125766",
-    "originalUrl": "https://www.24hd.today/human-resource-2026"
+    "originalUrl": "https://www.24hd.fun/human-resource-2026"
   },
   {
     "titleTh": "My Dearest Assassin (2026) เลือดรักนักฆ่า",
     "titleEn": "My Dearest Assassin (2026) เลือดรักนักฆ่า",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/05/My-Dearest-Assassin-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/05/My-Dearest-Assassin-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/05/My-Dearest-Assassin-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/05/My-Dearest-Assassin-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/XpU-lsn2_unrF",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง My Dearest Assassin (2026) เลือดรักนักฆ่า ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -4605,14 +4605,14 @@ window.movies = [
     ],
     "id": "24hdtoday-125669",
     "postId": "125669",
-    "originalUrl": "https://www.24hd.today/my-dearest-assassin-2026"
+    "originalUrl": "https://www.24hd.fun/my-dearest-assassin-2026"
   },
   {
     "titleTh": "The Last Shot (2025) มือปืน",
     "titleEn": "The Last Shot (2025) มือปืน",
     "year": 2025,
-    "poster": "https://www.24hd.today/wp-content/uploads/2025/10/The-Last-Shot-2025.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2025/10/The-Last-Shot-2025.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2025/10/The-Last-Shot-2025.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2025/10/The-Last-Shot-2025.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/A_BUy7n-TkOPS",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง The Last Shot (2025) มือปืน ปีที่ฉาย 2025 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -4637,14 +4637,14 @@ window.movies = [
     ],
     "id": "24hdtoday-119815",
     "postId": "119815",
-    "originalUrl": "https://www.24hd.today/the-last-shot-2025"
+    "originalUrl": "https://www.24hd.fun/the-last-shot-2025"
   },
   {
     "titleTh": "The Cursed Mask (2025) ตาโขน",
     "titleEn": "The Cursed Mask (2025) ตาโขน",
     "year": 2025,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/04/The-Cursed-Mask-2025.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/04/The-Cursed-Mask-2025.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/04/The-Cursed-Mask-2025.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/04/The-Cursed-Mask-2025.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/HASC-DM_oSu8h",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง The Cursed Mask (2025) ตาโขน ปีที่ฉาย 2025 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -4669,14 +4669,14 @@ window.movies = [
     ],
     "id": "24hdtoday-124431",
     "postId": "124431",
-    "originalUrl": "https://www.24hd.today/the-cursed-mask-2025"
+    "originalUrl": "https://www.24hd.fun/the-cursed-mask-2025"
   },
   {
     "titleTh": "Diva La Vie (2025) ดีว่า..ราวี",
     "titleEn": "Diva La Vie (2025) ดีว่า..ราวี",
     "year": 2025,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/04/Diva-La-Vie-2025.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/04/Diva-La-Vie-2025.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/04/Diva-La-Vie-2025.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/04/Diva-La-Vie-2025.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/DLy-PFuetP_XB",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Diva La Vie (2025) ดีว่า..ราวี ปีที่ฉาย 2025 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -4701,14 +4701,14 @@ window.movies = [
     ],
     "id": "24hdtoday-124226",
     "postId": "124226",
-    "originalUrl": "https://www.24hd.today/diva-la-vie-2025"
+    "originalUrl": "https://www.24hd.fun/diva-la-vie-2025"
   },
   {
     "titleTh": "Proxies (2026) ตัวตายตัวแทน",
     "titleEn": "Proxies (2026) ตัวตายตัวแทน",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/Proxies-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/Proxies-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/12/Proxies-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/12/Proxies-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/sgGo6_5V-Nesz",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Proxies (2026) ตัวตายตัวแทน ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -4733,14 +4733,14 @@ window.movies = [
     ],
     "id": "24hdtoday-138910",
     "postId": "138910",
-    "originalUrl": "https://www.24hd.today/proxies-2026"
+    "originalUrl": "https://www.24hd.fun/proxies-2026"
   },
   {
     "titleTh": "Jean Michel Basquiat (2026) ฌอง มิเชล บาสเกีย",
     "titleEn": "Jean-Michel Basquiat (2026) ฌอง-มิเชล บาสเกีย",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/Jean-Michel-Basquiat-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/Jean-Michel-Basquiat-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/12/Jean-Michel-Basquiat-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/12/Jean-Michel-Basquiat-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/b8X-p0_p1so4m",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Jean-Michel Basquiat (2026) ฌอง-มิเชล บาสเกีย ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -4765,14 +4765,14 @@ window.movies = [
     ],
     "id": "24hdtoday-138912",
     "postId": "138912",
-    "originalUrl": "https://www.24hd.today/jean-michel-basquiat-2026"
+    "originalUrl": "https://www.24hd.fun/jean-michel-basquiat-2026"
   },
   {
     "titleTh": "Permafrost (2026) เพอร์มาฟรอสต์ คู่หูต่างขั้ว",
     "titleEn": "Permafrost (2026) เพอร์มาฟรอสต์ คู่หูต่างขั้ว",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/Permafrost-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/Permafrost-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/12/Permafrost-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/12/Permafrost-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/y-3x0D_NOrbkf",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Permafrost (2026) เพอร์มาฟรอสต์ คู่หูต่างขั้ว ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -4797,14 +4797,14 @@ window.movies = [
     ],
     "id": "24hdtoday-138824",
     "postId": "138824",
-    "originalUrl": "https://www.24hd.today/permafrost-2026"
+    "originalUrl": "https://www.24hd.fun/permafrost-2026"
   },
   {
     "titleTh": "My Crazy Feminist Girlfriend (2026) เมื่อแฟนผมเป็นสาวเฟมินิสต์",
     "titleEn": "My Crazy Feminist Girlfriend (2026) เมื่อแฟนผมเป็นสาวเฟมินิสต์",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/My-Crazy-Feminist-Girlfriend-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/My-Crazy-Feminist-Girlfriend-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/12/My-Crazy-Feminist-Girlfriend-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/12/My-Crazy-Feminist-Girlfriend-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/6_X1d-A99DVmj",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง My Crazy Feminist Girlfriend (2026) เมื่อแฟนผมเป็นสาวเฟมินิสต์ ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -4829,14 +4829,14 @@ window.movies = [
     ],
     "id": "24hdtoday-138392",
     "postId": "138392",
-    "originalUrl": "https://www.24hd.today/my-crazy-feminist-girlfriend-2026"
+    "originalUrl": "https://www.24hd.fun/my-crazy-feminist-girlfriend-2026"
   },
   {
     "titleTh": "An Open Field (2025) ทุ่งแห่งความอาลัย",
     "titleEn": "An Open Field (2025) ทุ่งแห่งความอาลัย",
     "year": 2025,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/An-Open-Field-2025.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/An-Open-Field-2025.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/12/An-Open-Field-2025.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/12/An-Open-Field-2025.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/wjou-GKN_NYxR",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง An Open Field (2025) ทุ่งแห่งความอาลัย ปีที่ฉาย 2025 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -4861,14 +4861,14 @@ window.movies = [
     ],
     "id": "24hdtoday-138292",
     "postId": "138292",
-    "originalUrl": "https://www.24hd.today/an-open-field-2025"
+    "originalUrl": "https://www.24hd.fun/an-open-field-2025"
   },
   {
     "titleTh": "Tyson Fury (2026) ฟิวรี่ เส้นทางชีวิตแชมป์โลกรุ่นเฮฟวีเวท",
     "titleEn": "Tyson Fury (2026) ฟิวรี่ เส้นทางชีวิตแชมป์โลกรุ่นเฮฟวีเวท",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/Tyson-Fury-2026-e1796007668495.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/Tyson-Fury-2026-e1796007668495.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/11/Tyson-Fury-2026-e1796007668495.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/11/Tyson-Fury-2026-e1796007668495.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/f3m1_EzZy8-iZ",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Tyson Fury (2026) ฟิวรี่ เส้นทางชีวิตแชมป์โลกรุ่นเฮฟวีเวท ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -4893,14 +4893,14 @@ window.movies = [
     ],
     "id": "24hdtoday-138004",
     "postId": "138004",
-    "originalUrl": "https://www.24hd.today/tyson-fury-2026"
+    "originalUrl": "https://www.24hd.fun/tyson-fury-2026"
   },
   {
     "titleTh": "The Hunchback Soul Of Paris (2026) กาซีโมโด จิตวิญญาณแห่งปารีส",
     "titleEn": "The Hunchback Soul Of Paris (2026) กาซีโมโด จิตวิญญาณแห่งปารีส",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/The-Hunchback-Soul-of-Paris-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/The-Hunchback-Soul-of-Paris-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/11/The-Hunchback-Soul-of-Paris-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/11/The-Hunchback-Soul-of-Paris-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/LRhgqMt_AP-Ev",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง The Hunchback Soul of Paris (2026) กาซีโมโด จิตวิญญาณแห่งปารีส ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -4925,14 +4925,14 @@ window.movies = [
     ],
     "id": "24hdtoday-138005",
     "postId": "138005",
-    "originalUrl": "https://www.24hd.today/the-hunchback-soul-of-paris-2026"
+    "originalUrl": "https://www.24hd.fun/the-hunchback-soul-of-paris-2026"
   },
   {
     "titleTh": "One Last Order (2026) ออร์เดอร์สุดท้ายก่อนอำลา",
     "titleEn": "One Last Order (2026) ออร์เดอร์สุดท้ายก่อนอำลา",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/One-Last-Order-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/One-Last-Order-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/11/One-Last-Order-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/11/One-Last-Order-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/eQM7d-hQq_g8h",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง One Last Order (2026) ออร์เดอร์สุดท้ายก่อนอำลา ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -4957,14 +4957,14 @@ window.movies = [
     ],
     "id": "24hdtoday-137764",
     "postId": "137764",
-    "originalUrl": "https://www.24hd.today/one-last-order-2026"
+    "originalUrl": "https://www.24hd.fun/one-last-order-2026"
   },
   {
     "titleTh": "Rob Lowe The Outsider (2026) ร็อบ โลว์ คนนอก",
     "titleEn": "Rob Lowe The Outsider (2026) ร็อบ โลว์ คนนอก",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/Rob-Lowe-The-Outsider-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/Rob-Lowe-The-Outsider-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/11/Rob-Lowe-The-Outsider-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/11/Rob-Lowe-The-Outsider-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/E_ypq91cA-hBI",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Rob Lowe The Outsider (2026) ร็อบ โลว์ คนนอก ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -4989,14 +4989,14 @@ window.movies = [
     ],
     "id": "24hdtoday-137772",
     "postId": "137772",
-    "originalUrl": "https://www.24hd.today/rob-lowe-the-outsider-2026"
+    "originalUrl": "https://www.24hd.fun/rob-lowe-the-outsider-2026"
   },
   {
     "titleTh": "Steps (2026) พี่น้องรองเท้าแก้ว",
     "titleEn": "Steps (2026) พี่น้องรองเท้าแก้ว",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/Steps-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/Steps-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/11/Steps-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/11/Steps-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/I90-dBi_9IaTs",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Steps (2026) พี่น้องรองเท้าแก้ว ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -5022,14 +5022,14 @@ window.movies = [
     ],
     "id": "24hdtoday-137457",
     "postId": "137457",
-    "originalUrl": "https://www.24hd.today/steps-2026"
+    "originalUrl": "https://www.24hd.fun/steps-2026"
   },
   {
     "titleTh": "Guarding Stars (2026) ภารกิจรัก พิทักษ์ซุปตาร์",
     "titleEn": "Guarding Stars (2026) ภารกิจรัก พิทักษ์ซุปตาร์",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/Guarding-Stars-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/Guarding-Stars-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/11/Guarding-Stars-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/11/Guarding-Stars-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/mu_jh4O7-KcAD",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Guarding Stars (2026) ภารกิจรัก พิทักษ์ซุปตาร์ ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -5054,14 +5054,14 @@ window.movies = [
     ],
     "id": "24hdtoday-137301",
     "postId": "137301",
-    "originalUrl": "https://www.24hd.today/guarding-stars-2026"
+    "originalUrl": "https://www.24hd.fun/guarding-stars-2026"
   },
   {
     "titleTh": "Never Surrender (2026) สู้ไม่ถอย",
     "titleEn": "Never Surrender (2026) สู้ไม่ถอย",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/Never-Surrender-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/Never-Surrender-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/11/Never-Surrender-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/11/Never-Surrender-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/zSd4z5V-0k_HE",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Never Surrender (2026) สู้ไม่ถอย ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -5086,14 +5086,14 @@ window.movies = [
     ],
     "id": "24hdtoday-137064",
     "postId": "137064",
-    "originalUrl": "https://www.24hd.today/never-surrender-2026"
+    "originalUrl": "https://www.24hd.fun/never-surrender-2026"
   },
   {
     "titleTh": "The Gospel Of Christmas (2026) ศรัทธาแห่งคริสต์มาส",
     "titleEn": "The Gospel Of Christmas (2026) ศรัทธาแห่งคริสต์มาส",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/The-Gospel-of-Christmas-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/The-Gospel-of-Christmas-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/11/The-Gospel-of-Christmas-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/11/The-Gospel-of-Christmas-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/kX5-w_pTR3VTs",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง The Gospel of Christmas (2026) ศรัทธาแห่งคริสต์มาส ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -5118,14 +5118,14 @@ window.movies = [
     ],
     "id": "24hdtoday-136916",
     "postId": "136916",
-    "originalUrl": "https://www.24hd.today/the-gospel-of-christmas-2026"
+    "originalUrl": "https://www.24hd.fun/the-gospel-of-christmas-2026"
   },
   {
     "titleTh": "The Good Lawyer (2026) ทนายดีแตก",
     "titleEn": "The Good Lawyer (2026) ทนายดีแตก",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/The-Good-Lawyer-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/The-Good-Lawyer-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/11/The-Good-Lawyer-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/11/The-Good-Lawyer-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/nT7rUc-j_9KZD",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง The Good Lawyer (2026) ทนายดีแตก ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -5150,14 +5150,14 @@ window.movies = [
     ],
     "id": "24hdtoday-136740",
     "postId": "136740",
-    "originalUrl": "https://www.24hd.today/the-good-lawyer-2026"
+    "originalUrl": "https://www.24hd.fun/the-good-lawyer-2026"
   },
   {
     "titleTh": "My Best Friend (2026) เพื่อนรัก",
     "titleEn": "My Best Friend (2026) เพื่อนรัก",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/My-Best-Friend-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/My-Best-Friend-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/11/My-Best-Friend-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/11/My-Best-Friend-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/nil_kJtbap-HZ",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง My Best Friend (2026) เพื่อนรัก ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -5182,14 +5182,14 @@ window.movies = [
     ],
     "id": "24hdtoday-136506",
     "postId": "136506",
-    "originalUrl": "https://www.24hd.today/my-best-friend-2026"
+    "originalUrl": "https://www.24hd.fun/my-best-friend-2026"
   },
   {
     "titleTh": "Twilight Zone The Movie (1983) แดนสนธยา",
     "titleEn": "Twilight Zone The Movie (1983) แดนสนธยา",
     "year": 1983,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/Twilight-Zone-The-Movie-1983.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/Twilight-Zone-The-Movie-1983.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/12/Twilight-Zone-The-Movie-1983.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/12/Twilight-Zone-The-Movie-1983.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/vQs_EW-XthOiX",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Twilight Zone The Movie (1983) แดนสนธยา ปีที่ฉาย 1983 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -5214,14 +5214,14 @@ window.movies = [
     ],
     "id": "24hdtoday-138201",
     "postId": "138201",
-    "originalUrl": "https://www.24hd.today/twilight-zone-the-movie-1983"
+    "originalUrl": "https://www.24hd.fun/twilight-zone-the-movie-1983"
   },
   {
     "titleTh": "Killer Toon (2013) คลั่ง เขียน ฆ่า",
     "titleEn": "Killer Toon (2013) คลั่ง เขียน ฆ่า",
     "year": 2013,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/Killer-Toon-2013.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/Killer-Toon-2013.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/12/Killer-Toon-2013.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/12/Killer-Toon-2013.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/9M_ubQ-eU9EGC",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Killer Toon (2013) คลั่ง เขียน ฆ่า ปีที่ฉาย 2013 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -5246,7 +5246,7 @@ window.movies = [
     ],
     "id": "24hdtoday-138132",
     "postId": "138132",
-    "originalUrl": "https://www.24hd.today/killer-toon-2013"
+    "originalUrl": "https://www.24hd.fun/killer-toon-2013"
   },
   {
     "titleTh": "The Soulmate Rings (2026) แหวนรักข้ามเวลา",
@@ -13383,8 +13383,8 @@ window.movies = [
     "titleTh": "Blazing Him (2026) โอบรักผ่านบทเพลง",
     "titleEn": "Blazing Him (2026) โอบรักผ่านบทเพลง EP.1-8",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/06/Blazing-Him-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/06/Blazing-Him-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/06/Blazing-Him-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/06/Blazing-Him-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/JcGD-1X_dzo7u",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Blazing Him (2026) โอบรักผ่านบทเพลง EP.1-8 ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -13410,14 +13410,14 @@ window.movies = [
     ],
     "id": "24hdtoday-128724",
     "postId": "128724",
-    "originalUrl": "https://www.24hd.today/blazing-him-2026"
+    "originalUrl": "https://www.24hd.fun/blazing-him-2026"
   },
   {
     "titleTh": "Teach Me Touch Me (2026) สัมผัสกันต์ธีร์",
     "titleEn": "Teach Me Touch Me (2026) สัมผัสกันต์ธีร์ EP.1-10",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/10/Teach-Me-Touch-Me-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/10/Teach-Me-Touch-Me-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/10/Teach-Me-Touch-Me-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/10/Teach-Me-Touch-Me-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/eopdw_SgB-WfI",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Teach Me Touch Me (2026) สัมผัสกันต์ธีร์ EP.1-10 ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -13443,7 +13443,7 @@ window.movies = [
     ],
     "id": "24hdtoday-135726",
     "postId": "135726",
-    "originalUrl": "https://www.24hd.today/teach-me-touch-me-2026"
+    "originalUrl": "https://www.24hd.fun/teach-me-touch-me-2026"
   },
   {
     "titleTh": "My Chef in Crime (2026) เหตุเกิดที่คุณเชฟ",
@@ -17884,8 +17884,8 @@ window.movies = [
     "titleTh": "Infinite Mana The Peerless Rank F (2026) แรงก์เอฟไร้เทียมทาน",
     "titleEn": "Infinite Mana The Peerless Rank F (2026) แรงก์เอฟไร้เทียมทาน",
     "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Infinite-Mana-The-Peerless-Rank-F-2026-%E0%B9%81%E0%B8%A3%E0%B8%87%E0%B8%81%E0%B9%8C%E0%B9%80%E0%B8%AD%E0%B8%9F%E0%B9%84%E0%B8%A3%E0%B9%89%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B8%A2%E0%B8%A1%E0%B8%97%E0%B8%B2%E0%B8%99-e1792092107841.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Infinite-Mana-The-Peerless-Rank-F-2026-%E0%B9%81%E0%B8%A3%E0%B8%87%E0%B8%81%E0%B9%8C%E0%B9%80%E0%B8%AD%E0%B8%9F%E0%B9%84%E0%B8%A3%E0%B9%89%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B8%A2%E0%B8%A1%E0%B8%97%E0%B8%B2%E0%B8%99-e1792092107841.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/Infinite-Mana-The-Peerless-Rank-F-2026-%E0%B9%81%E0%B8%A3%E0%B8%87%E0%B8%81%E0%B9%8C%E0%B9%80%E0%B8%AD%E0%B8%9F%E0%B9%84%E0%B8%A3%E0%B9%89%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B8%A2%E0%B8%A1%E0%B8%97%E0%B8%B2%E0%B8%99-e1792092107841.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/Infinite-Mana-The-Peerless-Rank-F-2026-%E0%B9%81%E0%B8%A3%E0%B8%87%E0%B8%81%E0%B9%8C%E0%B9%80%E0%B8%AD%E0%B8%9F%E0%B9%84%E0%B8%A3%E0%B9%89%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B8%A2%E0%B8%A1%E0%B8%97%E0%B8%B2%E0%B8%99-e1792092107841.png",
     "videoUrl": "https://weplayhls.xyz/embed/gi1_uvpDI-0MQ",
     "sourceType": "embed",
     "description": "เรื่องย่อ Infinite Mana The Peerless Rank F (2026) แรงก์เอฟไร้เทียมทาน ในบริบทของซีรีส์อย่าง Infinite Mana in the Apocalypse",
@@ -17911,14 +17911,14 @@ window.movies = [
     ],
     "id": "24hdx-102838",
     "postId": "102838",
-    "originalUrl": "https://24-hdx.net/infinite-mana-the-peerless-rank-f-2026/"
+    "originalUrl": "https://24-hdc.net/infinite-mana-the-peerless-rank-f-2026/"
   },
   {
     "titleTh": "Werewolf Fantasy (2026) หมาป่าน้อย พลิกชะตาฝูง",
     "titleEn": "Werewolf Fantasy (2026) หมาป่าน้อย พลิกชะตาฝูง",
     "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Werewolf-Fantasy-2026-%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%9B%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B9%89%E0%B8%AD%E0%B8%A2-%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%81%E0%B8%8A%E0%B8%B0%E0%B8%95%E0%B8%B2%E0%B8%9D%E0%B8%B9%E0%B8%87-e1792092066698.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Werewolf-Fantasy-2026-%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%9B%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B9%89%E0%B8%AD%E0%B8%A2-%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%81%E0%B8%8A%E0%B8%B0%E0%B8%95%E0%B8%B2%E0%B8%9D%E0%B8%B9%E0%B8%87-e1792092066698.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/Werewolf-Fantasy-2026-%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%9B%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B9%89%E0%B8%AD%E0%B8%A2-%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%81%E0%B8%8A%E0%B8%B0%E0%B8%95%E0%B8%B2%E0%B8%9D%E0%B8%B9%E0%B8%87-e1792092066698.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/Werewolf-Fantasy-2026-%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%9B%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B9%89%E0%B8%AD%E0%B8%A2-%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B8%81%E0%B8%8A%E0%B8%B0%E0%B8%95%E0%B8%B2%E0%B8%9D%E0%B8%B9%E0%B8%87-e1792092066698.png",
     "videoUrl": "https://weplayhls.xyz/embed/V8rR_Sa-Yi5Rz",
     "sourceType": "embed",
     "description": "เรื่องย่อ Werewolf Fantasy (2026) หมาป่าน้อย พลิกชะตาฝูง มนุษย์หมาป่า (ภาพยนตร์): เรื่องราวเกิดขึ้นในบริเตนยุคกลางปี ​​1305",
@@ -17944,14 +17944,14 @@ window.movies = [
     ],
     "id": "24hdx-102837",
     "postId": "102837",
-    "originalUrl": "https://24-hdx.net/werewolf-fantasy-2026/"
+    "originalUrl": "https://24-hdc.net/werewolf-fantasy-2026/"
   },
   {
     "titleTh": "Get Out of My Bugatti (2026) รถหรูเป็นเหตุ สังเกตได้",
     "titleEn": "Get Out of My Bugatti (2026) รถหรูเป็นเหตุ สังเกตได้",
     "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Get-Out-of-My-Bugatti-2026-%E0%B8%A3%E0%B8%96%E0%B8%AB%E0%B8%A3%E0%B8%B9%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B9%80%E0%B8%AB%E0%B8%95%E0%B8%B8-%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%81%E0%B8%95%E0%B9%84%E0%B8%94%E0%B9%89-e1792092035963.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Get-Out-of-My-Bugatti-2026-%E0%B8%A3%E0%B8%96%E0%B8%AB%E0%B8%A3%E0%B8%B9%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B9%80%E0%B8%AB%E0%B8%95%E0%B8%B8-%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%81%E0%B8%95%E0%B9%84%E0%B8%94%E0%B9%89-e1792092035963.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/Get-Out-of-My-Bugatti-2026-%E0%B8%A3%E0%B8%96%E0%B8%AB%E0%B8%A3%E0%B8%B9%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B9%80%E0%B8%AB%E0%B8%95%E0%B8%B8-%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%81%E0%B8%95%E0%B9%84%E0%B8%94%E0%B9%89-e1792092035963.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/Get-Out-of-My-Bugatti-2026-%E0%B8%A3%E0%B8%96%E0%B8%AB%E0%B8%A3%E0%B8%B9%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B9%80%E0%B8%AB%E0%B8%95%E0%B8%B8-%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%81%E0%B8%95%E0%B9%84%E0%B8%94%E0%B9%89-e1792092035963.png",
     "videoUrl": "https://weplayhls.xyz/embed/RCn_mQCoQg-6I",
     "sourceType": "embed",
     "description": "เรื่องย่อ Get Out of My Bugatti (2026) รถหรูเป็นเหตุ สังเกตได้ เรื่องราวเริ่มต้น: ไรอัน คาร์เตอร์ มหาเศรษฐีผู้ก่อตั้งบริษัท",
@@ -17977,14 +17977,14 @@ window.movies = [
     ],
     "id": "24hdx-102836",
     "postId": "102836",
-    "originalUrl": "https://24-hdx.net/get-out-of-my-bugatti-2026/"
+    "originalUrl": "https://24-hdc.net/get-out-of-my-bugatti-2026/"
   },
   {
     "titleTh": "Doing Life (2026) ชั่วชีวิต",
     "titleEn": "Doing Life (2026) ชั่วชีวิต",
     "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Doing-Life-2026-%E0%B8%8A%E0%B8%B1%E0%B9%88%E0%B8%A7%E0%B8%8A%E0%B8%B5%E0%B8%A7%E0%B8%B4%E0%B8%95-e1792001874593.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Doing-Life-2026-%E0%B8%8A%E0%B8%B1%E0%B9%88%E0%B8%A7%E0%B8%8A%E0%B8%B5%E0%B8%A7%E0%B8%B4%E0%B8%95-e1792001874593.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/Doing-Life-2026-%E0%B8%8A%E0%B8%B1%E0%B9%88%E0%B8%A7%E0%B8%8A%E0%B8%B5%E0%B8%A7%E0%B8%B4%E0%B8%95-e1792001874593.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/Doing-Life-2026-%E0%B8%8A%E0%B8%B1%E0%B9%88%E0%B8%A7%E0%B8%8A%E0%B8%B5%E0%B8%A7%E0%B8%B4%E0%B8%95-e1792001874593.png",
     "videoUrl": "https://weplayhls.xyz/embed/X1D-m72j_sp6h",
     "sourceType": "embed",
     "description": "เรื่องย่อ Doing Life (2026) ชั่วชีวิต",
@@ -18010,14 +18010,14 @@ window.movies = [
     ],
     "id": "24hdx-102833",
     "postId": "102833",
-    "originalUrl": "https://24-hdx.net/doing-life-2026/"
+    "originalUrl": "https://24-hdc.net/doing-life-2026/"
   },
   {
     "titleTh": "ปาโศก Unang pasok (2026)",
     "titleEn": "ปาโศก Unang pasok (2026)",
     "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%9B%E0%B8%B2%E0%B9%82%E0%B8%A8%E0%B8%81-Unang-pasok-2026-e1792001696120.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%9B%E0%B8%B2%E0%B9%82%E0%B8%A8%E0%B8%81-Unang-pasok-2026-e1792001696120.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/%E0%B8%9B%E0%B8%B2%E0%B9%82%E0%B8%A8%E0%B8%81-Unang-pasok-2026-e1792001696120.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/%E0%B8%9B%E0%B8%B2%E0%B9%82%E0%B8%A8%E0%B8%81-Unang-pasok-2026-e1792001696120.png",
     "videoUrl": "https://weplayhls.xyz/embed/jofM-EC_AaVDh",
     "sourceType": "embed",
     "description": "เรื่องย่อ ปาโศก Unang pasok คิม ยาชิ และ มายูมิ เดอ เวรา สร้างเคมีที่เข้ากันอย่างลงตัวบนหน้าจอ พร้อมเผยประสบการณ์เปิดตัวสุดเร่าร้อนจากภาพยนตร์ VMX",
@@ -18043,14 +18043,14 @@ window.movies = [
     ],
     "id": "24hdx-102835",
     "postId": "102835",
-    "originalUrl": "https://24-hdx.net/unang-pasok-2026/"
+    "originalUrl": "https://24-hdc.net/unang-pasok-2026/"
   },
   {
     "titleTh": "เดอะ อิน คัมเมอร์ The Incomer (2026)",
     "titleEn": "เดอะ อิน คัมเมอร์ The Incomer (2026)",
     "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%AD%E0%B8%B4%E0%B8%99-%E0%B8%84%E0%B8%B1%E0%B8%A1%E0%B9%80%E0%B8%A1%E0%B8%AD%E0%B8%A3%E0%B9%8C-The-Incomer-2026-e1792001404212.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%AD%E0%B8%B4%E0%B8%99-%E0%B8%84%E0%B8%B1%E0%B8%A1%E0%B9%80%E0%B8%A1%E0%B8%AD%E0%B8%A3%E0%B9%8C-The-Incomer-2026-e1792001404212.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%AD%E0%B8%B4%E0%B8%99-%E0%B8%84%E0%B8%B1%E0%B8%A1%E0%B9%80%E0%B8%A1%E0%B8%AD%E0%B8%A3%E0%B9%8C-The-Incomer-2026-e1792001404212.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%AD%E0%B8%B4%E0%B8%99-%E0%B8%84%E0%B8%B1%E0%B8%A1%E0%B9%80%E0%B8%A1%E0%B8%AD%E0%B8%A3%E0%B9%8C-The-Incomer-2026-e1792001404212.png",
     "videoUrl": "https://weplayhls.xyz/embed/o_X7x-7JecgM3",
     "sourceType": "embed",
     "description": "เรื่องย่อ เดอะ อิน คัมเมอร์ The Incomer (2026) บนเกาะห่างไกลแห่งหนึ่งในสกอตแลนด์ สองพี่น้อง อิสลาและแซนดี้",
@@ -18076,14 +18076,14 @@ window.movies = [
     ],
     "id": "24hdx-102834",
     "postId": "102834",
-    "originalUrl": "https://24-hdx.net/the-incomer-2026/"
+    "originalUrl": "https://24-hdc.net/the-incomer-2026/"
   },
   {
     "titleTh": "เลดี้ กาก้า เมย์เฮม เรเควียม Lady Gaga MAYHEM Requiem 2026",
     "titleEn": "เลดี้ กาก้า เมย์เฮม เรเควียม Lady Gaga MAYHEM Requiem 2026",
     "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%A5%E0%B8%94%E0%B8%B5%E0%B9%89-%E0%B8%81%E0%B8%B2%E0%B8%81%E0%B9%89%E0%B8%B2-%E0%B9%80%E0%B8%A1%E0%B8%A2%E0%B9%8C%E0%B9%80%E0%B8%AE%E0%B8%A1-%E0%B9%80%E0%B8%A3%E0%B9%80%E0%B8%84%E0%B8%A7%E0%B8%B5%E0%B8%A2%E0%B8%A1-Lady-Gaga-MAYHEM-Requiem-2026-e1791920984339.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%A5%E0%B8%94%E0%B8%B5%E0%B9%89-%E0%B8%81%E0%B8%B2%E0%B8%81%E0%B9%89%E0%B8%B2-%E0%B9%80%E0%B8%A1%E0%B8%A2%E0%B9%8C%E0%B9%80%E0%B8%AE%E0%B8%A1-%E0%B9%80%E0%B8%A3%E0%B9%80%E0%B8%84%E0%B8%A7%E0%B8%B5%E0%B8%A2%E0%B8%A1-Lady-Gaga-MAYHEM-Requiem-2026-e1791920984339.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%A5%E0%B8%94%E0%B8%B5%E0%B9%89-%E0%B8%81%E0%B8%B2%E0%B8%81%E0%B9%89%E0%B8%B2-%E0%B9%80%E0%B8%A1%E0%B8%A2%E0%B9%8C%E0%B9%80%E0%B8%AE%E0%B8%A1-%E0%B9%80%E0%B8%A3%E0%B9%80%E0%B8%84%E0%B8%A7%E0%B8%B5%E0%B8%A2%E0%B8%A1-Lady-Gaga-MAYHEM-Requiem-2026-e1791920984339.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/%E0%B9%80%E0%B8%A5%E0%B8%94%E0%B8%B5%E0%B9%89-%E0%B8%81%E0%B8%B2%E0%B8%81%E0%B9%89%E0%B8%B2-%E0%B9%80%E0%B8%A1%E0%B8%A2%E0%B9%8C%E0%B9%80%E0%B8%AE%E0%B8%A1-%E0%B9%80%E0%B8%A3%E0%B9%80%E0%B8%84%E0%B8%A7%E0%B8%B5%E0%B8%A2%E0%B8%A1-Lady-Gaga-MAYHEM-Requiem-2026-e1791920984339.png",
     "videoUrl": "https://weplayhls.xyz/embed/fBtn_H-d2ITti",
     "sourceType": "embed",
     "description": "เรื่องย่อ เลดี้ กาก้า เมย์เฮม เรเควียม Lady Gaga MAYHEM Requiem โรงละครโอเปร่าสำหรับทัวร์ MAYHEM Ball ของ Lady Gaga พังทลายลงจนเหลือซาก",
@@ -18109,14 +18109,14 @@ window.movies = [
     ],
     "id": "24hdx-102748",
     "postId": "102748",
-    "originalUrl": "https://24-hdx.net/lady-gaga-mayhem-requiem-2026/"
+    "originalUrl": "https://24-hdc.net/lady-gaga-mayhem-requiem-2026/"
   },
   {
     "titleTh": "ทองคำแห่งบ้านของเรา Maa Inti Bangaram (2026)",
     "titleEn": "ทองคำแห่งบ้านของเรา Maa Inti Bangaram (2026)",
     "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%97%E0%B8%AD%E0%B8%87%E0%B8%84%E0%B8%B3%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B2-Maa-Inti-Bangaram-2026-e1791920953293.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%97%E0%B8%AD%E0%B8%87%E0%B8%84%E0%B8%B3%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B2-Maa-Inti-Bangaram-2026-e1791920953293.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/%E0%B8%97%E0%B8%AD%E0%B8%87%E0%B8%84%E0%B8%B3%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B2-Maa-Inti-Bangaram-2026-e1791920953293.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/%E0%B8%97%E0%B8%AD%E0%B8%87%E0%B8%84%E0%B8%B3%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B2-Maa-Inti-Bangaram-2026-e1791920953293.png",
     "videoUrl": "https://weplayhls.xyz/embed/LIrHunkj-q_zG",
     "sourceType": "embed",
     "description": "เรื่องย่อ ทองคำแห่งบ้านของเรา Maa Inti Bangaram สวาร์นาและดร.อนิรุธกลับไปยังหมู่บ้านของครอบครัวเขา",
@@ -18142,14 +18142,14 @@ window.movies = [
     ],
     "id": "24hdx-102530",
     "postId": "102530",
-    "originalUrl": "https://24-hdx.net/maa-inti-bangaram-2026/"
+    "originalUrl": "https://24-hdc.net/maa-inti-bangaram-2026/"
   },
   {
     "titleTh": "แบลค บ็อกซ์ Black Box (2026)",
     "titleEn": "แบลค บ็อกซ์ Black Box (2026)",
     "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%81%E0%B8%9A%E0%B8%A5%E0%B8%84-%E0%B8%9A%E0%B9%87%E0%B8%AD%E0%B8%81%E0%B8%8B%E0%B9%8C-Black-Box-2026-e1791920924512.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B9%81%E0%B8%9A%E0%B8%A5%E0%B8%84-%E0%B8%9A%E0%B9%87%E0%B8%AD%E0%B8%81%E0%B8%8B%E0%B9%8C-Black-Box-2026-e1791920924512.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/%E0%B9%81%E0%B8%9A%E0%B8%A5%E0%B8%84-%E0%B8%9A%E0%B9%87%E0%B8%AD%E0%B8%81%E0%B8%8B%E0%B9%8C-Black-Box-2026-e1791920924512.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/%E0%B9%81%E0%B8%9A%E0%B8%A5%E0%B8%84-%E0%B8%9A%E0%B9%87%E0%B8%AD%E0%B8%81%E0%B8%8B%E0%B9%8C-Black-Box-2026-e1791920924512.png",
     "videoUrl": "https://weplayhls.xyz/embed/wi-IU_YVdQuUw",
     "sourceType": "embed",
     "description": "เรื่องย่อ แบลค บ็อกซ์ Black Box เที่ยวบิน Vero Airlines หมายเลข 298 จากนิวออร์ลีนส์ไปยังซีแอตเติล กลายเป็นจุดศูนย์กลางของปริศนาเหนือธรรมชาติสุดสะพรึงกลัว",
@@ -18175,14 +18175,14 @@ window.movies = [
     ],
     "id": "24hdx-102522",
     "postId": "102522",
-    "originalUrl": "https://24-hdx.net/black-box-2026/"
+    "originalUrl": "https://24-hdc.net/black-box-2026/"
   },
   {
     "titleTh": "ภัยคุกคามจากภายนอก The Outer Threat (2026)",
     "titleEn": "ภัยคุกคามจากภายนอก The Outer Threat (2026)",
     "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%A0%E0%B8%B1%E0%B8%A2%E0%B8%84%E0%B8%B8%E0%B8%81%E0%B8%84%E0%B8%B2%E0%B8%A1%E0%B8%88%E0%B8%B2%E0%B8%81%E0%B8%A0%E0%B8%B2%E0%B8%A2%E0%B8%99%E0%B8%AD%E0%B8%81-The-Outer-Threat-2026-e1791920897326.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%A0%E0%B8%B1%E0%B8%A2%E0%B8%84%E0%B8%B8%E0%B8%81%E0%B8%84%E0%B8%B2%E0%B8%A1%E0%B8%88%E0%B8%B2%E0%B8%81%E0%B8%A0%E0%B8%B2%E0%B8%A2%E0%B8%99%E0%B8%AD%E0%B8%81-The-Outer-Threat-2026-e1791920897326.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/%E0%B8%A0%E0%B8%B1%E0%B8%A2%E0%B8%84%E0%B8%B8%E0%B8%81%E0%B8%84%E0%B8%B2%E0%B8%A1%E0%B8%88%E0%B8%B2%E0%B8%81%E0%B8%A0%E0%B8%B2%E0%B8%A2%E0%B8%99%E0%B8%AD%E0%B8%81-The-Outer-Threat-2026-e1791920897326.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/%E0%B8%A0%E0%B8%B1%E0%B8%A2%E0%B8%84%E0%B8%B8%E0%B8%81%E0%B8%84%E0%B8%B2%E0%B8%A1%E0%B8%88%E0%B8%B2%E0%B8%81%E0%B8%A0%E0%B8%B2%E0%B8%A2%E0%B8%99%E0%B8%AD%E0%B8%81-The-Outer-Threat-2026-e1791920897326.png",
     "videoUrl": "https://weplayhls.xyz/embed/h-C_LjykdD3ao",
     "sourceType": "embed",
     "description": "เรื่องย่อ ภัยคุกคามจากภายนอก The Outer Threat การค้นพบสิ่งมีชีวิตต่างดาวของนักฟิสิกส์ดาราศาสตร์ทำให้เขาและครอบครัวต้องหนีออกจากบ้าน",
@@ -18208,14 +18208,14 @@ window.movies = [
     ],
     "id": "24hdx-102523",
     "postId": "102523",
-    "originalUrl": "https://24-hdx.net/the-outer-threat/"
+    "originalUrl": "https://24-hdc.net/the-outer-threat/"
   },
   {
     "titleTh": "My Best Friend, His Girlfriend and Me เพื่อนรัก แฟนเพื่อน และตัวผม (2026)",
     "titleEn": "My Best Friend, His Girlfriend and Me เพื่อนรัก แฟนเพื่อน และตัวผม (2026)",
     "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/My-Best-Friend-His-Girlfriend-and-Me-%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%A3%E0%B8%B1%E0%B8%81-%E0%B9%81%E0%B8%9F%E0%B8%99%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99-%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B8%9C%E0%B8%A1-2026-e1791920867782.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/My-Best-Friend-His-Girlfriend-and-Me-%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%A3%E0%B8%B1%E0%B8%81-%E0%B9%81%E0%B8%9F%E0%B8%99%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99-%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B8%9C%E0%B8%A1-2026-e1791920867782.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/My-Best-Friend-His-Girlfriend-and-Me-%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%A3%E0%B8%B1%E0%B8%81-%E0%B9%81%E0%B8%9F%E0%B8%99%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99-%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B8%9C%E0%B8%A1-2026-e1791920867782.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/My-Best-Friend-His-Girlfriend-and-Me-%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%A3%E0%B8%B1%E0%B8%81-%E0%B9%81%E0%B8%9F%E0%B8%99%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99-%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B8%9C%E0%B8%A1-2026-e1791920867782.png",
     "videoUrl": "https://weplayhls.xyz/embed/j-M2pe5l_vjF5",
     "sourceType": "embed",
     "description": "เรื่องย่อ My Best Friend, His Girlfriend and Me เพื่อนรัก แฟนเพื่อน และตัวผม โอลลี่เชื่อว่าแมทเซ่ เพื่อนสนิทของเขาถูกแฟนสาวคนใหม่ล้างสมอง",
@@ -18241,14 +18241,14 @@ window.movies = [
     ],
     "id": "24hdx-102548",
     "postId": "102548",
-    "originalUrl": "https://24-hdx.net/my-best-friend-his-girlfriend-and-me/"
+    "originalUrl": "https://24-hdc.net/my-best-friend-his-girlfriend-and-me/"
   },
   {
     "titleTh": "Below 2026 มันซ่อนอยู่ใต้น้ำลึก",
     "titleEn": "Below 2026 มันซ่อนอยู่ใต้น้ำลึก",
     "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Below-2026-%E0%B8%A1%E0%B8%B1%E0%B8%99%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%AD%E0%B8%A2%E0%B8%B9%E0%B9%88%E0%B9%83%E0%B8%95%E0%B9%89%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%A5%E0%B8%B6%E0%B8%81-e1791920684608.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Below-2026-%E0%B8%A1%E0%B8%B1%E0%B8%99%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%AD%E0%B8%A2%E0%B8%B9%E0%B9%88%E0%B9%83%E0%B8%95%E0%B9%89%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%A5%E0%B8%B6%E0%B8%81-e1791920684608.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/Below-2026-%E0%B8%A1%E0%B8%B1%E0%B8%99%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%AD%E0%B8%A2%E0%B8%B9%E0%B9%88%E0%B9%83%E0%B8%95%E0%B9%89%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%A5%E0%B8%B6%E0%B8%81-e1791920684608.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/Below-2026-%E0%B8%A1%E0%B8%B1%E0%B8%99%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%AD%E0%B8%A2%E0%B8%B9%E0%B9%88%E0%B9%83%E0%B8%95%E0%B9%89%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%A5%E0%B8%B6%E0%B8%81-e1791920684608.png",
     "videoUrl": "https://weplayhls.xyz/embed/qp9-Mnz6_ME50",
     "sourceType": "embed",
     "description": "เรื่องย่อ Below 2026 มันซ่อนอยู่ใต้น้ำลึก เมื่อสัตว์ทะเลลึกลับคุกคามเมืองห่างไกล ชาวประมงต้องต่อสู้เพื่อปกป้องครอบครัว ชุมชน และวิถีชีวิตของเขา",
@@ -18274,7 +18274,7 @@ window.movies = [
     ],
     "id": "24hdx-102750",
     "postId": "102750",
-    "originalUrl": "https://24-hdx.net/below-2026/"
+    "originalUrl": "https://24-hdc.net/below-2026/"
   },
   {
     "titleTh": "Doctor X Mafia in White ด็อกเตอร์เอ็กซ์ (2026)",
@@ -18326,8 +18326,8 @@ window.movies = [
     "titleTh": "Mystery Arena กลเกมมรณะ (2026)",
     "titleEn": "Mystery Arena กลเกมมรณะ (2026)",
     "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Mystery-Arena-%E0%B8%81%E0%B8%A5%E0%B9%80%E0%B8%81%E0%B8%A1%E0%B8%A1%E0%B8%A3%E0%B8%93%E0%B8%B0-2026-e1791920448142.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Mystery-Arena-%E0%B8%81%E0%B8%A5%E0%B9%80%E0%B8%81%E0%B8%A1%E0%B8%A1%E0%B8%A3%E0%B8%93%E0%B8%B0-2026-e1791920448142.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/Mystery-Arena-%E0%B8%81%E0%B8%A5%E0%B9%80%E0%B8%81%E0%B8%A1%E0%B8%A1%E0%B8%A3%E0%B8%93%E0%B8%B0-2026-e1791920448142.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/Mystery-Arena-%E0%B8%81%E0%B8%A5%E0%B9%80%E0%B8%81%E0%B8%A1%E0%B8%A1%E0%B8%A3%E0%B8%93%E0%B8%B0-2026-e1791920448142.png",
     "videoUrl": "https://weplayhls.xyz/embed/tg5aV-Y4Bq_HL",
     "sourceType": "embed",
     "description": "เรื่องย่อ Mystery Arena กลเกมมรณะ พิธีกรรายการเกมโชว์เสนอเงินรางวัลหนึ่งหมื่นล้านเยนให้แก่ใครก็ตามที่สามารถไขปริศนาที่ยังไม่คลี่คลายได้",
@@ -18353,14 +18353,14 @@ window.movies = [
     ],
     "id": "24hdx-102551",
     "postId": "102551",
-    "originalUrl": "https://24-hdx.net/mystery-arena/"
+    "originalUrl": "https://24-hdc.net/mystery-arena/"
   },
   {
     "titleTh": "Nothing to Lose เมื่อไม่มีอะไรจะเสีย (2026)",
     "titleEn": "Nothing to Lose เมื่อไม่มีอะไรจะเสีย (2026)",
     "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Nothing-to-Lose-%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B8%A1%E0%B8%B5%E0%B8%AD%E0%B8%B0%E0%B9%84%E0%B8%A3%E0%B8%88%E0%B8%B0%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B8%A2-2026-e1791920267101.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Nothing-to-Lose-%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B8%A1%E0%B8%B5%E0%B8%AD%E0%B8%B0%E0%B9%84%E0%B8%A3%E0%B8%88%E0%B8%B0%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B8%A2-2026-e1791920267101.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/Nothing-to-Lose-%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B8%A1%E0%B8%B5%E0%B8%AD%E0%B8%B0%E0%B9%84%E0%B8%A3%E0%B8%88%E0%B8%B0%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B8%A2-2026-e1791920267101.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/Nothing-to-Lose-%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B8%A1%E0%B8%B5%E0%B8%AD%E0%B8%B0%E0%B9%84%E0%B8%A3%E0%B8%88%E0%B8%B0%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B8%A2-2026-e1791920267101.png",
     "videoUrl": "https://weplayhls.xyz/embed/XL_KuFVCG-2Yo",
     "sourceType": "embed",
     "description": "เรื่องย่อ Nothing to Lose เมื่อไม่มีอะไรจะเสีย จาดา คุณแม่ผู้ทุ่มเท",
@@ -18386,14 +18386,14 @@ window.movies = [
     ],
     "id": "24hdx-102554",
     "postId": "102554",
-    "originalUrl": "https://24-hdx.net/nothing-to-lose/"
+    "originalUrl": "https://24-hdc.net/nothing-to-lose/"
   },
   {
     "titleTh": "Desire ปรารถนาต้องห้าม (2026)",
     "titleEn": "Desire ปรารถนาต้องห้าม (2026)",
     "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Desire-%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%A3%E0%B8%96%E0%B8%99%E0%B8%B2%E0%B8%95%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%AB%E0%B9%89%E0%B8%B2%E0%B8%A1-2026-e1791919387373.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Desire-%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%A3%E0%B8%96%E0%B8%99%E0%B8%B2%E0%B8%95%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%AB%E0%B9%89%E0%B8%B2%E0%B8%A1-2026-e1791919387373.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/Desire-%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%A3%E0%B8%96%E0%B8%99%E0%B8%B2%E0%B8%95%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%AB%E0%B9%89%E0%B8%B2%E0%B8%A1-2026-e1791919387373.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/Desire-%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%A3%E0%B8%96%E0%B8%99%E0%B8%B2%E0%B8%95%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%AB%E0%B9%89%E0%B8%B2%E0%B8%A1-2026-e1791919387373.png",
     "videoUrl": "https://weplayhls.xyz/embed/z-hgsMPP_9RNp",
     "sourceType": "embed",
     "description": "เรื่องย่อ Desire ปรารถนาต้องห้าม หญิงที่แต่งงานแล้วตกหลุมรักโค้ชว่ายน้ำของลูกสาวและมีความสัมพันธ์ชู้สาว แต่ลูกสาวก็เริ่มรู้สึกชอบเขาเช่นกัน",
@@ -18419,14 +18419,14 @@ window.movies = [
     ],
     "id": "24hdx-102555",
     "postId": "102555",
-    "originalUrl": "https://24-hdx.net/desire-2026/"
+    "originalUrl": "https://24-hdc.net/desire-2026/"
   },
   {
     "titleTh": "อ้าง Siping (2026)",
     "titleEn": "อ้าง Siping (2026)",
     "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%AD%E0%B9%89%E0%B8%B2%E0%B8%87-Siping-2026-e1791919331754.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%AD%E0%B9%89%E0%B8%B2%E0%B8%87-Siping-2026-e1791919331754.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/%E0%B8%AD%E0%B9%89%E0%B8%B2%E0%B8%87-Siping-2026-e1791919331754.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/%E0%B8%AD%E0%B9%89%E0%B8%B2%E0%B8%87-Siping-2026-e1791919331754.png",
     "videoUrl": "https://weplayhls.xyz/embed/4JFE_4l9iv-B8",
     "sourceType": "embed",
     "description": "เรื่องย่อ Siping (2026) เรื่องราวสุดระทึกเกี่ยวกับหญิงสาวที่ถูกเดิมพันในเกมไพ่ที่มีเดิมพันสูง",
@@ -18452,14 +18452,14 @@ window.movies = [
     ],
     "id": "24hdx-102556",
     "postId": "102556",
-    "originalUrl": "https://24-hdx.net/siping-2026/"
+    "originalUrl": "https://24-hdc.net/siping-2026/"
   },
   {
     "titleTh": "The Monkey Goes West (1966) ไซอิ๋ว ตอน กำเนิดเห้งเจีย",
     "titleEn": "The Monkey Goes West (1966) ไซอิ๋ว ตอน กำเนิดเห้งเจีย",
     "year": 1966,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/The-Monkey-Goes-West-1966.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/The-Monkey-Goes-West-1966.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/12/The-Monkey-Goes-West-1966.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/12/The-Monkey-Goes-West-1966.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/9_6K-0QausLFj",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง The Monkey Goes West (1966) ไซอิ๋ว ตอน กำเนิดเห้งเจีย ปีที่ฉาย 1966 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -18485,7 +18485,7 @@ window.movies = [
     ],
     "id": "24hdtoday-138649",
     "postId": "138649",
-    "originalUrl": "https://www.24hd.today/the-monkey-goes-west-1966"
+    "originalUrl": "https://www.24hd.fun/the-monkey-goes-west-1966"
   },
   {
     "titleTh": "Head 2 Head (2025) ไหนใครว่าพวกมันไม่ถูกกัน",
@@ -18596,8 +18596,8 @@ window.movies = [
     "titleTh": "The Mentalist Season 7 (2014) เจาะจิตผ่าปริศนา ซีซั่น 7",
     "titleEn": "The Mentalist Season 7 (2014) เจาะจิตผ่าปริศนา ซีซั่น 7 EP.1-13",
     "year": 2014,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/The-Mentalist-Season-7-2014.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/The-Mentalist-Season-7-2014.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/12/The-Mentalist-Season-7-2014.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/12/The-Mentalist-Season-7-2014.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/HFLfEDk-Cc_Ez",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง The Mentalist Season 7 (2014) เจาะจิตผ่าปริศนา ซีซั่น 7 EP.1-13 ปีที่ฉาย 2014 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -18623,14 +18623,14 @@ window.movies = [
     ],
     "id": "24hdtoday-138460",
     "postId": "138460",
-    "originalUrl": "https://www.24hd.today/the-mentalist-season-7-2014"
+    "originalUrl": "https://www.24hd.fun/the-mentalist-season-7-2014"
   },
   {
     "titleTh": "The Mentalist Season 6 (2013) เจาะจิตผ่าปริศนา ซีซั่น 6",
     "titleEn": "The Mentalist Season 6 (2013) เจาะจิตผ่าปริศนา ซีซั่น 6 EP.1-22",
     "year": 2013,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/The-Mentalist-Season-6-2013.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/The-Mentalist-Season-6-2013.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/12/The-Mentalist-Season-6-2013.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/12/The-Mentalist-Season-6-2013.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/K-BAOR_3Cxr8M",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง The Mentalist Season 6 (2013) เจาะจิตผ่าปริศนา ซีซั่น 6 EP.1-22 ปีที่ฉาย 2013 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -18656,14 +18656,14 @@ window.movies = [
     ],
     "id": "24hdtoday-138457",
     "postId": "138457",
-    "originalUrl": "https://www.24hd.today/the-mentalist-season-6-2013"
+    "originalUrl": "https://www.24hd.fun/the-mentalist-season-6-2013"
   },
   {
     "titleTh": "The Mentalist Season 5 (2012) เจาะจิตผ่าปริศนา ซีซั่น 5",
     "titleEn": "The Mentalist Season 5 (2012) เจาะจิตผ่าปริศนา ซีซั่น 5 EP.1-22",
     "year": 2012,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/The-Mentalist-Season-5-2012.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/The-Mentalist-Season-5-2012.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/12/The-Mentalist-Season-5-2012.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/12/The-Mentalist-Season-5-2012.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/Z-F4PrgWV_meE",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง The Mentalist Season 5 (2012) เจาะจิตผ่าปริศนา ซีซั่น 5 EP.1-22 ปีที่ฉาย 2012 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -18689,14 +18689,14 @@ window.movies = [
     ],
     "id": "24hdtoday-138350",
     "postId": "138350",
-    "originalUrl": "https://www.24hd.today/the-mentalist-season-5-2012"
+    "originalUrl": "https://www.24hd.fun/the-mentalist-season-5-2012"
   },
   {
     "titleTh": "Outlander Blood Of My Blood Season 2 (2026)",
     "titleEn": "Outlander Blood Of My Blood Season 2 (2026) EP.1-10",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/Outlander-Blood-of-My-Blood-Season-2-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/Outlander-Blood-of-My-Blood-Season-2-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/12/Outlander-Blood-of-My-Blood-Season-2-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/12/Outlander-Blood-of-My-Blood-Season-2-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/a_E5p-m64Bk78",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Outlander Blood of My Blood Season 2 (2026) EP.1-10 ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -18722,14 +18722,14 @@ window.movies = [
     ],
     "id": "24hdtoday-138271",
     "postId": "138271",
-    "originalUrl": "https://www.24hd.today/outlander-blood-of-my-blood-season-2-2026"
+    "originalUrl": "https://www.24hd.fun/outlander-blood-of-my-blood-season-2-2026"
   },
   {
     "titleTh": "World War 2 Behind Enemy Lines (2026) สงครามโลกครั้งที่ 2 หลังแนวข้าศึก",
     "titleEn": "World War 2 Behind Enemy Lines (2026) สงครามโลกครั้งที่ 2 หลังแนวข้าศึก EP.1-4",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/World-War-2-Behind-Enemy-Lines-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/World-War-2-Behind-Enemy-Lines-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/12/World-War-2-Behind-Enemy-Lines-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/12/World-War-2-Behind-Enemy-Lines-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/z_ldsYIavE-bf",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง World War 2 Behind Enemy Lines (2026) สงครามโลกครั้งที่ 2 หลังแนวข้าศึก EP.1-4 ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -18755,14 +18755,14 @@ window.movies = [
     ],
     "id": "24hdtoday-138270",
     "postId": "138270",
-    "originalUrl": "https://www.24hd.today/world-war-2-behind-enemy-lines-2026"
+    "originalUrl": "https://www.24hd.fun/world-war-2-behind-enemy-lines-2026"
   },
   {
     "titleTh": "The Mentalist Season 4 (2011) เจาะจิตผ่าปริศนา ซีซั่น 4",
     "titleEn": "The Mentalist Season 4 (2011) เจาะจิตผ่าปริศนา ซีซั่น 4 EP.1-24",
     "year": 2011,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/The-Mentalist-Season-4-2011.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/The-Mentalist-Season-4-2011.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/12/The-Mentalist-Season-4-2011.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/12/The-Mentalist-Season-4-2011.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/w3_1wWzPLt-ZI",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง The Mentalist Season 4 (2011) เจาะจิตผ่าปริศนา ซีซั่น 4 EP.1-24 ปีที่ฉาย 2011 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -18788,14 +18788,14 @@ window.movies = [
     ],
     "id": "24hdtoday-138265",
     "postId": "138265",
-    "originalUrl": "https://www.24hd.today/the-mentalist-season-4-2011"
+    "originalUrl": "https://www.24hd.fun/the-mentalist-season-4-2011"
   },
   {
     "titleTh": "The Red Line (2026) เส้นตาย สายลวง",
     "titleEn": "The Red Line (2026) เส้นตาย สายลวง",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/03/The-Red-Line-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/03/The-Red-Line-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/03/The-Red-Line-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/03/The-Red-Line-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/me4_Vu-xbxvNj",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง The Red Line (2026) เส้นตาย สายลวง ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -18820,14 +18820,14 @@ window.movies = [
     ],
     "id": "24hdtoday-123118",
     "postId": "123118",
-    "originalUrl": "https://www.24hd.today/the-red-line-2026"
+    "originalUrl": "https://www.24hd.fun/the-red-line-2026"
   },
   {
     "titleTh": "My Boo 2 (2025) อนงค์ สอง..สามสี่ชาติ",
     "titleEn": "My Boo 2 (2025) อนงค์ สอง..สามสี่ชาติ",
     "year": 2025,
-    "poster": "https://www.24hd.today/wp-content/uploads/2025/10/My-Boo-2-2025.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2025/10/My-Boo-2-2025.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2025/10/My-Boo-2-2025.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2025/10/My-Boo-2-2025.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/M_UGVmTy6-zOs",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง My Boo 2 (2025) อนงค์ สอง..สามสี่ชาติ ปีที่ฉาย 2025 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -18852,14 +18852,14 @@ window.movies = [
     ],
     "id": "24hdtoday-119593",
     "postId": "119593",
-    "originalUrl": "https://www.24hd.today/my-boo-2-2025"
+    "originalUrl": "https://www.24hd.fun/my-boo-2-2025"
   },
   {
     "titleTh": "Death Whisperer 3 (2025) ธี่หยด 3",
     "titleEn": "Death Whisperer 3 (2025) ธี่หยด 3",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2025/10/Death-Whisperer-3-2025-%E0%B8%98%E0%B8%B5%E0%B9%88%E0%B8%AB%E0%B8%A2%E0%B8%94-3.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2025/10/Death-Whisperer-3-2025-%E0%B8%98%E0%B8%B5%E0%B9%88%E0%B8%AB%E0%B8%A2%E0%B8%94-3.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2025/10/Death-Whisperer-3-2025-%E0%B8%98%E0%B8%B5%E0%B9%88%E0%B8%AB%E0%B8%A2%E0%B8%94-3.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2025/10/Death-Whisperer-3-2025-%E0%B8%98%E0%B8%B5%E0%B9%88%E0%B8%AB%E0%B8%A2%E0%B8%94-3.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=abd82a71ec04762c078c4432&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ Death Whisperer 3 (2025) ธี่หยด 3 (2026) พากย์ไทย ยอดนิยม เต็มเรื่อง HD",
@@ -18878,7 +18878,7 @@ window.movies = [
     ],
     "id": "24hdx-36746",
     "postId": "36746",
-    "originalUrl": "https://www.24-hda.com/death-whisperer-%e0%b8%a0%e0%b8%b2%e0%b8%84-3/",
+    "originalUrl": "https://www.24-hdr.com/death-whisperer-%e0%b8%a0%e0%b8%b2%e0%b8%84-3/",
     "languages": [
       "Thai (พากย์ไทย)"
     ]
@@ -18887,8 +18887,8 @@ window.movies = [
     "titleTh": "The Disciple A Wu Tang Fable (2026) สาวก เรื่องราวของวู แทงแคลน",
     "titleEn": "The Disciple A Wu-Tang Fable (2026) สาวก เรื่องราวของวู-แทงแคลน",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/10/The-Disciple-A-Wu-Tang-Fable-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/10/The-Disciple-A-Wu-Tang-Fable-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/10/The-Disciple-A-Wu-Tang-Fable-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/10/The-Disciple-A-Wu-Tang-Fable-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/d_NMMbNU-5C93",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง The Disciple A Wu-Tang Fable (2026) สาวก เรื่องราวของวู-แทงแคลน ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -18913,14 +18913,14 @@ window.movies = [
     ],
     "id": "24hdtoday-135883",
     "postId": "135883",
-    "originalUrl": "https://www.24hd.today/the-disciple-a-wu-tang-fable-2026"
+    "originalUrl": "https://www.24hd.fun/the-disciple-a-wu-tang-fable-2026"
   },
   {
     "titleTh": "Der Tiger (2025) รถถังเจ้าพยัคฆ์",
     "titleEn": "Der Tiger (2025) รถถังเจ้าพยัคฆ์",
     "year": 2025,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/Der-Tiger-2025.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/Der-Tiger-2025.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/11/Der-Tiger-2025.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/11/Der-Tiger-2025.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/CY-wU25U2_9m8",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Der Tiger (2025) รถถังเจ้าพยัคฆ์ ปีที่ฉาย 2025 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -18945,14 +18945,14 @@ window.movies = [
     ],
     "id": "24hdtoday-137628",
     "postId": "137628",
-    "originalUrl": "https://www.24hd.today/der-tiger-2025"
+    "originalUrl": "https://www.24hd.fun/der-tiger-2025"
   },
   {
     "titleTh": "Midnight Sun (2006) 24 ชม. ขอรักเธอทุกวัน",
     "titleEn": "Midnight Sun (2006) 24 ชม. ขอรักเธอทุกวัน",
     "year": 2006,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/Midnight-Sun-2006.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/Midnight-Sun-2006.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/11/Midnight-Sun-2006.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/11/Midnight-Sun-2006.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/J_hy7dvy-p7i1",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Midnight Sun (2006) 24 ชม. ขอรักเธอทุกวัน ปีที่ฉาย 2006 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -18977,7 +18977,7 @@ window.movies = [
     ],
     "id": "24hdtoday-137294",
     "postId": "137294",
-    "originalUrl": "https://www.24hd.today/midnight-sun-2006"
+    "originalUrl": "https://www.24hd.fun/midnight-sun-2006"
   },
   {
     "titleTh": "คมดาบพลิกแผ่นดิน Sword & Silence (2026)",
@@ -19080,8 +19080,8 @@ window.movies = [
     "titleTh": "The Mentalist Season 3 (2010) เจาะจิตผ่าปริศนา ซีซั่น 3",
     "titleEn": "The Mentalist Season 3 (2010) เจาะจิตผ่าปริศนา ซีซั่น 3 EP.1-24",
     "year": 2010,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/The-Mentalist-Season-3-2010.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/The-Mentalist-Season-3-2010.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/12/The-Mentalist-Season-3-2010.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/12/The-Mentalist-Season-3-2010.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/qJzS_T-KXnbLu",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง The Mentalist Season 3 (2010) เจาะจิตผ่าปริศนา ซีซั่น 3 EP.1-24 ปีที่ฉาย 2010 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -19107,14 +19107,14 @@ window.movies = [
     ],
     "id": "24hdtoday-138186",
     "postId": "138186",
-    "originalUrl": "https://www.24hd.today/the-mentalist-season-3-2010"
+    "originalUrl": "https://www.24hd.fun/the-mentalist-season-3-2010"
   },
   {
     "titleTh": "Fool In Love (2026) คนโง่รักเข(ล)า",
     "titleEn": "Fool In Love (2026) คนโง่รักเข(ล)า EP.1-20",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/10/Fool-in-Love-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/10/Fool-in-Love-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/10/Fool-in-Love-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/10/Fool-in-Love-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/UfQ-c68E_Qqbb",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Fool in Love (2026) คนโง่รักเข(ล)า EP.1-20 ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -19140,7 +19140,7 @@ window.movies = [
     ],
     "id": "24hdtoday-135261",
     "postId": "135261",
-    "originalUrl": "https://www.24hd.today/fool-in-love-2026"
+    "originalUrl": "https://www.24hd.fun/fool-in-love-2026"
   },
   {
     "titleTh": "Lovers of the Red Sky รอยรักลิขิตเลือด",
@@ -19255,8 +19255,8 @@ window.movies = [
     "titleTh": "She Said เสียงเงียบของเธอ (2022)",
     "titleEn": "She Said เสียงเงียบของเธอ (2022)",
     "year": 2022,
-    "poster": "https://24-hdx.net/wp-content/uploads/2023/04/unnamed-1.jpeg",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2023/04/unnamed-1.jpeg",
+    "poster": "https://24-hdc.net/wp-content/uploads/2023/04/unnamed-1.jpeg",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2023/04/unnamed-1.jpeg",
     "videoUrl": "https://weplayhls.xyz/embed/u6l02hjz7r/",
     "sourceType": "embed",
     "description": "ดูหนัง She Said เสียงเงียบของเธอ (2022) พากย์ไทย เต็มเรื่อง เรื่องย่อ : ผู้ได้รับการเสนอชื่อเข้าชิงรางวัล Academy Award® สองครั้ง แครี่ย์ มัลลิแกน และโซอี้",
@@ -19282,14 +19282,14 @@ window.movies = [
     ],
     "id": "24hdx-51266",
     "postId": "51266",
-    "originalUrl": "https://24-hdx.net/she-said-2022/"
+    "originalUrl": "https://24-hdc.net/she-said-2022/"
   },
   {
     "titleTh": "Monster Hunter มอนสเตอร์ ฮันเตอร์ (ล่าแย้) 2020",
     "titleEn": "Monster Hunter มอนสเตอร์ ฮันเตอร์ (ล่าแย้) 2020",
     "year": 2020,
-    "poster": "https://24-hdx.net/wp-content/uploads/2023/04/e10870d33c97cc018e3ec578e9b03846.webp",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2023/04/e10870d33c97cc018e3ec578e9b03846.webp",
+    "poster": "https://24-hdc.net/wp-content/uploads/2023/04/e10870d33c97cc018e3ec578e9b03846.webp",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2023/04/e10870d33c97cc018e3ec578e9b03846.webp",
     "videoUrl": "https://weplayhls.xyz/embed/i5gnkc6nxv/",
     "sourceType": "embed",
     "description": "เรื่องย่อ",
@@ -19315,14 +19315,14 @@ window.movies = [
     ],
     "id": "24hdx-21927",
     "postId": "21927",
-    "originalUrl": "https://24-hdx.net/monster-hunter-2020/"
+    "originalUrl": "https://24-hdc.net/monster-hunter-2020/"
   },
   {
     "titleTh": "เดอะ ลาส ไลค์ The Last Rite (2021)",
     "titleEn": "เดอะ ลาส ไลค์ The Last Rite (2021)",
     "year": 2021,
-    "poster": "https://24-hdx.net/wp-content/uploads/2023/04/movieposter_en.jpeg",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2023/04/movieposter_en.jpeg",
+    "poster": "https://24-hdc.net/wp-content/uploads/2023/04/movieposter_en.jpeg",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2023/04/movieposter_en.jpeg",
     "videoUrl": "https://weplayhls.xyz/embed/kM1cWUIH6Vzhn80/",
     "sourceType": "embed",
     "description": "เรื่องย่อ The Last Rite 2021",
@@ -19348,14 +19348,14 @@ window.movies = [
     ],
     "id": "24hdx-22403",
     "postId": "22403",
-    "originalUrl": "https://24-hdx.net/the-last-rite-2021/"
+    "originalUrl": "https://24-hdc.net/the-last-rite-2021/"
   },
   {
     "titleTh": "หนีตาย โมกาดิชู 2021 Escape from Mogadishu 2021",
     "titleEn": "หนีตาย โมกาดิชู 2021 Escape from Mogadishu 2021",
     "year": 2021,
-    "poster": "https://24-hdx.net/wp-content/uploads/2023/04/thumb_3232.jpeg",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2023/04/thumb_3232.jpeg",
+    "poster": "https://24-hdc.net/wp-content/uploads/2023/04/thumb_3232.jpeg",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2023/04/thumb_3232.jpeg",
     "videoUrl": "https://weplayhls.xyz/embed/fPkOVgFch0sQIeX/",
     "sourceType": "embed",
     "description": "เรื่องย่อ หนีตาย โมกาดิชู",
@@ -19381,14 +19381,14 @@ window.movies = [
     ],
     "id": "24hdx-22402",
     "postId": "22402",
-    "originalUrl": "https://24-hdx.net/escape-from-mogadishu2021/"
+    "originalUrl": "https://24-hdc.net/escape-from-mogadishu2021/"
   },
   {
     "titleTh": "ซูเปอร์ฮู ฮีโร่ ฮีรั่ว Super who.? 2021",
     "titleEn": "ซูเปอร์ฮู ฮีโร่ ฮีรั่ว Super who.? 2021",
     "year": 2021,
-    "poster": "https://24-hdx.net/wp-content/uploads/2023/04/Superwho-2021-%E0%B8%8B%E0%B8%B9%E0%B9%80%E0%B8%9B%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%AE%E0%B8%B9-%E0%B8%AE%E0%B8%B5%E0%B9%82%E0%B8%A3%E0%B9%88-%E0%B8%AE%E0%B8%B5%E0%B8%A3%E0%B8%B1%E0%B9%88%E0%B8%A7.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2023/04/Superwho-2021-%E0%B8%8B%E0%B8%B9%E0%B9%80%E0%B8%9B%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%AE%E0%B8%B9-%E0%B8%AE%E0%B8%B5%E0%B9%82%E0%B8%A3%E0%B9%88-%E0%B8%AE%E0%B8%B5%E0%B8%A3%E0%B8%B1%E0%B9%88%E0%B8%A7.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2023/04/Superwho-2021-%E0%B8%8B%E0%B8%B9%E0%B9%80%E0%B8%9B%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%AE%E0%B8%B9-%E0%B8%AE%E0%B8%B5%E0%B9%82%E0%B8%A3%E0%B9%88-%E0%B8%AE%E0%B8%B5%E0%B8%A3%E0%B8%B1%E0%B9%88%E0%B8%A7.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2023/04/Superwho-2021-%E0%B8%8B%E0%B8%B9%E0%B9%80%E0%B8%9B%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%AE%E0%B8%B9-%E0%B8%AE%E0%B8%B5%E0%B9%82%E0%B8%A3%E0%B9%88-%E0%B8%AE%E0%B8%B5%E0%B8%A3%E0%B8%B1%E0%B9%88%E0%B8%A7.png",
     "videoUrl": "https://weplayhls.xyz/embed/a23m2ysq2v/",
     "sourceType": "embed",
     "description": "เรื่องย่อ เรื่องย่อ : ซูเปอร์ฮู ฮีโร่ ฮีรั่ว Super who  2021 เรื่องราวของ &quot;เซดริก&quot; ดาราตัวประกอบต๊อกต๋อย ที่จับพลัดจับพลูได้รับบทนำ &quot;ยอดมนุษย์ค้างคืน&quot;",
@@ -19414,14 +19414,14 @@ window.movies = [
     ],
     "id": "24hdx-28864",
     "postId": "28864",
-    "originalUrl": "https://24-hdx.net/super-who-2021/"
+    "originalUrl": "https://24-hdc.net/super-who-2021/"
   },
   {
     "titleTh": "หวีดสุดขีด scream (2022)",
     "titleEn": "หวีดสุดขีด scream (2022)",
     "year": 2022,
-    "poster": "https://24-hdx.net/wp-content/uploads/2023/04/download-29-1.jpg",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2023/04/download-29-1.jpg",
+    "poster": "https://24-hdc.net/wp-content/uploads/2023/04/download-29-1.jpg",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2023/04/download-29-1.jpg",
     "videoUrl": "https://weplayhls.xyz/embed/h8rzckdxae/",
     "sourceType": "embed",
     "description": "เรื่องย่อ หวีดสุดขีด(2022)",
@@ -19447,14 +19447,14 @@ window.movies = [
     ],
     "id": "24hdx-69099",
     "postId": "69099",
-    "originalUrl": "https://24-hdx.net/scream-2022-2/"
+    "originalUrl": "https://24-hdc.net/scream-2022-2/"
   },
   {
     "titleTh": "All That Breathes อย่าให้ลมสิ้นไป (2022)",
     "titleEn": "All That Breathes อย่าให้ลมสิ้นไป (2022)",
     "year": 2022,
-    "poster": "https://24-hdx.net/wp-content/uploads/2023/04/download-37.jpg",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2023/04/download-37.jpg",
+    "poster": "https://24-hdc.net/wp-content/uploads/2023/04/download-37.jpg",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2023/04/download-37.jpg",
     "videoUrl": "https://weplayhls.xyz/embed/4spaypb2jq/",
     "sourceType": "embed",
     "description": "เรื่องย่อ อย่าให้ลมสิ้นไป (2022)",
@@ -19480,14 +19480,14 @@ window.movies = [
     ],
     "id": "24hdx-69126",
     "postId": "69126",
-    "originalUrl": "https://24-hdx.net/all-that-breathes-2022/"
+    "originalUrl": "https://24-hdc.net/all-that-breathes-2022/"
   },
   {
     "titleTh": "Always On Call (2026) หมอฉุกเฉิน สู้สุดใจไม่มีพัก",
     "titleEn": "Always On Call (2026) หมอฉุกเฉิน สู้สุดใจไม่มีพัก EP.1-7",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/Always-on-Call-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/Always-on-Call-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/12/Always-on-Call-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/12/Always-on-Call-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/o-7EiX_aYoUNe",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Always on Call (2026) หมอฉุกเฉิน สู้สุดใจไม่มีพัก EP.1-7 ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -19513,14 +19513,14 @@ window.movies = [
     ],
     "id": "24hdtoday-138094",
     "postId": "138094",
-    "originalUrl": "https://www.24hd.today/always-on-call-2026"
+    "originalUrl": "https://www.24hd.fun/always-on-call-2026"
   },
   {
     "titleTh": "Outlander Blood Of My Blood Season 1 (2025)",
     "titleEn": "Outlander Blood Of My Blood Season 1 (2025) EP.1-10",
     "year": 2025,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/12/Outlander-Blood-of-My-Blood-Season-1-2025.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/12/Outlander-Blood-of-My-Blood-Season-1-2025.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/12/Outlander-Blood-of-My-Blood-Season-1-2025.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/12/Outlander-Blood-of-My-Blood-Season-1-2025.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/Zw_zyS-fxYi6S",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Outlander Blood of My Blood Season 1 (2025) EP.1-10 ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -19546,14 +19546,14 @@ window.movies = [
     ],
     "id": "24hdtoday-138096",
     "postId": "138096",
-    "originalUrl": "https://www.24hd.today/outlander-blood-of-my-blood-season-1-2025"
+    "originalUrl": "https://www.24hd.fun/outlander-blood-of-my-blood-season-1-2025"
   },
   {
     "titleTh": "The Mentalist Season 2 (2009) เจาะจิตผ่าปริศนา ซีซั่น 2",
     "titleEn": "The Mentalist Season 2 (2009) เจาะจิตผ่าปริศนา ซีซั่น 2 EP.1-23",
     "year": 2009,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/The-Mentalist-Season-2-2009.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/The-Mentalist-Season-2-2009.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/11/The-Mentalist-Season-2-2009.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/11/The-Mentalist-Season-2-2009.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/BD-FW_HbszmbW",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง The Mentalist Season 2 (2009) เจาะจิตผ่าปริศนา ซีซั่น 2 EP.1-23 ปีที่ฉาย 2009 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -19579,7 +19579,7 @@ window.movies = [
     ],
     "id": "24hdtoday-138087",
     "postId": "138087",
-    "originalUrl": "https://www.24hd.today/the-mentalist-season-2-2009"
+    "originalUrl": "https://www.24hd.fun/the-mentalist-season-2-2009"
   },
   {
     "titleTh": "อินเดีย Reporting Live (2026) รายงานสด",
@@ -19803,8 +19803,8 @@ window.movies = [
     "titleTh": "Ultraman SAGA (2012) อุลตร้าแมนซาก้า",
     "titleEn": "Ultraman SAGA (2012) อุลตร้าแมนซาก้า",
     "year": 2012,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/Ultraman-SAGA-2012.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/Ultraman-SAGA-2012.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/11/Ultraman-SAGA-2012.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/11/Ultraman-SAGA-2012.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/W-f45hzXRj_a2",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Ultraman SAGA (2012) อุลตร้าแมนซาก้า ปีที่ฉาย 2012 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -19829,7 +19829,7 @@ window.movies = [
     ],
     "id": "24hdtoday-136644",
     "postId": "136644",
-    "originalUrl": "https://www.24hd.today/ultraman-saga-2012"
+    "originalUrl": "https://www.24hd.fun/ultraman-saga-2012"
   },
   {
     "titleTh": "My Girlfriend สะกดใจให้เจอเธอ",
@@ -20234,8 +20234,8 @@ window.movies = [
     "titleTh": "The Mentalist Season 1 (2008) เจาะจิตผ่าปริศนา ซีซั่น 1",
     "titleEn": "The Mentalist Season 1 (2008) เจาะจิตผ่าปริศนา ซีซั่น 1 EP.1-23",
     "year": 2008,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/The-Mentalist-2008.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/The-Mentalist-2008.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/11/The-Mentalist-2008.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/11/The-Mentalist-2008.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/EZ-b_B9V35aeY",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง The Mentalist Season 1 (2008) เจาะจิตผ่าปริศนา ซีซั่น 1 EP.1-23 ปีที่ฉาย 2008 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -20261,14 +20261,14 @@ window.movies = [
     ],
     "id": "24hdtoday-137986",
     "postId": "137986",
-    "originalUrl": "https://www.24hd.today/the-mentalist-season-1-2008"
+    "originalUrl": "https://www.24hd.fun/the-mentalist-season-1-2008"
   },
   {
     "titleTh": "Tyler Perry S Doing Life (2026) ชั่วชีวิต จากไทเลอร์ เพอร์รี",
     "titleEn": "Tyler Perry S Doing Life (2026) ชั่วชีวิต จากไทเลอร์ เพอร์รี",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/10/Tyler-Perry-s-Doing-Life-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/10/Tyler-Perry-s-Doing-Life-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/10/Tyler-Perry-s-Doing-Life-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/10/Tyler-Perry-s-Doing-Life-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/T_Q-AXl1JyeoV",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Tyler Perry s Doing Life (2026) ชั่วชีวิต จากไทเลอร์ เพอร์รี ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -20293,7 +20293,7 @@ window.movies = [
     ],
     "id": "24hdtoday-134630",
     "postId": "134630",
-    "originalUrl": "https://www.24hd.today/tyler-perry-s-doing-life-2026"
+    "originalUrl": "https://www.24hd.fun/tyler-perry-s-doing-life-2026"
   },
   {
     "titleTh": "The Haunted Palace (2025) ปราสาทหลอนวิญาณ",
@@ -20418,8 +20418,8 @@ window.movies = [
     "titleTh": "The Hunting Wives Season 2 (2026) ภรรยานักล่า ซีซั่น 2",
     "titleEn": "The Hunting Wives Season 2 (2026) ภรรยานักล่า ซีซั่น 2 EP.1-8",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/The-Hunting-Wives-Season-2-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/The-Hunting-Wives-Season-2-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/11/The-Hunting-Wives-Season-2-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/11/The-Hunting-Wives-Season-2-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/asse-0ibjs_Pg",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง The Hunting Wives Season 2 (2026) ภรรยานักล่า ซีซั่น 2 EP.1-8 ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -20445,14 +20445,14 @@ window.movies = [
     ],
     "id": "24hdtoday-137864",
     "postId": "137864",
-    "originalUrl": "https://www.24hd.today/the-hunting-wives-season-2-2026"
+    "originalUrl": "https://www.24hd.fun/the-hunting-wives-season-2-2026"
   },
   {
     "titleTh": "The Trials Of Karen Read (2026) การพิจารณาคดีแคเรน รีด",
     "titleEn": "The Trials Of Karen Read (2026) การพิจารณาคดีแคเรน รีด EP.1-3",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/The-Trials-of-Karen-Read-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/The-Trials-of-Karen-Read-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/11/The-Trials-of-Karen-Read-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/11/The-Trials-of-Karen-Read-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/M-mQ_X6eMdSh3",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง The Trials of Karen Read (2026) การพิจารณาคดีแคเรน รีด EP.1-3 ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -20478,14 +20478,14 @@ window.movies = [
     ],
     "id": "24hdtoday-137758",
     "postId": "137758",
-    "originalUrl": "https://www.24hd.today/the-trials-of-karen-read-2026"
+    "originalUrl": "https://www.24hd.fun/the-trials-of-karen-read-2026"
   },
   {
     "titleTh": "The Silent Killer (2026) ส่อง สั่ง ตาย",
     "titleEn": "The Silent Killer (2026) ส่อง สั่ง ตาย EP.1-8",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/The-Silent-Killer-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/The-Silent-Killer-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/11/The-Silent-Killer-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/11/The-Silent-Killer-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/V59_4-Yr8zVVP",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง The Silent Killer (2026) ส่อง สั่ง ตาย EP.1-8 ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -20511,14 +20511,14 @@ window.movies = [
     ],
     "id": "24hdtoday-136566",
     "postId": "136566",
-    "originalUrl": "https://www.24hd.today/the-silent-killer-2026"
+    "originalUrl": "https://www.24hd.fun/the-silent-killer-2026"
   },
   {
     "titleTh": "The Widower Til Death Do Us Part (2026) จนกว่าความตายจะพรากเราจากกัน",
     "titleEn": "The Widower Til Death Do Us Part (2026) จนกว่าความตายจะพรากเราจากกัน",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/10/The-Widower-Til-Death-Do-Us-Part-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/10/The-Widower-Til-Death-Do-Us-Part-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/10/The-Widower-Til-Death-Do-Us-Part-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/10/The-Widower-Til-Death-Do-Us-Part-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/VclJZQ-4hv_xU",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง The Widower Til Death Do Us Part (2026) จนกว่าความตายจะพรากเราจากกัน ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -20543,7 +20543,7 @@ window.movies = [
     ],
     "id": "24hdtoday-134476",
     "postId": "134476",
-    "originalUrl": "https://www.24hd.today/the-widower-til-death-do-us-part-2026"
+    "originalUrl": "https://www.24hd.fun/the-widower-til-death-do-us-part-2026"
   },
   {
     "titleTh": "บ้านขุมนรก (Hell Home) 2026",
@@ -20600,8 +20600,8 @@ window.movies = [
     "titleTh": "Godzilla vs Kong ก็อดซิลล่า ปะทะ คอง (2021)",
     "titleEn": "Godzilla vs Kong ก็อดซิลล่า ปะทะ คอง (2021)",
     "year": 2021,
-    "poster": "https://24-hdx.net/wp-content/uploads/2024/03/download-15-1.jpg",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2024/03/download-15-1.jpg",
+    "poster": "https://24-hdc.net/wp-content/uploads/2024/03/download-15-1.jpg",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2024/03/download-15-1.jpg",
     "videoUrl": "https://weplayhls.xyz/embed/7q3dtqweu4",
     "sourceType": "embed",
     "description": "เรื่องย่อ Godzilla vs Kong ก็อดซิลล่า ปะทะ คอง (2021)",
@@ -20627,14 +20627,14 @@ window.movies = [
     ],
     "id": "24hdx-81492",
     "postId": "81492",
-    "originalUrl": "https://24-hdx.net/godzilla-vs-kong-2021/"
+    "originalUrl": "https://24-hdc.net/godzilla-vs-kong-2021/"
   },
   {
     "titleTh": "ก๊อตซิล่าปะทะคอง 2 อาณาจักรใหม่ Godzilla x Kong The New Empire 2024",
     "titleEn": "ก๊อตซิล่าปะทะคอง 2 อาณาจักรใหม่ Godzilla x Kong The New Empire 2024",
     "year": 2024,
-    "poster": "https://24-hdx.net/wp-content/uploads/2024/03/2.jpeg",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2024/03/2.jpeg",
+    "poster": "https://24-hdc.net/wp-content/uploads/2024/03/2.jpeg",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2024/03/2.jpeg",
     "videoUrl": "https://weplayhls.xyz/embed/4a4ye236lv",
     "sourceType": "embed",
     "description": "เรื่องย่อ ก๊อตซิล่าปะทะคอง 2 อาณาจักรใหม่",
@@ -20660,14 +20660,14 @@ window.movies = [
     ],
     "id": "24hdx-81657",
     "postId": "81657",
-    "originalUrl": "https://24-hdx.net/godzilla-x-kong-the-new-empire-2024/"
+    "originalUrl": "https://24-hdc.net/godzilla-x-kong-the-new-empire-2024/"
   },
   {
     "titleTh": "Percy Jackson And The Olympians Season 3 (2026) เพอร์ซีย์ แจ็กสัน แอนด์ดิโอลิมเปียนส์ ซีซั่น 3",
     "titleEn": "Percy Jackson And The Olympians Season 3 (2026) เพอร์ซีย์ แจ็กสัน แอนด์ดิโอลิมเปียนส์ ซีซั่น 3 EP.1-8",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/Percy-Jackson-And-The-Olympians-Season-3-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/Percy-Jackson-And-The-Olympians-Season-3-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/11/Percy-Jackson-And-The-Olympians-Season-3-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/11/Percy-Jackson-And-The-Olympians-Season-3-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/R1AY_i5zi-ypn",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Percy Jackson And The Olympians Season 3 (2026) เพอร์ซีย์ แจ็กสัน แอนด์ดิโอลิมเปียนส์ ซีซั่น 3 EP.1-8 ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD",
@@ -20693,14 +20693,14 @@ window.movies = [
     ],
     "id": "24hdtoday-137531",
     "postId": "137531",
-    "originalUrl": "https://www.24hd.today/percy-jackson-and-the-olympians-season-3-2026"
+    "originalUrl": "https://www.24hd.fun/percy-jackson-and-the-olympians-season-3-2026"
   },
   {
     "titleTh": "Unabomber (2026) ยูนาบอมเมอร์",
     "titleEn": "ฟรี Unabomber (2026) ยูนาบอมเมอร์",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/09/Unabomber-2026-%E0%B8%A2%E0%B8%B9%E0%B8%99%E0%B8%B2%E0%B8%9A%E0%B8%AD%E0%B8%A1%E0%B9%80%E0%B8%A1%E0%B8%AD%E0%B8%A3%E0%B9%8C-187x269.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/09/Unabomber-2026-%E0%B8%A2%E0%B8%B9%E0%B8%99%E0%B8%B2%E0%B8%9A%E0%B8%AD%E0%B8%A1%E0%B9%80%E0%B8%A1%E0%B8%AD%E0%B8%A3%E0%B9%8C-187x269.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/09/Unabomber-2026-%E0%B8%A2%E0%B8%B9%E0%B8%99%E0%B8%B2%E0%B8%9A%E0%B8%AD%E0%B8%A1%E0%B9%80%E0%B8%A1%E0%B8%AD%E0%B8%A3%E0%B9%8C-187x269.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/09/Unabomber-2026-%E0%B8%A2%E0%B8%B9%E0%B8%99%E0%B8%B2%E0%B8%9A%E0%B8%AD%E0%B8%A1%E0%B9%80%E0%B8%A1%E0%B8%AD%E0%B8%A3%E0%B9%8C-187x269.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=5c3bc8d9f0feecc6cdee9c11&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Unabomber (2026) ยูนาบอมเมอร์ (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -20724,14 +20724,14 @@ window.movies = [
     ],
     "id": "24hdx-40778",
     "postId": "40778",
-    "originalUrl": "https://www.24-hda.com/unabomber/"
+    "originalUrl": "https://www.24-hdr.com/unabomber/"
   },
   {
     "titleTh": "Once (2007) หัวใจร้องว่ารักเธอ",
     "titleEn": "Once (2007) หัวใจร้องว่ารักเธอ",
     "year": 2007,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/Once-2007.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/Once-2007.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/11/Once-2007.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/11/Once-2007.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/j-skUJV_rDC3Y",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Once (2007) หัวใจร้องว่ารักเธอ ปีที่ฉาย 2007 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -20756,7 +20756,7 @@ window.movies = [
     ],
     "id": "24hdtoday-136849",
     "postId": "136849",
-    "originalUrl": "https://www.24hd.today/once-2007"
+    "originalUrl": "https://www.24hd.fun/once-2007"
   },
   {
     "titleTh": "Black Doves Season 2 พิราบเงา ซีซั่น 2 (2026)",
@@ -20988,8 +20988,8 @@ window.movies = [
     "titleTh": "Oasis Don’t Look Back in Anger (2026) ด๊อนท์ลุคแบคอินแองเกอร์",
     "titleEn": "Oasis Don’t Look Back in Anger (2026) ด๊อนท์ลุคแบคอินแองเกอร์",
     "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Oasis-Dont-Look-Back-in-Anger-2026-%E0%B8%94%E0%B9%8A%E0%B8%AD%E0%B8%99%E0%B8%97%E0%B9%8C%E0%B8%A5%E0%B8%B8%E0%B8%84%E0%B9%81%E0%B8%9A%E0%B8%84%E0%B8%AD%E0%B8%B4%E0%B8%99%E0%B9%81%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%81%E0%B8%AD%E0%B8%A3%E0%B9%8C-e1791837339280.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Oasis-Dont-Look-Back-in-Anger-2026-%E0%B8%94%E0%B9%8A%E0%B8%AD%E0%B8%99%E0%B8%97%E0%B9%8C%E0%B8%A5%E0%B8%B8%E0%B8%84%E0%B9%81%E0%B8%9A%E0%B8%84%E0%B8%AD%E0%B8%B4%E0%B8%99%E0%B9%81%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%81%E0%B8%AD%E0%B8%A3%E0%B9%8C-e1791837339280.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/Oasis-Dont-Look-Back-in-Anger-2026-%E0%B8%94%E0%B9%8A%E0%B8%AD%E0%B8%99%E0%B8%97%E0%B9%8C%E0%B8%A5%E0%B8%B8%E0%B8%84%E0%B9%81%E0%B8%9A%E0%B8%84%E0%B8%AD%E0%B8%B4%E0%B8%99%E0%B9%81%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%81%E0%B8%AD%E0%B8%A3%E0%B9%8C-e1791837339280.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/Oasis-Dont-Look-Back-in-Anger-2026-%E0%B8%94%E0%B9%8A%E0%B8%AD%E0%B8%99%E0%B8%97%E0%B9%8C%E0%B8%A5%E0%B8%B8%E0%B8%84%E0%B9%81%E0%B8%9A%E0%B8%84%E0%B8%AD%E0%B8%B4%E0%B8%99%E0%B9%81%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%81%E0%B8%AD%E0%B8%A3%E0%B9%8C-e1791837339280.png",
     "videoUrl": "https://weplayhls.xyz/embed/KDQU_A-YSFlzp",
     "sourceType": "embed",
     "description": "เรื่องย่อ Oasis Don’t Look Back in Anger (2026) ด๊อนท์ลุคแบคอินแองเกอร์ สัมผัสประสบการณ์การก้าวขึ้นสู่จุดสูงสุดอย่างรวดเร็วของวง Oasis",
@@ -21015,14 +21015,14 @@ window.movies = [
     ],
     "id": "24hdx-102704",
     "postId": "102704",
-    "originalUrl": "https://24-hdx.net/oasis-dont-look-back-in-anger-2026/"
+    "originalUrl": "https://24-hdc.net/oasis-dont-look-back-in-anger-2026/"
   },
   {
     "titleTh": "Other Mommy (2026) แม่…หลอน",
     "titleEn": "Other Mommy (2026) แม่…หลอน",
     "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Other-Mommy-2026-%E0%B9%81%E0%B8%A1%E0%B9%88%E2%80%A6%E0%B8%AB%E0%B8%A5%E0%B8%AD%E0%B8%99-e1791837029642.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Other-Mommy-2026-%E0%B9%81%E0%B8%A1%E0%B9%88%E2%80%A6%E0%B8%AB%E0%B8%A5%E0%B8%AD%E0%B8%99-e1791837029642.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/Other-Mommy-2026-%E0%B9%81%E0%B8%A1%E0%B9%88%E2%80%A6%E0%B8%AB%E0%B8%A5%E0%B8%AD%E0%B8%99-e1791837029642.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/Other-Mommy-2026-%E0%B9%81%E0%B8%A1%E0%B9%88%E2%80%A6%E0%B8%AB%E0%B8%A5%E0%B8%AD%E0%B8%99-e1791837029642.png",
     "videoUrl": "https://weplayhls.xyz/embed/pSH_Ne6G-oh83",
     "sourceType": "embed",
     "description": "เรื่องย่อ Other Mommy (2026) แม่…หลอน เบล่า เด็กหญิงวัย 8 ขวบที่อาศัยอยู่ในบ้านที่มีปัญหาครอบครัว ต้องเผชิญหน้ากับสิ่งชั่วร้ายที่โผล่ออกมาจากตู้เสื้อผ้าของเธอ",
@@ -21048,14 +21048,14 @@ window.movies = [
     ],
     "id": "24hdx-102705",
     "postId": "102705",
-    "originalUrl": "https://24-hdx.net/other-mommy-2026/"
+    "originalUrl": "https://24-hdc.net/other-mommy-2026/"
   },
   {
     "titleTh": "ฮาโลส นี่ มิลากรอส Haplos ni Milagros (2026)",
     "titleEn": "ฮาโลส นี่ มิลากรอส Haplos ni Milagros (2026)",
     "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%AE%E0%B8%B2%E0%B9%82%E0%B8%A5%E0%B8%AA-%E0%B8%99%E0%B8%B5%E0%B9%88-%E0%B8%A1%E0%B8%B4%E0%B8%A5%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%AD%E0%B8%AA-Haplos-ni-Milagros-2026-e1791837092947.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%AE%E0%B8%B2%E0%B9%82%E0%B8%A5%E0%B8%AA-%E0%B8%99%E0%B8%B5%E0%B9%88-%E0%B8%A1%E0%B8%B4%E0%B8%A5%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%AD%E0%B8%AA-Haplos-ni-Milagros-2026-e1791837092947.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/%E0%B8%AE%E0%B8%B2%E0%B9%82%E0%B8%A5%E0%B8%AA-%E0%B8%99%E0%B8%B5%E0%B9%88-%E0%B8%A1%E0%B8%B4%E0%B8%A5%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%AD%E0%B8%AA-Haplos-ni-Milagros-2026-e1791837092947.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/%E0%B8%AE%E0%B8%B2%E0%B9%82%E0%B8%A5%E0%B8%AA-%E0%B8%99%E0%B8%B5%E0%B9%88-%E0%B8%A1%E0%B8%B4%E0%B8%A5%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%AD%E0%B8%AA-Haplos-ni-Milagros-2026-e1791837092947.png",
     "videoUrl": "https://weplayhls.xyz/embed/A4hg-Q2ol6_vc",
     "sourceType": "embed",
     "description": "เรื่องย่อ ฮาโลส นี่ มิลากรอส Haplos ni Milagros มิลาโกรสเป็นหญิงสาวสวยผู้มีพลังในการรักษาโรค เธอใช้มืออันทรงพลังของเธอรักษาอาการผิดปกติทางเพศของเออร์วิน",
@@ -21081,14 +21081,14 @@ window.movies = [
     ],
     "id": "24hdx-102527",
     "postId": "102527",
-    "originalUrl": "https://24-hdx.net/haplos-ni-milagros-2026/"
+    "originalUrl": "https://24-hdc.net/haplos-ni-milagros-2026/"
   },
   {
     "titleTh": "ชวาด เฮาส์ Savage House (2026)",
     "titleEn": "ชวาด เฮาส์ Savage House (2026)",
     "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%8A%E0%B8%A7%E0%B8%B2%E0%B8%94-%E0%B9%80%E0%B8%AE%E0%B8%B2%E0%B8%AA%E0%B9%8C-Savage-House-2026-e1791837148192.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%8A%E0%B8%A7%E0%B8%B2%E0%B8%94-%E0%B9%80%E0%B8%AE%E0%B8%B2%E0%B8%AA%E0%B9%8C-Savage-House-2026-e1791837148192.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/%E0%B8%8A%E0%B8%A7%E0%B8%B2%E0%B8%94-%E0%B9%80%E0%B8%AE%E0%B8%B2%E0%B8%AA%E0%B9%8C-Savage-House-2026-e1791837148192.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/%E0%B8%8A%E0%B8%A7%E0%B8%B2%E0%B8%94-%E0%B9%80%E0%B8%AE%E0%B8%B2%E0%B8%AA%E0%B9%8C-Savage-House-2026-e1791837148192.png",
     "videoUrl": "https://weplayhls.xyz/embed/lS_Oojwtb4-4J",
     "sourceType": "embed",
     "description": "เรื่องย่อ ชวาด เฮาส์ Savage House เรื่องราวเกิดขึ้นในอังกฤษศตวรรษที่ 18 ท่ามกลางการระบาดของโรคฝีดาษและการก่อกบฏของจาโคไบต์",
@@ -21114,14 +21114,14 @@ window.movies = [
     ],
     "id": "24hdx-102528",
     "postId": "102528",
-    "originalUrl": "https://24-hdx.net/savage-house-2026/"
+    "originalUrl": "https://24-hdc.net/savage-house-2026/"
   },
   {
     "titleTh": "สิ่งนี้ สิ่งนี้ และทุกสิ่งทุกอย่างที่อยู่ระหว่างนั้น This, That and Everything in Between (2026)",
     "titleEn": "สิ่งนี้ สิ่งนี้ และทุกสิ่งทุกอย่างที่อยู่ระหว่างนั้น This, That and Everything in Between (2026)",
     "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%AA%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B8%99%E0%B8%B5%E0%B9%89-%E0%B8%AA%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B8%99%E0%B8%B5%E0%B9%89-%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%97%E0%B8%B8%E0%B8%81%E0%B8%AA%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B8%97%E0%B8%B8%E0%B8%81%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%AD%E0%B8%A2%E0%B8%B9%E0%B9%88%E0%B8%A3%E0%B8%B0%E0%B8%AB%E0%B8%A7%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%99%E0%B8%B1%E0%B9%89%E0%B8%99-This-That-and-Everything-in-Between-e1791837243175.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/%E0%B8%AA%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B8%99%E0%B8%B5%E0%B9%89-%E0%B8%AA%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B8%99%E0%B8%B5%E0%B9%89-%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%97%E0%B8%B8%E0%B8%81%E0%B8%AA%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B8%97%E0%B8%B8%E0%B8%81%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%AD%E0%B8%A2%E0%B8%B9%E0%B9%88%E0%B8%A3%E0%B8%B0%E0%B8%AB%E0%B8%A7%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%99%E0%B8%B1%E0%B9%89%E0%B8%99-This-That-and-Everything-in-Between-e1791837243175.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/%E0%B8%AA%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B8%99%E0%B8%B5%E0%B9%89-%E0%B8%AA%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B8%99%E0%B8%B5%E0%B9%89-%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%97%E0%B8%B8%E0%B8%81%E0%B8%AA%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B8%97%E0%B8%B8%E0%B8%81%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%AD%E0%B8%A2%E0%B8%B9%E0%B9%88%E0%B8%A3%E0%B8%B0%E0%B8%AB%E0%B8%A7%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%99%E0%B8%B1%E0%B9%89%E0%B8%99-This-That-and-Everything-in-Between-e1791837243175.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/%E0%B8%AA%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B8%99%E0%B8%B5%E0%B9%89-%E0%B8%AA%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B8%99%E0%B8%B5%E0%B9%89-%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%97%E0%B8%B8%E0%B8%81%E0%B8%AA%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B8%97%E0%B8%B8%E0%B8%81%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%AD%E0%B8%A2%E0%B8%B9%E0%B9%88%E0%B8%A3%E0%B8%B0%E0%B8%AB%E0%B8%A7%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%99%E0%B8%B1%E0%B9%89%E0%B8%99-This-That-and-Everything-in-Between-e1791837243175.png",
     "videoUrl": "https://weplayhls.xyz/embed/jul8VXM_6-54T",
     "sourceType": "embed",
     "description": "เรื่องย่อ สิ่งนี้ สิ่งนี้ และทุกสิ่งทุกอย่างที่อยู่ระหว่างนั้น This, That and Everything in Between (2026)",
@@ -21147,14 +21147,14 @@ window.movies = [
     ],
     "id": "24hdx-102519",
     "postId": "102519",
-    "originalUrl": "https://24-hdx.net/this-that-and-everything-in-between-2026/"
+    "originalUrl": "https://24-hdc.net/this-that-and-everything-in-between-2026/"
   },
   {
     "titleTh": "Aku Sebelum Aku ฉันก่อนเป็นฉัน (2026)",
     "titleEn": "Aku Sebelum Aku ฉันก่อนเป็นฉัน (2026)",
     "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Aku-Sebelum-Aku-%E0%B8%89%E0%B8%B1%E0%B8%99%E0%B8%81%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%89%E0%B8%B1%E0%B8%99-e1791837296906.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Aku-Sebelum-Aku-%E0%B8%89%E0%B8%B1%E0%B8%99%E0%B8%81%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%89%E0%B8%B1%E0%B8%99-e1791837296906.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/Aku-Sebelum-Aku-%E0%B8%89%E0%B8%B1%E0%B8%99%E0%B8%81%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%89%E0%B8%B1%E0%B8%99-e1791837296906.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/Aku-Sebelum-Aku-%E0%B8%89%E0%B8%B1%E0%B8%99%E0%B8%81%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%89%E0%B8%B1%E0%B8%99-e1791837296906.png",
     "videoUrl": "https://weplayhls.xyz/embed/Oo_ff9-Tfh1UD",
     "sourceType": "embed",
     "description": "เรื่องย่อ Aku Sebelum Aku ฉันก่อนเป็นฉัน ",
@@ -21180,14 +21180,14 @@ window.movies = [
     ],
     "id": "24hdx-102525",
     "postId": "102525",
-    "originalUrl": "https://24-hdx.net/aku-sebelum-aku/"
+    "originalUrl": "https://24-hdc.net/aku-sebelum-aku/"
   },
   {
     "titleTh": "Don’t Say Good Luck ถ้าอยากจะปัง อย่าขอให้โชคช่วย (2026)",
     "titleEn": "Don’t Say Good Luck ถ้าอยากจะปัง อย่าขอให้โชคช่วย (2026)",
     "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Dont-Say-Good-Luck-%E0%B8%96%E0%B9%89%E0%B8%B2%E0%B8%AD%E0%B8%A2%E0%B8%B2%E0%B8%81%E0%B8%88%E0%B8%B0%E0%B8%9B%E0%B8%B1%E0%B8%87-%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%82%E0%B8%AD%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B9%82%E0%B8%8A%E0%B8%84%E0%B8%8A%E0%B9%88%E0%B8%A7%E0%B8%A2-2026-e1791837368371.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Dont-Say-Good-Luck-%E0%B8%96%E0%B9%89%E0%B8%B2%E0%B8%AD%E0%B8%A2%E0%B8%B2%E0%B8%81%E0%B8%88%E0%B8%B0%E0%B8%9B%E0%B8%B1%E0%B8%87-%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%82%E0%B8%AD%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B9%82%E0%B8%8A%E0%B8%84%E0%B8%8A%E0%B9%88%E0%B8%A7%E0%B8%A2-2026-e1791837368371.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/Dont-Say-Good-Luck-%E0%B8%96%E0%B9%89%E0%B8%B2%E0%B8%AD%E0%B8%A2%E0%B8%B2%E0%B8%81%E0%B8%88%E0%B8%B0%E0%B8%9B%E0%B8%B1%E0%B8%87-%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%82%E0%B8%AD%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B9%82%E0%B8%8A%E0%B8%84%E0%B8%8A%E0%B9%88%E0%B8%A7%E0%B8%A2-2026-e1791837368371.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/Dont-Say-Good-Luck-%E0%B8%96%E0%B9%89%E0%B8%B2%E0%B8%AD%E0%B8%A2%E0%B8%B2%E0%B8%81%E0%B8%88%E0%B8%B0%E0%B8%9B%E0%B8%B1%E0%B8%87-%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%82%E0%B8%AD%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B9%82%E0%B8%8A%E0%B8%84%E0%B8%8A%E0%B9%88%E0%B8%A7%E0%B8%A2-2026-e1791837368371.png",
     "videoUrl": "https://weplayhls.xyz/embed/aTtN-748_CrpI",
     "sourceType": "embed",
     "description": "เรื่องย่อ Don’t Say Good Luck ถ้าอยากจะปัง อย่าขอให้โชคช่วย โซฟี ไบเรนบอม พร้อมแล้วที่จะเฉิดฉายบนเวทีในฐานะนักแสดงนำในละครเพลงของโรงเรียนมัธยม จนกระทั่งจู่ๆ",
@@ -21213,14 +21213,14 @@ window.movies = [
     ],
     "id": "24hdx-102549",
     "postId": "102549",
-    "originalUrl": "https://24-hdx.net/dont-say-good-luck/"
+    "originalUrl": "https://24-hdc.net/dont-say-good-luck/"
   },
   {
     "titleTh": "Snoopy Presents 12 Days Of Snoopy (2026)",
     "titleEn": "Snoopy Presents 12 Days Of Snoopy (2026)",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/Snoopy-Presents-12-Days-of-Snoopy-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/Snoopy-Presents-12-Days-of-Snoopy-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/11/Snoopy-Presents-12-Days-of-Snoopy-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/11/Snoopy-Presents-12-Days-of-Snoopy-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/eO9_sLjnZE-Vr",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Snoopy Presents 12 Days of Snoopy (2026) ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -21245,14 +21245,14 @@ window.movies = [
     ],
     "id": "24hdtoday-137163",
     "postId": "137163",
-    "originalUrl": "https://www.24hd.today/snoopy-presents-12-days-of-snoopy-2026/"
+    "originalUrl": "https://www.24hd.fun/snoopy-presents-12-days-of-snoopy-2026/"
   },
   {
     "titleTh": "Ai Long Nhai The Endless Love (2023) อัยย์หลงไน๋",
     "titleEn": "Ai Long Nhai The Endless Love (2023) อัยย์หลงไน๋",
     "year": 2023,
-    "poster": "https://www.24hd.today/wp-content/uploads/2025/12/Ai-Long-Nhai-The-Endless-Love-2023.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2025/12/Ai-Long-Nhai-The-Endless-Love-2023.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2025/12/Ai-Long-Nhai-The-Endless-Love-2023.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2025/12/Ai-Long-Nhai-The-Endless-Love-2023.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/LnTG6_kRv-faE",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Ai Long Nhai The Endless Love (2023) อัยย์หลงไน๋ ปีที่ฉาย 2023 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -21277,7 +21277,7 @@ window.movies = [
     ],
     "id": "24hdtoday-121405",
     "postId": "121405",
-    "originalUrl": "https://www.24hd.today/ai-long-nhai-the-endless-love-2023/"
+    "originalUrl": "https://www.24hd.fun/ai-long-nhai-the-endless-love-2023/"
   },
   {
     "titleTh": "อินเดีย Best of the Best (2026) ที่สุดของที่สุด",
@@ -21317,8 +21317,8 @@ window.movies = [
     "titleTh": "Call My Agent The Movie (2026) เรียกผู้จัดการมาสิ เดอะ มูฟวี่",
     "titleEn": "ฟรี Call My Agent The Movie (2026) เรียกผู้จัดการมาสิ เดอะ มูฟวี่",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/09/Call-My-Agent-The-Movie-2026-%E0%B9%80%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%81%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A1%E0%B8%B2%E0%B8%AA%E0%B8%B4-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88-187x269.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/09/Call-My-Agent-The-Movie-2026-%E0%B9%80%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%81%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A1%E0%B8%B2%E0%B8%AA%E0%B8%B4-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88-187x269.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/09/Call-My-Agent-The-Movie-2026-%E0%B9%80%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%81%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A1%E0%B8%B2%E0%B8%AA%E0%B8%B4-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88-187x269.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/09/Call-My-Agent-The-Movie-2026-%E0%B9%80%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%81%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A1%E0%B8%B2%E0%B8%AA%E0%B8%B4-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88-187x269.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=3f2fab099618cf665c48cbcd&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Call My Agent The Movie (2026) เรียกผู้จัดการมาสิ เดอะ มูฟวี่ (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -21342,7 +21342,7 @@ window.movies = [
     ],
     "id": "24hdx-40621",
     "postId": "40621",
-    "originalUrl": "https://www.24-hda.com/call-my-agent-the-movie/"
+    "originalUrl": "https://www.24-hdr.com/call-my-agent-the-movie/"
   },
   {
     "titleTh": "The Bionic Life (2023) ไขคดีปริศนามนุษย์ไบโอนิค",
@@ -21402,8 +21402,8 @@ window.movies = [
     "titleTh": "The Body (2026) ลูกรักพระเจ้า",
     "titleEn": "The Body (2026) ลูกรักพระเจ้า EP.1-8",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/The-Body-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/The-Body-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/11/The-Body-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/11/The-Body-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/JLdjD6C_S-pvq",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง The Body (2026) ลูกรักพระเจ้า EP.1-8 ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -21429,14 +21429,14 @@ window.movies = [
     ],
     "id": "24hdtoday-136899",
     "postId": "136899",
-    "originalUrl": "https://www.24hd.today/the-body-2026"
+    "originalUrl": "https://www.24hd.fun/the-body-2026"
   },
   {
     "titleTh": "ChiaroScuro (2026) มิติลวงใต้แสงเงา",
     "titleEn": "ChiaroScuro (2026) มิติลวงใต้แสงเงา EP.1-8",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/ChiaroScuro-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/ChiaroScuro-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/11/ChiaroScuro-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/11/ChiaroScuro-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/LIhPcg-F_CLK7",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง ChiaroScuro (2026) มิติลวงใต้แสงเงา EP.1-8 ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -21462,14 +21462,14 @@ window.movies = [
     ],
     "id": "24hdtoday-136901",
     "postId": "136901",
-    "originalUrl": "https://www.24hd.today/chiaroscuro-2026"
+    "originalUrl": "https://www.24hd.fun/chiaroscuro-2026"
   },
   {
     "titleTh": "The Lord Of The Rings The Rings Of Power Season3 (2026) เดอะลอร์ดออฟเดอะริงส์ แหวนแห่งอำนาจ ซีซั่น 3",
     "titleEn": "The Lord Of The Rings The Rings Of Power Season3 (2026) เดอะลอร์ดออฟเดอะริงส์ แหวนแห่งอำนาจ ซีซั่น 3 EP.1-8",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/The-Lord-of-the-Rings-The-Rings-of-Power-Season3-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/The-Lord-of-the-Rings-The-Rings-of-Power-Season3-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/11/The-Lord-of-the-Rings-The-Rings-of-Power-Season3-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/11/The-Lord-of-the-Rings-The-Rings-of-Power-Season3-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/jq-f_E3hQyxYn",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง The Lord of the Rings The Rings of Power Season3 (2026) เดอะลอร์ดออฟเดอะริงส์ แหวนแห่งอำนาจ ซีซั่น 3 EP.1-8 ปีที่ฉาย 2026 ดูหนังล่าสุด",
@@ -21495,14 +21495,14 @@ window.movies = [
     ],
     "id": "24hdtoday-136902",
     "postId": "136902",
-    "originalUrl": "https://www.24hd.today/the-lord-of-the-rings-the-rings-of-power-season3-2026"
+    "originalUrl": "https://www.24hd.fun/the-lord-of-the-rings-the-rings-of-power-season3-2026"
   },
   {
     "titleTh": "IT Welcome To Derry A Story Of Derry (2026) เรื่องราวของเดอร์รี่",
     "titleEn": "IT Welcome To Derry A Story Of Derry (2026) เรื่องราวของเดอร์รี่",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/IT-Welcome-to-Derry-A-Story-of-Derry-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/IT-Welcome-to-Derry-A-Story-of-Derry-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/11/IT-Welcome-to-Derry-A-Story-of-Derry-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/11/IT-Welcome-to-Derry-A-Story-of-Derry-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/4AKlW6-C2_EKO",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง IT Welcome to Derry A Story of Derry (2026) เรื่องราวของเดอร์รี่ ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -21527,7 +21527,7 @@ window.movies = [
     ],
     "id": "24hdtoday-136286",
     "postId": "136286",
-    "originalUrl": "https://www.24hd.today/it-welcome-to-derry-a-story-of-derry-2026"
+    "originalUrl": "https://www.24hd.fun/it-welcome-to-derry-a-story-of-derry-2026"
   },
   {
     "titleTh": "Narco Saints (2022) นักบุญนาร์โค",
@@ -21793,8 +21793,8 @@ window.movies = [
     "titleTh": "The Devils Plan Dead Again (2026)",
     "titleEn": "The Devils Plan Dead Again (2026) EP.1-14",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/The-Devils-Plan-Dead-Again-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/The-Devils-Plan-Dead-Again-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/11/The-Devils-Plan-Dead-Again-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/11/The-Devils-Plan-Dead-Again-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/BR-tuc2iq_uaX",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง The Devils Plan Dead Again (2026) EP.1-14 ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -21820,14 +21820,14 @@ window.movies = [
     ],
     "id": "24hdtoday-136806",
     "postId": "136806",
-    "originalUrl": "https://www.24hd.today/the-devils-plan-dead-again-2026"
+    "originalUrl": "https://www.24hd.fun/the-devils-plan-dead-again-2026"
   },
   {
     "titleTh": "Apocalypse Z New World (2026) อะโพคาลิปซิส เซต้า จุดเริ่มต้นของจุดจบ ภาค 2",
     "titleEn": "Apocalypse Z New World (2026) อะโพคาลิปซิส เซต้า จุดเริ่มต้นของจุดจบ ภาค 2",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/10/Apocalypse-Z-New-World-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/10/Apocalypse-Z-New-World-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/10/Apocalypse-Z-New-World-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/10/Apocalypse-Z-New-World-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/SL_1W-htQs5cc",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Apocalypse Z New World (2026) อะโพคาลิปซิส เซต้า จุดเริ่มต้นของจุดจบ ภาค 2 ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -21852,7 +21852,7 @@ window.movies = [
     ],
     "id": "24hdtoday-136249",
     "postId": "136249",
-    "originalUrl": "https://www.24hd.today/apocalypse-z-new-world-2026"
+    "originalUrl": "https://www.24hd.fun/apocalypse-z-new-world-2026"
   },
   {
     "titleTh": "Legend of Zu Mountain (2015) ศึกเทพยุทธภูผาซู จบ",
@@ -22050,8 +22050,8 @@ window.movies = [
     "titleTh": "A Useful Ghost (2025) ผีใช้ได้ค่ะ",
     "titleEn": "A Useful Ghost (2025) ผีใช้ได้ค่ะ",
     "year": 2025,
-    "poster": "https://www.24hd.today/wp-content/uploads/2025/12/A-Useful-Ghost-2025.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2025/12/A-Useful-Ghost-2025.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2025/12/A-Useful-Ghost-2025.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2025/12/A-Useful-Ghost-2025.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/a-FENW4p_vOZN",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง A Useful Ghost (2025) ผีใช้ได้ค่ะ ปีที่ฉาย 2025 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -22076,14 +22076,14 @@ window.movies = [
     ],
     "id": "24hdtoday-121372",
     "postId": "121372",
-    "originalUrl": "https://www.24hd.today/a-useful-ghost-2025/"
+    "originalUrl": "https://www.24hd.fun/a-useful-ghost-2025/"
   },
   {
     "titleTh": "Turning Point Generation 9 11 (2026) จุดเปลี่ยน เจเนอเรชันหลังวินาศกรรม 11 กันยายน",
     "titleEn": "Turning Point Generation 9 11 (2026) จุดเปลี่ยน เจเนอเรชันหลังวินาศกรรม 11 กันยายน",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/09/Turning-Point-Generation-9-11-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/09/Turning-Point-Generation-9-11-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/09/Turning-Point-Generation-9-11-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/09/Turning-Point-Generation-9-11-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/h_ksZBldL-wQj",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Turning Point Generation 9 11 (2026) จุดเปลี่ยน เจเนอเรชันหลังวินาศกรรม 11 กันยายน ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -22108,7 +22108,7 @@ window.movies = [
     ],
     "id": "24hdtoday-132990",
     "postId": "132990",
-    "originalUrl": "https://www.24hd.today/turning-point-generation-9-11-2026"
+    "originalUrl": "https://www.24hd.fun/turning-point-generation-9-11-2026"
   },
   {
     "titleTh": "Greenland 2 Migration (2026) กรีนแลนด์ 2 ฝ่าชะตา โลกาวินาศ",
@@ -22148,8 +22148,8 @@ window.movies = [
     "titleTh": "Mobile Suit Gundam Hathaway S Flash (2021) โมบิลสูทกันดั้ม ฮาธาเวย์ส แฟลช",
     "titleEn": "Mobile Suit Gundam Hathaway S Flash (2021) โมบิลสูทกันดั้ม ฮาธาเวย์ส แฟลช",
     "year": 2021,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/09/Mobile-Suit-Gundam-Hathaway-s-Flash-2021.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/09/Mobile-Suit-Gundam-Hathaway-s-Flash-2021.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/09/Mobile-Suit-Gundam-Hathaway-s-Flash-2021.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/09/Mobile-Suit-Gundam-Hathaway-s-Flash-2021.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/SES_4LyUG-kid",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Mobile Suit Gundam Hathaway s Flash (2021) โมบิลสูทกันดั้ม ฮาธาเวย์ส แฟลช ปีที่ฉาย 2021 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -22174,14 +22174,14 @@ window.movies = [
     ],
     "id": "24hdtoday-132779",
     "postId": "132779",
-    "originalUrl": "https://www.24hd.today/mobile-suit-gundam-hathaway-s-flash-2021"
+    "originalUrl": "https://www.24hd.fun/mobile-suit-gundam-hathaway-s-flash-2021"
   },
   {
     "titleTh": "The Secret Woman (2026) ผู้หญิงลึกลับ",
     "titleEn": "The Secret Woman (2026) ผู้หญิงลึกลับ",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/08/The-Secret-Woman-2026-%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%AB%E0%B8%8D%E0%B8%B4%E0%B8%87%E0%B8%A5%E0%B8%B6%E0%B8%81%E0%B8%A5%E0%B8%B1%E0%B8%9A.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/08/The-Secret-Woman-2026-%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%AB%E0%B8%8D%E0%B8%B4%E0%B8%87%E0%B8%A5%E0%B8%B6%E0%B8%81%E0%B8%A5%E0%B8%B1%E0%B8%9A.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/08/The-Secret-Woman-2026-%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%AB%E0%B8%8D%E0%B8%B4%E0%B8%87%E0%B8%A5%E0%B8%B6%E0%B8%81%E0%B8%A5%E0%B8%B1%E0%B8%9A.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/08/The-Secret-Woman-2026-%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%AB%E0%B8%8D%E0%B8%B4%E0%B8%87%E0%B8%A5%E0%B8%B6%E0%B8%81%E0%B8%A5%E0%B8%B1%E0%B8%9A.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=013946635549c5492aab5019&b=7765",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี The Secret Woman (2026) ผู้หญิงลึกลับ (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -22205,14 +22205,14 @@ window.movies = [
     ],
     "id": "24hdx-40543",
     "postId": "40543",
-    "originalUrl": "https://www.24-hda.com/the-secret-woman/"
+    "originalUrl": "https://www.24-hdr.com/the-secret-woman/"
   },
   {
     "titleTh": "The Whisper Man (2026) เสียงกระซิบ",
     "titleEn": "The Whisper Man (2026) เสียงกระซิบ",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/08/The-Whisper-Man-2026-%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%8B%E0%B8%B4%E0%B8%9A.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/08/The-Whisper-Man-2026-%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%8B%E0%B8%B4%E0%B8%9A.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/08/The-Whisper-Man-2026-%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%8B%E0%B8%B4%E0%B8%9A.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/08/The-Whisper-Man-2026-%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%8B%E0%B8%B4%E0%B8%9A.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=696dbb552a9cb0cba9af53f4&b=8310",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี The Whisper Man (2026) เสียงกระซิบ (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -22236,14 +22236,14 @@ window.movies = [
     ],
     "id": "24hdx-40540",
     "postId": "40540",
-    "originalUrl": "https://www.24-hda.com/the-whisper-man/"
+    "originalUrl": "https://www.24-hdr.com/the-whisper-man/"
   },
   {
     "titleTh": "Freefall A Reckoning for Boeing (2026) ดิ่ง สางปมโบอิ้ง",
     "titleEn": "Freefall A Reckoning for Boeing (2026) ดิ่ง สางปมโบอิ้ง",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/08/Freefall-A-Reckoning-for-Boeing-2026-%E0%B8%94%E0%B8%B4%E0%B9%88%E0%B8%87-%E0%B8%AA%E0%B8%B2%E0%B8%87%E0%B8%9B%E0%B8%A1%E0%B9%82%E0%B8%9A%E0%B8%AD%E0%B8%B4%E0%B9%89%E0%B8%87.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/08/Freefall-A-Reckoning-for-Boeing-2026-%E0%B8%94%E0%B8%B4%E0%B9%88%E0%B8%87-%E0%B8%AA%E0%B8%B2%E0%B8%87%E0%B8%9B%E0%B8%A1%E0%B9%82%E0%B8%9A%E0%B8%AD%E0%B8%B4%E0%B9%89%E0%B8%87.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/08/Freefall-A-Reckoning-for-Boeing-2026-%E0%B8%94%E0%B8%B4%E0%B9%88%E0%B8%87-%E0%B8%AA%E0%B8%B2%E0%B8%87%E0%B8%9B%E0%B8%A1%E0%B9%82%E0%B8%9A%E0%B8%AD%E0%B8%B4%E0%B9%89%E0%B8%87.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/08/Freefall-A-Reckoning-for-Boeing-2026-%E0%B8%94%E0%B8%B4%E0%B9%88%E0%B8%87-%E0%B8%AA%E0%B8%B2%E0%B8%87%E0%B8%9B%E0%B8%A1%E0%B9%82%E0%B8%9A%E0%B8%AD%E0%B8%B4%E0%B9%89%E0%B8%87.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=c003c026b6c6e594efec4e2b&b=4820",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Freefall A Reckoning for Boeing (2026) ดิ่ง สางปมโบอิ้ง (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -22264,7 +22264,7 @@ window.movies = [
     ],
     "id": "24hdx-40439",
     "postId": "40439",
-    "originalUrl": "https://www.24-hda.com/freefall-a-reckoning-for-boeing/"
+    "originalUrl": "https://www.24-hdr.com/freefall-a-reckoning-for-boeing/"
   },
   {
     "titleTh": "The Practical Guide to Love (2026) เดตที่ชอบกับคนที่ใช่",
@@ -22574,14 +22574,14 @@ window.movies = [
     ],
     "id": "24hdtoday-134161",
     "postId": "134161",
-    "originalUrl": "https://www.24hd.today/delusion-2026"
+    "originalUrl": "https://www.24hd.fun/delusion-2026"
   },
   {
     "titleTh": "The Last Kids On Earth Happy Apocalypse To You (2021) สี่ซ่าท้าซอมบี้ สุขสันต์วันหลังโลกแตก",
     "titleEn": "The Last Kids On Earth Happy Apocalypse To You (2021) สี่ซ่าท้าซอมบี้ สุขสันต์วันหลังโลกแตก",
     "year": 2021,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/08/The-Last-Kids-on-Earth-Happy-Apocalypse-to-You-2021-e1787884752370.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/08/The-Last-Kids-on-Earth-Happy-Apocalypse-to-You-2021-e1787884752370.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/08/The-Last-Kids-on-Earth-Happy-Apocalypse-to-You-2021-e1787884752370.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/08/The-Last-Kids-on-Earth-Happy-Apocalypse-to-You-2021-e1787884752370.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/Gqpo-U_bqfgfX",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง The Last Kids on Earth Happy Apocalypse to You (2021) สี่ซ่าท้าซอมบี้ สุขสันต์วันหลังโลกแตก ปีที่ฉาย 2021 ดูหนังล่าสุด หนัง24HD",
@@ -22606,7 +22606,7 @@ window.movies = [
     ],
     "id": "24hdtoday-132614",
     "postId": "132614",
-    "originalUrl": "https://www.24hd.today/the-last-kids-on-earth-happy-apocalypse-to-you-2021"
+    "originalUrl": "https://www.24hd.fun/the-last-kids-on-earth-happy-apocalypse-to-you-2021"
   },
   {
     "titleTh": "Facing El Chapo (2026) เผชิญหน้าเอล ชาโป",
@@ -22646,8 +22646,8 @@ window.movies = [
     "titleTh": "Unreachable (2025) ให้รักปรากฏตัว",
     "titleEn": "Unreachable (2025) ให้รักปรากฏตัว",
     "year": 2025,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/10/Unreachable-2025.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/10/Unreachable-2025.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/10/Unreachable-2025.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/10/Unreachable-2025.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/TbtT-r_YTyJmk",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Unreachable (2025) ให้รักปรากฏตัว ปีที่ฉาย 2025 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -22672,7 +22672,7 @@ window.movies = [
     ],
     "id": "24hdtoday-135276",
     "postId": "135276",
-    "originalUrl": "https://www.24hd.today/unreachable-2025"
+    "originalUrl": "https://www.24hd.fun/unreachable-2025"
   },
   {
     "titleTh": "The Rage Carrie แครี่ สาวสยอง (2026)",
@@ -22724,8 +22724,8 @@ window.movies = [
     "titleTh": "Scary Movie ยำหนังจี้ (2026)",
     "titleEn": "Scary Movie ยำหนังจี้ (2026)",
     "year": 2026,
-    "poster": "https://24-hdx.net/wp-content/uploads/2026/10/Scary-Movie-%E0%B8%A2%E0%B8%B3%E0%B8%AB%E0%B8%99%E0%B8%B1%E0%B8%87%E0%B8%88%E0%B8%B5%E0%B9%89-2026-e1791646043488.png",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2026/10/Scary-Movie-%E0%B8%A2%E0%B8%B3%E0%B8%AB%E0%B8%99%E0%B8%B1%E0%B8%87%E0%B8%88%E0%B8%B5%E0%B9%89-2026-e1791646043488.png",
+    "poster": "https://24-hdc.net/wp-content/uploads/2026/10/Scary-Movie-%E0%B8%A2%E0%B8%B3%E0%B8%AB%E0%B8%99%E0%B8%B1%E0%B8%87%E0%B8%88%E0%B8%B5%E0%B9%89-2026-e1791646043488.png",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2026/10/Scary-Movie-%E0%B8%A2%E0%B8%B3%E0%B8%AB%E0%B8%99%E0%B8%B1%E0%B8%87%E0%B8%88%E0%B8%B5%E0%B9%89-2026-e1791646043488.png",
     "videoUrl": "https://weplayhls.xyz/embed/7_6lTlCgw-gbW",
     "sourceType": "embed",
     "description": "เรื่องย่อ Scary Movie ยำหนังจี้ เพื่อนสองคนพบว่าตัวเองต้องเข้าไปพัวพันกับเรื่องวุ่นวายที่เกี่ยวข้องกับฆาตกร สัตว์ประหลาด และสิ่งมีชีวิตเหนือธรรมชาติอีกครั้ง",
@@ -22751,14 +22751,14 @@ window.movies = [
     ],
     "id": "24hdx-102529",
     "postId": "102529",
-    "originalUrl": "https://24-hdx.net/scary-movie-2026/"
+    "originalUrl": "https://24-hdc.net/scary-movie-2026/"
   },
   {
     "titleTh": "Nobody Wants This Season 3 (2026) รักนี้... ไม่มีใครอยากได้ ซีซั่น 3",
     "titleEn": "Nobody Wants This Season 3 (2026) รักนี้... ไม่มีใครอยากได้ ซีซั่น 3 EP.1-10",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/Nobody-Wants-This-Season-3-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/Nobody-Wants-This-Season-3-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/11/Nobody-Wants-This-Season-3-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/11/Nobody-Wants-This-Season-3-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/T_mzN-UYPHEPe",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Nobody Wants This Season 3 (2026) รักนี้... ไม่มีใครอยากได้ ซีซั่น 3 EP.1-10 ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -22784,7 +22784,7 @@ window.movies = [
     ],
     "id": "24hdtoday-136355",
     "postId": "136355",
-    "originalUrl": "https://www.24hd.today/nobody-wants-this-season-3-2026"
+    "originalUrl": "https://www.24hd.fun/nobody-wants-this-season-3-2026"
   },
   {
     "titleTh": "ข่มขลัง Khom Khlang (2026)",
@@ -22841,8 +22841,8 @@ window.movies = [
     "titleTh": "An Unforgettable Year Autumn (2023) ปีที่ไม่อาจลืมเลือน ฤดูใบไม้ร่วง",
     "titleEn": "An Unforgettable Year Autumn (2023) ปีที่ไม่อาจลืมเลือน ฤดูใบไม้ร่วง",
     "year": 2023,
-    "poster": "https://24-hdx.net/wp-content/uploads/2023/09/An-Unforgettable-Year-Autumn-2023-e1695703797333.jpg",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2023/09/An-Unforgettable-Year-Autumn-2023-e1695703797333.jpg",
+    "poster": "https://24-hdc.net/wp-content/uploads/2023/09/An-Unforgettable-Year-Autumn-2023-e1695703797333.jpg",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2023/09/An-Unforgettable-Year-Autumn-2023-e1695703797333.jpg",
     "videoUrl": "https://weplayhls.xyz/embed/qactjczvty",
     "sourceType": "embed",
     "description": "เรื่องย่อ An Unforgettable Year Autumn (2023) ปีที่ไม่อาจลืมเลือน ฤดูใบไม้ร่วง",
@@ -22868,14 +22868,14 @@ window.movies = [
     ],
     "id": "24hdx-77763",
     "postId": "77763",
-    "originalUrl": "https://24-hdx.net/an-unforgettable-year-autumn-2023/"
+    "originalUrl": "https://24-hdc.net/an-unforgettable-year-autumn-2023/"
   },
   {
     "titleTh": "ทีมตอบสนองและข่าวกรองระดับโลก Sniper G.R.I.T. Global Response &#038; Intelligence Team (2023)",
     "titleEn": "ทีมตอบสนองและข่าวกรองระดับโลก Sniper G.R.I.T. Global Response &#038; Intelligence Team (2023)",
     "year": 2023,
-    "poster": "https://24-hdx.net/wp-content/uploads/2023/10/download-17-1.jpg",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2023/10/download-17-1.jpg",
+    "poster": "https://24-hdc.net/wp-content/uploads/2023/10/download-17-1.jpg",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2023/10/download-17-1.jpg",
     "videoUrl": "https://weplayhls.xyz/embed/9dnk6d3bvy",
     "sourceType": "embed",
     "description": "เรื่องย่อ ทีมตอบสนองและข่าวกรองระดับโลก Sniper G.R.I.T. Global Response &amp; Intelligence Team (2023) Ace Sniper Brandon Beckett และทีม Global Response and",
@@ -22901,14 +22901,14 @@ window.movies = [
     ],
     "id": "24hdx-78280",
     "postId": "78280",
-    "originalUrl": "https://24-hdx.net/sniper-g-r-i-t-global-response-intelligence-team-2023/"
+    "originalUrl": "https://24-hdc.net/sniper-g-r-i-t-global-response-intelligence-team-2023/"
   },
   {
     "titleTh": "นักฆ่า The Killer 2023",
     "titleEn": "นักฆ่า The Killer 2023",
     "year": 2023,
-    "poster": "https://24-hdx.net/wp-content/uploads/2023/11/MV5BMTAxNDhiM2UtZTE2Ny00NmI5LThhOTYtMjIyY2Y1ZmRiZjhhXkEyXkFqcGdeQXVyMTUzMTg2ODkz._V1_-e1699935422697.jpg",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2023/11/MV5BMTAxNDhiM2UtZTE2Ny00NmI5LThhOTYtMjIyY2Y1ZmRiZjhhXkEyXkFqcGdeQXVyMTUzMTg2ODkz._V1_-e1699935422697.jpg",
+    "poster": "https://24-hdc.net/wp-content/uploads/2023/11/MV5BMTAxNDhiM2UtZTE2Ny00NmI5LThhOTYtMjIyY2Y1ZmRiZjhhXkEyXkFqcGdeQXVyMTUzMTg2ODkz._V1_-e1699935422697.jpg",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2023/11/MV5BMTAxNDhiM2UtZTE2Ny00NmI5LThhOTYtMjIyY2Y1ZmRiZjhhXkEyXkFqcGdeQXVyMTUzMTg2ODkz._V1_-e1699935422697.jpg",
     "videoUrl": "https://weplayhls.xyz/embed/qf694oocba",
     "sourceType": "embed",
     "description": "เรื่องย่อ นักฆ่า The Killer 2023",
@@ -22934,14 +22934,14 @@ window.movies = [
     ],
     "id": "24hdx-78878",
     "postId": "78878",
-    "originalUrl": "https://24-hdx.net/the-killer-2023/"
+    "originalUrl": "https://24-hdc.net/the-killer-2023/"
   },
   {
     "titleTh": "เรดไลฟ์ Red Life 2023",
     "titleEn": "เรดไลฟ์ Red Life 2023",
     "year": 2023,
-    "poster": "https://24-hdx.net/wp-content/uploads/2024/02/Capture-e1706849698593.jpg",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2024/02/Capture-e1706849698593.jpg",
+    "poster": "https://24-hdc.net/wp-content/uploads/2024/02/Capture-e1706849698593.jpg",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2024/02/Capture-e1706849698593.jpg",
     "videoUrl": "https://weplayhls.xyz/embed/tqpe493el7",
     "sourceType": "embed",
     "description": "เรื่องย่อ Red Life",
@@ -22967,14 +22967,14 @@ window.movies = [
     ],
     "id": "24hdx-78817",
     "postId": "78817",
-    "originalUrl": "https://24-hdx.net/%e0%b9%80%e0%b8%a3%e0%b8%94%e0%b9%84%e0%b8%a5%e0%b8%9f%e0%b9%8c-red-life-2023/"
+    "originalUrl": "https://24-hdc.net/%e0%b9%80%e0%b8%a3%e0%b8%94%e0%b9%84%e0%b8%a5%e0%b8%9f%e0%b9%8c-red-life-2023/"
   },
   {
     "titleTh": "Quick Counterattack ใส่สุดไม่หยุดโต้ (2023)",
     "titleEn": "Quick Counterattack ใส่สุดไม่หยุดโต้ (2023)",
     "year": 2023,
-    "poster": "https://24-hdx.net/wp-content/uploads/2023/12/download-12-1.jpg",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2023/12/download-12-1.jpg",
+    "poster": "https://24-hdc.net/wp-content/uploads/2023/12/download-12-1.jpg",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2023/12/download-12-1.jpg",
     "videoUrl": "https://weplayhls.xyz/embed/obrl8p6zdb",
     "sourceType": "embed",
     "description": "เรื่องย่อ Quick Counterattack ใส่สุดไม่หยุดโต้ (2023)",
@@ -23000,14 +23000,14 @@ window.movies = [
     ],
     "id": "24hdx-79585",
     "postId": "79585",
-    "originalUrl": "https://24-hdx.net/quick-counterattack-2023/"
+    "originalUrl": "https://24-hdc.net/quick-counterattack-2023/"
   },
   {
     "titleTh": "I.S.S. ไอ.เอส.เอส. (2023)",
     "titleEn": "I.S.S. ไอ.เอส.เอส. (2023)",
     "year": 2023,
-    "poster": "https://24-hdx.net/wp-content/uploads/2024/02/download-3-1.jpg",
-    "backdrop": "https://24-hdx.net/wp-content/uploads/2024/02/download-3-1.jpg",
+    "poster": "https://24-hdc.net/wp-content/uploads/2024/02/download-3-1.jpg",
+    "backdrop": "https://24-hdc.net/wp-content/uploads/2024/02/download-3-1.jpg",
     "videoUrl": "https://weplayhls.xyz/embed/12tmu5xlrn",
     "sourceType": "embed",
     "description": "เรื่องย่อ I.S.S. (2023)",
@@ -23033,14 +23033,14 @@ window.movies = [
     ],
     "id": "24hdx-80359",
     "postId": "80359",
-    "originalUrl": "https://24-hdx.net/iss-2023/"
+    "originalUrl": "https://24-hdc.net/iss-2023/"
   },
   {
     "titleTh": "The Towering Inferno (1974) ตึกนรก",
     "titleEn": "The Towering Inferno (1974) ตึกนรก",
     "year": 1974,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/11/The-Towering-Inferno-1974.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/11/The-Towering-Inferno-1974.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/11/The-Towering-Inferno-1974.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/11/The-Towering-Inferno-1974.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/fae-rDg6b_bNP",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง The Towering Inferno (1974) ตึกนรก ปีที่ฉาย 1974 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -23065,14 +23065,14 @@ window.movies = [
     ],
     "id": "24hdtoday-136739",
     "postId": "136739",
-    "originalUrl": "https://www.24hd.today/the-towering-inferno-1974"
+    "originalUrl": "https://www.24hd.fun/the-towering-inferno-1974"
   },
   {
     "titleTh": "Monster The Lizzie Borden Story (2026) ปีศาจ เรื่องราวของลิซซี่ บอร์เดน",
     "titleEn": "Monster The Lizzie Borden Story (2026) ปีศาจ เรื่องราวของลิซซี่ บอร์เดน EP.1-8",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/09/Monster-The-Lizzie-Borden-Story-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/09/Monster-The-Lizzie-Borden-Story-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/09/Monster-The-Lizzie-Borden-Story-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/09/Monster-The-Lizzie-Borden-Story-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/rc_8m-nxTnary",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Monster The Lizzie Borden Story (2026) ปีศาจ เรื่องราวของลิซซี่ บอร์เดน EP.1-8 ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -23098,14 +23098,14 @@ window.movies = [
     ],
     "id": "24hdtoday-133863",
     "postId": "133863",
-    "originalUrl": "https://www.24hd.today/monster-the-lizzie-borden-story-2026"
+    "originalUrl": "https://www.24hd.fun/monster-the-lizzie-borden-story-2026"
   },
   {
     "titleTh": "Dexter Season 8 (2013) เด็กซเตอร์ เชือดพิทักษ์คุณธรรม ซีซั่น 8",
     "titleEn": "Dexter Season 8 (2013) เด็กซเตอร์ เชือดพิทักษ์คุณธรรม ซีซั่น 8 EP.1-12",
     "year": 2013,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/10/Dexter-Season-8-2013.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/10/Dexter-Season-8-2013.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/10/Dexter-Season-8-2013.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/10/Dexter-Season-8-2013.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/kZwj_f9l6-Y2S",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Dexter Season 8 (2013) เด็กซเตอร์ เชือดพิทักษ์คุณธรรม ซีซั่น 8 EP.1-12 ปีที่ฉาย 2013 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -23131,14 +23131,14 @@ window.movies = [
     ],
     "id": "24hdtoday-136089",
     "postId": "136089",
-    "originalUrl": "https://www.24hd.today/dexter-season-8-2013"
+    "originalUrl": "https://www.24hd.fun/dexter-season-8-2013"
   },
   {
     "titleTh": "Dexter Season 7 (2012) เด็กซเตอร์ เชือดพิทักษ์คุณธรรม ซีซั่น 7",
     "titleEn": "Dexter Season 7 (2012) เด็กซเตอร์ เชือดพิทักษ์คุณธรรม ซีซั่น 7 EP.1-12",
     "year": 2012,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/10/Dexter-Season-7-2012.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/10/Dexter-Season-7-2012.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/10/Dexter-Season-7-2012.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/10/Dexter-Season-7-2012.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/pdYb-iYa_iOpc",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Dexter Season 7 (2012) เด็กซเตอร์ เชือดพิทักษ์คุณธรรม ซีซั่น 7 EP.1-12 ปีที่ฉาย 2012 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -23164,14 +23164,14 @@ window.movies = [
     ],
     "id": "24hdtoday-136090",
     "postId": "136090",
-    "originalUrl": "https://www.24hd.today/dexter-season-7-2012"
+    "originalUrl": "https://www.24hd.fun/dexter-season-7-2012"
   },
   {
     "titleTh": "Dexter Season 6 (2011) เด็กซเตอร์ เชือดพิทักษ์คุณธรรม ซีซั่น 6",
     "titleEn": "Dexter Season 6 (2011) เด็กซเตอร์ เชือดพิทักษ์คุณธรรม ซีซั่น 6 EP.1-12",
     "year": 2011,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/10/Dexter-Season-6-2011.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/10/Dexter-Season-6-2011.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/10/Dexter-Season-6-2011.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/10/Dexter-Season-6-2011.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/9j_EU2-bUHrGf",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Dexter Season 6 (2011) เด็กซเตอร์ เชือดพิทักษ์คุณธรรม ซีซั่น 6 EP.1-12 ปีที่ฉาย 2011 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -23197,14 +23197,14 @@ window.movies = [
     ],
     "id": "24hdtoday-136091",
     "postId": "136091",
-    "originalUrl": "https://www.24hd.today/dexter-season-6-2011"
+    "originalUrl": "https://www.24hd.fun/dexter-season-6-2011"
   },
   {
     "titleTh": "UHF (1989) ยูเอชเอฟ โลกยุ่งๆเหยิงๆ",
     "titleEn": "UHF (1989) ยูเอชเอฟ โลกยุ่งๆเหยิงๆ",
     "year": 1989,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/10/UHF-1989.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/10/UHF-1989.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/10/UHF-1989.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/10/UHF-1989.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/GC_8kiPlp-HYv",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง UHF (1989) ยูเอชเอฟ โลกยุ่งๆเหยิงๆ ปีที่ฉาย 1989 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -23229,7 +23229,7 @@ window.movies = [
     ],
     "id": "24hdtoday-135445",
     "postId": "135445",
-    "originalUrl": "https://www.24hd.today/uhf-1989"
+    "originalUrl": "https://www.24hd.fun/uhf-1989"
   },
   {
     "titleTh": "City of Blood (2026)",
@@ -23449,8 +23449,8 @@ window.movies = [
     "titleTh": "To The Max (2026) ไปให้สุด",
     "titleEn": "To The Max (2026) ไปให้สุด",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/08/To-the-Max-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/08/To-the-Max-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/08/To-the-Max-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/08/To-the-Max-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/VM_JUNa-iWblH",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง To the Max (2026) ไปให้สุด ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -23475,7 +23475,7 @@ window.movies = [
     ],
     "id": "24hdtoday-131769",
     "postId": "131769",
-    "originalUrl": "https://www.24hd.today/to-the-max-2026"
+    "originalUrl": "https://www.24hd.fun/to-the-max-2026"
   },
   {
     "titleTh": "Heart of the Beast หัวใจผจญไพร (2026)",
@@ -23856,8 +23856,8 @@ window.movies = [
     "titleTh": "Dexter Season 5 (2010) เด็กซเตอร์ เชือดพิทักษ์คุณธรรม ซีซั่น 5",
     "titleEn": "Dexter Season 5 (2010) เด็กซเตอร์ เชือดพิทักษ์คุณธรรม ซีซั่น 5 EP.1-12",
     "year": 2010,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/10/Dexter-Season-5-2010.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/10/Dexter-Season-5-2010.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/10/Dexter-Season-5-2010.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/10/Dexter-Season-5-2010.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/t-62lz_oqjAcm",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Dexter Season 5 (2010) เด็กซเตอร์ เชือดพิทักษ์คุณธรรม ซีซั่น 5 EP.1-12 ปีที่ฉาย 2010 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -23883,14 +23883,14 @@ window.movies = [
     ],
     "id": "24hdtoday-136088",
     "postId": "136088",
-    "originalUrl": "https://www.24hd.today/dexter-season-5-2010"
+    "originalUrl": "https://www.24hd.fun/dexter-season-5-2010"
   },
   {
     "titleTh": "Dexter Season 4 (2009) เด็กซเตอร์ เชือดพิทักษ์คุณธรรม ซีซั่น 4",
     "titleEn": "Dexter Season 4 (2009) เด็กซเตอร์ เชือดพิทักษ์คุณธรรม ซีซั่น 4 EP.1-12",
     "year": 2009,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/10/Dexter-Season-4-2009.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/10/Dexter-Season-4-2009.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/10/Dexter-Season-4-2009.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/10/Dexter-Season-4-2009.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/h-Z73N5_uwtsE",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Dexter Season 4 (2009) เด็กซเตอร์ เชือดพิทักษ์คุณธรรม ซีซั่น 4 EP.1-12 ปีที่ฉาย 2009 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -23916,14 +23916,14 @@ window.movies = [
     ],
     "id": "24hdtoday-136016",
     "postId": "136016",
-    "originalUrl": "https://www.24hd.today/dexter-season-4-2009"
+    "originalUrl": "https://www.24hd.fun/dexter-season-4-2009"
   },
   {
     "titleTh": "Dexter Season 3 (2008) เด็กซเตอร์ เชือดพิทักษ์คุณธรรม ซีซั่น 3",
     "titleEn": "Dexter Season 3 (2008) เด็กซเตอร์ เชือดพิทักษ์คุณธรรม ซีซั่น 3 EP.1-12",
     "year": 2008,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/10/Dexter-Season-3-2008.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/10/Dexter-Season-3-2008.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/10/Dexter-Season-3-2008.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/10/Dexter-Season-3-2008.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/jBf-d5RDc5_1N",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Dexter Season 3 (2008) เด็กซเตอร์ เชือดพิทักษ์คุณธรรม ซีซั่น 3 EP.1-12 ปีที่ฉาย 2008 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -23949,14 +23949,14 @@ window.movies = [
     ],
     "id": "24hdtoday-136017",
     "postId": "136017",
-    "originalUrl": "https://www.24hd.today/dexter-season-3-2008"
+    "originalUrl": "https://www.24hd.fun/dexter-season-3-2008"
   },
   {
     "titleTh": "Dexter Season 2 (2007) เด็กซเตอร์ เชือดพิทักษ์คุณธรรม ซีซั่น 2",
     "titleEn": "Dexter Season 2 (2007) เด็กซเตอร์ เชือดพิทักษ์คุณธรรม ซีซั่น 2 EP.1-12",
     "year": 2007,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/10/Dexter-Season-2-2007.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/10/Dexter-Season-2-2007.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/10/Dexter-Season-2-2007.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/10/Dexter-Season-2-2007.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/ft_rI-s2a3Xt0",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Dexter Season 2 (2007) เด็กซเตอร์ เชือดพิทักษ์คุณธรรม ซีซั่น 2 EP.1-12 ปีที่ฉาย 2007 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -23982,14 +23982,14 @@ window.movies = [
     ],
     "id": "24hdtoday-136018",
     "postId": "136018",
-    "originalUrl": "https://www.24hd.today/dexter-season-2-2007"
+    "originalUrl": "https://www.24hd.fun/dexter-season-2-2007"
   },
   {
     "titleTh": "Dexter Season 1 (2006) เด็กซเตอร์ เชือดพิทักษ์คุณธรรม ซีซั่น 1",
     "titleEn": "Dexter Season 1 (2006) เด็กซเตอร์ เชือดพิทักษ์คุณธรรม ซีซั่น 1 EP.1-12",
     "year": 2006,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/10/Dexter-Season-1-2006.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/10/Dexter-Season-1-2006.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/10/Dexter-Season-1-2006.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/10/Dexter-Season-1-2006.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/VtHTf_S4l-rlj",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Dexter Season 1 (2006) เด็กซเตอร์ เชือดพิทักษ์คุณธรรม ซีซั่น 1 EP.1-12 ปีที่ฉาย 2006 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -24015,14 +24015,14 @@ window.movies = [
     ],
     "id": "24hdtoday-136013",
     "postId": "136013",
-    "originalUrl": "https://www.24hd.today/dexter-season-1-2006"
+    "originalUrl": "https://www.24hd.fun/dexter-season-1-2006"
   },
   {
     "titleTh": "Bad Daughter (2018) วิทยาลัยนางฟ้า",
     "titleEn": "Bad Daughter (2018) วิทยาลัยนางฟ้า",
     "year": 2018,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/10/Bad-Daughter-2018-e1791860548490.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/10/Bad-Daughter-2018-e1791860548490.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/10/Bad-Daughter-2018-e1791860548490.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/10/Bad-Daughter-2018-e1791860548490.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/eEbISv_U0M-oo",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Bad Daughter (2018) วิทยาลัยนางฟ้า ปีที่ฉาย 2018 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -24047,14 +24047,14 @@ window.movies = [
     ],
     "id": "24hdtoday-135132",
     "postId": "135132",
-    "originalUrl": "https://www.24hd.today/bad-daughter-2018"
+    "originalUrl": "https://www.24hd.fun/bad-daughter-2018"
   },
   {
     "titleTh": "Wolf Totem (2015) วูล์ฟ โทเทิม เพื่อนรักหมาป่าสุดขอบโลก",
     "titleEn": "Wolf Totem (2015) วูล์ฟ โทเทิม เพื่อนรักหมาป่าสุดขอบโลก",
     "year": 2015,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/10/Wolf-Totem-2015.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/10/Wolf-Totem-2015.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/10/Wolf-Totem-2015.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/10/Wolf-Totem-2015.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/Lhp-g_JKekfTk",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Wolf Totem (2015) วูล์ฟ โทเทิม เพื่อนรักหมาป่าสุดขอบโลก ปีที่ฉาย 2015 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -24079,7 +24079,7 @@ window.movies = [
     ],
     "id": "24hdtoday-135110",
     "postId": "135110",
-    "originalUrl": "https://www.24hd.today/wolf-totem-2015"
+    "originalUrl": "https://www.24hd.fun/wolf-totem-2015"
   },
   {
     "titleTh": "Fading Grandeur ขุนนางหางแถว (2026)",
@@ -24380,8 +24380,8 @@ window.movies = [
     "titleTh": "Phony (2026)",
     "titleEn": "Phony (2026) EP.1-8",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/10/Phony-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/10/Phony-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/10/Phony-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/10/Phony-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/sSd_qr4b-2h5N",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Phony (2026) EP.1-8 ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -24407,14 +24407,14 @@ window.movies = [
     ],
     "id": "24hdtoday-135594",
     "postId": "135594",
-    "originalUrl": "https://www.24hd.today/phony-2026"
+    "originalUrl": "https://www.24hd.fun/phony-2026"
   },
   {
     "titleTh": "Nobody Wants This Season 2 (2025) รักนี้... ไม่มีใครอยากได้ ซีซั่น 2",
     "titleEn": "Nobody Wants This Season 2 (2025) รักนี้... ไม่มีใครอยากได้ ซีซั่น 2 EP.1-10",
     "year": 2025,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/10/Nobody-Wants-This-Season-2-2025.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/10/Nobody-Wants-This-Season-2-2025.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/10/Nobody-Wants-This-Season-2-2025.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/10/Nobody-Wants-This-Season-2-2025.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/uL_QF5D-ijmPf",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Nobody Wants This Season 2 (2025) รักนี้... ไม่มีใครอยากได้ ซีซั่น 2 EP.1-10 ปีที่ฉาย 2025 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -24440,14 +24440,14 @@ window.movies = [
     ],
     "id": "24hdtoday-135947",
     "postId": "135947",
-    "originalUrl": "https://www.24hd.today/nobody-wants-this-season-2-2025"
+    "originalUrl": "https://www.24hd.fun/nobody-wants-this-season-2-2025"
   },
   {
     "titleTh": "The Ribbon Hero (2026) เดอะริบบิ้นฮีโร่",
     "titleEn": "The Ribbon Hero (2026) เดอะริบบิ้นฮีโร่",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/08/The-Ribbon-Hero-2026-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A3%E0%B8%B4%E0%B8%9A%E0%B8%9A%E0%B8%B4%E0%B9%89%E0%B8%99%E0%B8%AE%E0%B8%B5%E0%B9%82%E0%B8%A3%E0%B9%88.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/08/The-Ribbon-Hero-2026-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A3%E0%B8%B4%E0%B8%9A%E0%B8%9A%E0%B8%B4%E0%B9%89%E0%B8%99%E0%B8%AE%E0%B8%B5%E0%B9%82%E0%B8%A3%E0%B9%88.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/08/The-Ribbon-Hero-2026-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A3%E0%B8%B4%E0%B8%9A%E0%B8%9A%E0%B8%B4%E0%B9%89%E0%B8%99%E0%B8%AE%E0%B8%B5%E0%B9%82%E0%B8%A3%E0%B9%88.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/08/The-Ribbon-Hero-2026-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A3%E0%B8%B4%E0%B8%9A%E0%B8%9A%E0%B8%B4%E0%B9%89%E0%B8%99%E0%B8%AE%E0%B8%B5%E0%B9%82%E0%B8%A3%E0%B9%88.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=9ed5f16067df1b9129723dc5&b=9858",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี The Ribbon Hero (2026) เดอะริบบิ้นฮีโร่ (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -24468,14 +24468,14 @@ window.movies = [
     ],
     "id": "24hdx-40314",
     "postId": "40314",
-    "originalUrl": "https://www.24-hda.com/the-ribbon-hero/"
+    "originalUrl": "https://www.24-hdr.com/the-ribbon-hero/"
   },
   {
     "titleTh": "Strange Stories (2020) ตำนานคัมภีร์สวรรค์หกวิถี",
     "titleEn": "Strange Stories (2020) ตำนานคัมภีร์สวรรค์หกวิถี",
     "year": 2020,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/10/Strange-Stories-2020.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/10/Strange-Stories-2020.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/10/Strange-Stories-2020.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/10/Strange-Stories-2020.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/9YIEm8-Z_EGHk",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Strange Stories (2020) ตำนานคัมภีร์สวรรค์หกวิถี ปีที่ฉาย 2020 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -24500,14 +24500,14 @@ window.movies = [
     ],
     "id": "24hdtoday-135112",
     "postId": "135112",
-    "originalUrl": "https://www.24hd.today/strange-stories-2020"
+    "originalUrl": "https://www.24hd.fun/strange-stories-2020"
   },
   {
     "titleTh": "Puppet Prince (2019) ตำนานรักหุ่นจอมราชันย์ เมื่อยามพลับพลึงผลิบาน",
     "titleEn": "Puppet Prince (2019) ตำนานรักหุ่นจอมราชันย์ เมื่อยามพลับพลึงผลิบาน",
     "year": 2019,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/10/Puppet-Prince-2019.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/10/Puppet-Prince-2019.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/10/Puppet-Prince-2019.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/10/Puppet-Prince-2019.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/A-JZSUoEvn_nB",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Puppet Prince (2019) ตำนานรักหุ่นจอมราชันย์ เมื่อยามพลับพลึงผลิบาน ปีที่ฉาย 2019 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -24532,7 +24532,7 @@ window.movies = [
     ],
     "id": "24hdtoday-135113",
     "postId": "135113",
-    "originalUrl": "https://www.24hd.today/puppet-prince-2019"
+    "originalUrl": "https://www.24hd.fun/puppet-prince-2019"
   },
   {
     "titleTh": "มินิซีรี่ย์ Besties’ Coming Fortune คู่ซี้ทะลุมิติป่วนจวน (2026)",
@@ -24796,8 +24796,8 @@ window.movies = [
     "titleTh": "Pit Babe 2 (2025) พิษเบ๊บ 2",
     "titleEn": "Pit Babe 2 (2025) พิษเบ๊บ 2 EP.1-13 (จบ)",
     "year": 2025,
-    "poster": "https://www.24hd.today/wp-content/uploads/2025/12/Pit-Babe-2-2025.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2025/12/Pit-Babe-2-2025.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2025/12/Pit-Babe-2-2025.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2025/12/Pit-Babe-2-2025.webp",
     "videoUrl": "https://playermhd.p2phls.xyz/embed/maaxdt24o9",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Pit Babe 2 (2025) พิษเบ๊บ 2 EP.1-13 (จบ) ปีที่ฉาย 2025 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -24823,7 +24823,7 @@ window.movies = [
     ],
     "id": "24hdtoday-120842",
     "postId": "120842",
-    "originalUrl": "https://www.24hd.today/pit-babe-2-2025/"
+    "originalUrl": "https://www.24hd.fun/pit-babe-2-2025/"
   },
   {
     "titleTh": "Agent Kim Reactivated สายลับคิมกลับมาแล้ว (2026)",
@@ -33029,8 +33029,8 @@ window.movies = [
     "titleTh": "Magic Crystal (1986) 3 ซ...ซ่าส์ ซิ่งส์ ซิงส์",
     "titleEn": "Magic Crystal (1986) 3 ซ...ซ่าส์ ซิ่งส์ ซิงส์",
     "year": 1986,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/10/Magic-Crystal-1986.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/10/Magic-Crystal-1986.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/10/Magic-Crystal-1986.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/10/Magic-Crystal-1986.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/CU-8Z_KcUWq7s",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Magic Crystal (1986) 3 ซ...ซ่าส์ ซิ่งส์ ซิงส์ ปีที่ฉาย 1986 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -33055,14 +33055,14 @@ window.movies = [
     ],
     "id": "24hdtoday-134715",
     "postId": "134715",
-    "originalUrl": "https://www.24hd.today/magic-crystal-1986"
+    "originalUrl": "https://www.24hd.fun/magic-crystal-1986"
   },
   {
     "titleTh": "Sword Sovereign Heavenbreaker (2025) ยอดกระบี่ ทลายสวรรค์",
     "titleEn": "Sword Sovereign Heavenbreaker (2025) ยอดกระบี่ ทลายสวรรค์",
     "year": 2025,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/10/Sword-Sovereign-Heavenbreaker-2025.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/10/Sword-Sovereign-Heavenbreaker-2025.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/10/Sword-Sovereign-Heavenbreaker-2025.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/10/Sword-Sovereign-Heavenbreaker-2025.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/FzoSz-n_Kxpnp",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Sword Sovereign Heavenbreaker (2025) ยอดกระบี่ ทลายสวรรค์ ปีที่ฉาย 2025 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -33087,14 +33087,14 @@ window.movies = [
     ],
     "id": "24hdtoday-134860",
     "postId": "134860",
-    "originalUrl": "https://www.24hd.today/sword-sovereign-heavenbreaker-2025"
+    "originalUrl": "https://www.24hd.fun/sword-sovereign-heavenbreaker-2025"
   },
   {
     "titleTh": "Spider And Rose (1994) รุ่น วุ่นแหลก",
     "titleEn": "Spider And Rose (1994) รุ่น วุ่นแหลก",
     "year": 1994,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/10/Spider-and-Rose-1994.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/10/Spider-and-Rose-1994.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/10/Spider-and-Rose-1994.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/10/Spider-and-Rose-1994.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/1_fL-1CCKlFhK",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Spider and Rose (1994) รุ่น วุ่นแหลก ปีที่ฉาย 1994 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -33119,14 +33119,14 @@ window.movies = [
     ],
     "id": "24hdtoday-134944",
     "postId": "134944",
-    "originalUrl": "https://www.24hd.today/spider-and-rose-1994"
+    "originalUrl": "https://www.24hd.fun/spider-and-rose-1994"
   },
   {
     "titleTh": "The Duff (2015) ชะนีซ่าส์ มั่นหน้าเกินร้อย",
     "titleEn": "The Duff (2015) ชะนีซ่าส์ มั่นหน้าเกินร้อย",
     "year": 2015,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/10/The-Duff-2015.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/10/The-Duff-2015.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/10/The-Duff-2015.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/10/The-Duff-2015.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/iK_RBLH-twIfG",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง The Duff (2015) ชะนีซ่าส์ มั่นหน้าเกินร้อย ปีที่ฉาย 2015 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -33151,14 +33151,14 @@ window.movies = [
     ],
     "id": "24hdtoday-134943",
     "postId": "134943",
-    "originalUrl": "https://www.24hd.today/the-duff-2015"
+    "originalUrl": "https://www.24hd.fun/the-duff-2015"
   },
   {
     "titleTh": "Don T Tell Mom The Babysitter S Dead (1991) แม่ไม่อยู่ พวกหนูร่าเริง",
     "titleEn": "Don T Tell Mom The Babysitter S Dead (1991) แม่ไม่อยู่ พวกหนูร่าเริง",
     "year": 1991,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/10/Don-t-Tell-Mom-the-Babysitter-s-Dead-1991.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/10/Don-t-Tell-Mom-the-Babysitter-s-Dead-1991.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/10/Don-t-Tell-Mom-the-Babysitter-s-Dead-1991.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/10/Don-t-Tell-Mom-the-Babysitter-s-Dead-1991.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/D_TO6-6eeR76L",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Don t Tell Mom the Babysitter s Dead (1991) แม่ไม่อยู่ พวกหนูร่าเริง ปีที่ฉาย 1991 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -33183,14 +33183,14 @@ window.movies = [
     ],
     "id": "24hdtoday-135126",
     "postId": "135126",
-    "originalUrl": "https://www.24hd.today/don-t-tell-mom-the-babysitter-s-dead-1991"
+    "originalUrl": "https://www.24hd.fun/don-t-tell-mom-the-babysitter-s-dead-1991"
   },
   {
     "titleTh": "Maternal Instinct (2026) สัญชาตญาณของแม่ ปริศนาคดีเทย์เลอร์ พาร์เกอร์",
     "titleEn": "Maternal Instinct (2026) สัญชาตญาณของแม่ ปริศนาคดีเทย์เลอร์ พาร์เกอร์",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/06/Maternal-Instinct-2026-%E0%B8%AA%E0%B8%B1%E0%B8%8D%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%8D%E0%B8%B2%E0%B8%93%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%81%E0%B8%A1%E0%B9%88-%E0%B8%9B%E0%B8%A3%E0%B8%B4%E0%B8%A8%E0%B8%99%E0%B8%B2%E0%B8%84%E0%B8%94%E0%B8%B5%E0%B9%80%E0%B8%97%E0%B8%A2%E0%B9%8C%E0%B9%80%E0%B8%A5%E0%B8%AD%E0%B8%A3%E0%B9%8C-%E0%B8%9E%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%81%E0%B8%AD%E0%B8%A3%E0%B9%8C.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/06/Maternal-Instinct-2026-%E0%B8%AA%E0%B8%B1%E0%B8%8D%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%8D%E0%B8%B2%E0%B8%93%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%81%E0%B8%A1%E0%B9%88-%E0%B8%9B%E0%B8%A3%E0%B8%B4%E0%B8%A8%E0%B8%99%E0%B8%B2%E0%B8%84%E0%B8%94%E0%B8%B5%E0%B9%80%E0%B8%97%E0%B8%A2%E0%B9%8C%E0%B9%80%E0%B8%A5%E0%B8%AD%E0%B8%A3%E0%B9%8C-%E0%B8%9E%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%81%E0%B8%AD%E0%B8%A3%E0%B9%8C.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/06/Maternal-Instinct-2026-%E0%B8%AA%E0%B8%B1%E0%B8%8D%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%8D%E0%B8%B2%E0%B8%93%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%81%E0%B8%A1%E0%B9%88-%E0%B8%9B%E0%B8%A3%E0%B8%B4%E0%B8%A8%E0%B8%99%E0%B8%B2%E0%B8%84%E0%B8%94%E0%B8%B5%E0%B9%80%E0%B8%97%E0%B8%A2%E0%B9%8C%E0%B9%80%E0%B8%A5%E0%B8%AD%E0%B8%A3%E0%B9%8C-%E0%B8%9E%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%81%E0%B8%AD%E0%B8%A3%E0%B9%8C.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/06/Maternal-Instinct-2026-%E0%B8%AA%E0%B8%B1%E0%B8%8D%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%8D%E0%B8%B2%E0%B8%93%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%81%E0%B8%A1%E0%B9%88-%E0%B8%9B%E0%B8%A3%E0%B8%B4%E0%B8%A8%E0%B8%99%E0%B8%B2%E0%B8%84%E0%B8%94%E0%B8%B5%E0%B9%80%E0%B8%97%E0%B8%A2%E0%B9%8C%E0%B9%80%E0%B8%A5%E0%B8%AD%E0%B8%A3%E0%B9%8C-%E0%B8%9E%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%81%E0%B8%AD%E0%B8%A3%E0%B9%8C.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=ff4d918b1c74a6b802cbe47d&b=9713",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Maternal Instinct (2026) สัญชาตญาณของแม่ ปริศนาคดีเทย์เลอร์ พาร์เกอร์ (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -33211,14 +33211,14 @@ window.movies = [
     ],
     "id": "24hdx-39579",
     "postId": "39579",
-    "originalUrl": "https://www.24-hda.com/maternal-instinct/"
+    "originalUrl": "https://www.24-hdr.com/maternal-instinct/"
   },
   {
     "titleTh": "Voicemails for Isabelle (2026) ข้อความเสียงแด่อิชาเบล",
     "titleEn": "Voicemails for Isabelle (2026) ข้อความเสียงแด่อิชาเบล",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/06/Voicemails-for-Isabelle-2026-%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%81%E0%B8%94%E0%B9%88%E0%B8%AD%E0%B8%B4%E0%B8%8A%E0%B8%B2%E0%B9%80%E0%B8%9A%E0%B8%A5.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/06/Voicemails-for-Isabelle-2026-%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%81%E0%B8%94%E0%B9%88%E0%B8%AD%E0%B8%B4%E0%B8%8A%E0%B8%B2%E0%B9%80%E0%B8%9A%E0%B8%A5.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/06/Voicemails-for-Isabelle-2026-%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%81%E0%B8%94%E0%B9%88%E0%B8%AD%E0%B8%B4%E0%B8%8A%E0%B8%B2%E0%B9%80%E0%B8%9A%E0%B8%A5.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/06/Voicemails-for-Isabelle-2026-%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%81%E0%B8%94%E0%B9%88%E0%B8%AD%E0%B8%B4%E0%B8%8A%E0%B8%B2%E0%B9%80%E0%B8%9A%E0%B8%A5.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=bfd01402936471883f3ccdef&b=2231",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Voicemails for Isabelle (2026) ข้อความเสียงแด่อิชาเบล (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -33239,14 +33239,14 @@ window.movies = [
     ],
     "id": "24hdx-39707",
     "postId": "39707",
-    "originalUrl": "https://www.24-hda.com/voicemails-for-isabelle/"
+    "originalUrl": "https://www.24-hdr.com/voicemails-for-isabelle/"
   },
   {
     "titleTh": "Golden Kamuy Assault on Abashiri Prison (2026) โกลเดนคามุย การจู่โจมคุกอะบาชิริ",
     "titleEn": "Golden Kamuy Assault on Abashiri Prison (2026) โกลเดนคามุย การจู่โจมคุกอะบาชิริ",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/07/Golden-Kamuy-Assault-on-Abashiri-Prison-2026-%E0%B9%82%E0%B8%81%E0%B8%A5%E0%B9%80%E0%B8%94%E0%B8%99%E0%B8%84%E0%B8%B2%E0%B8%A1%E0%B8%B8%E0%B8%A2-%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%88%E0%B8%B9%E0%B9%88%E0%B9%82%E0%B8%88%E0%B8%A1%E0%B8%84%E0%B8%B8%E0%B8%81%E0%B8%AD%E0%B8%B0%E0%B8%9A%E0%B8%B2%E0%B8%8A%E0%B8%B4%E0%B8%A3%E0%B8%B4.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/07/Golden-Kamuy-Assault-on-Abashiri-Prison-2026-%E0%B9%82%E0%B8%81%E0%B8%A5%E0%B9%80%E0%B8%94%E0%B8%99%E0%B8%84%E0%B8%B2%E0%B8%A1%E0%B8%B8%E0%B8%A2-%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%88%E0%B8%B9%E0%B9%88%E0%B9%82%E0%B8%88%E0%B8%A1%E0%B8%84%E0%B8%B8%E0%B8%81%E0%B8%AD%E0%B8%B0%E0%B8%9A%E0%B8%B2%E0%B8%8A%E0%B8%B4%E0%B8%A3%E0%B8%B4.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/07/Golden-Kamuy-Assault-on-Abashiri-Prison-2026-%E0%B9%82%E0%B8%81%E0%B8%A5%E0%B9%80%E0%B8%94%E0%B8%99%E0%B8%84%E0%B8%B2%E0%B8%A1%E0%B8%B8%E0%B8%A2-%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%88%E0%B8%B9%E0%B9%88%E0%B9%82%E0%B8%88%E0%B8%A1%E0%B8%84%E0%B8%B8%E0%B8%81%E0%B8%AD%E0%B8%B0%E0%B8%9A%E0%B8%B2%E0%B8%8A%E0%B8%B4%E0%B8%A3%E0%B8%B4.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/07/Golden-Kamuy-Assault-on-Abashiri-Prison-2026-%E0%B9%82%E0%B8%81%E0%B8%A5%E0%B9%80%E0%B8%94%E0%B8%99%E0%B8%84%E0%B8%B2%E0%B8%A1%E0%B8%B8%E0%B8%A2-%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%88%E0%B8%B9%E0%B9%88%E0%B9%82%E0%B8%88%E0%B8%A1%E0%B8%84%E0%B8%B8%E0%B8%81%E0%B8%AD%E0%B8%B0%E0%B8%9A%E0%B8%B2%E0%B8%8A%E0%B8%B4%E0%B8%A3%E0%B8%B4.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=5f0c15608bb9943f186b711f&b=1578",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Golden Kamuy Assault on Abashiri Prison (2026) โกลเดนคามุย การจู่โจมคุกอะบาชิริ (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -33267,14 +33267,14 @@ window.movies = [
     ],
     "id": "24hdx-40060",
     "postId": "40060",
-    "originalUrl": "https://www.24-hda.com/golden-kamuy-assault-on-abashiri-prison/"
+    "originalUrl": "https://www.24-hdr.com/golden-kamuy-assault-on-abashiri-prison/"
   },
   {
     "titleTh": "Heartstopper Forever (2026) เธอทำให้ใจฉันหยุดเต้น ตลอดไป",
     "titleEn": "Heartstopper Forever (2026) เธอทำให้ใจฉันหยุดเต้น ตลอดไป",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/07/Heartstopper-Forever-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/07/Heartstopper-Forever-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/07/Heartstopper-Forever-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/07/Heartstopper-Forever-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/C_JN-UO6EXLwm",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Heartstopper Forever (2026) เธอทำให้ใจฉันหยุดเต้น ตลอดไป ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -33299,14 +33299,14 @@ window.movies = [
     ],
     "id": "24hdtoday-130197",
     "postId": "130197",
-    "originalUrl": "https://www.24hd.today/heartstopper-forever-2026"
+    "originalUrl": "https://www.24hd.fun/heartstopper-forever-2026"
   },
   {
     "titleTh": "Elize Shadow Of a Women (2026) เอลีซ หญิงสาวในเงาโศก",
     "titleEn": "Elize Shadow Of a Women (2026) เอลีซ หญิงสาวในเงาโศก",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/07/Elize-Shadow-Of-a-Women-2026-%E0%B9%80%E0%B8%AD%E0%B8%A5%E0%B8%B5%E0%B8%8B-%E0%B8%AB%E0%B8%8D%E0%B8%B4%E0%B8%87%E0%B8%AA%E0%B8%B2%E0%B8%A7%E0%B9%83%E0%B8%99%E0%B9%80%E0%B8%87%E0%B8%B2%E0%B9%82%E0%B8%A8%E0%B8%81.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/07/Elize-Shadow-Of-a-Women-2026-%E0%B9%80%E0%B8%AD%E0%B8%A5%E0%B8%B5%E0%B8%8B-%E0%B8%AB%E0%B8%8D%E0%B8%B4%E0%B8%87%E0%B8%AA%E0%B8%B2%E0%B8%A7%E0%B9%83%E0%B8%99%E0%B9%80%E0%B8%87%E0%B8%B2%E0%B9%82%E0%B8%A8%E0%B8%81.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/07/Elize-Shadow-Of-a-Women-2026-%E0%B9%80%E0%B8%AD%E0%B8%A5%E0%B8%B5%E0%B8%8B-%E0%B8%AB%E0%B8%8D%E0%B8%B4%E0%B8%87%E0%B8%AA%E0%B8%B2%E0%B8%A7%E0%B9%83%E0%B8%99%E0%B9%80%E0%B8%87%E0%B8%B2%E0%B9%82%E0%B8%A8%E0%B8%81.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/07/Elize-Shadow-Of-a-Women-2026-%E0%B9%80%E0%B8%AD%E0%B8%A5%E0%B8%B5%E0%B8%8B-%E0%B8%AB%E0%B8%8D%E0%B8%B4%E0%B8%87%E0%B8%AA%E0%B8%B2%E0%B8%A7%E0%B9%83%E0%B8%99%E0%B9%80%E0%B8%87%E0%B8%B2%E0%B9%82%E0%B8%A8%E0%B8%81.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=45102931d59c612996de5da2&b=7309",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Elize Shadow Of a Women (2026) เอลีซ หญิงสาวในเงาโศก (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -33327,14 +33327,14 @@ window.movies = [
     ],
     "id": "24hdx-40136",
     "postId": "40136",
-    "originalUrl": "https://www.24-hda.com/elize-shadow-of-a-women/"
+    "originalUrl": "https://www.24-hdr.com/elize-shadow-of-a-women/"
   },
   {
     "titleTh": "A Toxic Love Story (2026) พิษรักเกมลวง",
     "titleEn": "A Toxic Love Story (2026) พิษรักเกมลวง",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/07/A-Toxic-Love-Story-2026.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/07/A-Toxic-Love-Story-2026.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/07/A-Toxic-Love-Story-2026.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/07/A-Toxic-Love-Story-2026.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/IX2f-iTX_57eq",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง A Toxic Love Story (2026) พิษรักเกมลวง ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -33359,14 +33359,14 @@ window.movies = [
     ],
     "id": "24hdtoday-130499",
     "postId": "130499",
-    "originalUrl": "https://www.24hd.today/a-toxic-love-story-2026"
+    "originalUrl": "https://www.24hd.fun/a-toxic-love-story-2026"
   },
   {
     "titleTh": "Sesame Street (2026) เมื่อพายุมาเยือน",
     "titleEn": "Sesame Street (2026) เมื่อพายุมาเยือน",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/08/Sesame-Street-2026-%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%9E%E0%B8%B2%E0%B8%A2%E0%B8%B8%E0%B8%A1%E0%B8%B2%E0%B9%80%E0%B8%A2%E0%B8%B7%E0%B8%AD%E0%B8%99.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/08/Sesame-Street-2026-%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%9E%E0%B8%B2%E0%B8%A2%E0%B8%B8%E0%B8%A1%E0%B8%B2%E0%B9%80%E0%B8%A2%E0%B8%B7%E0%B8%AD%E0%B8%99.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/08/Sesame-Street-2026-%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%9E%E0%B8%B2%E0%B8%A2%E0%B8%B8%E0%B8%A1%E0%B8%B2%E0%B9%80%E0%B8%A2%E0%B8%B7%E0%B8%AD%E0%B8%99.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/08/Sesame-Street-2026-%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%9E%E0%B8%B2%E0%B8%A2%E0%B8%B8%E0%B8%A1%E0%B8%B2%E0%B9%80%E0%B8%A2%E0%B8%B7%E0%B8%AD%E0%B8%99.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=85d3bf8cce7125546e09104c&b=6213",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Sesame Street (2026) เมื่อพายุมาเยือน (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -33387,14 +33387,14 @@ window.movies = [
     ],
     "id": "24hdx-40272",
     "postId": "40272",
-    "originalUrl": "https://www.24-hda.com/sesame-street/"
+    "originalUrl": "https://www.24-hdr.com/sesame-street/"
   },
   {
     "titleTh": "The Stone (2025) เดอะสโตน พระแท้ คนเก๊",
     "titleEn": "The Stone (2025) เดอะสโตน พระแท้ คนเก๊",
     "year": 2025,
-    "poster": "https://www.24hd.today/wp-content/uploads/2025/07/The-Stone-2025.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2025/07/The-Stone-2025.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2025/07/The-Stone-2025.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2025/07/The-Stone-2025.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/pbi01cs5ty",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง The Stone (2025) เดอะสโตน พระแท้ คนเก๊ ปีที่ฉาย 2025 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -33419,14 +33419,14 @@ window.movies = [
     ],
     "id": "24hdtoday-109682",
     "postId": "109682",
-    "originalUrl": "https://www.24hd.today/the-stone-2025"
+    "originalUrl": "https://www.24hd.fun/the-stone-2025"
   },
   {
     "titleTh": "The Tenant (2024) ผู้เช่า",
     "titleEn": "The Tenant (2024) ผู้เช่า",
     "year": 2024,
-    "poster": "https://www.24hd.today/wp-content/uploads/2025/08/The-Tenant-2024.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2025/08/The-Tenant-2024.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2025/08/The-Tenant-2024.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2025/08/The-Tenant-2024.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/gq3eqndxyi",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง The Tenant (2024) ผู้เช่า ปีที่ฉาย 2024 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -33451,14 +33451,14 @@ window.movies = [
     ],
     "id": "24hdtoday-115821",
     "postId": "115821",
-    "originalUrl": "https://www.24hd.today/the-tenant-2024"
+    "originalUrl": "https://www.24hd.fun/the-tenant-2024"
   },
   {
     "titleTh": "Graveyard Horror (2025) 4 ป่าช้า",
     "titleEn": "Graveyard Horror (2025) 4 ป่าช้า",
     "year": 2025,
-    "poster": "https://www.24hd.today/wp-content/uploads/2025/07/Graveyard-Horror-20252.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2025/07/Graveyard-Horror-20252.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2025/07/Graveyard-Horror-20252.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2025/07/Graveyard-Horror-20252.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/gkuwq2ni7j",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Graveyard Horror (2025) 4 ป่าช้า ปีที่ฉาย 2025 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -33483,14 +33483,14 @@ window.movies = [
     ],
     "id": "24hdtoday-109074",
     "postId": "109074",
-    "originalUrl": "https://www.24hd.today/graveyard-horror-2025"
+    "originalUrl": "https://www.24hd.fun/graveyard-horror-2025"
   },
   {
     "titleTh": "Halabala (2025) ป่าจิตหลุด",
     "titleEn": "Halabala (2025) ป่าจิตหลุด",
     "year": 2025,
-    "poster": "https://www.24hd.today/wp-content/uploads/2025/06/Halabala-2025.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2025/06/Halabala-2025.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2025/06/Halabala-2025.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2025/06/Halabala-2025.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/ccrej8cxqu",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Halabala (2025) ป่าจิตหลุด ปีที่ฉาย 2025 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -33515,14 +33515,14 @@ window.movies = [
     ],
     "id": "24hdtoday-106360",
     "postId": "106360",
-    "originalUrl": "https://www.24hd.today/halabala-2025"
+    "originalUrl": "https://www.24hd.fun/halabala-2025"
   },
   {
     "titleTh": "Tha Rae (2025) ท่าแร่",
     "titleEn": "Tha Rae (2025) ท่าแร่",
     "year": 2025,
-    "poster": "https://www.24hd.today/wp-content/uploads/2025/08/Tha-Rae-20251-e1754459102981.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2025/08/Tha-Rae-20251-e1754459102981.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2025/08/Tha-Rae-20251-e1754459102981.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2025/08/Tha-Rae-20251-e1754459102981.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/7lxd0u7ed7",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Tha Rae (2025) ท่าแร่ ปีที่ฉาย 2025 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -33547,14 +33547,14 @@ window.movies = [
     ],
     "id": "24hdtoday-116321",
     "postId": "116321",
-    "originalUrl": "https://www.24hd.today/tha-rae-2025"
+    "originalUrl": "https://www.24hd.fun/tha-rae-2025"
   },
   {
     "titleTh": "Aninsri Daeng (2020) อนินทรีย์แดง",
     "titleEn": "Aninsri Daeng (2020) อนินทรีย์แดง",
     "year": 2020,
-    "poster": "https://www.24hd.today/wp-content/uploads/2025/08/Aninsri-Daeng-2020-e1756439668451.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2025/08/Aninsri-Daeng-2020-e1756439668451.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2025/08/Aninsri-Daeng-2020-e1756439668451.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2025/08/Aninsri-Daeng-2020-e1756439668451.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/9nc88x3as5",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Aninsri Daeng (2020) อนินทรีย์แดง ปีที่ฉาย 2020 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -33579,14 +33579,14 @@ window.movies = [
     ],
     "id": "24hdtoday-117780",
     "postId": "117780",
-    "originalUrl": "https://www.24hd.today/aninsri-daeng-2020"
+    "originalUrl": "https://www.24hd.fun/aninsri-daeng-2020"
   },
   {
     "titleTh": "Ha Gom The Darkness Of The Soul (2025) ห่าก้อม",
     "titleEn": "Ha Gom The Darkness Of The Soul (2025) ห่าก้อม",
     "year": 2025,
-    "poster": "https://www.24hd.today/wp-content/uploads/2025/07/Ha-Gom-The-Darkness-of-the-Soul-2025.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2025/07/Ha-Gom-The-Darkness-of-the-Soul-2025.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2025/07/Ha-Gom-The-Darkness-of-the-Soul-2025.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2025/07/Ha-Gom-The-Darkness-of-the-Soul-2025.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/htwahn526q",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Ha Gom The Darkness of the Soul (2025) ห่าก้อม ปีที่ฉาย 2025 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -33611,14 +33611,14 @@ window.movies = [
     ],
     "id": "24hdtoday-111487",
     "postId": "111487",
-    "originalUrl": "https://www.24hd.today/ha-gom-the-darkness-of-the-soul-2025"
+    "originalUrl": "https://www.24hd.fun/ha-gom-the-darkness-of-the-soul-2025"
   },
   {
     "titleTh": "Everybody Loves Me When I M Dead (2025) ลักกันวันตาย",
     "titleEn": "Everybody Loves Me When I M Dead (2025) ลักกันวันตาย",
     "year": 2025,
-    "poster": "https://www.24hd.today/wp-content/uploads/2025/09/Everybody-Loves-Me-When-I-m-Dead-2025.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2025/09/Everybody-Loves-Me-When-I-m-Dead-2025.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2025/09/Everybody-Loves-Me-When-I-m-Dead-2025.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2025/09/Everybody-Loves-Me-When-I-m-Dead-2025.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/devhu0xe48",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Everybody Loves Me When I m Dead (2025) ลักกันวันตาย ปีที่ฉาย 2025 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -33643,14 +33643,14 @@ window.movies = [
     ],
     "id": "24hdtoday-119091",
     "postId": "119091",
-    "originalUrl": "https://www.24hd.today/everybody-loves-me-when-i-m-dead-2025"
+    "originalUrl": "https://www.24hd.fun/everybody-loves-me-when-i-m-dead-2025"
   },
   {
     "titleTh": "Tee Yai Born To Be Bad (2025) ตี๋ใหญ่ ฤกษ์ดาวโจร",
     "titleEn": "Tee Yai Born To Be Bad (2025) ตี๋ใหญ่ ฤกษ์ดาวโจร",
     "year": 2025,
-    "poster": "https://www.24hd.today/wp-content/uploads/2025/10/Tee-Yai-Born-to-Be-Bad-2025.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2025/10/Tee-Yai-Born-to-Be-Bad-2025.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2025/10/Tee-Yai-Born-to-Be-Bad-2025.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2025/10/Tee-Yai-Born-to-Be-Bad-2025.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/tfwkr5921q",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Tee Yai Born to Be Bad (2025) ตี๋ใหญ่ ฤกษ์ดาวโจร ปีที่ฉาย 2025 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -33675,14 +33675,14 @@ window.movies = [
     ],
     "id": "24hdtoday-120629",
     "postId": "120629",
-    "originalUrl": "https://www.24hd.today/tee-yai-born-to-be-bad-2025"
+    "originalUrl": "https://www.24hd.fun/tee-yai-born-to-be-bad-2025"
   },
   {
     "titleTh": "4 Tigers (2025) เสือ",
     "titleEn": "4 Tigers (2025) เสือ",
     "year": 2025,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2025/11/4-Tigers-2025-%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B8%AD.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2025/11/4-Tigers-2025-%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B8%AD.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2025/11/4-Tigers-2025-%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B8%AD.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2025/11/4-Tigers-2025-%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B8%AD.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=c65f7ad3af13b260f33fc9c6&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ 4 Tigers (2025) เสือ พากย์ไทย ยอดนิยม เต็มเรื่อง HD",
@@ -33703,7 +33703,7 @@ window.movies = [
     },
     "id": "24hdx-37104",
     "postId": "37104",
-    "originalUrl": "https://www.24-hda.com/4-tigers/",
+    "originalUrl": "https://www.24-hdr.com/4-tigers/",
     "languages": [
       "Thai (พากย์ไทย)"
     ]
@@ -33712,8 +33712,8 @@ window.movies = [
     "titleTh": "Jet Lag Season 2 (2026) เจ๊ทแหลก ซีซั่น 2",
     "titleEn": "Jet Lag Season 2 (2026) เจ๊ทแหลก ซีซั่น 2 EP.1-24",
     "year": 2026,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/05/Jet-lag-Season-2-2026-e1779328463303.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/05/Jet-lag-Season-2-2026-e1779328463303.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/05/Jet-lag-Season-2-2026-e1779328463303.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/05/Jet-lag-Season-2-2026-e1779328463303.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/5f_E2EFT-h2Fj",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Jet lag Season 2 (2026) เจ๊ทแหลก ซีซั่น 2 EP.1-24 ปีที่ฉาย 2026 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -33739,14 +33739,14 @@ window.movies = [
     ],
     "id": "24hdtoday-126410",
     "postId": "126410",
-    "originalUrl": "https://www.24hd.today/jet-lag-season-2-2026"
+    "originalUrl": "https://www.24hd.fun/jet-lag-season-2-2026"
   },
   {
     "titleTh": "Detroit Rock City (1999) 4 เฮี้ยว 4 เซี๊ยว",
     "titleEn": "Detroit Rock City (1999) 4 เฮี้ยว 4 เซี๊ยว",
     "year": 1999,
-    "poster": "https://www.24hd.today/wp-content/uploads/2026/10/Detroit-Rock-City-1999.webp",
-    "backdrop": "https://www.24hd.today/wp-content/uploads/2026/10/Detroit-Rock-City-1999.webp",
+    "poster": "https://www.24hd.fun/wp-content/uploads/2026/10/Detroit-Rock-City-1999.webp",
+    "backdrop": "https://www.24hd.fun/wp-content/uploads/2026/10/Detroit-Rock-City-1999.webp",
     "videoUrl": "https://player77hdfree.xyz/embed/1z_A9vWSx-YeQ",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ เรื่อง Detroit Rock City (1999) 4 เฮี้ยว 4 เซี๊ยว ปีที่ฉาย 1999 ดูหนังล่าสุด หนัง24HD หนังพากย์ไทยดูฟรี",
@@ -33771,14 +33771,14 @@ window.movies = [
     ],
     "id": "24hdtoday-136204",
     "postId": "136204",
-    "originalUrl": "https://www.24hd.today/detroit-rock-city-1999"
+    "originalUrl": "https://www.24hd.fun/detroit-rock-city-1999"
   },
   {
     "titleTh": "Nakee 3 Garuda and Naga (2026) นาคี 3 ครุฑา นาคี",
     "titleEn": "Nakee 3 Garuda and Naga (2026) นาคี 3 ครุฑา นาคี",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/10/Nakee-3-Garuda-and-Naga-2026-%E0%B8%99%E0%B8%B2%E0%B8%84%E0%B8%B5-3-%E0%B8%84%E0%B8%A3%E0%B8%B8%E0%B8%91%E0%B8%B2-%E0%B8%99%E0%B8%B2%E0%B8%84%E0%B8%B5.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/10/Nakee-3-Garuda-and-Naga-2026-%E0%B8%99%E0%B8%B2%E0%B8%84%E0%B8%B5-3-%E0%B8%84%E0%B8%A3%E0%B8%B8%E0%B8%91%E0%B8%B2-%E0%B8%99%E0%B8%B2%E0%B8%84%E0%B8%B5.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/10/Nakee-3-Garuda-and-Naga-2026-%E0%B8%99%E0%B8%B2%E0%B8%84%E0%B8%B5-3-%E0%B8%84%E0%B8%A3%E0%B8%B8%E0%B8%91%E0%B8%B2-%E0%B8%99%E0%B8%B2%E0%B8%84%E0%B8%B5.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/10/Nakee-3-Garuda-and-Naga-2026-%E0%B8%99%E0%B8%B2%E0%B8%84%E0%B8%B5-3-%E0%B8%84%E0%B8%A3%E0%B8%B8%E0%B8%91%E0%B8%B2-%E0%B8%99%E0%B8%B2%E0%B8%84%E0%B8%B5.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=59b9932260517df80dd81d1c&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ Nakee 3 Garuda and Naga (2026) นาคี 3 ครุฑา นาคี (2026) พากย์ไทย ยอดนิยม เต็มเรื่อง HD",
@@ -33798,7 +33798,7 @@ window.movies = [
     ],
     "id": "24hdx-41259",
     "postId": "41259",
-    "originalUrl": "https://www.24-hda.com/nakee-3-garuda-and-naga/",
+    "originalUrl": "https://www.24-hdr.com/nakee-3-garuda-and-naga/",
     "languages": [
       "Thai (พากย์ไทย)"
     ]
@@ -33807,8 +33807,8 @@ window.movies = [
     "titleTh": "Moana (2026)",
     "titleEn": "Moana (2026)",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/07/Moana-2026.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/07/Moana-2026.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/07/Moana-2026.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/07/Moana-2026.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=49c2c63f5e6a96dcdb53a6d1&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ Moana (2026) (2026) พากย์ไทย ยอดนิยม เต็มเรื่อง HD",
@@ -33828,7 +33828,7 @@ window.movies = [
     ],
     "id": "24hdx-40049",
     "postId": "40049",
-    "originalUrl": "https://www.24-hda.com/moana-2026/",
+    "originalUrl": "https://www.24-hdr.com/moana-2026/",
     "languages": [
       "Thai (พากย์ไทย)"
     ]
@@ -33837,8 +33837,8 @@ window.movies = [
     "titleTh": "The Djinn's Curse 2 (2026) ของแขก 2",
     "titleEn": "The Djinn's Curse 2 (2026) ของแขก 2",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/10/The-Djinns-Curse-2-2026-%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%81%E0%B8%82%E0%B8%81-2.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/10/The-Djinns-Curse-2-2026-%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%81%E0%B8%82%E0%B8%81-2.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/10/The-Djinns-Curse-2-2026-%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%81%E0%B8%82%E0%B8%81-2.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/10/The-Djinns-Curse-2-2026-%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%81%E0%B8%82%E0%B8%81-2.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=36c61066faa22ec3eb36dfa1&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ The Djinn's Curse 2 (2026) ของแขก 2 (2026) พากย์ไทย ยอดนิยม เต็มเรื่อง HD",
@@ -33858,7 +33858,7 @@ window.movies = [
     ],
     "id": "24hdx-41148",
     "postId": "41148",
-    "originalUrl": "https://www.24-hda.com/the-djinns-curse-2/",
+    "originalUrl": "https://www.24-hdr.com/the-djinns-curse-2/",
     "languages": [
       "Thai (พากย์ไทย)"
     ]
@@ -33930,8 +33930,8 @@ window.movies = [
     "titleTh": "Vjeran Tomic The Spider Man of Paris (2023) เวรัน โทมิช สไปเดอร์แมน แห่งปารีส 24 .COM",
     "titleEn": "Vjeran Tomic The Spider-Man of Paris (2023) เวรัน โทมิช สไปเดอร์แมน แห่งปารีส 24-.COM",
     "year": 2025,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2023/10/Vjeran-Tomic-The-Spider-Man-of-Paris-2023-%E0%B9%80%E0%B8%A7%E0%B8%A3%E0%B8%B1%E0%B8%99-%E0%B9%82%E0%B8%97%E0%B8%A1%E0%B8%B4%E0%B8%8A-%E0%B8%AA%E0%B9%84%E0%B8%9B%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B9%81%E0%B8%A1%E0%B8%99-%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%9B%E0%B8%B2%E0%B8%A3%E0%B8%B5%E0%B8%AA.jpg",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2023/10/Vjeran-Tomic-The-Spider-Man-of-Paris-2023-%E0%B9%80%E0%B8%A7%E0%B8%A3%E0%B8%B1%E0%B8%99-%E0%B9%82%E0%B8%97%E0%B8%A1%E0%B8%B4%E0%B8%8A-%E0%B8%AA%E0%B9%84%E0%B8%9B%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B9%81%E0%B8%A1%E0%B8%99-%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%9B%E0%B8%B2%E0%B8%A3%E0%B8%B5%E0%B8%AA.jpg",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2023/10/Vjeran-Tomic-The-Spider-Man-of-Paris-2023-%E0%B9%80%E0%B8%A7%E0%B8%A3%E0%B8%B1%E0%B8%99-%E0%B9%82%E0%B8%97%E0%B8%A1%E0%B8%B4%E0%B8%8A-%E0%B8%AA%E0%B9%84%E0%B8%9B%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B9%81%E0%B8%A1%E0%B8%99-%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%9B%E0%B8%B2%E0%B8%A3%E0%B8%B5%E0%B8%AA.jpg",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2023/10/Vjeran-Tomic-The-Spider-Man-of-Paris-2023-%E0%B9%80%E0%B8%A7%E0%B8%A3%E0%B8%B1%E0%B8%99-%E0%B9%82%E0%B8%97%E0%B8%A1%E0%B8%B4%E0%B8%8A-%E0%B8%AA%E0%B9%84%E0%B8%9B%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B9%81%E0%B8%A1%E0%B8%99-%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%9B%E0%B8%B2%E0%B8%A3%E0%B8%B5%E0%B8%AA.jpg",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=749740cbf91850f6e21f3563&typew=W",
     "sourceType": "embed",
     "description": "ดูหนัง Vjeran Tomic The Spider-Man of Paris (2023) เวรัน โทมิช สไปเดอร์แมน แห่งปารีส 24-.COM ภาพคมชัดระดับ Full HD มาสเตอร์ อัปเดตใหม่ล่าสุด ไม่มีโฆษณากวนใจ",
@@ -33954,7 +33954,7 @@ window.movies = [
       "Thai (พากย์ไทย)"
     ],
     "id": "24hdx-27157",
-    "originalUrl": "https://www.24-hda.com/vjeran-tomic-the-spider-man-of-paris/"
+    "originalUrl": "https://www.24-hdr.com/vjeran-tomic-the-spider-man-of-paris/"
   },
   {
     "titleTh": "He Broke the Heart That Saved Him อวสานรักด้วยมือเธอ 24 A.COM",
@@ -33984,14 +33984,14 @@ window.movies = [
       "Thai (พากย์ไทย)"
     ],
     "id": "24hdx-40955",
-    "originalUrl": "https://www.24-hda.com/he-broke-the-heart-that-saved-him/"
+    "originalUrl": "https://www.24-hdr.com/he-broke-the-heart-that-saved-him/"
   },
   {
     "titleTh": "My Dear Bodyguard (2022) หญิงแกร่งบอดี้การ์ด 24",
     "titleEn": "My Dear Bodyguard (2022) หญิงแกร่งบอดี้การ์ด 24-",
     "year": 2025,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2022/11/My-Dear-Bodyguard-2022.jpg",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2022/11/My-Dear-Bodyguard-2022.jpg",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2022/11/My-Dear-Bodyguard-2022.jpg",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2022/11/My-Dear-Bodyguard-2022.jpg",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=878c07ee3232534e12dbe608&typew=W",
     "sourceType": "embed",
     "description": "ดูหนัง My Dear Bodyguard (2022) หญิงแกร่งบอดี้การ์ด 24- ภาพคมชัดระดับ Full HD มาสเตอร์ อัปเดตใหม่ล่าสุด ไม่มีโฆษณากวนใจ",
@@ -34014,14 +34014,14 @@ window.movies = [
       "Thai (พากย์ไทย)"
     ],
     "id": "24hdx-17216",
-    "originalUrl": "https://www.24-hda.com/my-dear-bodyguard/"
+    "originalUrl": "https://www.24-hdr.com/my-dear-bodyguard/"
   },
   {
     "titleTh": "Mechanic Resurrection (2016) โคตรเพชฌฆาต แค้นข้ามโลก 24 .COM",
     "titleEn": "Mechanic Resurrection (2016) โคตรเพชฌฆาต แค้นข้ามโลก 24-.COM",
     "year": 2025,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2024/01/Mechanic-Resurrection-2016-%E0%B9%82%E0%B8%84%E0%B8%95%E0%B8%A3%E0%B9%80%E0%B8%9E%E0%B8%8A%E0%B8%8C%E0%B8%86%E0%B8%B2%E0%B8%95-%E0%B9%81%E0%B8%84%E0%B9%89%E0%B8%99%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%A1%E0%B9%82%E0%B8%A5%E0%B8%81.jpg",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2024/01/Mechanic-Resurrection-2016-%E0%B9%82%E0%B8%84%E0%B8%95%E0%B8%A3%E0%B9%80%E0%B8%9E%E0%B8%8A%E0%B8%8C%E0%B8%86%E0%B8%B2%E0%B8%95-%E0%B9%81%E0%B8%84%E0%B9%89%E0%B8%99%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%A1%E0%B9%82%E0%B8%A5%E0%B8%81.jpg",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2024/01/Mechanic-Resurrection-2016-%E0%B9%82%E0%B8%84%E0%B8%95%E0%B8%A3%E0%B9%80%E0%B8%9E%E0%B8%8A%E0%B8%8C%E0%B8%86%E0%B8%B2%E0%B8%95-%E0%B9%81%E0%B8%84%E0%B9%89%E0%B8%99%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%A1%E0%B9%82%E0%B8%A5%E0%B8%81.jpg",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2024/01/Mechanic-Resurrection-2016-%E0%B9%82%E0%B8%84%E0%B8%95%E0%B8%A3%E0%B9%80%E0%B8%9E%E0%B8%8A%E0%B8%8C%E0%B8%86%E0%B8%B2%E0%B8%95-%E0%B9%81%E0%B8%84%E0%B9%89%E0%B8%99%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%A1%E0%B9%82%E0%B8%A5%E0%B8%81.jpg",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=d4d4a4a14a04b211ebf02b02&typew=W",
     "sourceType": "embed",
     "description": "ดูหนัง Mechanic Resurrection (2016) โคตรเพชฌฆาต แค้นข้ามโลก 24-.COM ภาพคมชัดระดับ Full HD มาสเตอร์ อัปเดตใหม่ล่าสุด ไม่มีโฆษณากวนใจ",
@@ -34044,14 +34044,14 @@ window.movies = [
       "Thai (พากย์ไทย)"
     ],
     "id": "24hdx-29021",
-    "originalUrl": "https://www.24-hda.com/mechanic-resurrection/"
+    "originalUrl": "https://www.24-hdr.com/mechanic-resurrection/"
   },
   {
     "titleTh": "Venom 2 Let There Be Carnage (2021) เวน่อม 2 ศึกอสูรแดงเดือด",
     "titleEn": "Venom 2 Let There Be Carnage (2021) เวน่อม 2 ศึกอสูรแดงเดือด",
     "year": 2025,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2022/09/Venom-2-Let-There-Be-Carnage-2021.jpg",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2022/09/Venom-2-Let-There-Be-Carnage-2021.jpg",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2022/09/Venom-2-Let-There-Be-Carnage-2021.jpg",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2022/09/Venom-2-Let-There-Be-Carnage-2021.jpg",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=b91fd5bd105e589ec0111f12&typew=W",
     "sourceType": "embed",
     "description": "ดูหนัง Venom 2 Let There Be Carnage (2021) เวน่อม 2 ศึกอสูรแดงเดือด ภาพคมชัดระดับ Full HD มาสเตอร์ อัปเดตใหม่ล่าสุด ไม่มีโฆษณากวนใจ",
@@ -34074,14 +34074,14 @@ window.movies = [
       "Thai (พากย์ไทย)"
     ],
     "id": "24hdx-15706",
-    "originalUrl": "https://www.24-hda.com/venom-2/"
+    "originalUrl": "https://www.24-hdr.com/venom-2/"
   },
   {
     "titleTh": "My Sassy Girl (2001) ยัยตัวร้ายกับนายเจี๋ยมเจี้ยม 24 .COM",
     "titleEn": "My Sassy Girl (2001) ยัยตัวร้ายกับนายเจี๋ยมเจี้ยม 24-.COM",
     "year": 2025,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/05/My-Sassy-Girl-2001-%E0%B8%A2%E0%B8%B1%E0%B8%A2%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%B1%E0%B8%9A%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%88%E0%B8%B5%E0%B9%8B%E0%B8%A2%E0%B8%A1%E0%B9%80%E0%B8%88%E0%B8%B5%E0%B9%89%E0%B8%A2%E0%B8%A1.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/05/My-Sassy-Girl-2001-%E0%B8%A2%E0%B8%B1%E0%B8%A2%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%B1%E0%B8%9A%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%88%E0%B8%B5%E0%B9%8B%E0%B8%A2%E0%B8%A1%E0%B9%80%E0%B8%88%E0%B8%B5%E0%B9%89%E0%B8%A2%E0%B8%A1.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/05/My-Sassy-Girl-2001-%E0%B8%A2%E0%B8%B1%E0%B8%A2%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%B1%E0%B8%9A%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%88%E0%B8%B5%E0%B9%8B%E0%B8%A2%E0%B8%A1%E0%B9%80%E0%B8%88%E0%B8%B5%E0%B9%89%E0%B8%A2%E0%B8%A1.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/05/My-Sassy-Girl-2001-%E0%B8%A2%E0%B8%B1%E0%B8%A2%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%B1%E0%B8%9A%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%88%E0%B8%B5%E0%B9%8B%E0%B8%A2%E0%B8%A1%E0%B9%80%E0%B8%88%E0%B8%B5%E0%B9%89%E0%B8%A2%E0%B8%A1.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=48d43ab63e575311d610efe0&typew=W",
     "sourceType": "embed",
     "description": "ดูหนัง My Sassy Girl (2001) ยัยตัวร้ายกับนายเจี๋ยมเจี้ยม 24-.COM ภาพคมชัดระดับ Full HD มาสเตอร์ อัปเดตใหม่ล่าสุด ไม่มีโฆษณากวนใจ",
@@ -34104,14 +34104,14 @@ window.movies = [
       "Thai (พากย์ไทย)"
     ],
     "id": "24hdx-39240",
-    "originalUrl": "https://www.24-hda.com/my-sassy-girl/"
+    "originalUrl": "https://www.24-hdr.com/my-sassy-girl/"
   },
   {
     "titleTh": "Crash (1996) รักดิบ 24 A.COM",
     "titleEn": "Crash (1996) รักดิบ 24-A.COM",
     "year": 2025,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/10/Crash-1996-%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%94%E0%B8%B4%E0%B8%9A.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/10/Crash-1996-%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%94%E0%B8%B4%E0%B8%9A.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/10/Crash-1996-%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%94%E0%B8%B4%E0%B8%9A.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/10/Crash-1996-%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%94%E0%B8%B4%E0%B8%9A.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=a920ea036e6590b042183d47&typew=W",
     "sourceType": "embed",
     "description": "ดูหนัง Crash (1996) รักดิบ 24-A.COM ภาพคมชัดระดับ Full HD มาสเตอร์ อัปเดตใหม่ล่าสุด ไม่มีโฆษณากวนใจ",
@@ -34135,14 +34135,14 @@ window.movies = [
       "Thai (พากย์ไทย)"
     ],
     "id": "24hdx-40958",
-    "originalUrl": "https://www.24-hda.com/crash/"
+    "originalUrl": "https://www.24-hdr.com/crash/"
   },
   {
     "titleTh": "Elevator Game (2023) ลิฟต์ซ่อนผี 24 .COM",
     "titleEn": "Elevator Game (2023) ลิฟต์ซ่อนผี 24-.COM",
     "year": 2025,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2024/05/Elevator-Game-2023-%E0%B8%A5%E0%B8%B4%E0%B8%9F%E0%B8%95%E0%B9%8C%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%9C%E0%B8%B5-1.jpg",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2024/05/Elevator-Game-2023-%E0%B8%A5%E0%B8%B4%E0%B8%9F%E0%B8%95%E0%B9%8C%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%9C%E0%B8%B5-1.jpg",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2024/05/Elevator-Game-2023-%E0%B8%A5%E0%B8%B4%E0%B8%9F%E0%B8%95%E0%B9%8C%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%9C%E0%B8%B5-1.jpg",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2024/05/Elevator-Game-2023-%E0%B8%A5%E0%B8%B4%E0%B8%9F%E0%B8%95%E0%B9%8C%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%9C%E0%B8%B5-1.jpg",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=184228e446b9762054bbf1de&typew=W",
     "sourceType": "embed",
     "description": "ดูหนัง Elevator Game (2023) ลิฟต์ซ่อนผี 24-.COM ภาพคมชัดระดับ Full HD มาสเตอร์ อัปเดตใหม่ล่าสุด ไม่มีโฆษณากวนใจ",
@@ -34165,14 +34165,14 @@ window.movies = [
       "Thai (พากย์ไทย)"
     ],
     "id": "24hdx-31296",
-    "originalUrl": "https://www.24-hda.com/elevator-game/"
+    "originalUrl": "https://www.24-hdr.com/elevator-game/"
   },
   {
     "titleTh": "Spider Man No Way Home (2021) 24 .COM",
     "titleEn": "Spider-Man No Way Home (2021) 24-.COM",
     "year": 2025,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2022/11/Spider-Man-No-Way-Home-2021.jpg",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2022/11/Spider-Man-No-Way-Home-2021.jpg",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2022/11/Spider-Man-No-Way-Home-2021.jpg",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2022/11/Spider-Man-No-Way-Home-2021.jpg",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=cafd3cddb76a23bbbd67324a&typew=W",
     "sourceType": "embed",
     "description": "ดูหนัง Spider-Man No Way Home (2021) 24-.COM ภาพคมชัดระดับ Full HD มาสเตอร์ อัปเดตใหม่ล่าสุด ไม่มีโฆษณากวนใจ",
@@ -34195,14 +34195,14 @@ window.movies = [
       "Thai (พากย์ไทย)"
     ],
     "id": "24hdx-17385",
-    "originalUrl": "https://www.24-hda.com/spider-man-no-way-home/"
+    "originalUrl": "https://www.24-hdr.com/spider-man-no-way-home/"
   },
   {
     "titleTh": "Kung Fu Panda 3 (2016) กังฟูแพนด้า 3 24 .COM",
     "titleEn": "Kung Fu Panda 3 (2016) กังฟูแพนด้า 3 24-.COM",
     "year": 2025,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2024/03/Kung-Fu-Panda-3-2016-%E0%B8%81%E0%B8%B1%E0%B8%87%E0%B8%9F%E0%B8%B9%E0%B9%81%E0%B8%9E%E0%B8%99%E0%B8%94%E0%B9%89%E0%B8%B2-3-1.jpg",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2024/03/Kung-Fu-Panda-3-2016-%E0%B8%81%E0%B8%B1%E0%B8%87%E0%B8%9F%E0%B8%B9%E0%B9%81%E0%B8%9E%E0%B8%99%E0%B8%94%E0%B9%89%E0%B8%B2-3-1.jpg",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2024/03/Kung-Fu-Panda-3-2016-%E0%B8%81%E0%B8%B1%E0%B8%87%E0%B8%9F%E0%B8%B9%E0%B9%81%E0%B8%9E%E0%B8%99%E0%B8%94%E0%B9%89%E0%B8%B2-3-1.jpg",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2024/03/Kung-Fu-Panda-3-2016-%E0%B8%81%E0%B8%B1%E0%B8%87%E0%B8%9F%E0%B8%B9%E0%B9%81%E0%B8%9E%E0%B8%99%E0%B8%94%E0%B9%89%E0%B8%B2-3-1.jpg",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=9a23e1713a10c509cc412265&typew=W",
     "sourceType": "embed",
     "description": "ดูหนัง Kung Fu Panda 3 (2016) กังฟูแพนด้า 3 24-.COM ภาพคมชัดระดับ Full HD มาสเตอร์ อัปเดตใหม่ล่าสุด ไม่มีโฆษณากวนใจ",
@@ -34225,14 +34225,14 @@ window.movies = [
       "Thai (พากย์ไทย)"
     ],
     "id": "24hdx-30248",
-    "originalUrl": "https://www.24-hda.com/kung-fu-panda-3/"
+    "originalUrl": "https://www.24-hdr.com/kung-fu-panda-3/"
   },
   {
     "titleTh": "Animals เดรัจฉานสัญชาตญาณดิบ 24 A.COM",
     "titleEn": "Animals เดรัจฉานสัญชาตญาณดิบ 24-A.COM",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/10/Animals-2026-%E0%B9%80%E0%B8%94%E0%B8%A3%E0%B8%B1%E0%B8%88%E0%B8%89%E0%B8%B2%E0%B8%99%E0%B8%AA%E0%B8%B1%E0%B8%8D%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%8D%E0%B8%B2%E0%B8%93%E0%B8%94%E0%B8%B4%E0%B8%9A.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/10/Animals-2026-%E0%B9%80%E0%B8%94%E0%B8%A3%E0%B8%B1%E0%B8%88%E0%B8%89%E0%B8%B2%E0%B8%99%E0%B8%AA%E0%B8%B1%E0%B8%8D%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%8D%E0%B8%B2%E0%B8%93%E0%B8%94%E0%B8%B4%E0%B8%9A.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/10/Animals-2026-%E0%B9%80%E0%B8%94%E0%B8%A3%E0%B8%B1%E0%B8%88%E0%B8%89%E0%B8%B2%E0%B8%99%E0%B8%AA%E0%B8%B1%E0%B8%8D%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%8D%E0%B8%B2%E0%B8%93%E0%B8%94%E0%B8%B4%E0%B8%9A.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/10/Animals-2026-%E0%B9%80%E0%B8%94%E0%B8%A3%E0%B8%B1%E0%B8%88%E0%B8%89%E0%B8%B2%E0%B8%99%E0%B8%AA%E0%B8%B1%E0%B8%8D%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%8D%E0%B8%B2%E0%B8%93%E0%B8%94%E0%B8%B4%E0%B8%9A.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=0ab1e28801e60a51826e24ec&typew=W",
     "sourceType": "embed",
     "description": "ดูหนัง Animals เดรัจฉานสัญชาตญาณดิบ 24-A.COM ภาพคมชัดระดับ Full HD มาสเตอร์ อัปเดตใหม่ล่าสุด ไม่มีโฆษณากวนใจ",
@@ -34255,14 +34255,14 @@ window.movies = [
       "Thai (พากย์ไทย)"
     ],
     "id": "24hdx-40892",
-    "originalUrl": "https://www.24-hda.com/animals/"
+    "originalUrl": "https://www.24-hdr.com/animals/"
   },
   {
     "titleTh": "Forgotten Island เกาะมหัศจรรย์กับความทรงจำที่ลบลืม 24 A.COM",
     "titleEn": "Forgotten Island เกาะมหัศจรรย์กับความทรงจำที่ลบลืม 24-A.COM",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/10/Forgotten-Island-2026-%E0%B9%80%E0%B8%81%E0%B8%B2%E0%B8%B0%E0%B8%A1%E0%B8%AB%E0%B8%B1%E0%B8%A8%E0%B8%88%E0%B8%A3%E0%B8%A3%E0%B8%A2%E0%B9%8C%E0%B8%81%E0%B8%B1%E0%B8%9A%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%88%E0%B8%B3%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A5%E0%B8%9A%E0%B8%A5%E0%B8%B7%E0%B8%A1.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/10/Forgotten-Island-2026-%E0%B9%80%E0%B8%81%E0%B8%B2%E0%B8%B0%E0%B8%A1%E0%B8%AB%E0%B8%B1%E0%B8%A8%E0%B8%88%E0%B8%A3%E0%B8%A3%E0%B8%A2%E0%B9%8C%E0%B8%81%E0%B8%B1%E0%B8%9A%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%88%E0%B8%B3%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A5%E0%B8%9A%E0%B8%A5%E0%B8%B7%E0%B8%A1.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/10/Forgotten-Island-2026-%E0%B9%80%E0%B8%81%E0%B8%B2%E0%B8%B0%E0%B8%A1%E0%B8%AB%E0%B8%B1%E0%B8%A8%E0%B8%88%E0%B8%A3%E0%B8%A3%E0%B8%A2%E0%B9%8C%E0%B8%81%E0%B8%B1%E0%B8%9A%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%88%E0%B8%B3%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A5%E0%B8%9A%E0%B8%A5%E0%B8%B7%E0%B8%A1.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/10/Forgotten-Island-2026-%E0%B9%80%E0%B8%81%E0%B8%B2%E0%B8%B0%E0%B8%A1%E0%B8%AB%E0%B8%B1%E0%B8%A8%E0%B8%88%E0%B8%A3%E0%B8%A3%E0%B8%A2%E0%B9%8C%E0%B8%81%E0%B8%B1%E0%B8%9A%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%88%E0%B8%B3%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A5%E0%B8%9A%E0%B8%A5%E0%B8%B7%E0%B8%A1.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=aac0fea0e6200e1015f06247&typew=W",
     "sourceType": "embed",
     "description": "ดูหนัง Forgotten Island เกาะมหัศจรรย์กับความทรงจำที่ลบลืม 24-A.COM ภาพคมชัดระดับ Full HD มาสเตอร์ อัปเดตใหม่ล่าสุด ไม่มีโฆษณากวนใจ",
@@ -34285,14 +34285,14 @@ window.movies = [
       "Thai (พากย์ไทย)"
     ],
     "id": "24hdx-40919",
-    "originalUrl": "https://www.24-hda.com/forgotten-island/"
+    "originalUrl": "https://www.24-hdr.com/forgotten-island/"
   },
   {
     "titleTh": "Do Deewane Seher Mein สองหัวใจในเมืองใหญ่ 24 .COM",
     "titleEn": "Do Deewane Seher Mein สองหัวใจในเมืองใหญ่ 24-.COM",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/05/Do-Deewane-Seher-Mein-2026-%E0%B8%AA%E0%B8%AD%E0%B8%87%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B9%83%E0%B8%88%E0%B9%83%E0%B8%99%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%8D%E0%B9%88.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/05/Do-Deewane-Seher-Mein-2026-%E0%B8%AA%E0%B8%AD%E0%B8%87%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B9%83%E0%B8%88%E0%B9%83%E0%B8%99%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%8D%E0%B9%88.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/05/Do-Deewane-Seher-Mein-2026-%E0%B8%AA%E0%B8%AD%E0%B8%87%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B9%83%E0%B8%88%E0%B9%83%E0%B8%99%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%8D%E0%B9%88.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/05/Do-Deewane-Seher-Mein-2026-%E0%B8%AA%E0%B8%AD%E0%B8%87%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B9%83%E0%B8%88%E0%B9%83%E0%B8%99%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%8D%E0%B9%88.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=4d55d7b5da85387928f40bfa&typew=W",
     "sourceType": "embed",
     "description": "ดูหนัง Do Deewane Seher Mein สองหัวใจในเมืองใหญ่ 24-.COM ภาพคมชัดระดับ Full HD มาสเตอร์ อัปเดตใหม่ล่าสุด ไม่มีโฆษณากวนใจ",
@@ -34315,14 +34315,14 @@ window.movies = [
       "Thai (พากย์ไทย)"
     ],
     "id": "24hdx-39003",
-    "originalUrl": "https://www.24-hda.com/do-deewane-seher-mein/"
+    "originalUrl": "https://www.24-hdr.com/do-deewane-seher-mein/"
   },
   {
     "titleTh": "Forbidden Fling With My Bestie&#039;s Dad พ่อเพื่อนซี้ คนนี้เกินห้ามใจ 24 A.COM",
     "titleEn": "Forbidden Fling With My Bestie&#039;s Dad พ่อเพื่อนซี้ คนนี้เกินห้ามใจ 24-A.COM",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/10/Forbidden-Fling-With-My-Besties-Dad-2026-%E0%B8%9E%E0%B9%88%E0%B8%AD%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%8B%E0%B8%B5%E0%B9%89-%E0%B8%84%E0%B8%99%E0%B8%99%E0%B8%B5%E0%B9%89%E0%B9%80%E0%B8%81%E0%B8%B4%E0%B8%99%E0%B8%AB%E0%B9%89%E0%B8%B2%E0%B8%A1%E0%B9%83%E0%B8%88.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/10/Forbidden-Fling-With-My-Besties-Dad-2026-%E0%B8%9E%E0%B9%88%E0%B8%AD%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%8B%E0%B8%B5%E0%B9%89-%E0%B8%84%E0%B8%99%E0%B8%99%E0%B8%B5%E0%B9%89%E0%B9%80%E0%B8%81%E0%B8%B4%E0%B8%99%E0%B8%AB%E0%B9%89%E0%B8%B2%E0%B8%A1%E0%B9%83%E0%B8%88.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/10/Forbidden-Fling-With-My-Besties-Dad-2026-%E0%B8%9E%E0%B9%88%E0%B8%AD%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%8B%E0%B8%B5%E0%B9%89-%E0%B8%84%E0%B8%99%E0%B8%99%E0%B8%B5%E0%B9%89%E0%B9%80%E0%B8%81%E0%B8%B4%E0%B8%99%E0%B8%AB%E0%B9%89%E0%B8%B2%E0%B8%A1%E0%B9%83%E0%B8%88.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/10/Forbidden-Fling-With-My-Besties-Dad-2026-%E0%B8%9E%E0%B9%88%E0%B8%AD%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%8B%E0%B8%B5%E0%B9%89-%E0%B8%84%E0%B8%99%E0%B8%99%E0%B8%B5%E0%B9%89%E0%B9%80%E0%B8%81%E0%B8%B4%E0%B8%99%E0%B8%AB%E0%B9%89%E0%B8%B2%E0%B8%A1%E0%B9%83%E0%B8%88.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=62705e69b2e40ce018c37929&typew=W",
     "sourceType": "embed",
     "description": "ดูหนัง Forbidden Fling With My Bestie&#039;s Dad พ่อเพื่อนซี้ คนนี้เกินห้ามใจ 24-A.COM ภาพคมชัดระดับ Full HD มาสเตอร์ อัปเดตใหม่ล่าสุด ไม่มีโฆษณากวนใจ",
@@ -34346,14 +34346,14 @@ window.movies = [
       "Thai (พากย์ไทย)"
     ],
     "id": "24hdx-40937",
-    "originalUrl": "https://www.24-hda.com/forbidden-fling-with-my-besties-dad/"
+    "originalUrl": "https://www.24-hdr.com/forbidden-fling-with-my-besties-dad/"
   },
   {
     "titleTh": "Ice Cream Man 24 S.COM",
     "titleEn": "Ice Cream Man 24-S.COM",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/08/Ice-Cream-Man-2026.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/08/Ice-Cream-Man-2026.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/08/Ice-Cream-Man-2026.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/08/Ice-Cream-Man-2026.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=05c15123ee7cb72b661333c4&typew=W",
     "sourceType": "embed",
     "description": "ดูหนัง Ice Cream Man 24-S.COM ภาพคมชัดระดับ Full HD มาสเตอร์ อัปเดตใหม่ล่าสุด ไม่มีโฆษณากวนใจ",
@@ -34376,14 +34376,14 @@ window.movies = [
       "Thai (พากย์ไทย)"
     ],
     "id": "24hdx-40324",
-    "originalUrl": "https://www.24-hda.com/ice-cream-man/"
+    "originalUrl": "https://www.24-hdr.com/ice-cream-man/"
   },
   {
     "titleTh": "Mutiny 24 X.COM",
     "titleEn": "Mutiny 24-X.COM",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/08/Mutiny-2026.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/08/Mutiny-2026.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/08/Mutiny-2026.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/08/Mutiny-2026.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=4a7badb35c8eea3261c17fd8&typew=W",
     "sourceType": "embed",
     "description": "ดูหนัง Mutiny 24-X.COM ภาพคมชัดระดับ Full HD มาสเตอร์ อัปเดตใหม่ล่าสุด ไม่มีโฆษณากวนใจ",
@@ -34407,14 +34407,14 @@ window.movies = [
       "Thai (พากย์ไทย)"
     ],
     "id": "24hdx-40448",
-    "originalUrl": "https://www.24-hda.com/mutiny/"
+    "originalUrl": "https://www.24-hdr.com/mutiny/"
   },
   {
     "titleTh": "Ga la (2024) ไลฟ์ติดผี 24 .COM",
     "titleEn": "Ga la (2024) ไลฟ์ติดผี 24-.COM",
     "year": 2025,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/01/Ga-la-2024-%E0%B9%84%E0%B8%A5%E0%B8%9F%E0%B9%8C%E0%B8%95%E0%B8%B4%E0%B8%94%E0%B8%9C%E0%B8%B5.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/01/Ga-la-2024-%E0%B9%84%E0%B8%A5%E0%B8%9F%E0%B9%8C%E0%B8%95%E0%B8%B4%E0%B8%94%E0%B8%9C%E0%B8%B5.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/01/Ga-la-2024-%E0%B9%84%E0%B8%A5%E0%B8%9F%E0%B9%8C%E0%B8%95%E0%B8%B4%E0%B8%94%E0%B8%9C%E0%B8%B5.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/01/Ga-la-2024-%E0%B9%84%E0%B8%A5%E0%B8%9F%E0%B9%8C%E0%B8%95%E0%B8%B4%E0%B8%94%E0%B8%9C%E0%B8%B5.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=40db443aab3645bd9c9d8e12&typew=W",
     "sourceType": "embed",
     "description": "ดูหนัง Ga la (2024) ไลฟ์ติดผี 24-.COM ภาพคมชัดระดับ Full HD มาสเตอร์ อัปเดตใหม่ล่าสุด ไม่มีโฆษณากวนใจ",
@@ -34437,14 +34437,14 @@ window.movies = [
       "Thai (พากย์ไทย)"
     ],
     "id": "24hdx-37867",
-    "originalUrl": "https://www.24-hda.com/ga-la/"
+    "originalUrl": "https://www.24-hdr.com/ga-la/"
   },
   {
     "titleTh": "The Toxic Avenger Unrated ฮีโร่พันธุ์ท็อกซิก 24 .COM",
     "titleEn": "The Toxic Avenger Unrated ฮีโร่พันธุ์ท็อกซิก 24-.COM",
     "year": 2025,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2025/09/The-Toxic-Avenger-Unrated-2025-%E0%B8%AE%E0%B8%B5%E0%B9%82%E0%B8%A3%E0%B9%88%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%98%E0%B8%B8%E0%B9%8C%E0%B8%97%E0%B9%87%E0%B8%AD%E0%B8%81%E0%B8%8B%E0%B8%B4%E0%B8%81.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2025/09/The-Toxic-Avenger-Unrated-2025-%E0%B8%AE%E0%B8%B5%E0%B9%82%E0%B8%A3%E0%B9%88%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%98%E0%B8%B8%E0%B9%8C%E0%B8%97%E0%B9%87%E0%B8%AD%E0%B8%81%E0%B8%8B%E0%B8%B4%E0%B8%81.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2025/09/The-Toxic-Avenger-Unrated-2025-%E0%B8%AE%E0%B8%B5%E0%B9%82%E0%B8%A3%E0%B9%88%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%98%E0%B8%B8%E0%B9%8C%E0%B8%97%E0%B9%87%E0%B8%AD%E0%B8%81%E0%B8%8B%E0%B8%B4%E0%B8%81.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2025/09/The-Toxic-Avenger-Unrated-2025-%E0%B8%AE%E0%B8%B5%E0%B9%82%E0%B8%A3%E0%B9%88%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%98%E0%B8%B8%E0%B9%8C%E0%B8%97%E0%B9%87%E0%B8%AD%E0%B8%81%E0%B8%8B%E0%B8%B4%E0%B8%81.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=34fd91428f7d1b7154100aea&typew=W",
     "sourceType": "embed",
     "description": "ดูหนัง The Toxic Avenger Unrated ฮีโร่พันธุ์ท็อกซิก 24-.COM ภาพคมชัดระดับ Full HD มาสเตอร์ อัปเดตใหม่ล่าสุด ไม่มีโฆษณากวนใจ",
@@ -34467,14 +34467,14 @@ window.movies = [
       "Thai (พากย์ไทย)"
     ],
     "id": "24hdx-36555",
-    "originalUrl": "https://www.24-hda.com/the-toxic-avenger-unrated/"
+    "originalUrl": "https://www.24-hdr.com/the-toxic-avenger-unrated/"
   },
   {
     "titleTh": "Noise (2024) เสียงซ่อนผี 24 .COM",
     "titleEn": "Noise (2024) เสียงซ่อนผี 24-.COM",
     "year": 2025,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2025/09/Noise-2024-%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%9C%E0%B8%B5.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2025/09/Noise-2024-%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%9C%E0%B8%B5.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2025/09/Noise-2024-%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%9C%E0%B8%B5.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2025/09/Noise-2024-%E0%B9%80%E0%B8%AA%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%9C%E0%B8%B5.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=bd3ec1e6a1354efc62576db6&typew=W",
     "sourceType": "embed",
     "description": "ดูหนัง Noise (2024) เสียงซ่อนผี 24-.COM ภาพคมชัดระดับ Full HD มาสเตอร์ อัปเดตใหม่ล่าสุด ไม่มีโฆษณากวนใจ",
@@ -34497,14 +34497,14 @@ window.movies = [
       "Thai (พากย์ไทย)"
     ],
     "id": "24hdx-36673",
-    "originalUrl": "https://www.24-hda.com/noise-2/"
+    "originalUrl": "https://www.24-hdr.com/noise-2/"
   },
   {
     "titleTh": "Evil Dead Burn 24 S.COM",
     "titleEn": "Evil Dead Burn 24-S.COM",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/07/Evil-Dead-Burn-2026.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/07/Evil-Dead-Burn-2026.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/07/Evil-Dead-Burn-2026.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/07/Evil-Dead-Burn-2026.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=50485dc415ac6f1203fac38b&typew=W",
     "sourceType": "embed",
     "description": "ดูหนัง Evil Dead Burn 24-S.COM ภาพคมชัดระดับ Full HD มาสเตอร์ อัปเดตใหม่ล่าสุด ไม่มีโฆษณากวนใจ",
@@ -34527,14 +34527,14 @@ window.movies = [
       "Thai (พากย์ไทย)"
     ],
     "id": "24hdx-40053",
-    "originalUrl": "https://www.24-hda.com/evil-dead-burn/"
+    "originalUrl": "https://www.24-hdr.com/evil-dead-burn/"
   },
   {
     "titleTh": "Leviticus รักร้ายกลายร่าง 24 S.COM",
     "titleEn": "Leviticus รักร้ายกลายร่าง 24-S.COM",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/07/Leviticus-2026-%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%A5%E0%B8%B2%E0%B8%A2%E0%B8%A3%E0%B9%88%E0%B8%B2%E0%B8%87.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/07/Leviticus-2026-%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%A5%E0%B8%B2%E0%B8%A2%E0%B8%A3%E0%B9%88%E0%B8%B2%E0%B8%87.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/07/Leviticus-2026-%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%A5%E0%B8%B2%E0%B8%A2%E0%B8%A3%E0%B9%88%E0%B8%B2%E0%B8%87.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/07/Leviticus-2026-%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%A5%E0%B8%B2%E0%B8%A2%E0%B8%A3%E0%B9%88%E0%B8%B2%E0%B8%87.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=56042c6f98feaa4fda3e361d&typew=W",
     "sourceType": "embed",
     "description": "ดูหนัง Leviticus รักร้ายกลายร่าง 24-S.COM ภาพคมชัดระดับ Full HD มาสเตอร์ อัปเดตใหม่ล่าสุด ไม่มีโฆษณากวนใจ",
@@ -34557,14 +34557,14 @@ window.movies = [
       "Thai (พากย์ไทย)"
     ],
     "id": "24hdx-40237",
-    "originalUrl": "https://www.24-hda.com/leviticus/"
+    "originalUrl": "https://www.24-hdr.com/leviticus/"
   },
   {
     "titleTh": "LEGO Disney Princess Magical Mayhem 24 X.COM",
     "titleEn": "LEGO Disney Princess Magical Mayhem 24-X.COM",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/08/LEGO-Disney-Princess-Magical-Mayhem-2026.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/08/LEGO-Disney-Princess-Magical-Mayhem-2026.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/08/LEGO-Disney-Princess-Magical-Mayhem-2026.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/08/LEGO-Disney-Princess-Magical-Mayhem-2026.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=59b198d3b61fd83248f095bb&typew=W",
     "sourceType": "embed",
     "description": "ดูหนัง LEGO Disney Princess Magical Mayhem 24-X.COM ภาพคมชัดระดับ Full HD มาสเตอร์ อัปเดตใหม่ล่าสุด ไม่มีโฆษณากวนใจ",
@@ -34587,14 +34587,14 @@ window.movies = [
       "Thai (พากย์ไทย)"
     ],
     "id": "24hdx-40484",
-    "originalUrl": "https://www.24-hda.com/lego-disney-princess-magical-mayhem/"
+    "originalUrl": "https://www.24-hdr.com/lego-disney-princess-magical-mayhem/"
   },
   {
     "titleTh": "Jujutsu Kaisen Hidden Inventory Premature Death The Movie มหาเวทย์ผนึกมาร เดอะมูฟวี พรสวรรค์เร้น อกาลมรณะ 24 .COM",
     "titleEn": "Jujutsu Kaisen Hidden Inventory Premature Death The Movie มหาเวทย์ผนึกมาร เดอะมูฟวี พรสวรรค์เร้น อกาลมรณะ 24-.COM",
     "year": 2025,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2025/12/Jujutsu-Kaisen-Hidden-Inventory-Premature-Death-The-Movie-2025-%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B9%80%E0%B8%A7%E0%B8%97%E0%B8%A2%E0%B9%8C%E0%B8%9C%E0%B8%99%E0%B8%B6%E0%B8%81%E0%B8%A1%E0%B8%B2%E0%B8%A3-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5-%E0%B8%9E%E0%B8%A3%E0%B8%AA%E0%B8%A7%E0%B8%A3%E0%B8%A3%E0%B8%84%E0%B9%8C%E0%B9%80%E0%B8%A3%E0%B9%89%E0%B8%99-%E0%B8%AD%E0%B8%81%E0%B8%B2%E0%B8%A5%E0%B8%A1%E0%B8%A3%E0%B8%93%E0%B8%B0.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2025/12/Jujutsu-Kaisen-Hidden-Inventory-Premature-Death-The-Movie-2025-%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B9%80%E0%B8%A7%E0%B8%97%E0%B8%A2%E0%B9%8C%E0%B8%9C%E0%B8%99%E0%B8%B6%E0%B8%81%E0%B8%A1%E0%B8%B2%E0%B8%A3-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5-%E0%B8%9E%E0%B8%A3%E0%B8%AA%E0%B8%A7%E0%B8%A3%E0%B8%A3%E0%B8%84%E0%B9%8C%E0%B9%80%E0%B8%A3%E0%B9%89%E0%B8%99-%E0%B8%AD%E0%B8%81%E0%B8%B2%E0%B8%A5%E0%B8%A1%E0%B8%A3%E0%B8%93%E0%B8%B0.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2025/12/Jujutsu-Kaisen-Hidden-Inventory-Premature-Death-The-Movie-2025-%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B9%80%E0%B8%A7%E0%B8%97%E0%B8%A2%E0%B9%8C%E0%B8%9C%E0%B8%99%E0%B8%B6%E0%B8%81%E0%B8%A1%E0%B8%B2%E0%B8%A3-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5-%E0%B8%9E%E0%B8%A3%E0%B8%AA%E0%B8%A7%E0%B8%A3%E0%B8%A3%E0%B8%84%E0%B9%8C%E0%B9%80%E0%B8%A3%E0%B9%89%E0%B8%99-%E0%B8%AD%E0%B8%81%E0%B8%B2%E0%B8%A5%E0%B8%A1%E0%B8%A3%E0%B8%93%E0%B8%B0.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2025/12/Jujutsu-Kaisen-Hidden-Inventory-Premature-Death-The-Movie-2025-%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B9%80%E0%B8%A7%E0%B8%97%E0%B8%A2%E0%B9%8C%E0%B8%9C%E0%B8%99%E0%B8%B6%E0%B8%81%E0%B8%A1%E0%B8%B2%E0%B8%A3-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5-%E0%B8%9E%E0%B8%A3%E0%B8%AA%E0%B8%A7%E0%B8%A3%E0%B8%A3%E0%B8%84%E0%B9%8C%E0%B9%80%E0%B8%A3%E0%B9%89%E0%B8%99-%E0%B8%AD%E0%B8%81%E0%B8%B2%E0%B8%A5%E0%B8%A1%E0%B8%A3%E0%B8%93%E0%B8%B0.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=cd8be8c4ffcc476fa894113d&typew=W",
     "sourceType": "embed",
     "description": "ดูหนัง Jujutsu Kaisen Hidden Inventory Premature Death The Movie มหาเวทย์ผนึกมาร เดอะมูฟวี พรสวรรค์เร้น อกาลมรณะ 24-.COM ภาพคมชัดระดับ Full HD มาสเตอร์ อัปเดตใหม่ล่าสุด ไม่มีโฆษณากวนใจ",
@@ -34617,14 +34617,14 @@ window.movies = [
       "Thai (พากย์ไทย)"
     ],
     "id": "24hdx-37439",
-    "originalUrl": "https://www.24-hda.com/jujutsu-kaisen-hidden-inventory-premature-death-the-movie/"
+    "originalUrl": "https://www.24-hdr.com/jujutsu-kaisen-hidden-inventory-premature-death-the-movie/"
   },
   {
     "titleTh": "ดูซีรีย์ The Evil Lawyer ทนายปีศาจ 24 S.COM",
     "titleEn": "ดูซีรีย์ The Evil Lawyer ทนายปีศาจ 24-S.COM",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/06/The-Evil-Lawyer-2026-%E0%B8%97%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%9B%E0%B8%B5%E0%B8%A8%E0%B8%B2%E0%B8%88.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/06/The-Evil-Lawyer-2026-%E0%B8%97%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%9B%E0%B8%B5%E0%B8%A8%E0%B8%B2%E0%B8%88.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/06/The-Evil-Lawyer-2026-%E0%B8%97%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%9B%E0%B8%B5%E0%B8%A8%E0%B8%B2%E0%B8%88.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/06/The-Evil-Lawyer-2026-%E0%B8%97%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B8%9B%E0%B8%B5%E0%B8%A8%E0%B8%B2%E0%B8%88.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=c9a94f78c568f0c9c137d5b1&typew=W",
     "sourceType": "embed",
     "description": "ดูหนัง ดูซีรีย์ The Evil Lawyer ทนายปีศาจ 24-S.COM ภาพคมชัดระดับ Full HD มาสเตอร์ อัปเดตใหม่ล่าสุด ไม่มีโฆษณากวนใจ",
@@ -34647,14 +34647,14 @@ window.movies = [
       "Thai (พากย์ไทย)"
     ],
     "id": "24hdx-39576",
-    "originalUrl": "https://www.24-hda.com/the-evil-lawyer/"
+    "originalUrl": "https://www.24-hdr.com/the-evil-lawyer/"
   },
   {
     "titleTh": "ดูซีรีย์ Squid Game The Challenge Season 2 สควิดเกม เดอะ ชาเลนจ์ ซีซั่น 2 24 .COM",
     "titleEn": "ดูซีรีย์ Squid Game The Challenge Season 2 สควิดเกม เดอะ ชาเลนจ์ ซีซั่น 2 24-.COM",
     "year": 2025,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2025/11/Squid-Game-The-Challenge-Season-2-2025-%E0%B8%AA%E0%B8%84%E0%B8%A7%E0%B8%B4%E0%B8%94%E0%B9%80%E0%B8%81%E0%B8%A1-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%8A%E0%B8%B2%E0%B9%80%E0%B8%A5%E0%B8%99%E0%B8%88%E0%B9%8C-%E0%B8%8B%E0%B8%B5%E0%B8%8B%E0%B8%B1%E0%B9%88%E0%B8%99-2.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2025/11/Squid-Game-The-Challenge-Season-2-2025-%E0%B8%AA%E0%B8%84%E0%B8%A7%E0%B8%B4%E0%B8%94%E0%B9%80%E0%B8%81%E0%B8%A1-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%8A%E0%B8%B2%E0%B9%80%E0%B8%A5%E0%B8%99%E0%B8%88%E0%B9%8C-%E0%B8%8B%E0%B8%B5%E0%B8%8B%E0%B8%B1%E0%B9%88%E0%B8%99-2.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2025/11/Squid-Game-The-Challenge-Season-2-2025-%E0%B8%AA%E0%B8%84%E0%B8%A7%E0%B8%B4%E0%B8%94%E0%B9%80%E0%B8%81%E0%B8%A1-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%8A%E0%B8%B2%E0%B9%80%E0%B8%A5%E0%B8%99%E0%B8%88%E0%B9%8C-%E0%B8%8B%E0%B8%B5%E0%B8%8B%E0%B8%B1%E0%B9%88%E0%B8%99-2.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2025/11/Squid-Game-The-Challenge-Season-2-2025-%E0%B8%AA%E0%B8%84%E0%B8%A7%E0%B8%B4%E0%B8%94%E0%B9%80%E0%B8%81%E0%B8%A1-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%8A%E0%B8%B2%E0%B9%80%E0%B8%A5%E0%B8%99%E0%B8%88%E0%B9%8C-%E0%B8%8B%E0%B8%B5%E0%B8%8B%E0%B8%B1%E0%B9%88%E0%B8%99-2.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=27b4eee9034069169f0e9645&typew=W",
     "sourceType": "embed",
     "description": "ดูหนัง ดูซีรีย์ Squid Game The Challenge Season 2 สควิดเกม เดอะ ชาเลนจ์ ซีซั่น 2 24-.COM ภาพคมชัดระดับ Full HD มาสเตอร์ อัปเดตใหม่ล่าสุด ไม่มีโฆษณากวนใจ",
@@ -34677,14 +34677,14 @@ window.movies = [
       "Thai (พากย์ไทย)"
     ],
     "id": "24hdx-37035",
-    "originalUrl": "https://www.24-hda.com/squid-game-the-challenge-season-2/"
+    "originalUrl": "https://www.24-hdr.com/squid-game-the-challenge-season-2/"
   },
   {
     "titleTh": "ดูซีรีย์ Bloodhounds 2 24 .COM",
     "titleEn": "ดูซีรีย์ Bloodhounds 2 24-.COM",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/04/Bloodhounds-2-2026.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/04/Bloodhounds-2-2026.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/04/Bloodhounds-2-2026.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/04/Bloodhounds-2-2026.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=503d5f04030c6bf50d10ec93&typew=W",
     "sourceType": "embed",
     "description": "ดูหนัง ดูซีรีย์ Bloodhounds 2 24-.COM ภาพคมชัดระดับ Full HD มาสเตอร์ อัปเดตใหม่ล่าสุด ไม่มีโฆษณากวนใจ",
@@ -34707,14 +34707,14 @@ window.movies = [
       "Thai (พากย์ไทย)"
     ],
     "id": "24hdx-38620",
-    "originalUrl": "https://www.24-hda.com/bloodhounds-2/"
+    "originalUrl": "https://www.24-hdr.com/bloodhounds-2/"
   },
   {
     "titleTh": "ดูซีรีย์ The Believers (2024) สาธุ COM",
     "titleEn": "ดูซีรีย์ The Believers (2024) สาธุ EP 1-9 24-.COM",
     "year": 2025,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2024/03/The-Believers-2024-%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B8.jpg",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2024/03/The-Believers-2024-%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B8.jpg",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2024/03/The-Believers-2024-%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B8.jpg",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2024/03/The-Believers-2024-%E0%B8%AA%E0%B8%B2%E0%B8%98%E0%B8%B8.jpg",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=b9c3ae9b01e1b7038fd10158&typew=W",
     "sourceType": "embed",
     "description": "ดูหนัง ดูซีรีย์ The Believers (2024) สาธุ EP 1-9 24-.COM ภาพคมชัดระดับ Full HD มาสเตอร์ อัปเดตใหม่ล่าสุด ไม่มีโฆษณากวนใจ",
@@ -34737,14 +34737,14 @@ window.movies = [
       "Thai (พากย์ไทย)"
     ],
     "id": "24hdx-30573",
-    "originalUrl": "https://www.24-hda.com/the-believers/"
+    "originalUrl": "https://www.24-hdr.com/the-believers/"
   },
   {
     "titleTh": "ดูซีรีย์ The WONDERfools คนมหัศจรรย์พลังรั่ว 24 .COM",
     "titleEn": "ดูซีรีย์ The WONDERfools คนมหัศจรรย์พลังรั่ว 24-.COM",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/05/The-WONDERfools-2026-%E0%B8%84%E0%B8%99%E0%B8%A1%E0%B8%AB%E0%B8%B1%E0%B8%A8%E0%B8%88%E0%B8%A3%E0%B8%A3%E0%B8%A2%E0%B9%8C%E0%B8%9E%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%A3%E0%B8%B1%E0%B9%88%E0%B8%A7.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/05/The-WONDERfools-2026-%E0%B8%84%E0%B8%99%E0%B8%A1%E0%B8%AB%E0%B8%B1%E0%B8%A8%E0%B8%88%E0%B8%A3%E0%B8%A3%E0%B8%A2%E0%B9%8C%E0%B8%9E%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%A3%E0%B8%B1%E0%B9%88%E0%B8%A7.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/05/The-WONDERfools-2026-%E0%B8%84%E0%B8%99%E0%B8%A1%E0%B8%AB%E0%B8%B1%E0%B8%A8%E0%B8%88%E0%B8%A3%E0%B8%A3%E0%B8%A2%E0%B9%8C%E0%B8%9E%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%A3%E0%B8%B1%E0%B9%88%E0%B8%A7.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/05/The-WONDERfools-2026-%E0%B8%84%E0%B8%99%E0%B8%A1%E0%B8%AB%E0%B8%B1%E0%B8%A8%E0%B8%88%E0%B8%A3%E0%B8%A3%E0%B8%A2%E0%B9%8C%E0%B8%9E%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%A3%E0%B8%B1%E0%B9%88%E0%B8%A7.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=963a991126109eb752207d9e&typew=W",
     "sourceType": "embed",
     "description": "ดูหนัง ดูซีรีย์ The WONDERfools คนมหัศจรรย์พลังรั่ว 24-.COM ภาพคมชัดระดับ Full HD มาสเตอร์ อัปเดตใหม่ล่าสุด ไม่มีโฆษณากวนใจ",
@@ -34767,14 +34767,14 @@ window.movies = [
       "Thai (พากย์ไทย)"
     ],
     "id": "24hdx-39175",
-    "originalUrl": "https://www.24-hda.com/the-wonderfools/"
+    "originalUrl": "https://www.24-hdr.com/the-wonderfools/"
   },
   {
     "titleTh": "ดูซีรีย์ IT Welcome to Derry อิท ยินดีต้อนรับสู่เดอร์รี่ 24 .COM",
     "titleEn": "ดูซีรีย์ IT Welcome to Derry อิท ยินดีต้อนรับสู่เดอร์รี่ 24-.COM",
     "year": 2025,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2025/12/IT-Welcome-to-Derry-2025-%E0%B8%AD%E0%B8%B4%E0%B8%97-%E0%B8%A2%E0%B8%B4%E0%B8%99%E0%B8%94%E0%B8%B5%E0%B8%95%E0%B9%89%E0%B8%AD%E0%B8%99%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%AA%E0%B8%B9%E0%B9%88%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A3%E0%B8%B5%E0%B9%88.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2025/12/IT-Welcome-to-Derry-2025-%E0%B8%AD%E0%B8%B4%E0%B8%97-%E0%B8%A2%E0%B8%B4%E0%B8%99%E0%B8%94%E0%B8%B5%E0%B8%95%E0%B9%89%E0%B8%AD%E0%B8%99%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%AA%E0%B8%B9%E0%B9%88%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A3%E0%B8%B5%E0%B9%88.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2025/12/IT-Welcome-to-Derry-2025-%E0%B8%AD%E0%B8%B4%E0%B8%97-%E0%B8%A2%E0%B8%B4%E0%B8%99%E0%B8%94%E0%B8%B5%E0%B8%95%E0%B9%89%E0%B8%AD%E0%B8%99%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%AA%E0%B8%B9%E0%B9%88%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A3%E0%B8%B5%E0%B9%88.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2025/12/IT-Welcome-to-Derry-2025-%E0%B8%AD%E0%B8%B4%E0%B8%97-%E0%B8%A2%E0%B8%B4%E0%B8%99%E0%B8%94%E0%B8%B5%E0%B8%95%E0%B9%89%E0%B8%AD%E0%B8%99%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%AA%E0%B8%B9%E0%B9%88%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%A3%E0%B8%B5%E0%B9%88.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=b969b278e56854716db95fdb&typew=W",
     "sourceType": "embed",
     "description": "ดูหนัง ดูซีรีย์ IT Welcome to Derry อิท ยินดีต้อนรับสู่เดอร์รี่ 24-.COM ภาพคมชัดระดับ Full HD มาสเตอร์ อัปเดตใหม่ล่าสุด ไม่มีโฆษณากวนใจ",
@@ -34797,14 +34797,14 @@ window.movies = [
       "Thai (พากย์ไทย)"
     ],
     "id": "24hdx-37405",
-    "originalUrl": "https://www.24-hda.com/it-welcome-to-derry/"
+    "originalUrl": "https://www.24-hdr.com/it-welcome-to-derry/"
   },
   {
     "titleTh": "ดูซีรีย์ A Shop for Killers (2024) มรดกร้านนักฆ่า 24 S.COM",
     "titleEn": "ดูซีรีย์ A Shop for Killers (2024) มรดกร้านนักฆ่า 24-S.COM",
     "year": 2025,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/07/A-Shop-for-Killers-2024-%E0%B8%A1%E0%B8%A3%E0%B8%94%E0%B8%81%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%86%E0%B9%88%E0%B8%B2.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/07/A-Shop-for-Killers-2024-%E0%B8%A1%E0%B8%A3%E0%B8%94%E0%B8%81%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%86%E0%B9%88%E0%B8%B2.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/07/A-Shop-for-Killers-2024-%E0%B8%A1%E0%B8%A3%E0%B8%94%E0%B8%81%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%86%E0%B9%88%E0%B8%B2.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/07/A-Shop-for-Killers-2024-%E0%B8%A1%E0%B8%A3%E0%B8%94%E0%B8%81%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%86%E0%B9%88%E0%B8%B2.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=881f99f17263f1c06be00d49&typew=W",
     "sourceType": "embed",
     "description": "ดูหนัง ดูซีรีย์ A Shop for Killers (2024) มรดกร้านนักฆ่า 24-S.COM ภาพคมชัดระดับ Full HD มาสเตอร์ อัปเดตใหม่ล่าสุด ไม่มีโฆษณากวนใจ",
@@ -34827,14 +34827,14 @@ window.movies = [
       "Thai (พากย์ไทย)"
     ],
     "id": "24hdx-40142",
-    "originalUrl": "https://www.24-hda.com/a-shop-for-killers/"
+    "originalUrl": "https://www.24-hdr.com/a-shop-for-killers/"
   },
   {
     "titleTh": "ดูซีรีย์ Pursuit of Jade ล่าหยก 24 .COM",
     "titleEn": "ดูซีรีย์ Pursuit of Jade ล่าหยก 24-.COM",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/03/Pursuit-of-Jade-2026-%E0%B8%A5%E0%B9%88%E0%B8%B2%E0%B8%AB%E0%B8%A2%E0%B8%81.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/03/Pursuit-of-Jade-2026-%E0%B8%A5%E0%B9%88%E0%B8%B2%E0%B8%AB%E0%B8%A2%E0%B8%81.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/03/Pursuit-of-Jade-2026-%E0%B8%A5%E0%B9%88%E0%B8%B2%E0%B8%AB%E0%B8%A2%E0%B8%81.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/03/Pursuit-of-Jade-2026-%E0%B8%A5%E0%B9%88%E0%B8%B2%E0%B8%AB%E0%B8%A2%E0%B8%81.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=1963c981bf03472c6cebb383&typew=W",
     "sourceType": "embed",
     "description": "ดูหนัง ดูซีรีย์ Pursuit of Jade ล่าหยก 24-.COM ภาพคมชัดระดับ Full HD มาสเตอร์ อัปเดตใหม่ล่าสุด ไม่มีโฆษณากวนใจ",
@@ -34857,14 +34857,14 @@ window.movies = [
       "Thai (พากย์ไทย)"
     ],
     "id": "24hdx-38426",
-    "originalUrl": "https://www.24-hda.com/pursuit-of-jade/"
+    "originalUrl": "https://www.24-hdr.com/pursuit-of-jade/"
   },
   {
     "titleTh": "One Piece Season 2 วันพีช ซีซั่น 2 24 .COM",
     "titleEn": "One Piece Season 2 วันพีช ซีซั่น 2 24-.COM",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/03/One-Piece-Season-2-2026-%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%9E%E0%B8%B5%E0%B8%8A-%E0%B8%8B%E0%B8%B5%E0%B8%8B%E0%B8%B1%E0%B9%88%E0%B8%99-2.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/03/One-Piece-Season-2-2026-%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%9E%E0%B8%B5%E0%B8%8A-%E0%B8%8B%E0%B8%B5%E0%B8%8B%E0%B8%B1%E0%B9%88%E0%B8%99-2.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/03/One-Piece-Season-2-2026-%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%9E%E0%B8%B5%E0%B8%8A-%E0%B8%8B%E0%B8%B5%E0%B8%8B%E0%B8%B1%E0%B9%88%E0%B8%99-2.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/03/One-Piece-Season-2-2026-%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B8%9E%E0%B8%B5%E0%B8%8A-%E0%B8%8B%E0%B8%B5%E0%B8%8B%E0%B8%B1%E0%B9%88%E0%B8%99-2.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=fd17b6714907f3ec223380da&typew=W",
     "sourceType": "embed",
     "description": "ดูหนัง One Piece Season 2 วันพีช ซีซั่น 2 24-.COM ภาพคมชัดระดับ Full HD มาสเตอร์ อัปเดตใหม่ล่าสุด ไม่มีโฆษณากวนใจ",
@@ -34887,14 +34887,14 @@ window.movies = [
       "Thai (พากย์ไทย)"
     ],
     "id": "24hdx-38351",
-    "originalUrl": "https://www.24-hda.com/one-piece-season-2/"
+    "originalUrl": "https://www.24-hdr.com/one-piece-season-2/"
   },
   {
     "titleTh": "ดูซีรีย์ Ironheart ไอรอน ฮาท 24 .COM",
     "titleEn": "ดูซีรีย์ Ironheart ไอรอน ฮาท 24-.COM",
     "year": 2025,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2025/06/Ironheart-2025-%E0%B9%84%E0%B8%AD%E0%B8%A3%E0%B8%AD%E0%B8%99-%E0%B8%AE%E0%B8%B2%E0%B8%97.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2025/06/Ironheart-2025-%E0%B9%84%E0%B8%AD%E0%B8%A3%E0%B8%AD%E0%B8%99-%E0%B8%AE%E0%B8%B2%E0%B8%97.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2025/06/Ironheart-2025-%E0%B9%84%E0%B8%AD%E0%B8%A3%E0%B8%AD%E0%B8%99-%E0%B8%AE%E0%B8%B2%E0%B8%97.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2025/06/Ironheart-2025-%E0%B9%84%E0%B8%AD%E0%B8%A3%E0%B8%AD%E0%B8%99-%E0%B8%AE%E0%B8%B2%E0%B8%97.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=8de850be4856aa6eb0c15fe2&typew=W",
     "sourceType": "embed",
     "description": "ดูหนัง ดูซีรีย์ Ironheart ไอรอน ฮาท 24-.COM ภาพคมชัดระดับ Full HD มาสเตอร์ อัปเดตใหม่ล่าสุด ไม่มีโฆษณากวนใจ",
@@ -34917,14 +34917,14 @@ window.movies = [
       "Thai (พากย์ไทย)"
     ],
     "id": "24hdx-35887",
-    "originalUrl": "https://www.24-hda.com/ironheart/"
+    "originalUrl": "https://www.24-hdr.com/ironheart/"
   },
   {
     "titleTh": "ดูซีรีย์ House of the Dragon Season 2 (2024) ตระกูลแห่งมังกร ซีซั่น 2 24 S.COM",
     "titleEn": "ดูซีรีย์ House of the Dragon Season 2 (2024) ตระกูลแห่งมังกร ซีซั่น 2 24-S.COM",
     "year": 2025,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/06/House-of-the-Dragon-Season-2-2024.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/06/House-of-the-Dragon-Season-2-2024.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/06/House-of-the-Dragon-Season-2-2024.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/06/House-of-the-Dragon-Season-2-2024.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=c2e0601ec12c4d9841c867ba&typew=W",
     "sourceType": "embed",
     "description": "ดูหนัง ดูซีรีย์ House of the Dragon Season 2 (2024) ตระกูลแห่งมังกร ซีซั่น 2 24-S.COM ภาพคมชัดระดับ Full HD มาสเตอร์ อัปเดตใหม่ล่าสุด ไม่มีโฆษณากวนใจ",
@@ -34947,7 +34947,7 @@ window.movies = [
       "Thai (พากย์ไทย)"
     ],
     "id": "24hdx-39739",
-    "originalUrl": "https://www.24-hda.com/house-of-the-dragon-season-2/"
+    "originalUrl": "https://www.24-hdr.com/house-of-the-dragon-season-2/"
   },
   {
     "titleTh": "THE TRAP กับดัก (2026)",
@@ -35367,8 +35367,8 @@ window.movies = [
     "titleTh": "The Last Sunrise (2026)",
     "titleEn": "ฟรี The Last Sunrise (2026)",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/08/The-Last-Sunrise-2026-187x269.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/08/The-Last-Sunrise-2026-187x269.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/08/The-Last-Sunrise-2026-187x269.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/08/The-Last-Sunrise-2026-187x269.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=fa16c062d0fdbc4516083c19&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี The Last Sunrise (2026) (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -35392,14 +35392,14 @@ window.movies = [
     ],
     "id": "24hdx-40508",
     "postId": "40508",
-    "originalUrl": "https://www.24-hda.com/the-last-sunrise/"
+    "originalUrl": "https://www.24-hdr.com/the-last-sunrise/"
   },
   {
     "titleTh": "The Mongoose (2026)",
     "titleEn": "ฟรี The Mongoose (2026)",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/09/The-Mongoose-2026-187x269.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/09/The-Mongoose-2026-187x269.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/09/The-Mongoose-2026-187x269.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/09/The-Mongoose-2026-187x269.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=3d99240e2e38e977eaa4675b&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี The Mongoose (2026) (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -35423,14 +35423,14 @@ window.movies = [
     ],
     "id": "24hdx-40552",
     "postId": "40552",
-    "originalUrl": "https://www.24-hda.com/the-mongoose/"
+    "originalUrl": "https://www.24-hdr.com/the-mongoose/"
   },
   {
     "titleTh": "Dear You (2026) จดหมายรักถึงอาม่า",
     "titleEn": "ฟรี Dear You (2026) จดหมายรักถึงอาม่า",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/09/Dear-You-2026-%E0%B8%88%E0%B8%94%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%96%E0%B8%B6%E0%B8%87%E0%B8%AD%E0%B8%B2%E0%B8%A1%E0%B9%88%E0%B8%B2-187x269.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/09/Dear-You-2026-%E0%B8%88%E0%B8%94%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%96%E0%B8%B6%E0%B8%87%E0%B8%AD%E0%B8%B2%E0%B8%A1%E0%B9%88%E0%B8%B2-187x269.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/09/Dear-You-2026-%E0%B8%88%E0%B8%94%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%96%E0%B8%B6%E0%B8%87%E0%B8%AD%E0%B8%B2%E0%B8%A1%E0%B9%88%E0%B8%B2-187x269.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/09/Dear-You-2026-%E0%B8%88%E0%B8%94%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%A2%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%96%E0%B8%B6%E0%B8%87%E0%B8%AD%E0%B8%B2%E0%B8%A1%E0%B9%88%E0%B8%B2-187x269.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=e719eb6218d2d9003af1987b&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Dear You (2026) จดหมายรักถึงอาม่า (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -35454,14 +35454,14 @@ window.movies = [
     ],
     "id": "24hdx-40606",
     "postId": "40606",
-    "originalUrl": "https://www.24-hda.com/dear-you/"
+    "originalUrl": "https://www.24-hdr.com/dear-you/"
   },
   {
     "titleTh": "Drawn Together (2026)",
     "titleEn": "ฟรี Drawn Together (2026)",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/09/Drawn-Together-2026-187x269.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/09/Drawn-Together-2026-187x269.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/09/Drawn-Together-2026-187x269.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/09/Drawn-Together-2026-187x269.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=439a21ea79551e28e18bb8a3&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Drawn Together (2026) (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -35485,14 +35485,14 @@ window.movies = [
     ],
     "id": "24hdx-40612",
     "postId": "40612",
-    "originalUrl": "https://www.24-hda.com/drawn-together/"
+    "originalUrl": "https://www.24-hdr.com/drawn-together/"
   },
   {
     "titleTh": "Go Team (2026) ลุยเลยทีมเรา!",
     "titleEn": "ฟรี Go Team (2026) ลุยเลยทีมเรา!",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/09/Go-Team-2026-%E0%B8%A5%E0%B8%B8%E0%B8%A2%E0%B9%80%E0%B8%A5%E0%B8%A2%E0%B8%97%E0%B8%B5%E0%B8%A1%E0%B9%80%E0%B8%A3%E0%B8%B2-187x269.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/09/Go-Team-2026-%E0%B8%A5%E0%B8%B8%E0%B8%A2%E0%B9%80%E0%B8%A5%E0%B8%A2%E0%B8%97%E0%B8%B5%E0%B8%A1%E0%B9%80%E0%B8%A3%E0%B8%B2-187x269.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/09/Go-Team-2026-%E0%B8%A5%E0%B8%B8%E0%B8%A2%E0%B9%80%E0%B8%A5%E0%B8%A2%E0%B8%97%E0%B8%B5%E0%B8%A1%E0%B9%80%E0%B8%A3%E0%B8%B2-187x269.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/09/Go-Team-2026-%E0%B8%A5%E0%B8%B8%E0%B8%A2%E0%B9%80%E0%B8%A5%E0%B8%A2%E0%B8%97%E0%B8%B5%E0%B8%A1%E0%B9%80%E0%B8%A3%E0%B8%B2-187x269.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=95010df48663ff008305903f&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Go Team (2026) ลุยเลยทีมเรา! (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -35516,14 +35516,14 @@ window.movies = [
     ],
     "id": "24hdx-40635",
     "postId": "40635",
-    "originalUrl": "https://www.24-hda.com/go-team/"
+    "originalUrl": "https://www.24-hdr.com/go-team/"
   },
   {
     "titleTh": "Why Did I Get Married Again (2026) วิวาห์ป่วนชวนอลวน&#8230; อีกแล้ว",
     "titleEn": "ฟรี Why Did I Get Married Again (2026) วิวาห์ป่วนชวนอลวน&#8230; อีกแล้ว",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/09/Why-Did-I-Get-Married-Again-2026-%E0%B8%A7%E0%B8%B4%E0%B8%A7%E0%B8%B2%E0%B8%AB%E0%B9%8C%E0%B8%9B%E0%B9%88%E0%B8%A7%E0%B8%99%E0%B8%8A%E0%B8%A7%E0%B8%99%E0%B8%AD%E0%B8%A5%E0%B8%A7%E0%B8%99.-%E0%B8%AD%E0%B8%B5%E0%B8%81%E0%B9%81%E0%B8%A5%E0%B9%89%E0%B8%A7-187x269.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/09/Why-Did-I-Get-Married-Again-2026-%E0%B8%A7%E0%B8%B4%E0%B8%A7%E0%B8%B2%E0%B8%AB%E0%B9%8C%E0%B8%9B%E0%B9%88%E0%B8%A7%E0%B8%99%E0%B8%8A%E0%B8%A7%E0%B8%99%E0%B8%AD%E0%B8%A5%E0%B8%A7%E0%B8%99.-%E0%B8%AD%E0%B8%B5%E0%B8%81%E0%B9%81%E0%B8%A5%E0%B9%89%E0%B8%A7-187x269.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/09/Why-Did-I-Get-Married-Again-2026-%E0%B8%A7%E0%B8%B4%E0%B8%A7%E0%B8%B2%E0%B8%AB%E0%B9%8C%E0%B8%9B%E0%B9%88%E0%B8%A7%E0%B8%99%E0%B8%8A%E0%B8%A7%E0%B8%99%E0%B8%AD%E0%B8%A5%E0%B8%A7%E0%B8%99.-%E0%B8%AD%E0%B8%B5%E0%B8%81%E0%B9%81%E0%B8%A5%E0%B9%89%E0%B8%A7-187x269.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/09/Why-Did-I-Get-Married-Again-2026-%E0%B8%A7%E0%B8%B4%E0%B8%A7%E0%B8%B2%E0%B8%AB%E0%B9%8C%E0%B8%9B%E0%B9%88%E0%B8%A7%E0%B8%99%E0%B8%8A%E0%B8%A7%E0%B8%99%E0%B8%AD%E0%B8%A5%E0%B8%A7%E0%B8%99.-%E0%B8%AD%E0%B8%B5%E0%B8%81%E0%B9%81%E0%B8%A5%E0%B9%89%E0%B8%A7-187x269.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=4d07b82cfcd48aab052c4769&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Why Did I Get Married Again (2026) วิวาห์ป่วนชวนอลวน&#8230; อีกแล้ว (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -35547,14 +35547,14 @@ window.movies = [
     ],
     "id": "24hdx-40638",
     "postId": "40638",
-    "originalUrl": "https://www.24-hda.com/why-did-i-get-married-again/"
+    "originalUrl": "https://www.24-hdr.com/why-did-i-get-married-again/"
   },
   {
     "titleTh": "Shelter (2026) คลั่งนรก หลบตาย",
     "titleEn": "ฟรี Shelter (2026) คลั่งนรก หลบตาย",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/02/Shelter-2026-%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B9%88%E0%B8%87%E0%B8%99%E0%B8%A3%E0%B8%81-%E0%B8%AB%E0%B8%A5%E0%B8%9A%E0%B8%95%E0%B8%B2%E0%B8%A2-187x269.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/02/Shelter-2026-%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B9%88%E0%B8%87%E0%B8%99%E0%B8%A3%E0%B8%81-%E0%B8%AB%E0%B8%A5%E0%B8%9A%E0%B8%95%E0%B8%B2%E0%B8%A2-187x269.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/02/Shelter-2026-%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B9%88%E0%B8%87%E0%B8%99%E0%B8%A3%E0%B8%81-%E0%B8%AB%E0%B8%A5%E0%B8%9A%E0%B8%95%E0%B8%B2%E0%B8%A2-187x269.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/02/Shelter-2026-%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B9%88%E0%B8%87%E0%B8%99%E0%B8%A3%E0%B8%81-%E0%B8%AB%E0%B8%A5%E0%B8%9A%E0%B8%95%E0%B8%B2%E0%B8%A2-187x269.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=67d3ed275586ff8fb5cc5c89&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Shelter (2026) คลั่งนรก หลบตาย (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -35578,14 +35578,14 @@ window.movies = [
     ],
     "id": "24hdx-38048",
     "postId": "38048",
-    "originalUrl": "https://www.24-hda.com/shelter/"
+    "originalUrl": "https://www.24-hdr.com/shelter/"
   },
   {
     "titleTh": "The Last Witcher (2026)",
     "titleEn": "ฟรี The Last Witcher (2026)",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/09/The-Last-Witcher-2026-187x269.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/09/The-Last-Witcher-2026-187x269.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/09/The-Last-Witcher-2026-187x269.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/09/The-Last-Witcher-2026-187x269.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=39c3d72f5e89637eea3cb72f&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี The Last Witcher (2026) (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -35609,14 +35609,14 @@ window.movies = [
     ],
     "id": "24hdx-40714",
     "postId": "40714",
-    "originalUrl": "https://www.24-hda.com/the-last-witcher/"
+    "originalUrl": "https://www.24-hdr.com/the-last-witcher/"
   },
   {
     "titleTh": "Reminders of Him (2026) ร่องรอยรัก",
     "titleEn": "ฟรี Reminders of Him (2026) ร่องรอยรัก",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/04/Reminders-of-Him-2026-%E0%B8%A3%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%A3%E0%B8%AD%E0%B8%A2%E0%B8%A3%E0%B8%B1%E0%B8%81-187x269.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/04/Reminders-of-Him-2026-%E0%B8%A3%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%A3%E0%B8%AD%E0%B8%A2%E0%B8%A3%E0%B8%B1%E0%B8%81-187x269.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/04/Reminders-of-Him-2026-%E0%B8%A3%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%A3%E0%B8%AD%E0%B8%A2%E0%B8%A3%E0%B8%B1%E0%B8%81-187x269.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/04/Reminders-of-Him-2026-%E0%B8%A3%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%A3%E0%B8%AD%E0%B8%A2%E0%B8%A3%E0%B8%B1%E0%B8%81-187x269.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=ce2c5eb7cf9789a31c2b3fb9&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Reminders of Him (2026) ร่องรอยรัก (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -35640,14 +35640,14 @@ window.movies = [
     ],
     "id": "24hdx-38800",
     "postId": "38800",
-    "originalUrl": "https://www.24-hda.com/reminders-of-him/"
+    "originalUrl": "https://www.24-hdr.com/reminders-of-him/"
   },
   {
     "titleTh": "Lego Star Wars The Mandalorian (2026)",
     "titleEn": "ฟรี Lego Star Wars The Mandalorian (2026)",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/09/Lego-Star-Wars-The-Mandalorian-2026-187x269.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/09/Lego-Star-Wars-The-Mandalorian-2026-187x269.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/09/Lego-Star-Wars-The-Mandalorian-2026-187x269.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/09/Lego-Star-Wars-The-Mandalorian-2026-187x269.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=0d1c542d37f89b1472f24074&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Lego Star Wars The Mandalorian (2026) (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -35671,14 +35671,14 @@ window.movies = [
     ],
     "id": "24hdx-40722",
     "postId": "40722",
-    "originalUrl": "https://www.24-hda.com/lego-star-wars-the-mandalorian/"
+    "originalUrl": "https://www.24-hdr.com/lego-star-wars-the-mandalorian/"
   },
   {
     "titleTh": "One Piece Heroines (2026)",
     "titleEn": "ฟรี One Piece Heroines (2026)",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/09/One-Piece-Heroines-2026-187x269.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/09/One-Piece-Heroines-2026-187x269.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/09/One-Piece-Heroines-2026-187x269.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/09/One-Piece-Heroines-2026-187x269.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=0e744bda919ecdac39e31f6d&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี One Piece Heroines (2026) (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -35702,14 +35702,14 @@ window.movies = [
     ],
     "id": "24hdx-40754",
     "postId": "40754",
-    "originalUrl": "https://www.24-hda.com/one-piece-heroines/"
+    "originalUrl": "https://www.24-hdr.com/one-piece-heroines/"
   },
   {
     "titleTh": "Legend Of The White Dragon (2026)",
     "titleEn": "ฟรี Legend Of The White Dragon (2026)",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/09/Legend-Of-The-White-Dragon-2026-187x269.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/09/Legend-Of-The-White-Dragon-2026-187x269.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/09/Legend-Of-The-White-Dragon-2026-187x269.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/09/Legend-Of-The-White-Dragon-2026-187x269.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=c58d260228536b9e00f525df&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Legend Of The White Dragon (2026) (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -35733,14 +35733,14 @@ window.movies = [
     ],
     "id": "24hdx-40762",
     "postId": "40762",
-    "originalUrl": "https://www.24-hda.com/legend-of-the-white-dragon/"
+    "originalUrl": "https://www.24-hdr.com/legend-of-the-white-dragon/"
   },
   {
     "titleTh": "The Love Hypothesis (2026) สมมติฐานแห่งความรัก",
     "titleEn": "ฟรี The Love Hypothesis (2026) สมมติฐานแห่งความรัก",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/09/The-Love-Hypothesis-2026-%E0%B8%AA%E0%B8%A1%E0%B8%A1%E0%B8%95%E0%B8%B4%E0%B8%90%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%A3%E0%B8%B1%E0%B8%81-187x269.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/09/The-Love-Hypothesis-2026-%E0%B8%AA%E0%B8%A1%E0%B8%A1%E0%B8%95%E0%B8%B4%E0%B8%90%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%A3%E0%B8%B1%E0%B8%81-187x269.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/09/The-Love-Hypothesis-2026-%E0%B8%AA%E0%B8%A1%E0%B8%A1%E0%B8%95%E0%B8%B4%E0%B8%90%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%A3%E0%B8%B1%E0%B8%81-187x269.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/09/The-Love-Hypothesis-2026-%E0%B8%AA%E0%B8%A1%E0%B8%A1%E0%B8%95%E0%B8%B4%E0%B8%90%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%A3%E0%B8%B1%E0%B8%81-187x269.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=f3e0ba03b7cc7535331bd5e8&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี The Love Hypothesis (2026) สมมติฐานแห่งความรัก (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -35764,14 +35764,14 @@ window.movies = [
     ],
     "id": "24hdx-40767",
     "postId": "40767",
-    "originalUrl": "https://www.24-hda.com/the-love-hypothesis/"
+    "originalUrl": "https://www.24-hdr.com/the-love-hypothesis/"
   },
   {
     "titleTh": "Love Hidden in The Heart (2026) รักที่ซ่อนอยู่ในใจ",
     "titleEn": "ฟรี Love Hidden in The Heart (2026) รักที่ซ่อนอยู่ในใจ",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/09/Love-Hidden-in-The-Heart-2026-%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%AD%E0%B8%A2%E0%B8%B9%E0%B9%88%E0%B9%83%E0%B8%99%E0%B9%83%E0%B8%88-187x269.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/09/Love-Hidden-in-The-Heart-2026-%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%AD%E0%B8%A2%E0%B8%B9%E0%B9%88%E0%B9%83%E0%B8%99%E0%B9%83%E0%B8%88-187x269.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/09/Love-Hidden-in-The-Heart-2026-%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%AD%E0%B8%A2%E0%B8%B9%E0%B9%88%E0%B9%83%E0%B8%99%E0%B9%83%E0%B8%88-187x269.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/09/Love-Hidden-in-The-Heart-2026-%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%AD%E0%B8%A2%E0%B8%B9%E0%B9%88%E0%B9%83%E0%B8%99%E0%B9%83%E0%B8%88-187x269.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=51dd4720a01ee85a39aa8e4a&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Love Hidden in The Heart (2026) รักที่ซ่อนอยู่ในใจ (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -35795,14 +35795,14 @@ window.movies = [
     ],
     "id": "24hdx-40774",
     "postId": "40774",
-    "originalUrl": "https://www.24-hda.com/%e0%b8%a3%e0%b8%b1%e0%b8%81%e0%b8%97%e0%b8%b5%e0%b9%88%e0%b8%8b%e0%b9%88%e0%b8%ad%e0%b8%99%e0%b8%ad%e0%b8%a2%e0%b8%b9%e0%b9%88%e0%b9%83%e0%b8%99%e0%b9%83%e0%b8%88/"
+    "originalUrl": "https://www.24-hdr.com/%e0%b8%a3%e0%b8%b1%e0%b8%81%e0%b8%97%e0%b8%b5%e0%b9%88%e0%b8%8b%e0%b9%88%e0%b8%ad%e0%b8%99%e0%b8%ad%e0%b8%a2%e0%b8%b9%e0%b9%88%e0%b9%83%e0%b8%99%e0%b9%83%e0%b8%88/"
   },
   {
     "titleTh": "Cold War 1994 (2026)",
     "titleEn": "ฟรี Cold War 1994 (2026)",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/07/Cold-War-1994-2026-187x269.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/07/Cold-War-1994-2026-187x269.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/07/Cold-War-1994-2026-187x269.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/07/Cold-War-1994-2026-187x269.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=6aed6c9fbbc3d250cd6aeb05&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Cold War 1994 (2026) (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -35826,14 +35826,14 @@ window.movies = [
     ],
     "id": "24hdx-40207",
     "postId": "40207",
-    "originalUrl": "https://www.24-hda.com/cold-war-1994/"
+    "originalUrl": "https://www.24-hdr.com/cold-war-1994/"
   },
   {
     "titleTh": "Michael (2026) ไมเคิล",
     "titleEn": "ฟรี Michael (2026) ไมเคิล",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/06/Michael-2026-%E0%B9%84%E0%B8%A1%E0%B9%80%E0%B8%84%E0%B8%B4%E0%B8%A5-187x269.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/06/Michael-2026-%E0%B9%84%E0%B8%A1%E0%B9%80%E0%B8%84%E0%B8%B4%E0%B8%A5-187x269.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/06/Michael-2026-%E0%B9%84%E0%B8%A1%E0%B9%80%E0%B8%84%E0%B8%B4%E0%B8%A5-187x269.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/06/Michael-2026-%E0%B9%84%E0%B8%A1%E0%B9%80%E0%B8%84%E0%B8%B4%E0%B8%A5-187x269.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=faa27f22f3ed2a4d881d5b90&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Michael (2026) ไมเคิล (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -35857,14 +35857,14 @@ window.movies = [
     ],
     "id": "24hdx-39536",
     "postId": "39536",
-    "originalUrl": "https://www.24-hda.com/michael/"
+    "originalUrl": "https://www.24-hdr.com/michael/"
   },
   {
     "titleTh": "Airy in Busan (2026) อีแหล่ แอรี่ เกาหลี",
     "titleEn": "ฟรี Airy in Busan (2026) อีแหล่ แอรี่ เกาหลี",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/09/Airy-in-Busan-2026-%E0%B8%AD%E0%B8%B5%E0%B9%81%E0%B8%AB%E0%B8%A5%E0%B9%88-%E0%B9%81%E0%B8%AD%E0%B8%A3%E0%B8%B5%E0%B9%88-%E0%B9%80%E0%B8%81%E0%B8%B2%E0%B8%AB%E0%B8%A5%E0%B8%B5-187x269.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/09/Airy-in-Busan-2026-%E0%B8%AD%E0%B8%B5%E0%B9%81%E0%B8%AB%E0%B8%A5%E0%B9%88-%E0%B9%81%E0%B8%AD%E0%B8%A3%E0%B8%B5%E0%B9%88-%E0%B9%80%E0%B8%81%E0%B8%B2%E0%B8%AB%E0%B8%A5%E0%B8%B5-187x269.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/09/Airy-in-Busan-2026-%E0%B8%AD%E0%B8%B5%E0%B9%81%E0%B8%AB%E0%B8%A5%E0%B9%88-%E0%B9%81%E0%B8%AD%E0%B8%A3%E0%B8%B5%E0%B9%88-%E0%B9%80%E0%B8%81%E0%B8%B2%E0%B8%AB%E0%B8%A5%E0%B8%B5-187x269.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/09/Airy-in-Busan-2026-%E0%B8%AD%E0%B8%B5%E0%B9%81%E0%B8%AB%E0%B8%A5%E0%B9%88-%E0%B9%81%E0%B8%AD%E0%B8%A3%E0%B8%B5%E0%B9%88-%E0%B9%80%E0%B8%81%E0%B8%B2%E0%B8%AB%E0%B8%A5%E0%B8%B5-187x269.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=cac60fda3697dbb187e65e9d&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Airy in Busan (2026) อีแหล่ แอรี่ เกาหลี (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -35888,14 +35888,14 @@ window.movies = [
     ],
     "id": "24hdx-40791",
     "postId": "40791",
-    "originalUrl": "https://www.24-hda.com/airy-in-busan/"
+    "originalUrl": "https://www.24-hdr.com/airy-in-busan/"
   },
   {
     "titleTh": "My Weak Little Dog Is a Legendary Sky Lion (2026) เกิดใหม่พิชิตใจ ราชสีห์เวหา",
     "titleEn": "ฟรี My Weak Little Dog Is a Legendary Sky Lion (2026) เกิดใหม่พิชิตใจ ราชสีห์เวหา",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/09/My-Weak-Little-Dog-Is-a-Legendary-Sky-Lion-2026-%E0%B9%80%E0%B8%81%E0%B8%B4%E0%B8%94%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88%E0%B8%9E%E0%B8%B4%E0%B8%8A%E0%B8%B4%E0%B8%95%E0%B9%83%E0%B8%88-%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%AA%E0%B8%B5%E0%B8%AB%E0%B9%8C%E0%B9%80%E0%B8%A7%E0%B8%AB%E0%B8%B2-187x269.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/09/My-Weak-Little-Dog-Is-a-Legendary-Sky-Lion-2026-%E0%B9%80%E0%B8%81%E0%B8%B4%E0%B8%94%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88%E0%B8%9E%E0%B8%B4%E0%B8%8A%E0%B8%B4%E0%B8%95%E0%B9%83%E0%B8%88-%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%AA%E0%B8%B5%E0%B8%AB%E0%B9%8C%E0%B9%80%E0%B8%A7%E0%B8%AB%E0%B8%B2-187x269.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/09/My-Weak-Little-Dog-Is-a-Legendary-Sky-Lion-2026-%E0%B9%80%E0%B8%81%E0%B8%B4%E0%B8%94%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88%E0%B8%9E%E0%B8%B4%E0%B8%8A%E0%B8%B4%E0%B8%95%E0%B9%83%E0%B8%88-%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%AA%E0%B8%B5%E0%B8%AB%E0%B9%8C%E0%B9%80%E0%B8%A7%E0%B8%AB%E0%B8%B2-187x269.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/09/My-Weak-Little-Dog-Is-a-Legendary-Sky-Lion-2026-%E0%B9%80%E0%B8%81%E0%B8%B4%E0%B8%94%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88%E0%B8%9E%E0%B8%B4%E0%B8%8A%E0%B8%B4%E0%B8%95%E0%B9%83%E0%B8%88-%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%AA%E0%B8%B5%E0%B8%AB%E0%B9%8C%E0%B9%80%E0%B8%A7%E0%B8%AB%E0%B8%B2-187x269.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=ba6f42e543377bc6d5736049&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี My Weak Little Dog Is a Legendary Sky Lion (2026) เกิดใหม่พิชิตใจ ราชสีห์เวหา (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -35919,14 +35919,14 @@ window.movies = [
     ],
     "id": "24hdx-40820",
     "postId": "40820",
-    "originalUrl": "https://www.24-hda.com/my-weak-little-dog-is-a-legendary-sky-lion/"
+    "originalUrl": "https://www.24-hdr.com/my-weak-little-dog-is-a-legendary-sky-lion/"
   },
   {
     "titleTh": "I Spoke Baby Dragon and Won Everyone Over (2026) พี่เลี้ยงวังมังกร",
     "titleEn": "ฟรี I Spoke Baby Dragon and Won Everyone Over (2026) พี่เลี้ยงวังมังกร",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/10/%E0%B8%9E%E0%B8%B5%E0%B9%88%E0%B9%80%E0%B8%A5%E0%B8%B5%E0%B9%89%E0%B8%A2%E0%B8%87-187x269.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/10/%E0%B8%9E%E0%B8%B5%E0%B9%88%E0%B9%80%E0%B8%A5%E0%B8%B5%E0%B9%89%E0%B8%A2%E0%B8%87-187x269.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/10/%E0%B8%9E%E0%B8%B5%E0%B9%88%E0%B9%80%E0%B8%A5%E0%B8%B5%E0%B9%89%E0%B8%A2%E0%B8%87-187x269.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/10/%E0%B8%9E%E0%B8%B5%E0%B9%88%E0%B9%80%E0%B8%A5%E0%B8%B5%E0%B9%89%E0%B8%A2%E0%B8%87-187x269.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=eed55d5b28298dfbfbd188a9&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี I Spoke Baby Dragon and Won Everyone Over (2026) พี่เลี้ยงวังมังกร (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -35950,14 +35950,14 @@ window.movies = [
     ],
     "id": "24hdx-40829",
     "postId": "40829",
-    "originalUrl": "https://www.24-hda.com/i-spoke-baby-dragon-and-won-everyone/"
+    "originalUrl": "https://www.24-hdr.com/i-spoke-baby-dragon-and-won-everyone/"
   },
   {
     "titleTh": "Deny Me Dragon King (2026) ปฏิเสธรักราชันมังกร",
     "titleEn": "ฟรี Deny Me Dragon King (2026) ปฏิเสธรักราชันมังกร",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/10/Deny-Me-Dragon-King-2026-%E0%B8%9B%E0%B8%8F%E0%B8%B4%E0%B9%80%E0%B8%AA%E0%B8%98%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%B1%E0%B8%99%E0%B8%A1%E0%B8%B1%E0%B8%87%E0%B8%81%E0%B8%A3-187x269.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/10/Deny-Me-Dragon-King-2026-%E0%B8%9B%E0%B8%8F%E0%B8%B4%E0%B9%80%E0%B8%AA%E0%B8%98%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%B1%E0%B8%99%E0%B8%A1%E0%B8%B1%E0%B8%87%E0%B8%81%E0%B8%A3-187x269.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/10/Deny-Me-Dragon-King-2026-%E0%B8%9B%E0%B8%8F%E0%B8%B4%E0%B9%80%E0%B8%AA%E0%B8%98%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%B1%E0%B8%99%E0%B8%A1%E0%B8%B1%E0%B8%87%E0%B8%81%E0%B8%A3-187x269.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/10/Deny-Me-Dragon-King-2026-%E0%B8%9B%E0%B8%8F%E0%B8%B4%E0%B9%80%E0%B8%AA%E0%B8%98%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%B1%E0%B8%99%E0%B8%A1%E0%B8%B1%E0%B8%87%E0%B8%81%E0%B8%A3-187x269.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=26e6f0e41ea73f174e88359c&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Deny Me Dragon King (2026) ปฏิเสธรักราชันมังกร (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -35981,14 +35981,14 @@ window.movies = [
     ],
     "id": "24hdx-40832",
     "postId": "40832",
-    "originalUrl": "https://www.24-hda.com/deny-me-dragon-king/"
+    "originalUrl": "https://www.24-hdr.com/deny-me-dragon-king/"
   },
   {
     "titleTh": "Livestream from Hell (2026)",
     "titleEn": "ฟรี Livestream from Hell (2026)",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/10/Livestream-from-Hell-2026-187x269.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/10/Livestream-from-Hell-2026-187x269.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/10/Livestream-from-Hell-2026-187x269.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/10/Livestream-from-Hell-2026-187x269.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=18026a4b2bc495c0c31a682d&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Livestream from Hell (2026) (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -36012,14 +36012,14 @@ window.movies = [
     ],
     "id": "24hdx-40845",
     "postId": "40845",
-    "originalUrl": "https://www.24-hda.com/livestream-from-hell/"
+    "originalUrl": "https://www.24-hdr.com/livestream-from-hell/"
   },
   {
     "titleTh": "Fall 2 Deadpoint (2026) แส่! ท้านรก",
     "titleEn": "ฟรี Fall 2 Deadpoint (2026) แส่! ท้านรก",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/09/Fall-2-Deadpoint-2026-%E0%B9%81%E0%B8%AA%E0%B9%88-%E0%B8%97%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%A3%E0%B8%81-187x269.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/09/Fall-2-Deadpoint-2026-%E0%B9%81%E0%B8%AA%E0%B9%88-%E0%B8%97%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%A3%E0%B8%81-187x269.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/09/Fall-2-Deadpoint-2026-%E0%B9%81%E0%B8%AA%E0%B9%88-%E0%B8%97%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%A3%E0%B8%81-187x269.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/09/Fall-2-Deadpoint-2026-%E0%B9%81%E0%B8%AA%E0%B9%88-%E0%B8%97%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%A3%E0%B8%81-187x269.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=ca15bb1ae52036f986963ce2&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Fall 2 Deadpoint (2026) แส่! ท้านรก (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -36043,14 +36043,14 @@ window.movies = [
     ],
     "id": "24hdx-40630",
     "postId": "40630",
-    "originalUrl": "https://www.24-hda.com/fall-2-deadpoint/"
+    "originalUrl": "https://www.24-hdr.com/fall-2-deadpoint/"
   },
   {
     "titleTh": "Hope (2026) โฮป",
     "titleEn": "ฟรี Hope (2026) โฮป",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/09/Hope-2026-%E0%B9%82%E0%B8%AE%E0%B8%9B-187x269.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/09/Hope-2026-%E0%B9%82%E0%B8%AE%E0%B8%9B-187x269.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/09/Hope-2026-%E0%B9%82%E0%B8%AE%E0%B8%9B-187x269.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/09/Hope-2026-%E0%B9%82%E0%B8%AE%E0%B8%9B-187x269.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=1bb8b8f0bf4b6c3cf5607c71&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Hope (2026) โฮป (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -36075,14 +36075,14 @@ window.movies = [
     ],
     "id": "24hdx-40679",
     "postId": "40679",
-    "originalUrl": "https://www.24-hda.com/hope-2/"
+    "originalUrl": "https://www.24-hdr.com/hope-2/"
   },
   {
     "titleTh": "Blue Lock The Movie Live Action (2026) ขังดวลแข้ง เดอะมูฟวี่",
     "titleEn": "ฟรี Blue Lock The Movie Live Action (2026) ขังดวลแข้ง เดอะมูฟวี่",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/09/Blue-Lock-The-Movie-Live-Action-2026-%E0%B8%82%E0%B8%B1%E0%B8%87%E0%B8%94%E0%B8%A7%E0%B8%A5%E0%B9%81%E0%B8%82%E0%B9%89%E0%B8%87-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88-187x269.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/09/Blue-Lock-The-Movie-Live-Action-2026-%E0%B8%82%E0%B8%B1%E0%B8%87%E0%B8%94%E0%B8%A7%E0%B8%A5%E0%B9%81%E0%B8%82%E0%B9%89%E0%B8%87-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88-187x269.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/09/Blue-Lock-The-Movie-Live-Action-2026-%E0%B8%82%E0%B8%B1%E0%B8%87%E0%B8%94%E0%B8%A7%E0%B8%A5%E0%B9%81%E0%B8%82%E0%B9%89%E0%B8%87-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88-187x269.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/09/Blue-Lock-The-Movie-Live-Action-2026-%E0%B8%82%E0%B8%B1%E0%B8%87%E0%B8%94%E0%B8%A7%E0%B8%A5%E0%B9%81%E0%B8%82%E0%B9%89%E0%B8%87-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88-187x269.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=36a9e063795beb34a11e5c25&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Blue Lock The Movie Live Action (2026) ขังดวลแข้ง เดอะมูฟวี่ (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -36107,14 +36107,14 @@ window.movies = [
     ],
     "id": "24hdx-40682",
     "postId": "40682",
-    "originalUrl": "https://www.24-hda.com/blue-lock-the-movie-live-action/"
+    "originalUrl": "https://www.24-hdr.com/blue-lock-the-movie-live-action/"
   },
   {
     "titleTh": "Practical Magic 2 (2026) สองสาวพลังรัก เมจิกมนตราเสน่หา",
     "titleEn": "ฟรี Practical Magic 2 (2026) สองสาวพลังรัก เมจิกมนตราเสน่หา",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/09/Practical-Magic-2-2026-%E0%B8%AA%E0%B8%AD%E0%B8%87%E0%B8%AA%E0%B8%B2%E0%B8%A7%E0%B8%9E%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%A3%E0%B8%B1%E0%B8%81-%E0%B9%80%E0%B8%A1%E0%B8%88%E0%B8%B4%E0%B8%81%E0%B8%A1%E0%B8%99%E0%B8%95%E0%B8%A3%E0%B8%B2%E0%B9%80%E0%B8%AA%E0%B8%99%E0%B9%88%E0%B8%AB%E0%B8%B2-187x269.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/09/Practical-Magic-2-2026-%E0%B8%AA%E0%B8%AD%E0%B8%87%E0%B8%AA%E0%B8%B2%E0%B8%A7%E0%B8%9E%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%A3%E0%B8%B1%E0%B8%81-%E0%B9%80%E0%B8%A1%E0%B8%88%E0%B8%B4%E0%B8%81%E0%B8%A1%E0%B8%99%E0%B8%95%E0%B8%A3%E0%B8%B2%E0%B9%80%E0%B8%AA%E0%B8%99%E0%B9%88%E0%B8%AB%E0%B8%B2-187x269.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/09/Practical-Magic-2-2026-%E0%B8%AA%E0%B8%AD%E0%B8%87%E0%B8%AA%E0%B8%B2%E0%B8%A7%E0%B8%9E%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%A3%E0%B8%B1%E0%B8%81-%E0%B9%80%E0%B8%A1%E0%B8%88%E0%B8%B4%E0%B8%81%E0%B8%A1%E0%B8%99%E0%B8%95%E0%B8%A3%E0%B8%B2%E0%B9%80%E0%B8%AA%E0%B8%99%E0%B9%88%E0%B8%AB%E0%B8%B2-187x269.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/09/Practical-Magic-2-2026-%E0%B8%AA%E0%B8%AD%E0%B8%87%E0%B8%AA%E0%B8%B2%E0%B8%A7%E0%B8%9E%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%A3%E0%B8%B1%E0%B8%81-%E0%B9%80%E0%B8%A1%E0%B8%88%E0%B8%B4%E0%B8%81%E0%B8%A1%E0%B8%99%E0%B8%95%E0%B8%A3%E0%B8%B2%E0%B9%80%E0%B8%AA%E0%B8%99%E0%B9%88%E0%B8%AB%E0%B8%B2-187x269.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=66875a3f13470c5626ef1f86&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Practical Magic 2 (2026) สองสาวพลังรัก เมจิกมนตราเสน่หา (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -36138,14 +36138,14 @@ window.movies = [
     ],
     "id": "24hdx-40685",
     "postId": "40685",
-    "originalUrl": "https://www.24-hda.com/practical-magic-2/"
+    "originalUrl": "https://www.24-hdr.com/practical-magic-2/"
   },
   {
     "titleTh": "Kung Fu Soccer (2026) กังฟูซอคเกอร์",
     "titleEn": "ฟรี Kung Fu Soccer (2026) กังฟูซอคเกอร์",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/08/Kung-Fu-Soccer-2026-%E0%B8%81%E0%B8%B1%E0%B8%87%E0%B8%9F%E0%B8%B9%E0%B8%8B%E0%B8%AD%E0%B8%84%E0%B9%80%E0%B8%81%E0%B8%AD%E0%B8%A3%E0%B9%8C-187x269.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/08/Kung-Fu-Soccer-2026-%E0%B8%81%E0%B8%B1%E0%B8%87%E0%B8%9F%E0%B8%B9%E0%B8%8B%E0%B8%AD%E0%B8%84%E0%B9%80%E0%B8%81%E0%B8%AD%E0%B8%A3%E0%B9%8C-187x269.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/08/Kung-Fu-Soccer-2026-%E0%B8%81%E0%B8%B1%E0%B8%87%E0%B8%9F%E0%B8%B9%E0%B8%8B%E0%B8%AD%E0%B8%84%E0%B9%80%E0%B8%81%E0%B8%AD%E0%B8%A3%E0%B9%8C-187x269.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/08/Kung-Fu-Soccer-2026-%E0%B8%81%E0%B8%B1%E0%B8%87%E0%B8%9F%E0%B8%B9%E0%B8%8B%E0%B8%AD%E0%B8%84%E0%B9%80%E0%B8%81%E0%B8%AD%E0%B8%A3%E0%B9%8C-187x269.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=b848839344e938cffda79144&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Kung Fu Soccer (2026) กังฟูซอคเกอร์ (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -36169,14 +36169,14 @@ window.movies = [
     ],
     "id": "24hdx-40477",
     "postId": "40477",
-    "originalUrl": "https://www.24-hda.com/kung-fu-soccer/"
+    "originalUrl": "https://www.24-hdr.com/kung-fu-soccer/"
   },
   {
     "titleTh": "Afterburn (2025) ล่าขุมทรัพย์แดนแดดเดือด",
     "titleEn": "Afterburn (2025) ล่าขุมทรัพย์แดนแดดเดือด",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2025/09/Afterburn-2025.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2025/09/Afterburn-2025.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2025/09/Afterburn-2025.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2025/09/Afterburn-2025.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=c76f017f76cee4719238473b&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ Afterburn (2025) ล่าขุมทรัพย์แดนแดดเดือด (2026) พากย์ไทย ยอดนิยม เต็มเรื่อง HD",
@@ -36195,7 +36195,7 @@ window.movies = [
     ],
     "id": "24hdx-36642",
     "postId": "36642",
-    "originalUrl": "https://www.24-hda.com/afterburn/",
+    "originalUrl": "https://www.24-hdr.com/afterburn/",
     "languages": [
       "Thai (พากย์ไทย)"
     ]
@@ -36204,8 +36204,8 @@ window.movies = [
     "titleTh": "Beware Boiuna (2026) บอ ยู นา เลื้อยเขมือบแอมะซอน",
     "titleEn": "Beware Boiuna (2026) บอ ยู นา เลื้อยเขมือบแอมะซอน",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/10/Beware-Boiuna-2026-%E0%B8%9A%E0%B8%AD-%E0%B8%A2%E0%B8%B9-%E0%B8%99%E0%B8%B2-%E0%B9%80%E0%B8%A5%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%A2%E0%B9%80%E0%B8%82%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%9A%E0%B9%81%E0%B8%AD%E0%B8%A1%E0%B8%B0%E0%B8%8B%E0%B8%AD%E0%B8%99.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/10/Beware-Boiuna-2026-%E0%B8%9A%E0%B8%AD-%E0%B8%A2%E0%B8%B9-%E0%B8%99%E0%B8%B2-%E0%B9%80%E0%B8%A5%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%A2%E0%B9%80%E0%B8%82%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%9A%E0%B9%81%E0%B8%AD%E0%B8%A1%E0%B8%B0%E0%B8%8B%E0%B8%AD%E0%B8%99.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/10/Beware-Boiuna-2026-%E0%B8%9A%E0%B8%AD-%E0%B8%A2%E0%B8%B9-%E0%B8%99%E0%B8%B2-%E0%B9%80%E0%B8%A5%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%A2%E0%B9%80%E0%B8%82%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%9A%E0%B9%81%E0%B8%AD%E0%B8%A1%E0%B8%B0%E0%B8%8B%E0%B8%AD%E0%B8%99.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/10/Beware-Boiuna-2026-%E0%B8%9A%E0%B8%AD-%E0%B8%A2%E0%B8%B9-%E0%B8%99%E0%B8%B2-%E0%B9%80%E0%B8%A5%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B8%A2%E0%B9%80%E0%B8%82%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%9A%E0%B9%81%E0%B8%AD%E0%B8%A1%E0%B8%B0%E0%B8%8B%E0%B8%AD%E0%B8%99.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=478426dd59d7638584da33c1&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ Beware Boiuna (2026) บอ ยู นา เลื้อยเขมือบแอมะซอน (2026) พากย์ไทย ยอดนิยม เต็มเรื่อง HD",
@@ -36224,7 +36224,7 @@ window.movies = [
     ],
     "id": "24hdx-40877",
     "postId": "40877",
-    "originalUrl": "https://www.24-hda.com/beware-boiuna/",
+    "originalUrl": "https://www.24-hdr.com/beware-boiuna/",
     "languages": [
       "Thai (พากย์ไทย)"
     ]
@@ -36278,8 +36278,8 @@ window.movies = [
     "titleTh": "Death Whisperer Saming the Werebeast (2026) ธี่หยด สมิงเขาขวาง",
     "titleEn": "Death Whisperer Saming the Werebeast (2026) ธี่หยด สมิงเขาขวาง",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/10/Death-Whisperer-Saming-the-Werebeast-2026-%E0%B8%98%E0%B8%B5%E0%B9%88%E0%B8%AB%E0%B8%A2%E0%B8%94-%E0%B8%AA%E0%B8%A1%E0%B8%B4%E0%B8%87%E0%B9%80%E0%B8%82%E0%B8%B2%E0%B8%82%E0%B8%A7%E0%B8%B2%E0%B8%87.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/10/Death-Whisperer-Saming-the-Werebeast-2026-%E0%B8%98%E0%B8%B5%E0%B9%88%E0%B8%AB%E0%B8%A2%E0%B8%94-%E0%B8%AA%E0%B8%A1%E0%B8%B4%E0%B8%87%E0%B9%80%E0%B8%82%E0%B8%B2%E0%B8%82%E0%B8%A7%E0%B8%B2%E0%B8%87.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/10/Death-Whisperer-Saming-the-Werebeast-2026-%E0%B8%98%E0%B8%B5%E0%B9%88%E0%B8%AB%E0%B8%A2%E0%B8%94-%E0%B8%AA%E0%B8%A1%E0%B8%B4%E0%B8%87%E0%B9%80%E0%B8%82%E0%B8%B2%E0%B8%82%E0%B8%A7%E0%B8%B2%E0%B8%87.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/10/Death-Whisperer-Saming-the-Werebeast-2026-%E0%B8%98%E0%B8%B5%E0%B9%88%E0%B8%AB%E0%B8%A2%E0%B8%94-%E0%B8%AA%E0%B8%A1%E0%B8%B4%E0%B8%87%E0%B9%80%E0%B8%82%E0%B8%B2%E0%B8%82%E0%B8%A7%E0%B8%B2%E0%B8%87.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=c94afee03942e5da2874e314&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ Death Whisperer Saming the Werebeast (2026) ธี่หยด สมิงเขาขวาง (2026) พากย์ไทย ยอดนิยม เต็มเรื่อง HD",
@@ -36298,7 +36298,7 @@ window.movies = [
     ],
     "id": "24hdx-40854",
     "postId": "40854",
-    "originalUrl": "https://www.24-hda.com/death-whisperer-saming-the-werebeast/",
+    "originalUrl": "https://www.24-hdr.com/death-whisperer-saming-the-werebeast/",
     "languages": [
       "Thai (พากย์ไทย)"
     ]
@@ -38390,8 +38390,8 @@ window.movies = [
     "titleTh": "Ghostfluencer (2026) สาปเมือง",
     "titleEn": "Ghostfluencer (2026) สาปเมือง",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/09/Ghostfluencer-2026-%E0%B8%AA%E0%B8%B2%E0%B8%9B%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/09/Ghostfluencer-2026-%E0%B8%AA%E0%B8%B2%E0%B8%9B%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/09/Ghostfluencer-2026-%E0%B8%AA%E0%B8%B2%E0%B8%9B%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/09/Ghostfluencer-2026-%E0%B8%AA%E0%B8%B2%E0%B8%9B%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=de41919deb5156cd5b6e114b&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ Ghostfluencer (2026) สาปเมือง (2026) พากย์ไทย ยอดนิยม เต็มเรื่อง HD",
@@ -38410,7 +38410,7 @@ window.movies = [
     ],
     "id": "24hdx-40707",
     "postId": "40707",
-    "originalUrl": "https://www.24-hda.com/ghostfluencer/",
+    "originalUrl": "https://www.24-hdr.com/ghostfluencer/",
     "languages": [
       "Thai (พากย์ไทย)"
     ]
@@ -38439,7 +38439,7 @@ window.movies = [
     ],
     "id": "24hdx-40701",
     "postId": "40701",
-    "originalUrl": "https://www.24-hda.com/all-wishes-come-true/",
+    "originalUrl": "https://www.24-hdr.com/all-wishes-come-true/",
     "languages": [
       "Thai (พากย์ไทย)"
     ]
@@ -38448,8 +38448,8 @@ window.movies = [
     "titleTh": "The Runner (2026) เดอะรันเนอร์",
     "titleEn": "The Runner (2026) เดอะรันเนอร์",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/09/The-Runner-2026.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/09/The-Runner-2026.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/09/The-Runner-2026.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/09/The-Runner-2026.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=0ab79c6d3de4baab0c0876f5&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ The Runner (2026) เดอะรันเนอร์ พากย์ไทย ยอดนิยม เต็มเรื่อง HD",
@@ -38472,7 +38472,7 @@ window.movies = [
     },
     "id": "24hdx-40570",
     "postId": "40570",
-    "originalUrl": "https://www.24-hda.com/the-runner/",
+    "originalUrl": "https://www.24-hdr.com/the-runner/",
     "languages": [
       "Thai (พากย์ไทย)"
     ]
@@ -38481,8 +38481,8 @@ window.movies = [
     "titleTh": "War Machine (2026) สงครามจักรกลถล่มโลก",
     "titleEn": "War Machine (2026) สงครามจักรกลถล่มโลก",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/03/War-Machine-2026-%E0%B8%AA%E0%B8%87%E0%B8%84%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%81%E0%B8%A5%E0%B8%96%E0%B8%A5%E0%B9%88%E0%B8%A1%E0%B9%82%E0%B8%A5%E0%B8%81.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/03/War-Machine-2026-%E0%B8%AA%E0%B8%87%E0%B8%84%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%81%E0%B8%A5%E0%B8%96%E0%B8%A5%E0%B9%88%E0%B8%A1%E0%B9%82%E0%B8%A5%E0%B8%81.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/03/War-Machine-2026-%E0%B8%AA%E0%B8%87%E0%B8%84%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%81%E0%B8%A5%E0%B8%96%E0%B8%A5%E0%B9%88%E0%B8%A1%E0%B9%82%E0%B8%A5%E0%B8%81.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/03/War-Machine-2026-%E0%B8%AA%E0%B8%87%E0%B8%84%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%81%E0%B8%A5%E0%B8%96%E0%B8%A5%E0%B9%88%E0%B8%A1%E0%B9%82%E0%B8%A5%E0%B8%81.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=2ca33e5cbde1d7e0bcd0f74b&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ War Machine (2026) สงครามจักรกลถล่มโลก พากย์ไทย ยอดนิยม เต็มเรื่อง HD",
@@ -38505,7 +38505,7 @@ window.movies = [
     },
     "id": "24hdx-38313",
     "postId": "38313",
-    "originalUrl": "https://www.24-hda.com/war-machine/",
+    "originalUrl": "https://www.24-hdr.com/war-machine/",
     "languages": [
       "Thai (พากย์ไทย)"
     ]
@@ -38514,8 +38514,8 @@ window.movies = [
     "titleTh": "The Monkey Hero (2026) เห้งเจียแจ๊ส",
     "titleEn": "The Monkey Hero (2026) เห้งเจียแจ๊ส",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/09/The-Monkey-Hero-2026-%E0%B9%80%E0%B8%AB%E0%B9%89%E0%B8%87%E0%B9%80%E0%B8%88%E0%B8%B5%E0%B8%A2%E0%B9%81%E0%B8%88%E0%B9%8A%E0%B8%AA.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/09/The-Monkey-Hero-2026-%E0%B9%80%E0%B8%AB%E0%B9%89%E0%B8%87%E0%B9%80%E0%B8%88%E0%B8%B5%E0%B8%A2%E0%B9%81%E0%B8%88%E0%B9%8A%E0%B8%AA.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/09/The-Monkey-Hero-2026-%E0%B9%80%E0%B8%AB%E0%B9%89%E0%B8%87%E0%B9%80%E0%B8%88%E0%B8%B5%E0%B8%A2%E0%B9%81%E0%B8%88%E0%B9%8A%E0%B8%AA.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/09/The-Monkey-Hero-2026-%E0%B9%80%E0%B8%AB%E0%B9%89%E0%B8%87%E0%B9%80%E0%B8%88%E0%B8%B5%E0%B8%A2%E0%B9%81%E0%B8%88%E0%B9%8A%E0%B8%AA.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=47728e1c453de9b798ae2937&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ The Monkey Hero (2026) เห้งเจียแจ๊ส (2026) พากย์ไทย ยอดนิยม เต็มเรื่อง HD",
@@ -38910,14 +38910,14 @@ window.movies = [
     ],
     "id": "24hdx-40566",
     "postId": "40566",
-    "originalUrl": "https://www.24-hda.com/god-skin/"
+    "originalUrl": "https://www.24-hdr.com/god-skin/"
   },
   {
     "titleTh": "Pinocchio Unstrung (2026) พินอคคิโอ หุ่นไม้สายเชือด",
     "titleEn": "Pinocchio Unstrung (2026) พินอคคิโอ หุ่นไม้สายเชือด",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/07/Pinocchio-Unstrung-2026-%E0%B8%9E%E0%B8%B4%E0%B8%99%E0%B8%AD%E0%B8%84%E0%B8%84%E0%B8%B4%E0%B9%82%E0%B8%AD-%E0%B8%AB%E0%B8%B8%E0%B9%88%E0%B8%99%E0%B9%84%E0%B8%A1%E0%B9%89%E0%B8%AA%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%8A%E0%B8%B7%E0%B8%AD%E0%B8%94.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/07/Pinocchio-Unstrung-2026-%E0%B8%9E%E0%B8%B4%E0%B8%99%E0%B8%AD%E0%B8%84%E0%B8%84%E0%B8%B4%E0%B9%82%E0%B8%AD-%E0%B8%AB%E0%B8%B8%E0%B9%88%E0%B8%99%E0%B9%84%E0%B8%A1%E0%B9%89%E0%B8%AA%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%8A%E0%B8%B7%E0%B8%AD%E0%B8%94.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/07/Pinocchio-Unstrung-2026-%E0%B8%9E%E0%B8%B4%E0%B8%99%E0%B8%AD%E0%B8%84%E0%B8%84%E0%B8%B4%E0%B9%82%E0%B8%AD-%E0%B8%AB%E0%B8%B8%E0%B9%88%E0%B8%99%E0%B9%84%E0%B8%A1%E0%B9%89%E0%B8%AA%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%8A%E0%B8%B7%E0%B8%AD%E0%B8%94.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/07/Pinocchio-Unstrung-2026-%E0%B8%9E%E0%B8%B4%E0%B8%99%E0%B8%AD%E0%B8%84%E0%B8%84%E0%B8%B4%E0%B9%82%E0%B8%AD-%E0%B8%AB%E0%B8%B8%E0%B9%88%E0%B8%99%E0%B9%84%E0%B8%A1%E0%B9%89%E0%B8%AA%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%8A%E0%B8%B7%E0%B8%AD%E0%B8%94.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=999e31d1ec192dad1de751c1&b=2665",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Pinocchio Unstrung (2026) พินอคคิโอ หุ่นไม้สายเชือด (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -38938,14 +38938,14 @@ window.movies = [
     ],
     "id": "24hdx-40210",
     "postId": "40210",
-    "originalUrl": "https://www.24-hda.com/pinocchio-unstrung/"
+    "originalUrl": "https://www.24-hdr.com/pinocchio-unstrung/"
   },
   {
     "titleTh": "The Odyssey (2026) มหากาพย์โอดิสซี",
     "titleEn": "The Odyssey (2026) มหากาพย์โอดิสซี",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/07/The-Odyssey-2026-%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%9E%E0%B8%A2%E0%B9%8C%E0%B9%82%E0%B8%AD%E0%B8%94%E0%B8%B4%E0%B8%AA%E0%B8%8B%E0%B8%B5.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/07/The-Odyssey-2026-%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%9E%E0%B8%A2%E0%B9%8C%E0%B9%82%E0%B8%AD%E0%B8%94%E0%B8%B4%E0%B8%AA%E0%B8%8B%E0%B8%B5.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/07/The-Odyssey-2026-%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%9E%E0%B8%A2%E0%B9%8C%E0%B9%82%E0%B8%AD%E0%B8%94%E0%B8%B4%E0%B8%AA%E0%B8%8B%E0%B8%B5.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/07/The-Odyssey-2026-%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%9E%E0%B8%A2%E0%B9%8C%E0%B9%82%E0%B8%AD%E0%B8%94%E0%B8%B4%E0%B8%AA%E0%B8%8B%E0%B8%B5.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=b1ea65a61f5c9514f97fa9da&b=8640",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี The Odyssey (2026) มหากาพย์โอดิสซี (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -38967,7 +38967,7 @@ window.movies = [
     ],
     "id": "24hdx-40112",
     "postId": "40112",
-    "originalUrl": "https://www.24-hda.com/the-odyssey/"
+    "originalUrl": "https://www.24-hdr.com/the-odyssey/"
   },
   {
     "titleTh": "house of the dragon season 3 (2026)",
@@ -39019,8 +39019,8 @@ window.movies = [
     "titleTh": "Mor Lam Rhythm (2026) อ้ายต้าวว เอวหวาน ระเบียบวาทะศิลป์",
     "titleEn": "Mor Lam Rhythm (2026) อ้ายต้าวว เอวหวาน ระเบียบวาทะศิลป์",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/08/Mor-Lam-Rhythm-2026-%E0%B8%AD%E0%B9%89%E0%B8%B2%E0%B8%A2%E0%B8%95%E0%B9%89%E0%B8%B2%E0%B8%A7%E0%B8%A7-%E0%B9%80%E0%B8%AD%E0%B8%A7%E0%B8%AB%E0%B8%A7%E0%B8%B2%E0%B8%99-%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%9A%E0%B8%B5%E0%B8%A2%E0%B8%9A%E0%B8%A7%E0%B8%B2%E0%B8%97%E0%B8%B0%E0%B8%A8%E0%B8%B4%E0%B8%A5%E0%B8%9B%E0%B9%8C.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/08/Mor-Lam-Rhythm-2026-%E0%B8%AD%E0%B9%89%E0%B8%B2%E0%B8%A2%E0%B8%95%E0%B9%89%E0%B8%B2%E0%B8%A7%E0%B8%A7-%E0%B9%80%E0%B8%AD%E0%B8%A7%E0%B8%AB%E0%B8%A7%E0%B8%B2%E0%B8%99-%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%9A%E0%B8%B5%E0%B8%A2%E0%B8%9A%E0%B8%A7%E0%B8%B2%E0%B8%97%E0%B8%B0%E0%B8%A8%E0%B8%B4%E0%B8%A5%E0%B8%9B%E0%B9%8C.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/08/Mor-Lam-Rhythm-2026-%E0%B8%AD%E0%B9%89%E0%B8%B2%E0%B8%A2%E0%B8%95%E0%B9%89%E0%B8%B2%E0%B8%A7%E0%B8%A7-%E0%B9%80%E0%B8%AD%E0%B8%A7%E0%B8%AB%E0%B8%A7%E0%B8%B2%E0%B8%99-%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%9A%E0%B8%B5%E0%B8%A2%E0%B8%9A%E0%B8%A7%E0%B8%B2%E0%B8%97%E0%B8%B0%E0%B8%A8%E0%B8%B4%E0%B8%A5%E0%B8%9B%E0%B9%8C.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/08/Mor-Lam-Rhythm-2026-%E0%B8%AD%E0%B9%89%E0%B8%B2%E0%B8%A2%E0%B8%95%E0%B9%89%E0%B8%B2%E0%B8%A7%E0%B8%A7-%E0%B9%80%E0%B8%AD%E0%B8%A7%E0%B8%AB%E0%B8%A7%E0%B8%B2%E0%B8%99-%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%9A%E0%B8%B5%E0%B8%A2%E0%B8%9A%E0%B8%A7%E0%B8%B2%E0%B8%97%E0%B8%B0%E0%B8%A8%E0%B8%B4%E0%B8%A5%E0%B8%9B%E0%B9%8C.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=a6b9bfdd16193b5d10273948&b=4703",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Mor Lam Rhythm (2026) อ้ายต้าวว เอวหวาน ระเบียบวาทะศิลป์ (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -39041,14 +39041,14 @@ window.movies = [
     ],
     "id": "24hdx-40293",
     "postId": "40293",
-    "originalUrl": "https://www.24-hda.com/mor-lam-rhythm/"
+    "originalUrl": "https://www.24-hdr.com/mor-lam-rhythm/"
   },
   {
     "titleTh": "The Death of Robin Hood (2026) บันทึกสุดท้ายของจอมโจร",
     "titleEn": "The Death of Robin Hood (2026) บันทึกสุดท้ายของจอมโจร",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/07/The-Death-of-Robin-Hood-2026-%E0%B8%9A%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%B6%E0%B8%81%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B8%97%E0%B9%89%E0%B8%B2%E0%B8%A2%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B9%82%E0%B8%88%E0%B8%A3.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/07/The-Death-of-Robin-Hood-2026-%E0%B8%9A%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%B6%E0%B8%81%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B8%97%E0%B9%89%E0%B8%B2%E0%B8%A2%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B9%82%E0%B8%88%E0%B8%A3.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/07/The-Death-of-Robin-Hood-2026-%E0%B8%9A%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%B6%E0%B8%81%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B8%97%E0%B9%89%E0%B8%B2%E0%B8%A2%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B9%82%E0%B8%88%E0%B8%A3.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/07/The-Death-of-Robin-Hood-2026-%E0%B8%9A%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%B6%E0%B8%81%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B8%97%E0%B9%89%E0%B8%B2%E0%B8%A2%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B9%82%E0%B8%88%E0%B8%A3.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=bca243c4022d2db88d10e9fc&b=1726",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี The Death of Robin Hood (2026) บันทึกสุดท้ายของจอมโจร (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -39070,7 +39070,7 @@ window.movies = [
     ],
     "id": "24hdx-39933",
     "postId": "39933",
-    "originalUrl": "https://www.24-hda.com/the-death-of-robin-hood/"
+    "originalUrl": "https://www.24-hdr.com/the-death-of-robin-hood/"
   },
   {
     "titleTh": "Toy Story 5 (2026) ทอย สตอรี่ 5",
@@ -39099,14 +39099,14 @@ window.movies = [
     ],
     "id": "24hdx-39342",
     "postId": "39342",
-    "originalUrl": "https://www.24-hda.com/toy-story-5/"
+    "originalUrl": "https://www.24-hdr.com/toy-story-5/"
   },
   {
     "titleTh": "Insidious Out of the Further (2026) วิญญาณตามติด หลุดจากนรก",
     "titleEn": "Insidious Out of the Further (2026) วิญญาณตามติด หลุดจากนรก",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/08/Insidious-Out-of-the-Further-2026-%E0%B8%A7%E0%B8%B4%E0%B8%8D%E0%B8%8D%E0%B8%B2%E0%B8%93%E0%B8%95%E0%B8%B2%E0%B8%A1%E0%B8%95%E0%B8%B4%E0%B8%94-%E0%B8%AB%E0%B8%A5%E0%B8%B8%E0%B8%94%E0%B8%88%E0%B8%B2%E0%B8%81%E0%B8%99%E0%B8%A3%E0%B8%81.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/08/Insidious-Out-of-the-Further-2026-%E0%B8%A7%E0%B8%B4%E0%B8%8D%E0%B8%8D%E0%B8%B2%E0%B8%93%E0%B8%95%E0%B8%B2%E0%B8%A1%E0%B8%95%E0%B8%B4%E0%B8%94-%E0%B8%AB%E0%B8%A5%E0%B8%B8%E0%B8%94%E0%B8%88%E0%B8%B2%E0%B8%81%E0%B8%99%E0%B8%A3%E0%B8%81.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/08/Insidious-Out-of-the-Further-2026-%E0%B8%A7%E0%B8%B4%E0%B8%8D%E0%B8%8D%E0%B8%B2%E0%B8%93%E0%B8%95%E0%B8%B2%E0%B8%A1%E0%B8%95%E0%B8%B4%E0%B8%94-%E0%B8%AB%E0%B8%A5%E0%B8%B8%E0%B8%94%E0%B8%88%E0%B8%B2%E0%B8%81%E0%B8%99%E0%B8%A3%E0%B8%81.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/08/Insidious-Out-of-the-Further-2026-%E0%B8%A7%E0%B8%B4%E0%B8%8D%E0%B8%8D%E0%B8%B2%E0%B8%93%E0%B8%95%E0%B8%B2%E0%B8%A1%E0%B8%95%E0%B8%B4%E0%B8%94-%E0%B8%AB%E0%B8%A5%E0%B8%B8%E0%B8%94%E0%B8%88%E0%B8%B2%E0%B8%81%E0%B8%99%E0%B8%A3%E0%B8%81.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=e16404fae8fe5aff04326dc4&b=2854",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Insidious Out of the Further (2026) วิญญาณตามติด หลุดจากนรก (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -39127,14 +39127,14 @@ window.movies = [
     ],
     "id": "24hdx-40487",
     "postId": "40487",
-    "originalUrl": "https://www.24-hda.com/insidious-out-of-the-further/"
+    "originalUrl": "https://www.24-hdr.com/insidious-out-of-the-further/"
   },
   {
     "titleTh": "The Mandalorian and Grogu (2026) แมนดาลอเรี่ยนและโกรกู",
     "titleEn": "The Mandalorian and Grogu (2026) แมนดาลอเรี่ยนและโกรกู",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/05/The-Mandalorian-and-Grogu-2026-%E0%B9%81%E0%B8%A1%E0%B8%99%E0%B8%94%E0%B8%B2%E0%B8%A5%E0%B8%AD%E0%B9%80%E0%B8%A3%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%99%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B9%82%E0%B8%81%E0%B8%A3%E0%B8%81%E0%B8%B9.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/05/The-Mandalorian-and-Grogu-2026-%E0%B9%81%E0%B8%A1%E0%B8%99%E0%B8%94%E0%B8%B2%E0%B8%A5%E0%B8%AD%E0%B9%80%E0%B8%A3%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%99%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B9%82%E0%B8%81%E0%B8%A3%E0%B8%81%E0%B8%B9.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/05/The-Mandalorian-and-Grogu-2026-%E0%B9%81%E0%B8%A1%E0%B8%99%E0%B8%94%E0%B8%B2%E0%B8%A5%E0%B8%AD%E0%B9%80%E0%B8%A3%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%99%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B9%82%E0%B8%81%E0%B8%A3%E0%B8%81%E0%B8%B9.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/05/The-Mandalorian-and-Grogu-2026-%E0%B9%81%E0%B8%A1%E0%B8%99%E0%B8%94%E0%B8%B2%E0%B8%A5%E0%B8%AD%E0%B9%80%E0%B8%A3%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%99%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B9%82%E0%B8%81%E0%B8%A3%E0%B8%81%E0%B8%B9.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=1053ebeb5c3b8c0d015a29aa&b=2593",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี The Mandalorian and Grogu (2026) แมนดาลอเรี่ยนและโกรกู (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -39156,14 +39156,14 @@ window.movies = [
     ],
     "id": "24hdx-39293",
     "postId": "39293",
-    "originalUrl": "https://www.24-hda.com/the-mandalorian-and-grogu/"
+    "originalUrl": "https://www.24-hdr.com/the-mandalorian-and-grogu/"
   },
   {
     "titleTh": "Mobile Suit Gundam Hathaway The Sorcery of Nymph Circe (2026) โมบิลสูท กันดั้ม ฮาธาเวย์ เดอะ ซอร์เซอรี ออฟ นิมฟ์ เซอร์ซี",
     "titleEn": "Mobile Suit Gundam Hathaway The Sorcery of Nymph Circe (2026) โมบิลสูท กันดั้ม ฮาธาเวย์ เดอะ ซอร์เซอรี ออฟ นิมฟ์ เซอร์ซี",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/05/Mobile-Suit-Gundam-Hathaway-The-Sorcery-of-Nymph-Circe-2026-%E0%B9%82%E0%B8%A1%E0%B8%9A%E0%B8%B4%E0%B8%A5%E0%B8%AA%E0%B8%B9%E0%B8%97-%E0%B8%81%E0%B8%B1%E0%B8%99%E0%B8%94%E0%B8%B1%E0%B9%89%E0%B8%A1-%E0%B8%AE%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B9%80%E0%B8%A7%E0%B8%A2%E0%B9%8C-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%8B%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%8B%E0%B8%AD%E0%B8%A3%E0%B8%B5-%E0%B8%AD%E0%B8%AD%E0%B8%9F-%E0%B8%99%E0%B8%B4%E0%B8%A1%E0%B8%9F%E0%B9%8C-%E0%B9%80%E0%B8%8B%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%8B%E0%B8%B5.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/05/Mobile-Suit-Gundam-Hathaway-The-Sorcery-of-Nymph-Circe-2026-%E0%B9%82%E0%B8%A1%E0%B8%9A%E0%B8%B4%E0%B8%A5%E0%B8%AA%E0%B8%B9%E0%B8%97-%E0%B8%81%E0%B8%B1%E0%B8%99%E0%B8%94%E0%B8%B1%E0%B9%89%E0%B8%A1-%E0%B8%AE%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B9%80%E0%B8%A7%E0%B8%A2%E0%B9%8C-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%8B%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%8B%E0%B8%AD%E0%B8%A3%E0%B8%B5-%E0%B8%AD%E0%B8%AD%E0%B8%9F-%E0%B8%99%E0%B8%B4%E0%B8%A1%E0%B8%9F%E0%B9%8C-%E0%B9%80%E0%B8%8B%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%8B%E0%B8%B5.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/05/Mobile-Suit-Gundam-Hathaway-The-Sorcery-of-Nymph-Circe-2026-%E0%B9%82%E0%B8%A1%E0%B8%9A%E0%B8%B4%E0%B8%A5%E0%B8%AA%E0%B8%B9%E0%B8%97-%E0%B8%81%E0%B8%B1%E0%B8%99%E0%B8%94%E0%B8%B1%E0%B9%89%E0%B8%A1-%E0%B8%AE%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B9%80%E0%B8%A7%E0%B8%A2%E0%B9%8C-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%8B%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%8B%E0%B8%AD%E0%B8%A3%E0%B8%B5-%E0%B8%AD%E0%B8%AD%E0%B8%9F-%E0%B8%99%E0%B8%B4%E0%B8%A1%E0%B8%9F%E0%B9%8C-%E0%B9%80%E0%B8%8B%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%8B%E0%B8%B5.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/05/Mobile-Suit-Gundam-Hathaway-The-Sorcery-of-Nymph-Circe-2026-%E0%B9%82%E0%B8%A1%E0%B8%9A%E0%B8%B4%E0%B8%A5%E0%B8%AA%E0%B8%B9%E0%B8%97-%E0%B8%81%E0%B8%B1%E0%B8%99%E0%B8%94%E0%B8%B1%E0%B9%89%E0%B8%A1-%E0%B8%AE%E0%B8%B2%E0%B8%98%E0%B8%B2%E0%B9%80%E0%B8%A7%E0%B8%A2%E0%B9%8C-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%8B%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%8B%E0%B8%AD%E0%B8%A3%E0%B8%B5-%E0%B8%AD%E0%B8%AD%E0%B8%9F-%E0%B8%99%E0%B8%B4%E0%B8%A1%E0%B8%9F%E0%B9%8C-%E0%B9%80%E0%B8%8B%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%8B%E0%B8%B5.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=4677edf11cb7c4381d9b968c&b=8066",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Mobile Suit Gundam Hathaway The Sorcery of Nymph Circe (2026) โมบิลสูท กันดั้ม ฮาธาเวย์ เดอะ ซอร์เซอรี ออฟ นิมฟ์ เซอร์ซี (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -39184,7 +39184,7 @@ window.movies = [
     ],
     "id": "24hdx-39215",
     "postId": "39215",
-    "originalUrl": "https://www.24-hda.com/mobile-suit-gundam-hathaway-the-sorcery-of-nymph-circe/"
+    "originalUrl": "https://www.24-hdr.com/mobile-suit-gundam-hathaway-the-sorcery-of-nymph-circe/"
   },
   {
     "titleTh": "The of Oak Street (2026) มหาภัยสุดถนนโอ๊ค",
@@ -39214,14 +39214,14 @@ window.movies = [
     ],
     "id": "24hdx-40398",
     "postId": "40398",
-    "originalUrl": "https://www.24-hda.com/the-end-of-oak-street/"
+    "originalUrl": "https://www.24-hdr.com/the-end-of-oak-street/"
   },
   {
     "titleTh": "Minions & Monsters (2026) มินเนี่ยน & มอนสเตอร์",
     "titleEn": "Minions & Monsters (2026) มินเนี่ยน & มอนสเตอร์",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/07/Minions-Monsters-2026-%E0%B8%A1%E0%B8%B4%E0%B8%99%E0%B9%80%E0%B8%99%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%99-%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%AA%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/07/Minions-Monsters-2026-%E0%B8%A1%E0%B8%B4%E0%B8%99%E0%B9%80%E0%B8%99%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%99-%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%AA%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/07/Minions-Monsters-2026-%E0%B8%A1%E0%B8%B4%E0%B8%99%E0%B9%80%E0%B8%99%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%99-%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%AA%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/07/Minions-Monsters-2026-%E0%B8%A1%E0%B8%B4%E0%B8%99%E0%B9%80%E0%B8%99%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%99-%E0%B8%A1%E0%B8%AD%E0%B8%99%E0%B8%AA%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B9%8C.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=4beeb269b90d07a0ef9cd86a&b=4881",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Minions &#038; Monsters (2026) มินเนี่ยน &#038; มอนสเตอร์ (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -39243,14 +39243,14 @@ window.movies = [
     ],
     "id": "24hdx-39936",
     "postId": "39936",
-    "originalUrl": "https://www.24-hda.com/minions-monsters/"
+    "originalUrl": "https://www.24-hdr.com/minions-monsters/"
   },
   {
     "titleTh": "PAW Patrol The Dino Movie (2026) ขบวนการเจ้าตูบสี่ขา เดอะ ไดโน มูฟวี่",
     "titleEn": "PAW Patrol The Dino Movie (2026) ขบวนการเจ้าตูบสี่ขา เดอะ ไดโน มูฟวี่",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/08/PAW-Patrol-The-Dino-Movie-2026-%E0%B8%82%E0%B8%9A%E0%B8%A7%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%95%E0%B8%B9%E0%B8%9A%E0%B8%AA%E0%B8%B5%E0%B9%88%E0%B8%82%E0%B8%B2-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B9%84%E0%B8%94%E0%B9%82%E0%B8%99-%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/08/PAW-Patrol-The-Dino-Movie-2026-%E0%B8%82%E0%B8%9A%E0%B8%A7%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%95%E0%B8%B9%E0%B8%9A%E0%B8%AA%E0%B8%B5%E0%B9%88%E0%B8%82%E0%B8%B2-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B9%84%E0%B8%94%E0%B9%82%E0%B8%99-%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/08/PAW-Patrol-The-Dino-Movie-2026-%E0%B8%82%E0%B8%9A%E0%B8%A7%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%95%E0%B8%B9%E0%B8%9A%E0%B8%AA%E0%B8%B5%E0%B9%88%E0%B8%82%E0%B8%B2-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B9%84%E0%B8%94%E0%B9%82%E0%B8%99-%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/08/PAW-Patrol-The-Dino-Movie-2026-%E0%B8%82%E0%B8%9A%E0%B8%A7%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%95%E0%B8%B9%E0%B8%9A%E0%B8%AA%E0%B8%B5%E0%B9%88%E0%B8%82%E0%B8%B2-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B9%84%E0%B8%94%E0%B9%82%E0%B8%99-%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=2029ad0eb81e00f069d05da0&b=8039",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี PAW Patrol The Dino Movie (2026) ขบวนการเจ้าตูบสี่ขา เดอะ ไดโน มูฟวี่ (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -39271,14 +39271,14 @@ window.movies = [
     ],
     "id": "24hdx-40425",
     "postId": "40425",
-    "originalUrl": "https://www.24-hda.com/paw-patrol-the-dino-movie/"
+    "originalUrl": "https://www.24-hdr.com/paw-patrol-the-dino-movie/"
   },
   {
     "titleTh": "SnowStorm (2024) วิกฤตพายุหิมะ",
     "titleEn": "SnowStorm (2024) วิกฤตพายุหิมะ",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2024/02/SnowStorm-2024-%E0%B8%A7%E0%B8%B4%E0%B8%81%E0%B8%A4%E0%B8%95%E0%B8%9E%E0%B8%B2%E0%B8%A2%E0%B8%B8%E0%B8%AB%E0%B8%B4%E0%B8%A1%E0%B8%B0.jpg",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2024/02/SnowStorm-2024-%E0%B8%A7%E0%B8%B4%E0%B8%81%E0%B8%A4%E0%B8%95%E0%B8%9E%E0%B8%B2%E0%B8%A2%E0%B8%B8%E0%B8%AB%E0%B8%B4%E0%B8%A1%E0%B8%B0.jpg",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2024/02/SnowStorm-2024-%E0%B8%A7%E0%B8%B4%E0%B8%81%E0%B8%A4%E0%B8%95%E0%B8%9E%E0%B8%B2%E0%B8%A2%E0%B8%B8%E0%B8%AB%E0%B8%B4%E0%B8%A1%E0%B8%B0.jpg",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2024/02/SnowStorm-2024-%E0%B8%A7%E0%B8%B4%E0%B8%81%E0%B8%A4%E0%B8%95%E0%B8%9E%E0%B8%B2%E0%B8%A2%E0%B8%B8%E0%B8%AB%E0%B8%B4%E0%B8%A1%E0%B8%B0.jpg",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=25e0ac62906345daf3222eb3&b=5372",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี SnowStorm (2024) วิกฤตพายุหิมะ (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -39299,14 +39299,14 @@ window.movies = [
     ],
     "id": "24hdx-29511",
     "postId": "29511",
-    "originalUrl": "https://www.24-hda.com/snowstorm/"
+    "originalUrl": "https://www.24-hdr.com/snowstorm/"
   },
   {
     "titleTh": "Big Chicken A Fast Food Conspiracy (2026) ธุรกิจฟาร์มไก่ แผนสมคบคิดวงการฟาสต์ฟู้ด",
     "titleEn": "Big Chicken A Fast Food Conspiracy (2026) ธุรกิจฟาร์มไก่ แผนสมคบคิดวงการฟาสต์ฟู้ด",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/08/Big-Chicken-A-Fast-Food-Conspiracy-2026-%E0%B8%98%E0%B8%B8%E0%B8%A3%E0%B8%81%E0%B8%B4%E0%B8%88%E0%B8%9F%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%A1%E0%B9%84%E0%B8%81%E0%B9%88-%E0%B9%81%E0%B8%9C%E0%B8%99%E0%B8%AA%E0%B8%A1%E0%B8%84%E0%B8%9A%E0%B8%84%E0%B8%B4%E0%B8%94%E0%B8%A7%E0%B8%87%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9F%E0%B8%B2%E0%B8%AA%E0%B8%95%E0%B9%8C%E0%B8%9F%E0%B8%B9%E0%B9%89%E0%B8%94.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/08/Big-Chicken-A-Fast-Food-Conspiracy-2026-%E0%B8%98%E0%B8%B8%E0%B8%A3%E0%B8%81%E0%B8%B4%E0%B8%88%E0%B8%9F%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%A1%E0%B9%84%E0%B8%81%E0%B9%88-%E0%B9%81%E0%B8%9C%E0%B8%99%E0%B8%AA%E0%B8%A1%E0%B8%84%E0%B8%9A%E0%B8%84%E0%B8%B4%E0%B8%94%E0%B8%A7%E0%B8%87%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9F%E0%B8%B2%E0%B8%AA%E0%B8%95%E0%B9%8C%E0%B8%9F%E0%B8%B9%E0%B9%89%E0%B8%94.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/08/Big-Chicken-A-Fast-Food-Conspiracy-2026-%E0%B8%98%E0%B8%B8%E0%B8%A3%E0%B8%81%E0%B8%B4%E0%B8%88%E0%B8%9F%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%A1%E0%B9%84%E0%B8%81%E0%B9%88-%E0%B9%81%E0%B8%9C%E0%B8%99%E0%B8%AA%E0%B8%A1%E0%B8%84%E0%B8%9A%E0%B8%84%E0%B8%B4%E0%B8%94%E0%B8%A7%E0%B8%87%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9F%E0%B8%B2%E0%B8%AA%E0%B8%95%E0%B9%8C%E0%B8%9F%E0%B8%B9%E0%B9%89%E0%B8%94.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/08/Big-Chicken-A-Fast-Food-Conspiracy-2026-%E0%B8%98%E0%B8%B8%E0%B8%A3%E0%B8%81%E0%B8%B4%E0%B8%88%E0%B8%9F%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B8%A1%E0%B9%84%E0%B8%81%E0%B9%88-%E0%B9%81%E0%B8%9C%E0%B8%99%E0%B8%AA%E0%B8%A1%E0%B8%84%E0%B8%9A%E0%B8%84%E0%B8%B4%E0%B8%94%E0%B8%A7%E0%B8%87%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9F%E0%B8%B2%E0%B8%AA%E0%B8%95%E0%B9%8C%E0%B8%9F%E0%B8%B9%E0%B9%89%E0%B8%94.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=8d34519c32fc239095e80ffa&b=9086",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Big Chicken A Fast Food Conspiracy (2026) ธุรกิจฟาร์มไก่ แผนสมคบคิดวงการฟาสต์ฟู้ด (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -39327,14 +39327,14 @@ window.movies = [
     ],
     "id": "24hdx-40290",
     "postId": "40290",
-    "originalUrl": "https://www.24-hda.com/big-chicken-a-fast-food-conspiracy/"
+    "originalUrl": "https://www.24-hdr.com/big-chicken-a-fast-food-conspiracy/"
   },
   {
     "titleTh": "The Truthers (2026) ผู้แสวงหาความจริง",
     "titleEn": "The Truthers (2026) ผู้แสวงหาความจริง",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/07/The-Truthers-2026-%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B9%81%E0%B8%AA%E0%B8%A7%E0%B8%87%E0%B8%AB%E0%B8%B2%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%88%E0%B8%A3%E0%B8%B4%E0%B8%87.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/07/The-Truthers-2026-%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B9%81%E0%B8%AA%E0%B8%A7%E0%B8%87%E0%B8%AB%E0%B8%B2%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%88%E0%B8%A3%E0%B8%B4%E0%B8%87.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/07/The-Truthers-2026-%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B9%81%E0%B8%AA%E0%B8%A7%E0%B8%87%E0%B8%AB%E0%B8%B2%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%88%E0%B8%A3%E0%B8%B4%E0%B8%87.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/07/The-Truthers-2026-%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B9%81%E0%B8%AA%E0%B8%A7%E0%B8%87%E0%B8%AB%E0%B8%B2%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%88%E0%B8%A3%E0%B8%B4%E0%B8%87.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=cfb412e3e0f6467ce473e05c&b=5276",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี The Truthers (2026) ผู้แสวงหาความจริง (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -39355,14 +39355,14 @@ window.movies = [
     ],
     "id": "24hdx-40155",
     "postId": "40155",
-    "originalUrl": "https://www.24-hda.com/the-truthers/"
+    "originalUrl": "https://www.24-hdr.com/the-truthers/"
   },
   {
     "titleTh": "Assassination Classroom the Movie Our Time (2026) ห้องเรียนลอบสังหาร เดอะ มูฟวี่ ห้วงเวลาของพวกเรา",
     "titleEn": "Assassination Classroom the Movie Our Time (2026) ห้องเรียนลอบสังหาร เดอะ มูฟวี่ ห้วงเวลาของพวกเรา",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/07/Assassination-Classroom-the-Movie-Our-Time-2026-%E0%B8%AB%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%99%E0%B8%A5%E0%B8%AD%E0%B8%9A%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%B2%E0%B8%A3-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88-%E0%B8%AB%E0%B9%89%E0%B8%A7%E0%B8%87%E0%B9%80%E0%B8%A7%E0%B8%A5%E0%B8%B2%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%9E%E0%B8%A7%E0%B8%81%E0%B9%80%E0%B8%A3%E0%B8%B2.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/07/Assassination-Classroom-the-Movie-Our-Time-2026-%E0%B8%AB%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%99%E0%B8%A5%E0%B8%AD%E0%B8%9A%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%B2%E0%B8%A3-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88-%E0%B8%AB%E0%B9%89%E0%B8%A7%E0%B8%87%E0%B9%80%E0%B8%A7%E0%B8%A5%E0%B8%B2%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%9E%E0%B8%A7%E0%B8%81%E0%B9%80%E0%B8%A3%E0%B8%B2.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/07/Assassination-Classroom-the-Movie-Our-Time-2026-%E0%B8%AB%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%99%E0%B8%A5%E0%B8%AD%E0%B8%9A%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%B2%E0%B8%A3-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88-%E0%B8%AB%E0%B9%89%E0%B8%A7%E0%B8%87%E0%B9%80%E0%B8%A7%E0%B8%A5%E0%B8%B2%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%9E%E0%B8%A7%E0%B8%81%E0%B9%80%E0%B8%A3%E0%B8%B2.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/07/Assassination-Classroom-the-Movie-Our-Time-2026-%E0%B8%AB%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%99%E0%B8%A5%E0%B8%AD%E0%B8%9A%E0%B8%AA%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%B2%E0%B8%A3-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88-%E0%B8%AB%E0%B9%89%E0%B8%A7%E0%B8%87%E0%B9%80%E0%B8%A7%E0%B8%A5%E0%B8%B2%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%9E%E0%B8%A7%E0%B8%81%E0%B9%80%E0%B8%A3%E0%B8%B2.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=543da3ad7d771c97795b64a3&b=5929",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Assassination Classroom the Movie Our Time (2026) ห้องเรียนลอบสังหาร เดอะ มูฟวี่ ห้วงเวลาของพวกเรา (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -39383,14 +39383,14 @@ window.movies = [
     ],
     "id": "24hdx-40250",
     "postId": "40250",
-    "originalUrl": "https://www.24-hda.com/assassination-classroom-the-movie-our-time/"
+    "originalUrl": "https://www.24-hdr.com/assassination-classroom-the-movie-our-time/"
   },
   {
     "titleTh": "The Devil Wears Prada 2 (2026) นางมารสวมปราด้า 2",
     "titleEn": "The Devil Wears Prada 2 (2026) นางมารสวมปราด้า 2",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/05/The-Devil-Wears-Prada-2-2026-%E0%B8%99%E0%B8%B2%E0%B8%87%E0%B8%A1%E0%B8%B2%E0%B8%A3%E0%B8%AA%E0%B8%A7%E0%B8%A1%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%94%E0%B9%89%E0%B8%B2-2.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/05/The-Devil-Wears-Prada-2-2026-%E0%B8%99%E0%B8%B2%E0%B8%87%E0%B8%A1%E0%B8%B2%E0%B8%A3%E0%B8%AA%E0%B8%A7%E0%B8%A1%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%94%E0%B9%89%E0%B8%B2-2.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/05/The-Devil-Wears-Prada-2-2026-%E0%B8%99%E0%B8%B2%E0%B8%87%E0%B8%A1%E0%B8%B2%E0%B8%A3%E0%B8%AA%E0%B8%A7%E0%B8%A1%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%94%E0%B9%89%E0%B8%B2-2.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/05/The-Devil-Wears-Prada-2-2026-%E0%B8%99%E0%B8%B2%E0%B8%87%E0%B8%A1%E0%B8%B2%E0%B8%A3%E0%B8%AA%E0%B8%A7%E0%B8%A1%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%94%E0%B9%89%E0%B8%B2-2.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=812b64f32d64a719409c0c4c&b=4143",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี The Devil Wears Prada 2 (2026) นางมารสวมปราด้า 2 (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -39411,14 +39411,14 @@ window.movies = [
     ],
     "id": "24hdx-38888",
     "postId": "38888",
-    "originalUrl": "https://www.24-hda.com/the-devil-wears-prada-2/"
+    "originalUrl": "https://www.24-hdr.com/the-devil-wears-prada-2/"
   },
   {
     "titleTh": "Masters of the Universe (2026) นักรบเจ้าจักรวาล",
     "titleEn": "Masters of the Universe (2026) นักรบเจ้าจักรวาล",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/06/Masters-of-the-Universe-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%9A%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%A7%E0%B8%B2%E0%B8%A5.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/06/Masters-of-the-Universe-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%9A%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%A7%E0%B8%B2%E0%B8%A5.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/06/Masters-of-the-Universe-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%9A%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%A7%E0%B8%B2%E0%B8%A5.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/06/Masters-of-the-Universe-2026-%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%9A%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%88%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B8%A7%E0%B8%B2%E0%B8%A5.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=2de72b0100de4020bf745418&b=2825",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Masters of the Universe (2026) นักรบเจ้าจักรวาล (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -39439,14 +39439,14 @@ window.movies = [
     ],
     "id": "24hdx-39492",
     "postId": "39492",
-    "originalUrl": "https://www.24-hda.com/masters-of-the-universe/"
+    "originalUrl": "https://www.24-hdr.com/masters-of-the-universe/"
   },
   {
     "titleTh": "The Secret Agent (2026) ประเทศนี้ อยู่เฉย ๆ ก็ผิดได้",
     "titleEn": "The Secret Agent (2026) ประเทศนี้ อยู่เฉย ๆ ก็ผิดได้",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/07/The-Secret-Agent-2026-%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%97%E0%B8%A8%E0%B8%99%E0%B8%B5%E0%B9%89-%E0%B8%AD%E0%B8%A2%E0%B8%B9%E0%B9%88%E0%B9%80%E0%B8%89%E0%B8%A2-%E0%B9%86-%E0%B8%81%E0%B9%87%E0%B8%9C%E0%B8%B4%E0%B8%94%E0%B9%84%E0%B8%94%E0%B9%89.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/07/The-Secret-Agent-2026-%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%97%E0%B8%A8%E0%B8%99%E0%B8%B5%E0%B9%89-%E0%B8%AD%E0%B8%A2%E0%B8%B9%E0%B9%88%E0%B9%80%E0%B8%89%E0%B8%A2-%E0%B9%86-%E0%B8%81%E0%B9%87%E0%B8%9C%E0%B8%B4%E0%B8%94%E0%B9%84%E0%B8%94%E0%B9%89.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/07/The-Secret-Agent-2026-%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%97%E0%B8%A8%E0%B8%99%E0%B8%B5%E0%B9%89-%E0%B8%AD%E0%B8%A2%E0%B8%B9%E0%B9%88%E0%B9%80%E0%B8%89%E0%B8%A2-%E0%B9%86-%E0%B8%81%E0%B9%87%E0%B8%9C%E0%B8%B4%E0%B8%94%E0%B9%84%E0%B8%94%E0%B9%89.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/07/The-Secret-Agent-2026-%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%97%E0%B8%A8%E0%B8%99%E0%B8%B5%E0%B9%89-%E0%B8%AD%E0%B8%A2%E0%B8%B9%E0%B9%88%E0%B9%80%E0%B8%89%E0%B8%A2-%E0%B9%86-%E0%B8%81%E0%B9%87%E0%B8%9C%E0%B8%B4%E0%B8%94%E0%B9%84%E0%B8%94%E0%B9%89.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=7fe914b5e69534157a43cf0d&b=9314",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี The Secret Agent (2026) ประเทศนี้ อยู่เฉย ๆ ก็ผิดได้ (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -39467,14 +39467,14 @@ window.movies = [
     ],
     "id": "24hdx-40224",
     "postId": "40224",
-    "originalUrl": "https://www.24-hda.com/the-secret-agent/"
+    "originalUrl": "https://www.24-hdr.com/the-secret-agent/"
   },
   {
     "titleTh": "Disclosure Day (2026) วันเปิดโปง ไขปริศนาลวงโลก",
     "titleEn": "Disclosure Day (2026) วันเปิดโปง ไขปริศนาลวงโลก",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/06/Disclosure-Day-2026-%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B9%80%E0%B8%9B%E0%B8%B4%E0%B8%94%E0%B9%82%E0%B8%9B%E0%B8%87-%E0%B9%84%E0%B8%82%E0%B8%9B%E0%B8%A3%E0%B8%B4%E0%B8%A8%E0%B8%99%E0%B8%B2%E0%B8%A5%E0%B8%A7%E0%B8%87%E0%B9%82%E0%B8%A5%E0%B8%81.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/06/Disclosure-Day-2026-%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B9%80%E0%B8%9B%E0%B8%B4%E0%B8%94%E0%B9%82%E0%B8%9B%E0%B8%87-%E0%B9%84%E0%B8%82%E0%B8%9B%E0%B8%A3%E0%B8%B4%E0%B8%A8%E0%B8%99%E0%B8%B2%E0%B8%A5%E0%B8%A7%E0%B8%87%E0%B9%82%E0%B8%A5%E0%B8%81.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/06/Disclosure-Day-2026-%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B9%80%E0%B8%9B%E0%B8%B4%E0%B8%94%E0%B9%82%E0%B8%9B%E0%B8%87-%E0%B9%84%E0%B8%82%E0%B8%9B%E0%B8%A3%E0%B8%B4%E0%B8%A8%E0%B8%99%E0%B8%B2%E0%B8%A5%E0%B8%A7%E0%B8%87%E0%B9%82%E0%B8%A5%E0%B8%81.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/06/Disclosure-Day-2026-%E0%B8%A7%E0%B8%B1%E0%B8%99%E0%B9%80%E0%B8%9B%E0%B8%B4%E0%B8%94%E0%B9%82%E0%B8%9B%E0%B8%87-%E0%B9%84%E0%B8%82%E0%B8%9B%E0%B8%A3%E0%B8%B4%E0%B8%A8%E0%B8%99%E0%B8%B2%E0%B8%A5%E0%B8%A7%E0%B8%87%E0%B9%82%E0%B8%A5%E0%B8%81.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=e86e47a97d2ef4214a946f23&b=1642",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Disclosure Day (2026) วันเปิดโปง ไขปริศนาลวงโลก (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -39495,14 +39495,14 @@ window.movies = [
     ],
     "id": "24hdx-39640",
     "postId": "39640",
-    "originalUrl": "https://www.24-hda.com/disclosure-day/"
+    "originalUrl": "https://www.24-hdr.com/disclosure-day/"
   },
   {
     "titleTh": "Raakaasa (2026) รักหลอนซ่อนอสูร",
     "titleEn": "Raakaasa (2026) รักหลอนซ่อนอสูร",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/05/Raakaasa-2026-%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%AB%E0%B8%A5%E0%B8%AD%E0%B8%99%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%AD%E0%B8%AA%E0%B8%B9%E0%B8%A3.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/05/Raakaasa-2026-%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%AB%E0%B8%A5%E0%B8%AD%E0%B8%99%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%AD%E0%B8%AA%E0%B8%B9%E0%B8%A3.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/05/Raakaasa-2026-%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%AB%E0%B8%A5%E0%B8%AD%E0%B8%99%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%AD%E0%B8%AA%E0%B8%B9%E0%B8%A3.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/05/Raakaasa-2026-%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%AB%E0%B8%A5%E0%B8%AD%E0%B8%99%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%AD%E0%B8%AA%E0%B8%B9%E0%B8%A3.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=aa24385473dab99cf446fea4&b=9721",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Raakaasa (2026) รักหลอนซ่อนอสูร (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -39523,14 +39523,14 @@ window.movies = [
     ],
     "id": "24hdx-39314",
     "postId": "39314",
-    "originalUrl": "https://www.24-hda.com/raakaasa/"
+    "originalUrl": "https://www.24-hdr.com/raakaasa/"
   },
   {
     "titleTh": "Mortal Kombat II (2026) มอร์ทัล คอมแบท 2",
     "titleEn": "Mortal Kombat II (2026) มอร์ทัล คอมแบท 2",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/05/Mortal-Kombat-II-2026-%E0%B8%A1%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%97%E0%B8%B1%E0%B8%A5-%E0%B8%84%E0%B8%AD%E0%B8%A1%E0%B9%81%E0%B8%9A%E0%B8%97-2.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/05/Mortal-Kombat-II-2026-%E0%B8%A1%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%97%E0%B8%B1%E0%B8%A5-%E0%B8%84%E0%B8%AD%E0%B8%A1%E0%B9%81%E0%B8%9A%E0%B8%97-2.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/05/Mortal-Kombat-II-2026-%E0%B8%A1%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%97%E0%B8%B1%E0%B8%A5-%E0%B8%84%E0%B8%AD%E0%B8%A1%E0%B9%81%E0%B8%9A%E0%B8%97-2.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/05/Mortal-Kombat-II-2026-%E0%B8%A1%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%97%E0%B8%B1%E0%B8%A5-%E0%B8%84%E0%B8%AD%E0%B8%A1%E0%B9%81%E0%B8%9A%E0%B8%97-2.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=2c694403b93fa1c6faf9c393&b=5619",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Mortal Kombat II (2026) มอร์ทัล คอมแบท 2 (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -39551,14 +39551,14 @@ window.movies = [
     ],
     "id": "24hdx-38963",
     "postId": "38963",
-    "originalUrl": "https://www.24-hda.com/mortal-kombat-ii/"
+    "originalUrl": "https://www.24-hdr.com/mortal-kombat-ii/"
   },
   {
     "titleTh": "Backrooms (2026) นรกห้องลับ",
     "titleEn": "Backrooms (2026) นรกห้องลับ",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/06/Backrooms-2026-%E0%B8%99%E0%B8%A3%E0%B8%81%E0%B8%AB%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%A5%E0%B8%B1%E0%B8%9A.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/06/Backrooms-2026-%E0%B8%99%E0%B8%A3%E0%B8%81%E0%B8%AB%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%A5%E0%B8%B1%E0%B8%9A.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/06/Backrooms-2026-%E0%B8%99%E0%B8%A3%E0%B8%81%E0%B8%AB%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%A5%E0%B8%B1%E0%B8%9A.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/06/Backrooms-2026-%E0%B8%99%E0%B8%A3%E0%B8%81%E0%B8%AB%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%A5%E0%B8%B1%E0%B8%9A.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=c140159c83746bae3128e569&b=2855",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Backrooms (2026) นรกห้องลับ (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -39579,14 +39579,14 @@ window.movies = [
     ],
     "id": "24hdx-39507",
     "postId": "39507",
-    "originalUrl": "https://www.24-hda.com/backrooms/"
+    "originalUrl": "https://www.24-hdr.com/backrooms/"
   },
   {
     "titleTh": "Fearless Kungfu King (2020) จอมคนผงาดโลก",
     "titleEn": "Fearless Kungfu King (2020) จอมคนผงาดโลก",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/07/Fearless-Kungfu-King-2020-%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%84%E0%B8%99%E0%B8%9C%E0%B8%87%E0%B8%B2%E0%B8%94%E0%B9%82%E0%B8%A5%E0%B8%81.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/07/Fearless-Kungfu-King-2020-%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%84%E0%B8%99%E0%B8%9C%E0%B8%87%E0%B8%B2%E0%B8%94%E0%B9%82%E0%B8%A5%E0%B8%81.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/07/Fearless-Kungfu-King-2020-%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%84%E0%B8%99%E0%B8%9C%E0%B8%87%E0%B8%B2%E0%B8%94%E0%B9%82%E0%B8%A5%E0%B8%81.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/07/Fearless-Kungfu-King-2020-%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%84%E0%B8%99%E0%B8%9C%E0%B8%87%E0%B8%B2%E0%B8%94%E0%B9%82%E0%B8%A5%E0%B8%81.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=f77b81f125d30e07c27c508c&b=5538",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Fearless Kungfu King (2020) จอมคนผงาดโลก (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -39607,14 +39607,14 @@ window.movies = [
     ],
     "id": "24hdx-40069",
     "postId": "40069",
-    "originalUrl": "https://www.24-hda.com/fearless-kungfu-king/"
+    "originalUrl": "https://www.24-hdr.com/fearless-kungfu-king/"
   },
   {
     "titleTh": "IKKA (2026) ไพ่ตาย ทนายเหนือคน",
     "titleEn": "IKKA (2026) ไพ่ตาย ทนายเหนือคน",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/07/IKKA-2026-%E0%B9%84%E0%B8%9E%E0%B9%88%E0%B8%95%E0%B8%B2%E0%B8%A2-%E0%B8%97%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%AB%E0%B8%99%E0%B8%B7%E0%B8%AD%E0%B8%84%E0%B8%99.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/07/IKKA-2026-%E0%B9%84%E0%B8%9E%E0%B9%88%E0%B8%95%E0%B8%B2%E0%B8%A2-%E0%B8%97%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%AB%E0%B8%99%E0%B8%B7%E0%B8%AD%E0%B8%84%E0%B8%99.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/07/IKKA-2026-%E0%B9%84%E0%B8%9E%E0%B9%88%E0%B8%95%E0%B8%B2%E0%B8%A2-%E0%B8%97%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%AB%E0%B8%99%E0%B8%B7%E0%B8%AD%E0%B8%84%E0%B8%99.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/07/IKKA-2026-%E0%B9%84%E0%B8%9E%E0%B9%88%E0%B8%95%E0%B8%B2%E0%B8%A2-%E0%B8%97%E0%B8%99%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%AB%E0%B8%99%E0%B8%B7%E0%B8%AD%E0%B8%84%E0%B8%99.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=205144190f5c3790e075315a&b=6081",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี IKKA (2026) ไพ่ตาย ทนายเหนือคน (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -39635,14 +39635,14 @@ window.movies = [
     ],
     "id": "24hdx-40023",
     "postId": "40023",
-    "originalUrl": "https://www.24-hda.com/ikka/"
+    "originalUrl": "https://www.24-hdr.com/ikka/"
   },
   {
     "titleTh": "Shipwrecked Nightmare at Sea (2026) เรืออับปาง ฝันร้ายกลางทะเล",
     "titleEn": "Shipwrecked Nightmare at Sea (2026) เรืออับปาง ฝันร้ายกลางทะเล",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/07/Shipwrecked-Nightmare-at-Sea-2026-%E0%B8%84%E0%B8%94%E0%B8%B5%E0%B8%A5%E0%B8%B1%E0%B8%81%E0%B8%9E%E0%B8%B2%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B8%A1%E0%B8%B4%E0%B9%80%E0%B8%81%E0%B8%A5-%E0%B8%AD%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%AE%E0%B8%A5-%E0%B8%9A%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B9%82%E0%B8%81-48-%E0%B8%8A%E0%B8%B1%E0%B9%88%E0%B8%A7%E0%B9%82%E0%B8%A1%E0%B8%87%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%80%E0%B8%9B%E0%B8%A5%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%99%E0%B8%AA%E0%B9%80%E0%B8%9B%E0%B8%99.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/07/Shipwrecked-Nightmare-at-Sea-2026-%E0%B8%84%E0%B8%94%E0%B8%B5%E0%B8%A5%E0%B8%B1%E0%B8%81%E0%B8%9E%E0%B8%B2%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B8%A1%E0%B8%B4%E0%B9%80%E0%B8%81%E0%B8%A5-%E0%B8%AD%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%AE%E0%B8%A5-%E0%B8%9A%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B9%82%E0%B8%81-48-%E0%B8%8A%E0%B8%B1%E0%B9%88%E0%B8%A7%E0%B9%82%E0%B8%A1%E0%B8%87%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%80%E0%B8%9B%E0%B8%A5%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%99%E0%B8%AA%E0%B9%80%E0%B8%9B%E0%B8%99.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/07/Shipwrecked-Nightmare-at-Sea-2026-%E0%B8%84%E0%B8%94%E0%B8%B5%E0%B8%A5%E0%B8%B1%E0%B8%81%E0%B8%9E%E0%B8%B2%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B8%A1%E0%B8%B4%E0%B9%80%E0%B8%81%E0%B8%A5-%E0%B8%AD%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%AE%E0%B8%A5-%E0%B8%9A%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B9%82%E0%B8%81-48-%E0%B8%8A%E0%B8%B1%E0%B9%88%E0%B8%A7%E0%B9%82%E0%B8%A1%E0%B8%87%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%80%E0%B8%9B%E0%B8%A5%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%99%E0%B8%AA%E0%B9%80%E0%B8%9B%E0%B8%99.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/07/Shipwrecked-Nightmare-at-Sea-2026-%E0%B8%84%E0%B8%94%E0%B8%B5%E0%B8%A5%E0%B8%B1%E0%B8%81%E0%B8%9E%E0%B8%B2%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B8%A1%E0%B8%B4%E0%B9%80%E0%B8%81%E0%B8%A5-%E0%B8%AD%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%AE%E0%B8%A5-%E0%B8%9A%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B9%82%E0%B8%81-48-%E0%B8%8A%E0%B8%B1%E0%B9%88%E0%B8%A7%E0%B9%82%E0%B8%A1%E0%B8%87%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%80%E0%B8%9B%E0%B8%A5%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%99%E0%B8%AA%E0%B9%80%E0%B8%9B%E0%B8%99.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=d3a413e68cb4c2e41f641246&b=7618",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Shipwrecked Nightmare at Sea (2026) เรืออับปาง ฝันร้ายกลางทะเล (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -39663,14 +39663,14 @@ window.movies = [
     ],
     "id": "24hdx-40019",
     "postId": "40019",
-    "originalUrl": "https://www.24-hda.com/shipwrecked-nightmare-at-sea/"
+    "originalUrl": "https://www.24-hdr.com/shipwrecked-nightmare-at-sea/"
   },
   {
     "titleTh": "The Furious (2026) คนเดือดระห่ำ",
     "titleEn": "The Furious (2026) คนเดือดระห่ำ",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/06/The-Furious-2026-%E0%B8%84%E0%B8%99%E0%B9%80%E0%B8%94%E0%B8%B7%E0%B8%AD%E0%B8%94%E0%B8%A3%E0%B8%B0%E0%B8%AB%E0%B9%88%E0%B8%B3.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/06/The-Furious-2026-%E0%B8%84%E0%B8%99%E0%B9%80%E0%B8%94%E0%B8%B7%E0%B8%AD%E0%B8%94%E0%B8%A3%E0%B8%B0%E0%B8%AB%E0%B9%88%E0%B8%B3.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/06/The-Furious-2026-%E0%B8%84%E0%B8%99%E0%B9%80%E0%B8%94%E0%B8%B7%E0%B8%AD%E0%B8%94%E0%B8%A3%E0%B8%B0%E0%B8%AB%E0%B9%88%E0%B8%B3.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/06/The-Furious-2026-%E0%B8%84%E0%B8%99%E0%B9%80%E0%B8%94%E0%B8%B7%E0%B8%AD%E0%B8%94%E0%B8%A3%E0%B8%B0%E0%B8%AB%E0%B9%88%E0%B8%B3.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=cbbb1ea59af1bb711e0689d6&b=1680",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี The Furious (2026) คนเดือดระห่ำ (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -39691,14 +39691,14 @@ window.movies = [
     ],
     "id": "24hdx-39720",
     "postId": "39720",
-    "originalUrl": "https://www.24-hda.com/the-furious/"
+    "originalUrl": "https://www.24-hdr.com/the-furious/"
   },
   {
     "titleTh": "Swords of Legends Soul and Blade (2026) กระบี่แห่งตำนาน จิตวิญญาณและคมดาบ",
     "titleEn": "Swords of Legends Soul and Blade (2026) กระบี่แห่งตำนาน จิตวิญญาณและคมดาบ",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/03/Swords-of-Legends-Soul-and-Blade-2026-%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%B5%E0%B9%88%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%95%E0%B8%B3%E0%B8%99%E0%B8%B2%E0%B8%99-%E0%B8%88%E0%B8%B4%E0%B8%95%E0%B8%A7%E0%B8%B4%E0%B8%8D%E0%B8%8D%E0%B8%B2%E0%B8%93%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%84%E0%B8%A1%E0%B8%94%E0%B8%B2%E0%B8%9A.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/03/Swords-of-Legends-Soul-and-Blade-2026-%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%B5%E0%B9%88%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%95%E0%B8%B3%E0%B8%99%E0%B8%B2%E0%B8%99-%E0%B8%88%E0%B8%B4%E0%B8%95%E0%B8%A7%E0%B8%B4%E0%B8%8D%E0%B8%8D%E0%B8%B2%E0%B8%93%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%84%E0%B8%A1%E0%B8%94%E0%B8%B2%E0%B8%9A.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/03/Swords-of-Legends-Soul-and-Blade-2026-%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%B5%E0%B9%88%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%95%E0%B8%B3%E0%B8%99%E0%B8%B2%E0%B8%99-%E0%B8%88%E0%B8%B4%E0%B8%95%E0%B8%A7%E0%B8%B4%E0%B8%8D%E0%B8%8D%E0%B8%B2%E0%B8%93%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%84%E0%B8%A1%E0%B8%94%E0%B8%B2%E0%B8%9A.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/03/Swords-of-Legends-Soul-and-Blade-2026-%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%B5%E0%B9%88%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%95%E0%B8%B3%E0%B8%99%E0%B8%B2%E0%B8%99-%E0%B8%88%E0%B8%B4%E0%B8%95%E0%B8%A7%E0%B8%B4%E0%B8%8D%E0%B8%8D%E0%B8%B2%E0%B8%93%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%84%E0%B8%A1%E0%B8%94%E0%B8%B2%E0%B8%9A.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=bb286f2e631cb2637622a366&b=7456",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Swords of Legends Soul and Blade (2026) กระบี่แห่งตำนาน จิตวิญญาณและคมดาบ (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -39719,14 +39719,14 @@ window.movies = [
     ],
     "id": "24hdx-38505",
     "postId": "38505",
-    "originalUrl": "https://www.24-hda.com/swords-of-legends-soul-and-blade/"
+    "originalUrl": "https://www.24-hdr.com/swords-of-legends-soul-and-blade/"
   },
   {
     "titleTh": "Detective Dee Buddha’s Wrath (2026) ตี๋เหรินเจี๋ย เจดีย์สู่สวรรค์",
     "titleEn": "Detective Dee Buddha’s Wrath (2026) ตี๋เหรินเจี๋ย เจดีย์สู่สวรรค์",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/03/Detective-Dee-Buddhas-Wrath-2026-%E0%B8%95%E0%B8%B5%E0%B9%8B%E0%B9%80%E0%B8%AB%E0%B8%A3%E0%B8%B4%E0%B8%99%E0%B9%80%E0%B8%88%E0%B8%B5%E0%B9%8B%E0%B8%A2-%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%AA%E0%B8%B9%E0%B9%88%E0%B8%AA%E0%B8%A7%E0%B8%A3%E0%B8%A3%E0%B8%84%E0%B9%8C.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/03/Detective-Dee-Buddhas-Wrath-2026-%E0%B8%95%E0%B8%B5%E0%B9%8B%E0%B9%80%E0%B8%AB%E0%B8%A3%E0%B8%B4%E0%B8%99%E0%B9%80%E0%B8%88%E0%B8%B5%E0%B9%8B%E0%B8%A2-%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%AA%E0%B8%B9%E0%B9%88%E0%B8%AA%E0%B8%A7%E0%B8%A3%E0%B8%A3%E0%B8%84%E0%B9%8C.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/03/Detective-Dee-Buddhas-Wrath-2026-%E0%B8%95%E0%B8%B5%E0%B9%8B%E0%B9%80%E0%B8%AB%E0%B8%A3%E0%B8%B4%E0%B8%99%E0%B9%80%E0%B8%88%E0%B8%B5%E0%B9%8B%E0%B8%A2-%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%AA%E0%B8%B9%E0%B9%88%E0%B8%AA%E0%B8%A7%E0%B8%A3%E0%B8%A3%E0%B8%84%E0%B9%8C.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/03/Detective-Dee-Buddhas-Wrath-2026-%E0%B8%95%E0%B8%B5%E0%B9%8B%E0%B9%80%E0%B8%AB%E0%B8%A3%E0%B8%B4%E0%B8%99%E0%B9%80%E0%B8%88%E0%B8%B5%E0%B9%8B%E0%B8%A2-%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%AA%E0%B8%B9%E0%B9%88%E0%B8%AA%E0%B8%A7%E0%B8%A3%E0%B8%A3%E0%B8%84%E0%B9%8C.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=1f12409698de98cdb56cd828&b=5040",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Detective Dee Buddha&#8217;s Wrath (2026) ตี๋เหรินเจี๋ย เจดีย์สู่สวรรค์ (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -39747,14 +39747,14 @@ window.movies = [
     ],
     "id": "24hdx-38320",
     "postId": "38320",
-    "originalUrl": "https://www.24-hda.com/detective-dee-buddhas-wrath/"
+    "originalUrl": "https://www.24-hdr.com/detective-dee-buddhas-wrath/"
   },
   {
     "titleTh": "Hunt (2022) ล่าคนปลอมคน",
     "titleEn": "Hunt (2022) ล่าคนปลอมคน",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/07/Hunt-2022-%E0%B8%A5%E0%B9%88%E0%B8%B2%E0%B8%84%E0%B8%99%E0%B8%9B%E0%B8%A5%E0%B8%AD%E0%B8%A1%E0%B8%84%E0%B8%99.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/07/Hunt-2022-%E0%B8%A5%E0%B9%88%E0%B8%B2%E0%B8%84%E0%B8%99%E0%B8%9B%E0%B8%A5%E0%B8%AD%E0%B8%A1%E0%B8%84%E0%B8%99.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/07/Hunt-2022-%E0%B8%A5%E0%B9%88%E0%B8%B2%E0%B8%84%E0%B8%99%E0%B8%9B%E0%B8%A5%E0%B8%AD%E0%B8%A1%E0%B8%84%E0%B8%99.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/07/Hunt-2022-%E0%B8%A5%E0%B9%88%E0%B8%B2%E0%B8%84%E0%B8%99%E0%B8%9B%E0%B8%A5%E0%B8%AD%E0%B8%A1%E0%B8%84%E0%B8%99.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=bc3e7b929ce4e8b10138bb86&b=2157",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Hunt (2022) ล่าคนปลอมคน (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -39775,7 +39775,7 @@ window.movies = [
     ],
     "id": "24hdx-40004",
     "postId": "40004",
-    "originalUrl": "https://www.24-hda.com/hunt-2/"
+    "originalUrl": "https://www.24-hdr.com/hunt-2/"
   },
   {
     "titleTh": "Human Vapor (2026) มนุษย์ก๊าซ",
@@ -39810,7 +39810,7 @@ window.movies = [
     ],
     "id": "24hdx-39971",
     "postId": "39971",
-    "originalUrl": "https://www.24-hda.com/human-vapor/",
+    "originalUrl": "https://www.24-hdr.com/human-vapor/",
     "episodeUrls": {
       "1": "https://main.24playerhd.com/index_th.php?id=a85554457eb1f824d9e12bc3&b=2491",
       "2": "https://main.24playerhd.com/index_th.php?id=01900fe4f60988db5161c8ed&b=2682",
@@ -39826,8 +39826,8 @@ window.movies = [
     "titleTh": "The Super Mario Galaxy Movie (2026) เดอะ ซูเปอร์ มาริโอ กาแล็คซี่ มูฟวี่",
     "titleEn": "The Super Mario Galaxy Movie (2026) เดอะ ซูเปอร์ มาริโอ กาแล็คซี่ มูฟวี่",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/04/The-Super-Mario-Galaxy-Movie-2026-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%8B%E0%B8%B9%E0%B9%80%E0%B8%9B%E0%B8%AD%E0%B8%A3%E0%B9%8C-%E0%B8%A1%E0%B8%B2%E0%B8%A3%E0%B8%B4%E0%B9%82%E0%B8%AD-%E0%B8%81%E0%B8%B2%E0%B9%81%E0%B8%A5%E0%B9%87%E0%B8%84%E0%B8%8B%E0%B8%B5%E0%B9%88-%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/04/The-Super-Mario-Galaxy-Movie-2026-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%8B%E0%B8%B9%E0%B9%80%E0%B8%9B%E0%B8%AD%E0%B8%A3%E0%B9%8C-%E0%B8%A1%E0%B8%B2%E0%B8%A3%E0%B8%B4%E0%B9%82%E0%B8%AD-%E0%B8%81%E0%B8%B2%E0%B9%81%E0%B8%A5%E0%B9%87%E0%B8%84%E0%B8%8B%E0%B8%B5%E0%B9%88-%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/04/The-Super-Mario-Galaxy-Movie-2026-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%8B%E0%B8%B9%E0%B9%80%E0%B8%9B%E0%B8%AD%E0%B8%A3%E0%B9%8C-%E0%B8%A1%E0%B8%B2%E0%B8%A3%E0%B8%B4%E0%B9%82%E0%B8%AD-%E0%B8%81%E0%B8%B2%E0%B9%81%E0%B8%A5%E0%B9%87%E0%B8%84%E0%B8%8B%E0%B8%B5%E0%B9%88-%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/04/The-Super-Mario-Galaxy-Movie-2026-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%8B%E0%B8%B9%E0%B9%80%E0%B8%9B%E0%B8%AD%E0%B8%A3%E0%B9%8C-%E0%B8%A1%E0%B8%B2%E0%B8%A3%E0%B8%B4%E0%B9%82%E0%B8%AD-%E0%B8%81%E0%B8%B2%E0%B9%81%E0%B8%A5%E0%B9%87%E0%B8%84%E0%B8%8B%E0%B8%B5%E0%B9%88-%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=bd7c22bcf69d2f5e102e454c&b=6928",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี The Super Mario Galaxy Movie (2026) เดอะ ซูเปอร์ มาริโอ กาแล็คซี่ มูฟวี่ (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -39848,14 +39848,14 @@ window.movies = [
     ],
     "id": "24hdx-38827",
     "postId": "38827",
-    "originalUrl": "https://www.24-hda.com/the-super-mario-galaxy-movie/"
+    "originalUrl": "https://www.24-hdr.com/the-super-mario-galaxy-movie/"
   },
   {
     "titleTh": "Lee Cronins The Mummy (2026) ลี โครนิน เดอะ มัมมี่",
     "titleEn": "Lee Cronins The Mummy (2026) ลี โครนิน เดอะ มัมมี่",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/04/Lee-Cronins-The-Mummy-2026-%E0%B8%A5%E0%B8%B5-%E0%B9%82%E0%B8%84%E0%B8%A3%E0%B8%99%E0%B8%B4%E0%B8%99-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%A1%E0%B8%B1%E0%B8%A1%E0%B8%A1%E0%B8%B5%E0%B9%88.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/04/Lee-Cronins-The-Mummy-2026-%E0%B8%A5%E0%B8%B5-%E0%B9%82%E0%B8%84%E0%B8%A3%E0%B8%99%E0%B8%B4%E0%B8%99-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%A1%E0%B8%B1%E0%B8%A1%E0%B8%A1%E0%B8%B5%E0%B9%88.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/04/Lee-Cronins-The-Mummy-2026-%E0%B8%A5%E0%B8%B5-%E0%B9%82%E0%B8%84%E0%B8%A3%E0%B8%99%E0%B8%B4%E0%B8%99-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%A1%E0%B8%B1%E0%B8%A1%E0%B8%A1%E0%B8%B5%E0%B9%88.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/04/Lee-Cronins-The-Mummy-2026-%E0%B8%A5%E0%B8%B5-%E0%B9%82%E0%B8%84%E0%B8%A3%E0%B8%99%E0%B8%B4%E0%B8%99-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%A1%E0%B8%B1%E0%B8%A1%E0%B8%A1%E0%B8%B5%E0%B9%88.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=1ee36893866a9aa16377a1e1&b=3475",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Lee Cronins The Mummy (2026) ลี โครนิน เดอะ มัมมี่ (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -39876,14 +39876,14 @@ window.movies = [
     ],
     "id": "24hdx-38807",
     "postId": "38807",
-    "originalUrl": "https://www.24-hda.com/lee-cronins-the-mummy/"
+    "originalUrl": "https://www.24-hdr.com/lee-cronins-the-mummy/"
   },
   {
     "titleTh": "Enola Holmes 3 (2026) เอโนลา โฮล์มส์ 3",
     "titleEn": "Enola Holmes 3 (2026) เอโนลา โฮล์มส์ 3",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/07/Enola-Holmes-3-2026-%E0%B9%80%E0%B8%AD%E0%B9%82%E0%B8%99%E0%B8%A5%E0%B8%B2-%E0%B9%82%E0%B8%AE%E0%B8%A5%E0%B9%8C%E0%B8%A1%E0%B8%AA%E0%B9%8C-3.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/07/Enola-Holmes-3-2026-%E0%B9%80%E0%B8%AD%E0%B9%82%E0%B8%99%E0%B8%A5%E0%B8%B2-%E0%B9%82%E0%B8%AE%E0%B8%A5%E0%B9%8C%E0%B8%A1%E0%B8%AA%E0%B9%8C-3.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/07/Enola-Holmes-3-2026-%E0%B9%80%E0%B8%AD%E0%B9%82%E0%B8%99%E0%B8%A5%E0%B8%B2-%E0%B9%82%E0%B8%AE%E0%B8%A5%E0%B9%8C%E0%B8%A1%E0%B8%AA%E0%B9%8C-3.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/07/Enola-Holmes-3-2026-%E0%B9%80%E0%B8%AD%E0%B9%82%E0%B8%99%E0%B8%A5%E0%B8%B2-%E0%B9%82%E0%B8%AE%E0%B8%A5%E0%B9%8C%E0%B8%A1%E0%B8%AA%E0%B9%8C-3.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=b1b85eff30f6844e01710caa&b=3046",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Enola Holmes 3 (2026) เอโนลา โฮล์มส์ 3 (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -39904,14 +39904,14 @@ window.movies = [
     ],
     "id": "24hdx-39928",
     "postId": "39928",
-    "originalUrl": "https://www.24-hda.com/enola-holmes-3/"
+    "originalUrl": "https://www.24-hdr.com/enola-holmes-3/"
   },
   {
     "titleTh": "Little Brother (2026) บทเรียนจากรุ่นน้อง",
     "titleEn": "Little Brother (2026) บทเรียนจากรุ่นน้อง",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/06/Little-Brother-2026-%E0%B8%9A%E0%B8%97%E0%B9%80%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%99%E0%B8%88%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%E0%B8%99%E0%B9%89%E0%B8%AD%E0%B8%87.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/06/Little-Brother-2026-%E0%B8%9A%E0%B8%97%E0%B9%80%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%99%E0%B8%88%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%E0%B8%99%E0%B9%89%E0%B8%AD%E0%B8%87.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/06/Little-Brother-2026-%E0%B8%9A%E0%B8%97%E0%B9%80%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%99%E0%B8%88%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%E0%B8%99%E0%B9%89%E0%B8%AD%E0%B8%87.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/06/Little-Brother-2026-%E0%B8%9A%E0%B8%97%E0%B9%80%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%99%E0%B8%88%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B9%88%E0%B8%99%E0%B8%99%E0%B9%89%E0%B8%AD%E0%B8%87.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=9af227f8dc1a0f8ebdcddab9&b=7235",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Little Brother (2026) บทเรียนจากรุ่นน้อง (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -39932,7 +39932,7 @@ window.movies = [
     ],
     "id": "24hdx-39867",
     "postId": "39867",
-    "originalUrl": "https://www.24-hda.com/little-brother/"
+    "originalUrl": "https://www.24-hdr.com/little-brother/"
   },
   {
     "titleTh": "Avatar The Last Airbender เณรน้อยเจ้าอภินิหาร ซีซั่น 2 (2026)",
@@ -39982,8 +39982,8 @@ window.movies = [
     "titleTh": "Ready or Not 2 Here I Come (2026) เกมพร้อมตาย ภาค 2",
     "titleEn": "Ready or Not 2 Here I Come (2026) เกมพร้อมตาย ภาค 2",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/03/Ready-or-Not-2-Here-I-Come-2026-%E0%B9%80%E0%B8%81%E0%B8%A1%E0%B8%9E%E0%B8%A3%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%95%E0%B8%B2%E0%B8%A2-%E0%B8%A0%E0%B8%B2%E0%B8%84-2.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/03/Ready-or-Not-2-Here-I-Come-2026-%E0%B9%80%E0%B8%81%E0%B8%A1%E0%B8%9E%E0%B8%A3%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%95%E0%B8%B2%E0%B8%A2-%E0%B8%A0%E0%B8%B2%E0%B8%84-2.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/03/Ready-or-Not-2-Here-I-Come-2026-%E0%B9%80%E0%B8%81%E0%B8%A1%E0%B8%9E%E0%B8%A3%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%95%E0%B8%B2%E0%B8%A2-%E0%B8%A0%E0%B8%B2%E0%B8%84-2.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/03/Ready-or-Not-2-Here-I-Come-2026-%E0%B9%80%E0%B8%81%E0%B8%A1%E0%B8%9E%E0%B8%A3%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%95%E0%B8%B2%E0%B8%A2-%E0%B8%A0%E0%B8%B2%E0%B8%84-2.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=1b510d32e27311a5e2f8f83c&b=9179",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Ready or Not 2 Here I Come (2026) เกมพร้อมตาย ภาค 2 (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -40004,14 +40004,14 @@ window.movies = [
     ],
     "id": "24hdx-38512",
     "postId": "38512",
-    "originalUrl": "https://www.24-hda.com/ready-or-not-2-here-i-come/"
+    "originalUrl": "https://www.24-hdr.com/ready-or-not-2-here-i-come/"
   },
   {
     "titleTh": "The She Detectives (2026) แก๊งแกะรอย ยอดนักสืบ",
     "titleEn": "The Sheep Detectives (2026) แก๊งแกะรอย ยอดนักสืบ",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/05/The-Sheep-Detectives-2026-%E0%B9%81%E0%B8%81%E0%B9%8A%E0%B8%87%E0%B9%81%E0%B8%81%E0%B8%B0%E0%B8%A3%E0%B8%AD%E0%B8%A2-%E0%B8%A2%E0%B8%AD%E0%B8%94%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%AA%E0%B8%B7%E0%B8%9A.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/05/The-Sheep-Detectives-2026-%E0%B9%81%E0%B8%81%E0%B9%8A%E0%B8%87%E0%B9%81%E0%B8%81%E0%B8%B0%E0%B8%A3%E0%B8%AD%E0%B8%A2-%E0%B8%A2%E0%B8%AD%E0%B8%94%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%AA%E0%B8%B7%E0%B8%9A.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/05/The-Sheep-Detectives-2026-%E0%B9%81%E0%B8%81%E0%B9%8A%E0%B8%87%E0%B9%81%E0%B8%81%E0%B8%B0%E0%B8%A3%E0%B8%AD%E0%B8%A2-%E0%B8%A2%E0%B8%AD%E0%B8%94%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%AA%E0%B8%B7%E0%B8%9A.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/05/The-Sheep-Detectives-2026-%E0%B9%81%E0%B8%81%E0%B9%8A%E0%B8%87%E0%B9%81%E0%B8%81%E0%B8%B0%E0%B8%A3%E0%B8%AD%E0%B8%A2-%E0%B8%A2%E0%B8%AD%E0%B8%94%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B8%AA%E0%B8%B7%E0%B8%9A.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=7b8eb364dde094e200192b74&b=5753",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี The Sheep Detectives (2026) แก๊งแกะรอย ยอดนักสืบ (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -40032,14 +40032,14 @@ window.movies = [
     ],
     "id": "24hdx-39264",
     "postId": "39264",
-    "originalUrl": "https://www.24-hda.com/the-sheep-detectives/"
+    "originalUrl": "https://www.24-hdr.com/the-sheep-detectives/"
   },
   {
     "titleTh": "King Kaew (2026) กิ่งแก้ว",
     "titleEn": "King Kaew (2026) กิ่งแก้ว",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/06/King-Kaew-2026-%E0%B8%81%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B9%81%E0%B8%81%E0%B9%89%E0%B8%A7.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/06/King-Kaew-2026-%E0%B8%81%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B9%81%E0%B8%81%E0%B9%89%E0%B8%A7.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/06/King-Kaew-2026-%E0%B8%81%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B9%81%E0%B8%81%E0%B9%89%E0%B8%A7.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/06/King-Kaew-2026-%E0%B8%81%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B9%81%E0%B8%81%E0%B9%89%E0%B8%A7.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=cd71dbd16d46093e0a87f295&b=6462",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี King Kaew (2026) กิ่งแก้ว (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -40060,14 +40060,14 @@ window.movies = [
     ],
     "id": "24hdx-39795",
     "postId": "39795",
-    "originalUrl": "https://www.24-hda.com/king-kaew-2026-%e0%b8%81%e0%b8%b4%e0%b9%88%e0%b8%87%e0%b9%81%e0%b8%81%e0%b9%89%e0%b8%a7/"
+    "originalUrl": "https://www.24-hdr.com/king-kaew-2026-%e0%b8%81%e0%b8%b4%e0%b9%88%e0%b8%87%e0%b9%81%e0%b8%81%e0%b9%89%e0%b8%a7/"
   },
   {
     "titleTh": "They Will Kill You (2026) พวกมันจะฆ่าแก",
     "titleEn": "They Will Kill You (2026) พวกมันจะฆ่าแก",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/04/They-Will-Kill-You-2026-%E0%B8%9E%E0%B8%A7%E0%B8%81%E0%B8%A1%E0%B8%B1%E0%B8%99%E0%B8%88%E0%B8%B0%E0%B8%86%E0%B9%88%E0%B8%B2%E0%B9%81%E0%B8%81.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/04/They-Will-Kill-You-2026-%E0%B8%9E%E0%B8%A7%E0%B8%81%E0%B8%A1%E0%B8%B1%E0%B8%99%E0%B8%88%E0%B8%B0%E0%B8%86%E0%B9%88%E0%B8%B2%E0%B9%81%E0%B8%81.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/04/They-Will-Kill-You-2026-%E0%B8%9E%E0%B8%A7%E0%B8%81%E0%B8%A1%E0%B8%B1%E0%B8%99%E0%B8%88%E0%B8%B0%E0%B8%86%E0%B9%88%E0%B8%B2%E0%B9%81%E0%B8%81.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/04/They-Will-Kill-You-2026-%E0%B8%9E%E0%B8%A7%E0%B8%81%E0%B8%A1%E0%B8%B1%E0%B8%99%E0%B8%88%E0%B8%B0%E0%B8%86%E0%B9%88%E0%B8%B2%E0%B9%81%E0%B8%81.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=ecaba7b45c175afac794afcd&b=7757",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี They Will Kill You (2026) พวกมันจะฆ่าแก (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -40088,14 +40088,14 @@ window.movies = [
     ],
     "id": "24hdx-38598",
     "postId": "38598",
-    "originalUrl": "https://www.24-hda.com/they-will-kill-you/"
+    "originalUrl": "https://www.24-hdr.com/they-will-kill-you/"
   },
   {
     "titleTh": "Normal (2026) เมืองธรรมดานรกเรียกพ่อ",
     "titleEn": "Normal (2026) เมืองธรรมดานรกเรียกพ่อ",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/04/Normal-2025-%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87%E0%B8%98%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%94%E0%B8%B2%E0%B8%99%E0%B8%A3%E0%B8%81%E0%B9%80%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%81%E0%B8%9E%E0%B9%88%E0%B8%AD.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/04/Normal-2025-%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87%E0%B8%98%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%94%E0%B8%B2%E0%B8%99%E0%B8%A3%E0%B8%81%E0%B9%80%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%81%E0%B8%9E%E0%B9%88%E0%B8%AD.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/04/Normal-2025-%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87%E0%B8%98%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%94%E0%B8%B2%E0%B8%99%E0%B8%A3%E0%B8%81%E0%B9%80%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%81%E0%B8%9E%E0%B9%88%E0%B8%AD.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/04/Normal-2025-%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B8%AD%E0%B8%87%E0%B8%98%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%94%E0%B8%B2%E0%B8%99%E0%B8%A3%E0%B8%81%E0%B9%80%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%81%E0%B8%9E%E0%B9%88%E0%B8%AD.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=0c3e2891c9732884569bc65a&b=3886",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Normal (2026) เมืองธรรมดานรกเรียกพ่อ (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -40116,14 +40116,14 @@ window.movies = [
     ],
     "id": "24hdx-38825",
     "postId": "38825",
-    "originalUrl": "https://www.24-hda.com/normal/"
+    "originalUrl": "https://www.24-hdr.com/normal/"
   },
   {
     "titleTh": "Your Fault London (2026) คำขอโทษ ลอนดอน 2",
     "titleEn": "Your Fault London (2026) คำขอโทษ ลอนดอน 2",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/06/Your-Fault-London-2026-%E0%B8%84%E0%B8%B3%E0%B8%82%E0%B8%AD%E0%B9%82%E0%B8%97%E0%B8%A9-%E0%B8%A5%E0%B8%AD%E0%B8%99%E0%B8%94%E0%B8%AD%E0%B8%99-2.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/06/Your-Fault-London-2026-%E0%B8%84%E0%B8%B3%E0%B8%82%E0%B8%AD%E0%B9%82%E0%B8%97%E0%B8%A9-%E0%B8%A5%E0%B8%AD%E0%B8%99%E0%B8%94%E0%B8%AD%E0%B8%99-2.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/06/Your-Fault-London-2026-%E0%B8%84%E0%B8%B3%E0%B8%82%E0%B8%AD%E0%B9%82%E0%B8%97%E0%B8%A9-%E0%B8%A5%E0%B8%AD%E0%B8%99%E0%B8%94%E0%B8%AD%E0%B8%99-2.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/06/Your-Fault-London-2026-%E0%B8%84%E0%B8%B3%E0%B8%82%E0%B8%AD%E0%B9%82%E0%B8%97%E0%B8%A9-%E0%B8%A5%E0%B8%AD%E0%B8%99%E0%B8%94%E0%B8%AD%E0%B8%99-2.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=97d688da6da5ca3b10eafd60&b=6553",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Your Fault London (2026) คำขอโทษ ลอนดอน 2 (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -40144,14 +40144,14 @@ window.movies = [
     ],
     "id": "24hdx-39674",
     "postId": "39674",
-    "originalUrl": "https://www.24-hda.com/your-fault-london/"
+    "originalUrl": "https://www.24-hdr.com/your-fault-london/"
   },
   {
     "titleTh": "Over Your Dead Body (2026) ร่วมหอ…ลงโลง",
     "titleEn": "Over Your Dead Body (2026) ร่วมหอ…ลงโลง",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/05/Over-Your-Dead-Body-2026.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/05/Over-Your-Dead-Body-2026.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/05/Over-Your-Dead-Body-2026.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/05/Over-Your-Dead-Body-2026.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=ed613064e920defa9a4a1118&b=7127",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Over Your Dead Body (2026) ร่วมหอ…ลงโลง (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -40173,14 +40173,14 @@ window.movies = [
     ],
     "id": "24hdx-39326",
     "postId": "39326",
-    "originalUrl": "https://www.24-hda.com/over-your-dead-body/"
+    "originalUrl": "https://www.24-hdr.com/over-your-dead-body/"
   },
   {
     "titleTh": "The Marked Woman (2026) หญิงนิรนามกับมลทินปริศนา",
     "titleEn": "The Marked Woman (2026) หญิงนิรนามกับมลทินปริศนา",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/06/The-Marked-Woman-2026-%E0%B8%AB%E0%B8%8D%E0%B8%B4%E0%B8%87%E0%B8%99%E0%B8%B4%E0%B8%A3%E0%B8%99%E0%B8%B2%E0%B8%A1%E0%B8%81%E0%B8%B1%E0%B8%9A%E0%B8%A1%E0%B8%A5%E0%B8%97%E0%B8%B4%E0%B8%99%E0%B8%9B%E0%B8%A3%E0%B8%B4%E0%B8%A8%E0%B8%99%E0%B8%B2.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/06/The-Marked-Woman-2026-%E0%B8%AB%E0%B8%8D%E0%B8%B4%E0%B8%87%E0%B8%99%E0%B8%B4%E0%B8%A3%E0%B8%99%E0%B8%B2%E0%B8%A1%E0%B8%81%E0%B8%B1%E0%B8%9A%E0%B8%A1%E0%B8%A5%E0%B8%97%E0%B8%B4%E0%B8%99%E0%B8%9B%E0%B8%A3%E0%B8%B4%E0%B8%A8%E0%B8%99%E0%B8%B2.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/06/The-Marked-Woman-2026-%E0%B8%AB%E0%B8%8D%E0%B8%B4%E0%B8%87%E0%B8%99%E0%B8%B4%E0%B8%A3%E0%B8%99%E0%B8%B2%E0%B8%A1%E0%B8%81%E0%B8%B1%E0%B8%9A%E0%B8%A1%E0%B8%A5%E0%B8%97%E0%B8%B4%E0%B8%99%E0%B8%9B%E0%B8%A3%E0%B8%B4%E0%B8%A8%E0%B8%99%E0%B8%B2.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/06/The-Marked-Woman-2026-%E0%B8%AB%E0%B8%8D%E0%B8%B4%E0%B8%87%E0%B8%99%E0%B8%B4%E0%B8%A3%E0%B8%99%E0%B8%B2%E0%B8%A1%E0%B8%81%E0%B8%B1%E0%B8%9A%E0%B8%A1%E0%B8%A5%E0%B8%97%E0%B8%B4%E0%B8%99%E0%B8%9B%E0%B8%A3%E0%B8%B4%E0%B8%A8%E0%B8%99%E0%B8%B2.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=923cbdf02e05dd9f0d9d1c49&b=8981",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี The Marked Woman (2026) หญิงนิรนามกับมลทินปริศนา (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -40201,14 +40201,14 @@ window.movies = [
     ],
     "id": "24hdx-39501",
     "postId": "39501",
-    "originalUrl": "https://www.24-hda.com/the-marked-woman/"
+    "originalUrl": "https://www.24-hdr.com/the-marked-woman/"
   },
   {
     "titleTh": "Office Romance (2026) ปิ๊งรักในออฟฟิศ",
     "titleEn": "Office Romance (2026) ปิ๊งรักในออฟฟิศ",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/06/Office-Romance-2026-%E0%B8%9B%E0%B8%B4%E0%B9%8A%E0%B8%87%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B9%83%E0%B8%99%E0%B8%AD%E0%B8%AD%E0%B8%9F%E0%B8%9F%E0%B8%B4%E0%B8%A8.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/06/Office-Romance-2026-%E0%B8%9B%E0%B8%B4%E0%B9%8A%E0%B8%87%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B9%83%E0%B8%99%E0%B8%AD%E0%B8%AD%E0%B8%9F%E0%B8%9F%E0%B8%B4%E0%B8%A8.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/06/Office-Romance-2026-%E0%B8%9B%E0%B8%B4%E0%B9%8A%E0%B8%87%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B9%83%E0%B8%99%E0%B8%AD%E0%B8%AD%E0%B8%9F%E0%B8%9F%E0%B8%B4%E0%B8%A8.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/06/Office-Romance-2026-%E0%B8%9B%E0%B8%B4%E0%B9%8A%E0%B8%87%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B9%83%E0%B8%99%E0%B8%AD%E0%B8%AD%E0%B8%9F%E0%B8%9F%E0%B8%B4%E0%B8%A8.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=ba2883b319051e1f847046f1&b=7782",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Office Romance (2026) ปิ๊งรักในออฟฟิศ (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -40229,7 +40229,7 @@ window.movies = [
     ],
     "id": "24hdx-39493",
     "postId": "39493",
-    "originalUrl": "https://www.24-hda.com/office-romance/"
+    "originalUrl": "https://www.24-hdr.com/office-romance/"
   },
   {
     "titleTh": "VIRAL HIT นักสู้ยูทูปเบอร์ (2026)",
@@ -40276,8 +40276,8 @@ window.movies = [
     "titleTh": "The Punisher One Last Kill (2026) เดอะ พันนิชเชอร์ ฆ่าทิ้งทวน",
     "titleEn": "The Punisher One Last Kill (2026) เดอะ พันนิชเชอร์ ฆ่าทิ้งทวน",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/05/The-Punisher-One-Last-Kill-2026-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%99%E0%B8%B4%E0%B8%8A%E0%B9%80%E0%B8%8A%E0%B8%AD%E0%B8%A3%E0%B9%8C-%E0%B8%86%E0%B9%88%E0%B8%B2%E0%B8%97%E0%B8%B4%E0%B9%89%E0%B8%87%E0%B8%97%E0%B8%A7%E0%B8%99.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/05/The-Punisher-One-Last-Kill-2026-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%99%E0%B8%B4%E0%B8%8A%E0%B9%80%E0%B8%8A%E0%B8%AD%E0%B8%A3%E0%B9%8C-%E0%B8%86%E0%B9%88%E0%B8%B2%E0%B8%97%E0%B8%B4%E0%B9%89%E0%B8%87%E0%B8%97%E0%B8%A7%E0%B8%99.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/05/The-Punisher-One-Last-Kill-2026-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%99%E0%B8%B4%E0%B8%8A%E0%B9%80%E0%B8%8A%E0%B8%AD%E0%B8%A3%E0%B9%8C-%E0%B8%86%E0%B9%88%E0%B8%B2%E0%B8%97%E0%B8%B4%E0%B9%89%E0%B8%87%E0%B8%97%E0%B8%A7%E0%B8%99.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/05/The-Punisher-One-Last-Kill-2026-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%99%E0%B8%B4%E0%B8%8A%E0%B9%80%E0%B8%8A%E0%B8%AD%E0%B8%A3%E0%B9%8C-%E0%B8%86%E0%B9%88%E0%B8%B2%E0%B8%97%E0%B8%B4%E0%B9%89%E0%B8%87%E0%B8%97%E0%B8%A7%E0%B8%99.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=51f7c79de3cb6ad3e871d1b7&b=1338",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี The Punisher One Last Kill (2026) เดอะ พันนิชเชอร์ ฆ่าทิ้งทวน (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -40299,7 +40299,7 @@ window.movies = [
     ],
     "id": "24hdx-39091",
     "postId": "39091",
-    "originalUrl": "https://www.24-hda.com/the-punisher-one-last-kill/"
+    "originalUrl": "https://www.24-hdr.com/the-punisher-one-last-kill/"
   },
   {
     "titleTh": "Teach You a Lesson (2026) อย่างนี้ต้องโดนสั่งสอน",
@@ -40336,7 +40336,7 @@ window.movies = [
     ],
     "id": "24hdx-39512",
     "postId": "39512",
-    "originalUrl": "https://www.24-hda.com/teach-you-a-lesson/",
+    "originalUrl": "https://www.24-hdr.com/teach-you-a-lesson/",
     "episodeUrls": {
       "1": "https://main.24playerhd.com/index_th.php?id=ba6684fcbbf4033e00afc09e&b=8260",
       "2": "https://main.24playerhd.com/index_th.php?id=cc0421b717608d9a6546aae7&b=6080",
@@ -40354,8 +40354,8 @@ window.movies = [
     "titleTh": "Milky Subway The Galactic Limited Express to the Theater (2026) มิลกี้ ซับเวย์ รถไฟด่วนทะลุกาแล็กซี เดอะ มูฟวี่",
     "titleEn": "Milky Subway The Galactic Limited Express to the Theater (2026) มิลกี้ ซับเวย์ รถไฟด่วนทะลุกาแล็กซี เดอะ มูฟวี่",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/06/Milky-Subway-The-Galactic-Limited-Express-to-the-Theater-2026-%E0%B8%A1%E0%B8%B4%E0%B8%A5%E0%B8%81%E0%B8%B5%E0%B9%89-%E0%B8%8B%E0%B8%B1%E0%B8%9A%E0%B9%80%E0%B8%A7%E0%B8%A2%E0%B9%8C-%E0%B8%A3%E0%B8%96%E0%B9%84%E0%B8%9F%E0%B8%94%E0%B9%88%E0%B8%A7%E0%B8%99%E0%B8%97%E0%B8%B0%E0%B8%A5%E0%B8%B8%E0%B8%81%E0%B8%B2%E0%B9%81%E0%B8%A5%E0%B9%87%E0%B8%81%E0%B8%8B%E0%B8%B5-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/06/Milky-Subway-The-Galactic-Limited-Express-to-the-Theater-2026-%E0%B8%A1%E0%B8%B4%E0%B8%A5%E0%B8%81%E0%B8%B5%E0%B9%89-%E0%B8%8B%E0%B8%B1%E0%B8%9A%E0%B9%80%E0%B8%A7%E0%B8%A2%E0%B9%8C-%E0%B8%A3%E0%B8%96%E0%B9%84%E0%B8%9F%E0%B8%94%E0%B9%88%E0%B8%A7%E0%B8%99%E0%B8%97%E0%B8%B0%E0%B8%A5%E0%B8%B8%E0%B8%81%E0%B8%B2%E0%B9%81%E0%B8%A5%E0%B9%87%E0%B8%81%E0%B8%8B%E0%B8%B5-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/06/Milky-Subway-The-Galactic-Limited-Express-to-the-Theater-2026-%E0%B8%A1%E0%B8%B4%E0%B8%A5%E0%B8%81%E0%B8%B5%E0%B9%89-%E0%B8%8B%E0%B8%B1%E0%B8%9A%E0%B9%80%E0%B8%A7%E0%B8%A2%E0%B9%8C-%E0%B8%A3%E0%B8%96%E0%B9%84%E0%B8%9F%E0%B8%94%E0%B9%88%E0%B8%A7%E0%B8%99%E0%B8%97%E0%B8%B0%E0%B8%A5%E0%B8%B8%E0%B8%81%E0%B8%B2%E0%B9%81%E0%B8%A5%E0%B9%87%E0%B8%81%E0%B8%8B%E0%B8%B5-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/06/Milky-Subway-The-Galactic-Limited-Express-to-the-Theater-2026-%E0%B8%A1%E0%B8%B4%E0%B8%A5%E0%B8%81%E0%B8%B5%E0%B9%89-%E0%B8%8B%E0%B8%B1%E0%B8%9A%E0%B9%80%E0%B8%A7%E0%B8%A2%E0%B9%8C-%E0%B8%A3%E0%B8%96%E0%B9%84%E0%B8%9F%E0%B8%94%E0%B9%88%E0%B8%A7%E0%B8%99%E0%B8%97%E0%B8%B0%E0%B8%A5%E0%B8%B8%E0%B8%81%E0%B8%B2%E0%B9%81%E0%B8%A5%E0%B9%87%E0%B8%81%E0%B8%8B%E0%B8%B5-%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%B0-%E0%B8%A1%E0%B8%B9%E0%B8%9F%E0%B8%A7%E0%B8%B5%E0%B9%88.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=f02dae7c6a90e354b30edb84&b=9330",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Milky Subway The Galactic Limited Express to the Theater (2026) มิลกี้ ซับเวย์ รถไฟด่วนทะลุกาแล็กซี เดอะ มูฟวี่ (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -40376,14 +40376,14 @@ window.movies = [
     ],
     "id": "24hdx-39516",
     "postId": "39516",
-    "originalUrl": "https://www.24-hda.com/milky-subway-the-galactic-limited-express-to-the-theater/"
+    "originalUrl": "https://www.24-hdr.com/milky-subway-the-galactic-limited-express-to-the-theater/"
   },
   {
     "titleTh": "Hokum (2026) ห้องกุมวิญญาณ",
     "titleEn": "Hokum (2026) ห้องกุมวิญญาณ",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/06/Hokum-2026-%E0%B8%AB%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%81%E0%B8%B8%E0%B8%A1%E0%B8%A7%E0%B8%B4%E0%B8%8D%E0%B8%8D%E0%B8%B2%E0%B8%93.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/06/Hokum-2026-%E0%B8%AB%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%81%E0%B8%B8%E0%B8%A1%E0%B8%A7%E0%B8%B4%E0%B8%8D%E0%B8%8D%E0%B8%B2%E0%B8%93.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/06/Hokum-2026-%E0%B8%AB%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%81%E0%B8%B8%E0%B8%A1%E0%B8%A7%E0%B8%B4%E0%B8%8D%E0%B8%8D%E0%B8%B2%E0%B8%93.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/06/Hokum-2026-%E0%B8%AB%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%81%E0%B8%B8%E0%B8%A1%E0%B8%A7%E0%B8%B4%E0%B8%8D%E0%B8%8D%E0%B8%B2%E0%B8%93.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=b0769fd2ad600c33e1a410e6&b=9212",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Hokum (2026) ห้องกุมวิญญาณ (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -40404,14 +40404,14 @@ window.movies = [
     ],
     "id": "24hdx-39467",
     "postId": "39467",
-    "originalUrl": "https://www.24-hda.com/hokum/"
+    "originalUrl": "https://www.24-hdr.com/hokum/"
   },
   {
     "titleTh": "Poldi (2026) พรินซ์โพลดี้แห่งโคโลญ เส้นทางชีวิตนักเตะ",
     "titleEn": "Poldi (2026) พรินซ์โพลดี้แห่งโคโลญ เส้นทางชีวิตนักเตะ",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/06/Poldi-2026-%E0%B8%9E%E0%B8%A3%E0%B8%B4%E0%B8%99%E0%B8%8B%E0%B9%8C%E0%B9%82%E0%B8%9E%E0%B8%A5%E0%B8%94%E0%B8%B5%E0%B9%89%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B9%82%E0%B8%84%E0%B9%82%E0%B8%A5%E0%B8%8D-%E0%B9%80%E0%B8%AA%E0%B9%89%E0%B8%99%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B8%8A%E0%B8%B5%E0%B8%A7%E0%B8%B4%E0%B8%95%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B9%80%E0%B8%95%E0%B8%B0.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/06/Poldi-2026-%E0%B8%9E%E0%B8%A3%E0%B8%B4%E0%B8%99%E0%B8%8B%E0%B9%8C%E0%B9%82%E0%B8%9E%E0%B8%A5%E0%B8%94%E0%B8%B5%E0%B9%89%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B9%82%E0%B8%84%E0%B9%82%E0%B8%A5%E0%B8%8D-%E0%B9%80%E0%B8%AA%E0%B9%89%E0%B8%99%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B8%8A%E0%B8%B5%E0%B8%A7%E0%B8%B4%E0%B8%95%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B9%80%E0%B8%95%E0%B8%B0.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/06/Poldi-2026-%E0%B8%9E%E0%B8%A3%E0%B8%B4%E0%B8%99%E0%B8%8B%E0%B9%8C%E0%B9%82%E0%B8%9E%E0%B8%A5%E0%B8%94%E0%B8%B5%E0%B9%89%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B9%82%E0%B8%84%E0%B9%82%E0%B8%A5%E0%B8%8D-%E0%B9%80%E0%B8%AA%E0%B9%89%E0%B8%99%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B8%8A%E0%B8%B5%E0%B8%A7%E0%B8%B4%E0%B8%95%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B9%80%E0%B8%95%E0%B8%B0.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/06/Poldi-2026-%E0%B8%9E%E0%B8%A3%E0%B8%B4%E0%B8%99%E0%B8%8B%E0%B9%8C%E0%B9%82%E0%B8%9E%E0%B8%A5%E0%B8%94%E0%B8%B5%E0%B9%89%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B9%82%E0%B8%84%E0%B9%82%E0%B8%A5%E0%B8%8D-%E0%B9%80%E0%B8%AA%E0%B9%89%E0%B8%99%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B8%8A%E0%B8%B5%E0%B8%A7%E0%B8%B4%E0%B8%95%E0%B8%99%E0%B8%B1%E0%B8%81%E0%B9%80%E0%B8%95%E0%B8%B0.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=9a6648944130defe85cdcb84&b=4895",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Poldi (2026) พรินซ์โพลดี้แห่งโคโลญ เส้นทางชีวิตนักเตะ (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -40432,14 +40432,14 @@ window.movies = [
     ],
     "id": "24hdx-39480",
     "postId": "39480",
-    "originalUrl": "https://www.24-hda.com/poldi/"
+    "originalUrl": "https://www.24-hdr.com/poldi/"
   },
   {
     "titleTh": "The Murder of Rachel Nickell (2026) คดีฆาตกรรมเรเชล นิกเคลล์",
     "titleEn": "The Murder of Rachel Nickell (2026) คดีฆาตกรรมเรเชล นิกเคลล์",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/06/The-Murder-of-Rachel-Nickell-2026-%E0%B8%84%E0%B8%94%E0%B8%B5%E0%B8%86%E0%B8%B2%E0%B8%95%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B9%80%E0%B8%A3%E0%B9%80%E0%B8%8A%E0%B8%A5-%E0%B8%99%E0%B8%B4%E0%B8%81%E0%B9%80%E0%B8%84%E0%B8%A5%E0%B8%A5%E0%B9%8C.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/06/The-Murder-of-Rachel-Nickell-2026-%E0%B8%84%E0%B8%94%E0%B8%B5%E0%B8%86%E0%B8%B2%E0%B8%95%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B9%80%E0%B8%A3%E0%B9%80%E0%B8%8A%E0%B8%A5-%E0%B8%99%E0%B8%B4%E0%B8%81%E0%B9%80%E0%B8%84%E0%B8%A5%E0%B8%A5%E0%B9%8C.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/06/The-Murder-of-Rachel-Nickell-2026-%E0%B8%84%E0%B8%94%E0%B8%B5%E0%B8%86%E0%B8%B2%E0%B8%95%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B9%80%E0%B8%A3%E0%B9%80%E0%B8%8A%E0%B8%A5-%E0%B8%99%E0%B8%B4%E0%B8%81%E0%B9%80%E0%B8%84%E0%B8%A5%E0%B8%A5%E0%B9%8C.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/06/The-Murder-of-Rachel-Nickell-2026-%E0%B8%84%E0%B8%94%E0%B8%B5%E0%B8%86%E0%B8%B2%E0%B8%95%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B9%80%E0%B8%A3%E0%B9%80%E0%B8%8A%E0%B8%A5-%E0%B8%99%E0%B8%B4%E0%B8%81%E0%B9%80%E0%B8%84%E0%B8%A5%E0%B8%A5%E0%B9%8C.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=2226386d36e05786a35cfc37&b=3375",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี The Murder of Rachel Nickell (2026) คดีฆาตกรรมเรเชล นิกเคลล์ (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -40460,14 +40460,14 @@ window.movies = [
     ],
     "id": "24hdx-39479",
     "postId": "39479",
-    "originalUrl": "https://www.24-hda.com/the-murder-of-rachel-nickell/"
+    "originalUrl": "https://www.24-hdr.com/the-murder-of-rachel-nickell/"
   },
   {
     "titleTh": "Hoppers (2026) เด้งโดด เปลี่ยนโหมดเป็นบีเวอร์",
     "titleEn": "Hoppers (2026) เด้งโดด เปลี่ยนโหมดเป็นบีเวอร์",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/05/Hoppers-2026-%E0%B9%80%E0%B8%94%E0%B9%89%E0%B8%87%E0%B9%82%E0%B8%94%E0%B8%94-%E0%B9%80%E0%B8%9B%E0%B8%A5%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%99%E0%B9%82%E0%B8%AB%E0%B8%A1%E0%B8%94%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%9A%E0%B8%B5%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B9%8C.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/05/Hoppers-2026-%E0%B9%80%E0%B8%94%E0%B9%89%E0%B8%87%E0%B9%82%E0%B8%94%E0%B8%94-%E0%B9%80%E0%B8%9B%E0%B8%A5%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%99%E0%B9%82%E0%B8%AB%E0%B8%A1%E0%B8%94%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%9A%E0%B8%B5%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B9%8C.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/05/Hoppers-2026-%E0%B9%80%E0%B8%94%E0%B9%89%E0%B8%87%E0%B9%82%E0%B8%94%E0%B8%94-%E0%B9%80%E0%B8%9B%E0%B8%A5%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%99%E0%B9%82%E0%B8%AB%E0%B8%A1%E0%B8%94%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%9A%E0%B8%B5%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B9%8C.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/05/Hoppers-2026-%E0%B9%80%E0%B8%94%E0%B9%89%E0%B8%87%E0%B9%82%E0%B8%94%E0%B8%94-%E0%B9%80%E0%B8%9B%E0%B8%A5%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%99%E0%B9%82%E0%B8%AB%E0%B8%A1%E0%B8%94%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99%E0%B8%9A%E0%B8%B5%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B9%8C.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=44c314ae5007160869d21587&b=2089",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Hoppers (2026) เด้งโดด เปลี่ยนโหมดเป็นบีเวอร์ (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -40488,7 +40488,7 @@ window.movies = [
     ],
     "id": "24hdx-38869",
     "postId": "38869",
-    "originalUrl": "https://www.24-hda.com/hoppers/"
+    "originalUrl": "https://www.24-hdr.com/hoppers/"
   },
   {
     "titleTh": "In the Grey (2026) เหลี่ยมจารชน คนเหนือเทา",
@@ -40517,7 +40517,7 @@ window.movies = [
     ],
     "id": "24hdx-39188",
     "postId": "39188",
-    "originalUrl": "https://www.24-hda.com/in-the-grey/"
+    "originalUrl": "https://www.24-hdr.com/in-the-grey/"
   },
   {
     "titleTh": "Spider Noir (2026) สไปเดอร์ นัวร์ ไอ้แมงมุมพันธุ์นรก",
@@ -40552,7 +40552,7 @@ window.movies = [
     ],
     "id": "24hdx-39404",
     "postId": "39404",
-    "originalUrl": "https://www.24-hda.com/spider-noir/",
+    "originalUrl": "https://www.24-hdr.com/spider-noir/",
     "episodeUrls": {
       "1": "https://main.24playerhd.com/index_th.php?id=d0a969a322717d91af9ba870&b=8276",
       "2": "https://main.24playerhd.com/index_th.php?id=ba5e28287d9fe3ee339dc056&b=6502",
@@ -40568,8 +40568,8 @@ window.movies = [
     "titleTh": "Ladies First (2026) ตื่นมาอีกที โลกนี้ผู้หญิงใหญ่",
     "titleEn": "Ladies First (2026) ตื่นมาอีกที โลกนี้ผู้หญิงใหญ่",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/05/Ladies-First-2026-%E0%B8%95%E0%B8%B7%E0%B9%88%E0%B8%99%E0%B8%A1%E0%B8%B2%E0%B8%AD%E0%B8%B5%E0%B8%81%E0%B8%97%E0%B8%B5-%E0%B9%82%E0%B8%A5%E0%B8%81%E0%B8%99%E0%B8%B5%E0%B9%89%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%AB%E0%B8%8D%E0%B8%B4%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%8D%E0%B9%88.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/05/Ladies-First-2026-%E0%B8%95%E0%B8%B7%E0%B9%88%E0%B8%99%E0%B8%A1%E0%B8%B2%E0%B8%AD%E0%B8%B5%E0%B8%81%E0%B8%97%E0%B8%B5-%E0%B9%82%E0%B8%A5%E0%B8%81%E0%B8%99%E0%B8%B5%E0%B9%89%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%AB%E0%B8%8D%E0%B8%B4%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%8D%E0%B9%88.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/05/Ladies-First-2026-%E0%B8%95%E0%B8%B7%E0%B9%88%E0%B8%99%E0%B8%A1%E0%B8%B2%E0%B8%AD%E0%B8%B5%E0%B8%81%E0%B8%97%E0%B8%B5-%E0%B9%82%E0%B8%A5%E0%B8%81%E0%B8%99%E0%B8%B5%E0%B9%89%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%AB%E0%B8%8D%E0%B8%B4%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%8D%E0%B9%88.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/05/Ladies-First-2026-%E0%B8%95%E0%B8%B7%E0%B9%88%E0%B8%99%E0%B8%A1%E0%B8%B2%E0%B8%AD%E0%B8%B5%E0%B8%81%E0%B8%97%E0%B8%B5-%E0%B9%82%E0%B8%A5%E0%B8%81%E0%B8%99%E0%B8%B5%E0%B9%89%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B8%AB%E0%B8%8D%E0%B8%B4%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%8D%E0%B9%88.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=2f4909cfa7a3bd4758168a73&b=6867",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Ladies First (2026) ตื่นมาอีกที โลกนี้ผู้หญิงใหญ่ (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -40590,7 +40590,7 @@ window.movies = [
     ],
     "id": "24hdx-39274",
     "postId": "39274",
-    "originalUrl": "https://www.24-hda.com/ladies-first/"
+    "originalUrl": "https://www.24-hdr.com/ladies-first/"
   },
   {
     "titleTh": "The Boys 5 ก๊วนหนุ่มซ่าล่าซูเปอร์ฮีโร่ (2026)",
@@ -40641,8 +40641,8 @@ window.movies = [
     "titleTh": "Wuthering Heights (2026) วัทเตอริ่ง ไฮต์ส",
     "titleEn": "Wuthering Heights (2026) วัทเตอริ่ง ไฮต์ส",
     "year": 2026,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/05/Wuthering-Heights-2026-%E0%B8%A7%E0%B8%B1%E0%B8%97%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B8%B4%E0%B9%88%E0%B8%87-%E0%B9%84%E0%B8%AE%E0%B8%95%E0%B9%8C%E0%B8%AA.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/05/Wuthering-Heights-2026-%E0%B8%A7%E0%B8%B1%E0%B8%97%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B8%B4%E0%B9%88%E0%B8%87-%E0%B9%84%E0%B8%AE%E0%B8%95%E0%B9%8C%E0%B8%AA.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/05/Wuthering-Heights-2026-%E0%B8%A7%E0%B8%B1%E0%B8%97%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B8%B4%E0%B9%88%E0%B8%87-%E0%B9%84%E0%B8%AE%E0%B8%95%E0%B9%8C%E0%B8%AA.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/05/Wuthering-Heights-2026-%E0%B8%A7%E0%B8%B1%E0%B8%97%E0%B9%80%E0%B8%95%E0%B8%AD%E0%B8%A3%E0%B8%B4%E0%B9%88%E0%B8%87-%E0%B9%84%E0%B8%AE%E0%B8%95%E0%B9%8C%E0%B8%AA.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=865455fe1ba5148a53938918&b=1354",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ ฟรี Wuthering Heights (2026) วัทเตอริ่ง ไฮต์ส (2026) พากย์ไทย เต็มเรื่อง HD",
@@ -40663,7 +40663,7 @@ window.movies = [
     ],
     "id": "24hdx-39225",
     "postId": "39225",
-    "originalUrl": "https://www.24-hda.com/wuthering-heights/"
+    "originalUrl": "https://www.24-hdr.com/wuthering-heights/"
   },
   {
     "titleTh": "สจ๊วตล่มแผนกู้จักรวาล Stuart Fails to Save the Universe (2026)",
@@ -42769,8 +42769,8 @@ window.movies = [
     "titleTh": "The Dragon Trace Palace of Exquisite Wild Flowers (2023) พระราชวังรอยมังกรแห่งดอกไม้ป่า",
     "titleEn": "The Dragon Trace Palace of Exquisite Wild Flowers (2023) พระราชวังรอยมังกรแห่งดอกไม้ป่า",
     "year": 2023,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2023/07/The-Dragon-Trace-Palace-of-Exquisite-Wild-Flowers-2023-%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A7%E0%B8%B1%E0%B8%87%E0%B8%A3%E0%B8%AD%E0%B8%A2%E0%B8%A1%E0%B8%B1%E0%B8%87%E0%B8%81%E0%B8%A3%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%94%E0%B8%AD%E0%B8%81%E0%B9%84%E0%B8%A1%E0%B9%89%E0%B8%9B%E0%B9%88%E0%B8%B2.jpg",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2023/07/The-Dragon-Trace-Palace-of-Exquisite-Wild-Flowers-2023-%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A7%E0%B8%B1%E0%B8%87%E0%B8%A3%E0%B8%AD%E0%B8%A2%E0%B8%A1%E0%B8%B1%E0%B8%87%E0%B8%81%E0%B8%A3%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%94%E0%B8%AD%E0%B8%81%E0%B9%84%E0%B8%A1%E0%B9%89%E0%B8%9B%E0%B9%88%E0%B8%B2.jpg",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2023/07/The-Dragon-Trace-Palace-of-Exquisite-Wild-Flowers-2023-%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A7%E0%B8%B1%E0%B8%87%E0%B8%A3%E0%B8%AD%E0%B8%A2%E0%B8%A1%E0%B8%B1%E0%B8%87%E0%B8%81%E0%B8%A3%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%94%E0%B8%AD%E0%B8%81%E0%B9%84%E0%B8%A1%E0%B9%89%E0%B8%9B%E0%B9%88%E0%B8%B2.jpg",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2023/07/The-Dragon-Trace-Palace-of-Exquisite-Wild-Flowers-2023-%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A7%E0%B8%B1%E0%B8%87%E0%B8%A3%E0%B8%AD%E0%B8%A2%E0%B8%A1%E0%B8%B1%E0%B8%87%E0%B8%81%E0%B8%A3%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%94%E0%B8%AD%E0%B8%81%E0%B9%84%E0%B8%A1%E0%B9%89%E0%B8%9B%E0%B9%88%E0%B8%B2.jpg",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=46cd031f97887dedc69b1e9a&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ The Dragon Trace Palace of Exquisite Wild Flowers (2023) พระราชวังรอยมังกรแห่งดอกไม้ป่า พากย์ไทย ยอดนิยม เต็มเรื่อง HD",
@@ -42791,7 +42791,7 @@ window.movies = [
     },
     "id": "24hdx-25184",
     "postId": "25184",
-    "originalUrl": "https://www.24-hda.com/the-dragon-trace-palace-of-exquisite-wild-flowers/",
+    "originalUrl": "https://www.24-hdr.com/the-dragon-trace-palace-of-exquisite-wild-flowers/",
     "languages": [
       "Thai (พากย์ไทย)"
     ]
@@ -42800,8 +42800,8 @@ window.movies = [
     "titleTh": "Avatar Fire and Ash (2025) อวตาร อัคนีและธุลีดิน",
     "titleEn": "Avatar Fire and Ash (2025) อวตาร อัคนีและธุลีดิน",
     "year": 2025,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2025/12/Avatar-Fire-and-Ash-2025-%E0%B8%AD%E0%B8%A7%E0%B8%95%E0%B8%B2%E0%B8%A3-%E0%B8%AD%E0%B8%B1%E0%B8%84%E0%B8%99%E0%B8%B5%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%98%E0%B8%B8%E0%B8%A5%E0%B8%B5%E0%B8%94%E0%B8%B4%E0%B8%99.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2025/12/Avatar-Fire-and-Ash-2025-%E0%B8%AD%E0%B8%A7%E0%B8%95%E0%B8%B2%E0%B8%A3-%E0%B8%AD%E0%B8%B1%E0%B8%84%E0%B8%99%E0%B8%B5%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%98%E0%B8%B8%E0%B8%A5%E0%B8%B5%E0%B8%94%E0%B8%B4%E0%B8%99.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2025/12/Avatar-Fire-and-Ash-2025-%E0%B8%AD%E0%B8%A7%E0%B8%95%E0%B8%B2%E0%B8%A3-%E0%B8%AD%E0%B8%B1%E0%B8%84%E0%B8%99%E0%B8%B5%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%98%E0%B8%B8%E0%B8%A5%E0%B8%B5%E0%B8%94%E0%B8%B4%E0%B8%99.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2025/12/Avatar-Fire-and-Ash-2025-%E0%B8%AD%E0%B8%A7%E0%B8%95%E0%B8%B2%E0%B8%A3-%E0%B8%AD%E0%B8%B1%E0%B8%84%E0%B8%99%E0%B8%B5%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%98%E0%B8%B8%E0%B8%A5%E0%B8%B5%E0%B8%94%E0%B8%B4%E0%B8%99.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=5e7b8487a8df19cf3465a40c&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ Avatar Fire and Ash (2025) อวตาร อัคนีและธุลีดิน พากย์ไทย ยอดนิยม เต็มเรื่อง HD",
@@ -42823,7 +42823,7 @@ window.movies = [
     },
     "id": "24hdx-37435",
     "postId": "37435",
-    "originalUrl": "https://www.24-hda.com/avatar-fire-and-ash/",
+    "originalUrl": "https://www.24-hdr.com/avatar-fire-and-ash/",
     "languages": [
       "Thai (พากย์ไทย)"
     ]
@@ -42832,8 +42832,8 @@ window.movies = [
     "titleTh": "Ip Man The Awakening (2021) ยิปมัน เจ้ากังฟูสู้ยิบตา ปรมาจารย์ตื่นแล้ว",
     "titleEn": "Ip Man The Awakening (2021) ยิปมัน เจ้ากังฟูสู้ยิบตา ปรมาจารย์ตื่นแล้ว",
     "year": 2021,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2022/12/Ip-Man-The-Awakening-2021.jpg",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2022/12/Ip-Man-The-Awakening-2021.jpg",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2022/12/Ip-Man-The-Awakening-2021.jpg",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2022/12/Ip-Man-The-Awakening-2021.jpg",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=29dbfd5da5b7c622acc3d50a&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ Ip Man The Awakening (2021) ยิปมัน เจ้ากังฟูสู้ยิบตา ปรมาจารย์ตื่นแล้ว พากย์ไทย ยอดนิยม เต็มเรื่อง HD",
@@ -42854,7 +42854,7 @@ window.movies = [
     },
     "id": "24hdx-18707",
     "postId": "18707",
-    "originalUrl": "https://www.24-hda.com/ip-man-the-awakening/",
+    "originalUrl": "https://www.24-hdr.com/ip-man-the-awakening/",
     "languages": [
       "Thai (พากย์ไทย)"
     ]
@@ -42863,8 +42863,8 @@ window.movies = [
     "titleTh": "Our House (2025) ข้างบ้าน",
     "titleEn": "Our House (2025) ข้างบ้าน",
     "year": 2025,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/05/Our-House-2025-%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/05/Our-House-2025-%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/05/Our-House-2025-%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/05/Our-House-2025-%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=e6243ae2f1ae31212e7ec4a7&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ Our House (2025) ข้างบ้าน พากย์ไทย ยอดนิยม เต็มเรื่อง HD",
@@ -42885,7 +42885,7 @@ window.movies = [
     },
     "id": "24hdx-38871",
     "postId": "38871",
-    "originalUrl": "https://www.24-hda.com/our-house/",
+    "originalUrl": "https://www.24-hdr.com/our-house/",
     "languages": [
       "Thai (พากย์ไทย)"
     ]
@@ -42894,8 +42894,8 @@ window.movies = [
     "titleTh": "The Shadow’s Edge (2025) แผนระห่ำ ใหญ่ฟัดเดือด",
     "titleEn": "The Shadow’s Edge (2025) แผนระห่ำ ใหญ่ฟัดเดือด",
     "year": 2025,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2025/09/The-Shadows-Edge-2025-%E0%B9%81%E0%B8%9C%E0%B8%99%E0%B8%A3%E0%B8%B0%E0%B8%AB%E0%B9%88%E0%B8%B3-%E0%B9%83%E0%B8%AB%E0%B8%8D%E0%B9%88%E0%B8%9F%E0%B8%B1%E0%B8%94%E0%B9%80%E0%B8%94%E0%B8%B7%E0%B8%AD%E0%B8%94.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2025/09/The-Shadows-Edge-2025-%E0%B9%81%E0%B8%9C%E0%B8%99%E0%B8%A3%E0%B8%B0%E0%B8%AB%E0%B9%88%E0%B8%B3-%E0%B9%83%E0%B8%AB%E0%B8%8D%E0%B9%88%E0%B8%9F%E0%B8%B1%E0%B8%94%E0%B9%80%E0%B8%94%E0%B8%B7%E0%B8%AD%E0%B8%94.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2025/09/The-Shadows-Edge-2025-%E0%B9%81%E0%B8%9C%E0%B8%99%E0%B8%A3%E0%B8%B0%E0%B8%AB%E0%B9%88%E0%B8%B3-%E0%B9%83%E0%B8%AB%E0%B8%8D%E0%B9%88%E0%B8%9F%E0%B8%B1%E0%B8%94%E0%B9%80%E0%B8%94%E0%B8%B7%E0%B8%AD%E0%B8%94.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2025/09/The-Shadows-Edge-2025-%E0%B9%81%E0%B8%9C%E0%B8%99%E0%B8%A3%E0%B8%B0%E0%B8%AB%E0%B9%88%E0%B8%B3-%E0%B9%83%E0%B8%AB%E0%B8%8D%E0%B9%88%E0%B8%9F%E0%B8%B1%E0%B8%94%E0%B9%80%E0%B8%94%E0%B8%B7%E0%B8%AD%E0%B8%94.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=48cb5a08850619a63a36547f&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ The Shadow’s Edge (2025) แผนระห่ำ ใหญ่ฟัดเดือด พากย์ไทย ยอดนิยม เต็มเรื่อง HD",
@@ -42916,7 +42916,7 @@ window.movies = [
     },
     "id": "24hdx-36554",
     "postId": "36554",
-    "originalUrl": "https://www.24-hda.com/the-shadows-edge/",
+    "originalUrl": "https://www.24-hdr.com/the-shadows-edge/",
     "languages": [
       "Thai (พากย์ไทย)"
     ]
@@ -42925,8 +42925,8 @@ window.movies = [
     "titleTh": "Harry Potter 1 And The Sorcerer’s Stone (2001) แฮร์รี่ พอตเตอร์ 1 กับศิลาอาถรรพ์",
     "titleEn": "Harry Potter 1 And The Sorcerer’s Stone (2001) แฮร์รี่ พอตเตอร์ 1 กับศิลาอาถรรพ์",
     "year": 2001,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2022/08/Harry-Potter-1-And-The-Sorcerers-Stone-2001.jpg",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2022/08/Harry-Potter-1-And-The-Sorcerers-Stone-2001.jpg",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2022/08/Harry-Potter-1-And-The-Sorcerers-Stone-2001.jpg",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2022/08/Harry-Potter-1-And-The-Sorcerers-Stone-2001.jpg",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=bac166e525fde62698416bee&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ Harry Potter 1 And The Sorcerer’s Stone (2001) แฮร์รี่ พอตเตอร์ 1 กับศิลาอาถรรพ์ พากย์ไทย ยอดนิยม เต็มเรื่อง HD",
@@ -42947,7 +42947,7 @@ window.movies = [
     },
     "id": "24hdx-14963",
     "postId": "14963",
-    "originalUrl": "https://www.24-hda.com/harry-potter/",
+    "originalUrl": "https://www.24-hdr.com/harry-potter/",
     "languages": [
       "Thai (พากย์ไทย)"
     ]
@@ -42956,8 +42956,8 @@ window.movies = [
     "titleTh": "Pirates of the Caribbean (2003) คืนชีพกองทัพโจรสลัดสยองโลก",
     "titleEn": "Pirates of the Caribbean (2003) คืนชีพกองทัพโจรสลัดสยองโลก",
     "year": 2003,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2023/06/Pirates-of-the-Caribbean-2003-%E0%B8%84%E0%B8%B7%E0%B8%99%E0%B8%8A%E0%B8%B5%E0%B8%9E%E0%B8%81%E0%B8%AD%E0%B8%87%E0%B8%97%E0%B8%B1%E0%B8%9E%E0%B9%82%E0%B8%88%E0%B8%A3%E0%B8%AA%E0%B8%A5%E0%B8%B1%E0%B8%94%E0%B8%AA%E0%B8%A2%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%A5%E0%B8%81.jpg",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2023/06/Pirates-of-the-Caribbean-2003-%E0%B8%84%E0%B8%B7%E0%B8%99%E0%B8%8A%E0%B8%B5%E0%B8%9E%E0%B8%81%E0%B8%AD%E0%B8%87%E0%B8%97%E0%B8%B1%E0%B8%9E%E0%B9%82%E0%B8%88%E0%B8%A3%E0%B8%AA%E0%B8%A5%E0%B8%B1%E0%B8%94%E0%B8%AA%E0%B8%A2%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%A5%E0%B8%81.jpg",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2023/06/Pirates-of-the-Caribbean-2003-%E0%B8%84%E0%B8%B7%E0%B8%99%E0%B8%8A%E0%B8%B5%E0%B8%9E%E0%B8%81%E0%B8%AD%E0%B8%87%E0%B8%97%E0%B8%B1%E0%B8%9E%E0%B9%82%E0%B8%88%E0%B8%A3%E0%B8%AA%E0%B8%A5%E0%B8%B1%E0%B8%94%E0%B8%AA%E0%B8%A2%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%A5%E0%B8%81.jpg",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2023/06/Pirates-of-the-Caribbean-2003-%E0%B8%84%E0%B8%B7%E0%B8%99%E0%B8%8A%E0%B8%B5%E0%B8%9E%E0%B8%81%E0%B8%AD%E0%B8%87%E0%B8%97%E0%B8%B1%E0%B8%9E%E0%B9%82%E0%B8%88%E0%B8%A3%E0%B8%AA%E0%B8%A5%E0%B8%B1%E0%B8%94%E0%B8%AA%E0%B8%A2%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%A5%E0%B8%81.jpg",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=85efc4b7094f99caa94be2d2&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ Pirates of the Caribbean (2003) คืนชีพกองทัพโจรสลัดสยองโลก พากย์ไทย ยอดนิยม เต็มเรื่อง HD",
@@ -42978,7 +42978,7 @@ window.movies = [
     },
     "id": "24hdx-24360",
     "postId": "24360",
-    "originalUrl": "https://www.24-hda.com/pirates-of-the-caribbeans/",
+    "originalUrl": "https://www.24-hdr.com/pirates-of-the-caribbeans/",
     "languages": [
       "Thai (พากย์ไทย)"
     ]
@@ -42987,8 +42987,8 @@ window.movies = [
     "titleTh": "Oppenheimer (2023) ออพเพนไฮเมอร์",
     "titleEn": "Oppenheimer (2023) ออพเพนไฮเมอร์",
     "year": 2023,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2023/07/Oppenheimer-2023-%E0%B8%AD%E0%B8%AD%E0%B8%9E%E0%B9%80%E0%B8%9E%E0%B8%99%E0%B9%84%E0%B8%AE%E0%B9%80%E0%B8%A1%E0%B8%AD%E0%B8%A3%E0%B9%8C.jpg",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2023/07/Oppenheimer-2023-%E0%B8%AD%E0%B8%AD%E0%B8%9E%E0%B9%80%E0%B8%9E%E0%B8%99%E0%B9%84%E0%B8%AE%E0%B9%80%E0%B8%A1%E0%B8%AD%E0%B8%A3%E0%B9%8C.jpg",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2023/07/Oppenheimer-2023-%E0%B8%AD%E0%B8%AD%E0%B8%9E%E0%B9%80%E0%B8%9E%E0%B8%99%E0%B9%84%E0%B8%AE%E0%B9%80%E0%B8%A1%E0%B8%AD%E0%B8%A3%E0%B9%8C.jpg",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2023/07/Oppenheimer-2023-%E0%B8%AD%E0%B8%AD%E0%B8%9E%E0%B9%80%E0%B8%9E%E0%B8%99%E0%B9%84%E0%B8%AE%E0%B9%80%E0%B8%A1%E0%B8%AD%E0%B8%A3%E0%B9%8C.jpg",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=c90098057ea1b5ec99e2c7a0&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ Oppenheimer (2023) ออพเพนไฮเมอร์ พากย์ไทย ยอดนิยม เต็มเรื่อง HD",
@@ -43009,7 +43009,7 @@ window.movies = [
     },
     "id": "24hdx-25034",
     "postId": "25034",
-    "originalUrl": "https://www.24-hda.com/oppenheimer/",
+    "originalUrl": "https://www.24-hdr.com/oppenheimer/",
     "languages": [
       "Thai (พากย์ไทย)"
     ]
@@ -43018,8 +43018,8 @@ window.movies = [
     "titleTh": "Deadpool 2 (2018) เดดพูล 2",
     "titleEn": "Deadpool 2 (2018) เดดพูล 2",
     "year": 2018,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2024/02/Deadpool-2-2018-%E0%B9%80%E0%B8%94%E0%B8%94%E0%B8%9E%E0%B8%B9%E0%B8%A5-2.jpg",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2024/02/Deadpool-2-2018-%E0%B9%80%E0%B8%94%E0%B8%94%E0%B8%9E%E0%B8%B9%E0%B8%A5-2.jpg",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2024/02/Deadpool-2-2018-%E0%B9%80%E0%B8%94%E0%B8%94%E0%B8%9E%E0%B8%B9%E0%B8%A5-2.jpg",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2024/02/Deadpool-2-2018-%E0%B9%80%E0%B8%94%E0%B8%94%E0%B8%9E%E0%B8%B9%E0%B8%A5-2.jpg",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=9af3fa0d3b2aaedc72adbf68&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ Deadpool 2 (2018) เดดพูล 2 พากย์ไทย ยอดนิยม เต็มเรื่อง HD",
@@ -43040,7 +43040,7 @@ window.movies = [
     },
     "id": "24hdx-29676",
     "postId": "29676",
-    "originalUrl": "https://www.24-hda.com/deadpool-2/",
+    "originalUrl": "https://www.24-hdr.com/deadpool-2/",
     "languages": [
       "Thai (พากย์ไทย)"
     ]
@@ -43049,8 +43049,8 @@ window.movies = [
     "titleTh": "Top Gun 2 Maverick (2022) ท็อปกัน 2 มาเวอริค",
     "titleEn": "Top Gun 2 Maverick (2022) ท็อปกัน 2 มาเวอริค",
     "year": 2022,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2022/08/Top-Gun-2-Maverick-2022-%E0%B8%97%E0%B9%87%E0%B8%AD%E0%B8%9B%E0%B8%81%E0%B8%B1%E0%B8%99-2-%E0%B8%A1%E0%B8%B2%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B8%B4%E0%B8%84.jpg",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2022/08/Top-Gun-2-Maverick-2022-%E0%B8%97%E0%B9%87%E0%B8%AD%E0%B8%9B%E0%B8%81%E0%B8%B1%E0%B8%99-2-%E0%B8%A1%E0%B8%B2%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B8%B4%E0%B8%84.jpg",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2022/08/Top-Gun-2-Maverick-2022-%E0%B8%97%E0%B9%87%E0%B8%AD%E0%B8%9B%E0%B8%81%E0%B8%B1%E0%B8%99-2-%E0%B8%A1%E0%B8%B2%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B8%B4%E0%B8%84.jpg",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2022/08/Top-Gun-2-Maverick-2022-%E0%B8%97%E0%B9%87%E0%B8%AD%E0%B8%9B%E0%B8%81%E0%B8%B1%E0%B8%99-2-%E0%B8%A1%E0%B8%B2%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B8%B4%E0%B8%84.jpg",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=0218d707889248f1d6f6dec5&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ Top Gun 2 Maverick (2022) ท็อปกัน 2 มาเวอริค พากย์ไทย ยอดนิยม เต็มเรื่อง HD",
@@ -43072,7 +43072,7 @@ window.movies = [
     },
     "id": "24hdx-15111",
     "postId": "15111",
-    "originalUrl": "https://www.24-hda.com/top-gun-%e0%b8%a0%e0%b8%b2%e0%b8%84-2/",
+    "originalUrl": "https://www.24-hdr.com/top-gun-%e0%b8%a0%e0%b8%b2%e0%b8%84-2/",
     "languages": [
       "Thai (พากย์ไทย)"
     ]
@@ -43081,8 +43081,8 @@ window.movies = [
     "titleTh": "Speak No Evil (2022) พักร้อนซ่อนตาย",
     "titleEn": "Speak No Evil (2022) พักร้อนซ่อนตาย",
     "year": 2022,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2023/10/Speak-No-Evil-2022-%E0%B8%9E%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B9%89%E0%B8%AD%E0%B8%99%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%95%E0%B8%B2%E0%B8%A2.jpg",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2023/10/Speak-No-Evil-2022-%E0%B8%9E%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B9%89%E0%B8%AD%E0%B8%99%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%95%E0%B8%B2%E0%B8%A2.jpg",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2023/10/Speak-No-Evil-2022-%E0%B8%9E%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B9%89%E0%B8%AD%E0%B8%99%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%95%E0%B8%B2%E0%B8%A2.jpg",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2023/10/Speak-No-Evil-2022-%E0%B8%9E%E0%B8%B1%E0%B8%81%E0%B8%A3%E0%B9%89%E0%B8%AD%E0%B8%99%E0%B8%8B%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B8%95%E0%B8%B2%E0%B8%A2.jpg",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=e771ac50a7a0fc87ac309128&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ Speak No Evil (2022) พักร้อนซ่อนตาย พากย์ไทย ยอดนิยม เต็มเรื่อง HD",
@@ -43103,7 +43103,7 @@ window.movies = [
     },
     "id": "24hdx-27448",
     "postId": "27448",
-    "originalUrl": "https://www.24-hda.com/speak-no-evil/",
+    "originalUrl": "https://www.24-hdr.com/speak-no-evil/",
     "languages": [
       "Thai (พากย์ไทย)"
     ]
@@ -43112,8 +43112,8 @@ window.movies = [
     "titleTh": "Rampant (2018) นครนรกซอมบี้คลั่ง",
     "titleEn": "Rampant (2018) นครนรกซอมบี้คลั่ง",
     "year": 2018,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2022/11/Rampant-2018-%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%99%E0%B8%A3%E0%B8%81%E0%B8%8B%E0%B8%AD%E0%B8%A1%E0%B8%9A%E0%B8%B5%E0%B9%89%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B9%88%E0%B8%87.jpg",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2022/11/Rampant-2018-%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%99%E0%B8%A3%E0%B8%81%E0%B8%8B%E0%B8%AD%E0%B8%A1%E0%B8%9A%E0%B8%B5%E0%B9%89%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B9%88%E0%B8%87.jpg",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2022/11/Rampant-2018-%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%99%E0%B8%A3%E0%B8%81%E0%B8%8B%E0%B8%AD%E0%B8%A1%E0%B8%9A%E0%B8%B5%E0%B9%89%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B9%88%E0%B8%87.jpg",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2022/11/Rampant-2018-%E0%B8%99%E0%B8%84%E0%B8%A3%E0%B8%99%E0%B8%A3%E0%B8%81%E0%B8%8B%E0%B8%AD%E0%B8%A1%E0%B8%9A%E0%B8%B5%E0%B9%89%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B9%88%E0%B8%87.jpg",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=52fc6e2a1248b725fb751996&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ Rampant (2018) นครนรกซอมบี้คลั่ง พากย์ไทย ยอดนิยม เต็มเรื่อง HD",
@@ -43134,7 +43134,7 @@ window.movies = [
     },
     "id": "24hdx-17790",
     "postId": "17790",
-    "originalUrl": "https://www.24-hda.com/rampant/",
+    "originalUrl": "https://www.24-hdr.com/rampant/",
     "languages": [
       "Thai (พากย์ไทย)"
     ]
@@ -43143,8 +43143,8 @@ window.movies = [
     "titleTh": "Police Story Lockdown (2013) วิ่งสู้ฟัด 6",
     "titleEn": "Police Story Lockdown (2013) วิ่งสู้ฟัด 6",
     "year": 2013,
-    "poster": "https://www.24-hda.com/wp-content/uploads/2026/05/Police-Story-Lockdown-2013-%E0%B8%A7%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B8%AA%E0%B8%B9%E0%B9%89%E0%B8%9F%E0%B8%B1%E0%B8%94-6.png",
-    "backdrop": "https://www.24-hda.com/wp-content/uploads/2026/05/Police-Story-Lockdown-2013-%E0%B8%A7%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B8%AA%E0%B8%B9%E0%B9%89%E0%B8%9F%E0%B8%B1%E0%B8%94-6.png",
+    "poster": "https://www.24-hdr.com/wp-content/uploads/2026/05/Police-Story-Lockdown-2013-%E0%B8%A7%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B8%AA%E0%B8%B9%E0%B9%89%E0%B8%9F%E0%B8%B1%E0%B8%94-6.png",
+    "backdrop": "https://www.24-hdr.com/wp-content/uploads/2026/05/Police-Story-Lockdown-2013-%E0%B8%A7%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B8%AA%E0%B8%B9%E0%B9%89%E0%B8%9F%E0%B8%B1%E0%B8%94-6.png",
     "videoUrl": "https://main.24playerhd.com/index_th.php?id=acff9c0dc48590dbbceeda9d&typew=W",
     "sourceType": "embed",
     "description": "ดูหนังออนไลน์ Police Story Lockdown (2013) วิ่งสู้ฟัด 6 พากย์ไทย ยอดนิยม เต็มเรื่อง HD",
@@ -43165,7 +43165,7 @@ window.movies = [
     },
     "id": "24hdx-39035",
     "postId": "39035",
-    "originalUrl": "https://www.24-hda.com/police-story-lockdown/",
+    "originalUrl": "https://www.24-hdr.com/police-story-lockdown/",
     "languages": [
       "Thai (พากย์ไทย)"
     ]
