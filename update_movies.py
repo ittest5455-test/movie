@@ -1763,7 +1763,7 @@ def notify_line_oa(added_new, updated_eps, total_movies, new_titles=None, update
     if not token or not admin_id:
         return False
         
-    now_str = datetime.datetime.now().strftime("%d/%m/%Y %H:%M น.")
+    now_str = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=7))).strftime("%d/%m/%Y %H:%M น.")
     
     lines = [
         "🎬 [MovieStream] อัปเดตหนังและซีรีส์ใหม่เรียบร้อยแล้ว!",
