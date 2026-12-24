@@ -992,6 +992,8 @@ body {
   display: inline-flex;
   align-items: center;
   gap: 5px;
+  width: auto !important;
+  flex: 0 0 auto !important;
   padding: 6px 13px;
   border-radius: 999px;
   font-size: 0.8rem;
