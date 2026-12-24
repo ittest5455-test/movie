@@ -1024,6 +1024,32 @@ body {
   color: var(--sd-text);
 }
 
+/* ปุ่มแชร์บนการ์ดหนังหน้าแรก (ข้างปุ่มหัวใจ) */
+.movie-share-btn {
+  position: absolute;
+  bottom: 8px;
+  right: 42px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: rgba(10, 10, 20, 0.78);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  color: #f8fafc;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 4;
+  cursor: pointer;
+  transition: transform 0.15s, background 0.15s, border-color 0.15s;
+}
+
+.movie-share-btn:hover {
+  background: var(--sd-accent);
+  border-color: var(--sd-accent);
+  transform: scale(1.08);
+}
+
 .card-hover-play-btn {
   background: var(--sd-grad) !important;
   box-shadow: 0 8px 24px rgba(139, 92, 246, 0.55) !important;

@@ -888,6 +888,10 @@ function initMovieStreamApp() {
 
           </button>
 
+          <button class="movie-share-btn" data-id="${movie.id}" aria-label="แชร์เรื่องนี้" title="แชร์ให้เพื่อน">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg>
+          </button>
+
           <div class="movie-card-hover-overlay">
 
             <div class="card-hover-play-btn" aria-hidden="true">
@@ -1899,6 +1903,39 @@ function initMovieStreamApp() {
       };
 
     }
+
+    document.addEventListener("click", async (e) => {
+      const shareBtn = e.target.closest(".movie-share-btn");
+      if (!shareBtn) return;
+      e.stopPropagation();
+      e.preventDefault();
+      const mid = shareBtn.getAttribute("data-id");
+      const m = movieList.find(x => String(x.id) === String(mid));
+      if (!m) return;
+      const shareOrigin = (window.location.origin.includes("localhost") || window.location.origin.includes("127.0.0.1") || window.location.protocol === "file:")
+        ? "https://free-moviesnew.pages.dev"
+        : window.location.origin;
+      const shareUrl = `${shareOrigin}/#play-${m.id}`;
+      const shareTitle = m.titleTh || m.titleEn || "MovieStream";
+      const shareText = `🎬 ดูเรื่อง ${shareTitle} ฟรี HD พากย์ไทย ที่ MovieStream`;
+
+      if (navigator.share) {
+        try {
+          await navigator.share({ title: shareTitle, text: shareText, url: shareUrl });
+          return;
+        } catch (err) {
+          if (err && err.name === "AbortError") return;
+        }
+      }
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          await navigator.clipboard.writeText(shareUrl);
+        }
+        showToast("📋 คัดลอกลิงก์เรื่องนี้แล้ว! ส่งให้เพื่อนได้เลย", "success");
+      } catch (err) {
+        showToast("⚠️ ไม่สามารถคัดลอกลิงก์ได้", "error");
+      }
+    });
 
     const modalReportBtn = document.getElementById("modalReportBtn");
     if (modalReportBtn) {
