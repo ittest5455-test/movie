@@ -1,6 +1,147 @@
 // ฐานข้อมูลภาพยนตร์รวม 24-HD และ GOSERIES4K ปี 2026 พากย์ไทย
 window.movies = [
   {
+    "titleTh": "Scarlet Heart Ullavee (2026) ปาฏิหาริย์ข้ามกาลเวลา",
+    "titleEn": "Scarlet Heart Ullavee (2026) ปาฏิหาริย์ข้ามกาลเวลา",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-111150.jpg",
+    "backdrop": "images/clean_posters/wow-111150.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/1d69ec3d5d06d5c0c2ac96d457b95301",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ Scarlet Heart Ullavee ปาฏิหาริย์ข้ามกาลเวลา นางเอกในตอนนี้นั้นพยายามที่จะเอาตัวรอดจากเมืองแห่งนี้ไปให้ได้แม้ว่าจะเป็นเรื่องที่ยากก็ตาม",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ละครไทย",
+      "ละครไทย ย้อนหลัง",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 14 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8",
+      "ตอนที่ 9",
+      "ตอนที่ 10",
+      "ตอนที่ 11",
+      "ตอนที่ 12",
+      "ตอนที่ 13",
+      "ตอนที่ 14"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/1d69ec3d5d06d5c0c2ac96d457b95301",
+      "2": "https://getplay-cdn.com/embed/5731f221891b5784559433788122b9d8",
+      "3": "https://getplay-cdn.com/embed/89bfe705f5d5500f94f9250195b5c257",
+      "4": "https://getplay-cdn.com/embed/2f514c8393f2fe814badfba86b3cd97d",
+      "5": "https://getplay-cdn.com/embed/36bb33513111449619bedaf323c2dfbf",
+      "6": "https://getplay-cdn.com/embed/20521c9d533e0f011908271fff6abc2e",
+      "7": "https://getplay-cdn.com/embed/85716a2026f05b084eea0e5ec4c51dfa",
+      "8": "https://getplay-cdn.com/embed/24762ccdb360048ae9f3f42e4a01c9d2",
+      "9": "https://getplay-cdn.com/embed/b5a7b8545ebd97e12059c74afbc4b97d",
+      "10": "https://getplay-cdn.com/embed/f54b8585206db0576d1f5efec84e41ce",
+      "11": "https://getplay-cdn.com/embed/668fc0f54277702faa5eadc2c1aaf572",
+      "12": "https://getplay-cdn.com/embed/d2bcf221392de3dda99a9d6d31e552d6",
+      "13": "https://getplay-cdn.com/embed/3247f0b462ed9e5c7e8a714ad696748a",
+      "14": "https://getplay-cdn.com/embed/e538b001c4f6dfef098bde46f1184a79"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-111150",
+    "postId": "111150",
+    "originalUrl": "https://wow-drama.com/scarlet-heart-ullavee-2026/"
+  },
+  {
+    "titleTh": "My Secret Boyfriends (2026) แฟนลับครับผม",
+    "titleEn": "My Secret Boyfriends (2026) แฟนลับครับผม",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-112068.jpg",
+    "backdrop": "images/clean_posters/wow-112068.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/cb1e2ed97489203768453b4abea28adf",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ไทย My Secret Boyfriends (2026) แฟนลับครับผม แดนเจอความวุ่นวายเป็นอย่างมากหลังจากที่เขานั้นต้องมามายุ่งเกี่ยวกับผู้ชายสามคนที่ชอบตน",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ละครไทย",
+      "ละครไทย ย้อนหลัง",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 7 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/cb1e2ed97489203768453b4abea28adf",
+      "2": "https://getplay-cdn.com/embed/6843cdbaad04e6049c1e18952139c7dc",
+      "3": "https://getplay-cdn.com/embed/3dbf8ec2836c8a03914d4312d8e20a13",
+      "4": "https://getplay-cdn.com/embed/3ebb3e390fab9550485df72384d2c977",
+      "5": "https://getplay-cdn.com/embed/af2c805e1c9c5dafd2468b3586f6c378",
+      "6": "https://getplay-cdn.com/embed/c24e956c7a39fa4b9d6abe2845105088",
+      "7": "https://getplay-cdn.com/embed/5b57c87bbdf4298054e78f9a0111f221"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-112068",
+    "postId": "112068",
+    "originalUrl": "https://wow-drama.com/my-secret-boyfriends-2026/"
+  },
+  {
+    "titleTh": "Hook Your Heart (2026) ศึกวันชิงใจ",
+    "titleEn": "Hook Your Heart (2026) ศึกวันชิงใจ",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-114180.jpg",
+    "backdrop": "images/clean_posters/wow-114180.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/ad928ef41161e59ae5847c3cecf71154",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ไทย Hook Your Heart (2026) ศึกวันชิงใจ นายเอกในตอนนี้นั้นพยายามอย่างมากในการเอาชีวิตรอดจากการเป็นพ่อเลี้ยงเดี่ยวได้และทำงานอย่างหนัก",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ละครไทย",
+      "ละครไทย ย้อนหลัง",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 3 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/ad928ef41161e59ae5847c3cecf71154",
+      "2": "https://getplay-cdn.com/embed/5d7f66259eeb9f8bcaf020e81b4bc84b",
+      "3": "https://getplay-cdn.com/embed/849e71e87a83b380669592aea7ec69ad"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-114180",
+    "postId": "114180",
+    "originalUrl": "https://wow-drama.com/hook-your-heart-2026/"
+  },
+  {
     "titleTh": "Motherland (2026) เก็บแผ่นดิน ( )",
     "titleEn": "Motherland (2026) เก็บแผ่นดิน EP.1-24 (เต็มเรื่อง)",
     "year": 2026,
@@ -769,63 +910,6 @@ window.movies = [
     "originalUrl": "https://wow-drama.com/loveless-heroine-2026/"
   },
   {
-    "titleTh": "Scarlet Heart Ullavee (2026) ปาฏิหาริย์ข้ามกาลเวลา",
-    "titleEn": "Scarlet Heart Ullavee (2026) ปาฏิหาริย์ข้ามกาลเวลา",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-111150.jpg",
-    "backdrop": "images/clean_posters/wow-111150.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/1d69ec3d5d06d5c0c2ac96d457b95301",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ Scarlet Heart Ullavee ปาฏิหาริย์ข้ามกาลเวลา นางเอกในตอนนี้นั้นพยายามที่จะเอาตัวรอดจากเมืองแห่งนี้ไปให้ได้แม้ว่าจะเป็นเรื่องที่ยากก็ตาม",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ละครไทย",
-      "ละครไทย ย้อนหลัง",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 13 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8",
-      "ตอนที่ 9",
-      "ตอนที่ 10",
-      "ตอนที่ 11",
-      "ตอนที่ 12",
-      "ตอนที่ 13"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/1d69ec3d5d06d5c0c2ac96d457b95301",
-      "2": "https://getplay-cdn.com/embed/5731f221891b5784559433788122b9d8",
-      "3": "https://getplay-cdn.com/embed/89bfe705f5d5500f94f9250195b5c257",
-      "4": "https://getplay-cdn.com/embed/2f514c8393f2fe814badfba86b3cd97d",
-      "5": "https://getplay-cdn.com/embed/36bb33513111449619bedaf323c2dfbf",
-      "6": "https://getplay-cdn.com/embed/20521c9d533e0f011908271fff6abc2e",
-      "7": "https://getplay-cdn.com/embed/85716a2026f05b084eea0e5ec4c51dfa",
-      "8": "https://getplay-cdn.com/embed/24762ccdb360048ae9f3f42e4a01c9d2",
-      "9": "https://getplay-cdn.com/embed/b5a7b8545ebd97e12059c74afbc4b97d",
-      "10": "https://getplay-cdn.com/embed/f54b8585206db0576d1f5efec84e41ce",
-      "11": "https://getplay-cdn.com/embed/668fc0f54277702faa5eadc2c1aaf572",
-      "12": "https://getplay-cdn.com/embed/d2bcf221392de3dda99a9d6d31e552d6",
-      "13": "https://getplay-cdn.com/embed/3247f0b462ed9e5c7e8a714ad696748a"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-111150",
-    "postId": "111150",
-    "originalUrl": "https://wow-drama.com/scarlet-heart-ullavee-2026/"
-  },
-  {
     "titleTh": "The Chemistry (2026) จ๊าบเจน",
     "titleEn": "The Chemistry (2026) จ๊าบเจน",
     "year": 2026,
@@ -1014,86 +1098,6 @@ window.movies = [
     "id": "wow-111835",
     "postId": "111835",
     "originalUrl": "https://wow-drama.com/the-outlaws-hidden-legends-2026/"
-  },
-  {
-    "titleTh": "My Secret Boyfriends (2026) แฟนลับครับผม",
-    "titleEn": "My Secret Boyfriends (2026) แฟนลับครับผม",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-112068.jpg",
-    "backdrop": "images/clean_posters/wow-112068.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/cb1e2ed97489203768453b4abea28adf",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ไทย My Secret Boyfriends (2026) แฟนลับครับผม แดนเจอความวุ่นวายเป็นอย่างมากหลังจากที่เขานั้นต้องมามายุ่งเกี่ยวกับผู้ชายสามคนที่ชอบตน",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ละครไทย",
-      "ละครไทย ย้อนหลัง",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 6 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/cb1e2ed97489203768453b4abea28adf",
-      "2": "https://getplay-cdn.com/embed/6843cdbaad04e6049c1e18952139c7dc",
-      "3": "https://getplay-cdn.com/embed/3dbf8ec2836c8a03914d4312d8e20a13",
-      "4": "https://getplay-cdn.com/embed/3ebb3e390fab9550485df72384d2c977",
-      "5": "https://getplay-cdn.com/embed/af2c805e1c9c5dafd2468b3586f6c378",
-      "6": "https://getplay-cdn.com/embed/c24e956c7a39fa4b9d6abe2845105088"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-112068",
-    "postId": "112068",
-    "originalUrl": "https://wow-drama.com/my-secret-boyfriends-2026/"
-  },
-  {
-    "titleTh": "Hook Your Heart (2026) ศึกวันชิงใจ",
-    "titleEn": "Hook Your Heart (2026) ศึกวันชิงใจ",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-114180.jpg",
-    "backdrop": "images/clean_posters/wow-114180.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/ad928ef41161e59ae5847c3cecf71154",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ไทย Hook Your Heart (2026) ศึกวันชิงใจ นายเอกในตอนนี้นั้นพยายามอย่างมากในการเอาชีวิตรอดจากการเป็นพ่อเลี้ยงเดี่ยวได้และทำงานอย่างหนัก",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ละครไทย",
-      "ละครไทย ย้อนหลัง",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 3 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/ad928ef41161e59ae5847c3cecf71154",
-      "2": "https://getplay-cdn.com/embed/5d7f66259eeb9f8bcaf020e81b4bc84b",
-      "3": "https://getplay-cdn.com/embed/849e71e87a83b380669592aea7ec69ad"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-114180",
-    "postId": "114180",
-    "originalUrl": "https://wow-drama.com/hook-your-heart-2026/"
   },
   {
     "titleTh": "LOVEx3 (2026) หลักสูตร (รัก) ภาคบังคับ",
@@ -1557,7 +1561,7 @@ window.movies = [
       "ซีรีส์จีน พากย์ไทย",
       "ซีรีส์ใหม่ 2026"
     ],
-    "duration": "ซีรีส์ 38 ตอนจบ",
+    "duration": "ซีรีส์ 39 ตอนจบ",
     "trailerUrl": "",
     "cast": [],
     "source": "WOW-DRAMA",
@@ -1599,7 +1603,8 @@ window.movies = [
       "ตอนที่ 35",
       "ตอนที่ 36",
       "ตอนที่ 37",
-      "ตอนที่ 38"
+      "ตอนที่ 38",
+      "ตอนที่ 39"
     ],
     "episodeUrls": {
       "1": "https://getplay-cdn.com/embed/f8662a17791cb203316ea1437df49df3",
@@ -1639,7 +1644,8 @@ window.movies = [
       "35": "https://getplay-cdn.com/embed/5719ab25272f4e66841c5e4efd35f672",
       "36": "https://getplay-cdn.com/embed/e73adf9761b7acdb3626d4172a36d975",
       "37": "https://getplay-cdn.com/embed/ac3bad5d880a0744e0b038d44ef8a8d9",
-      "38": "https://getplay-cdn.com/embed/5f36179def62fa5fef737913685714fc"
+      "38": "https://getplay-cdn.com/embed/5f36179def62fa5fef737913685714fc",
+      "39": "https://getplay-cdn.com/embed/c17f803ef704cd9ab2cfd183b6a27e67"
     },
     "languages": [
       "Thai (พากย์ไทย)"
@@ -1664,7 +1670,7 @@ window.movies = [
       "ซีรีส์จีน พากย์ไทย",
       "ซีรีส์ใหม่ 2026"
     ],
-    "duration": "ซีรีส์ 24 ตอนจบ",
+    "duration": "ซีรีส์ 25 ตอนจบ",
     "trailerUrl": "",
     "cast": [],
     "source": "WOW-DRAMA",
@@ -1692,7 +1698,8 @@ window.movies = [
       "ตอนที่ 21",
       "ตอนที่ 22",
       "ตอนที่ 23",
-      "ตอนที่ 24"
+      "ตอนที่ 24",
+      "ตอนที่ 25"
     ],
     "episodeUrls": {
       "1": "https://getplay-cdn.com/embed/be49950d603199fee022237e35c3fbae",
@@ -1718,7 +1725,8 @@ window.movies = [
       "21": "https://getplay-cdn.com/embed/75563116e556ae28dafc7c1e471229e9",
       "22": "https://getplay-cdn.com/embed/3929e3001e983acb1163f7c0a38607ab",
       "23": "https://getplay-cdn.com/embed/6d0f8aef0a565121b01d2cf154876522",
-      "24": "https://getplay-cdn.com/embed/d66176707222cf2875879896860111cd"
+      "24": "https://getplay-cdn.com/embed/d66176707222cf2875879896860111cd",
+      "25": "https://getplay-cdn.com/embed/8e9d78fe969d3880071ce46515c914d7"
     },
     "languages": [
       "Thai (พากย์ไทย)"
@@ -1743,7 +1751,7 @@ window.movies = [
       "ซีรีส์จีน พากย์ไทย",
       "ซีรีส์ใหม่ 2026"
     ],
-    "duration": "ซีรีส์ 5 ตอนจบ",
+    "duration": "ซีรีส์ 7 ตอนจบ",
     "trailerUrl": "",
     "cast": [],
     "source": "WOW-DRAMA",
@@ -1752,14 +1760,18 @@ window.movies = [
       "ตอนที่ 2",
       "ตอนที่ 3",
       "ตอนที่ 4",
-      "ตอนที่ 5"
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7"
     ],
     "episodeUrls": {
       "1": "https://getplay-cdn.com/embed/a73f53b730e1eb5deacbfa50f3ac7760",
       "2": "https://getplay-cdn.com/embed/5257d465502933d41e387c4b7b6d8fc6",
       "3": "https://getplay-cdn.com/embed/a4934a976f9eff0f58f0601750d55688",
       "4": "https://getplay-cdn.com/embed/df762e5580391172e4228c48b8959758",
-      "5": "https://getplay-cdn.com/embed/384eeb8c98ca70ad03f567a529adcc32"
+      "5": "https://getplay-cdn.com/embed/384eeb8c98ca70ad03f567a529adcc32",
+      "6": "https://getplay-cdn.com/embed/34bc5e8b76ac10def8f18f752d9d434f",
+      "7": "https://getplay-cdn.com/embed/b0c9090be3fc1dbac7a17004aeb26112"
     },
     "languages": [
       "Thai (พากย์ไทย)"
