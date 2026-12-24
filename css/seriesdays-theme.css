@@ -973,6 +973,55 @@ body {
   transform: translateY(-1px);
 }
 
+/* แถบปุ่มแชร์ LINE / Facebook / คัดลอกลิงก์ */
+.modal-share-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.modal-share-label {
+  font-size: 0.82rem;
+  color: var(--sd-muted);
+  margin-right: 2px;
+}
+
+.btn-share {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 13px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: transform 0.15s, filter 0.15s;
+}
+
+.btn-share:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.1);
+}
+
+.btn-share-line {
+  background: #06c755;
+  color: #fff;
+}
+
+.btn-share-fb {
+  background: #1877f2;
+  color: #fff;
+}
+
+.btn-share-copy {
+  background: var(--sd-bg-3);
+  border-color: var(--sd-line);
+  color: var(--sd-text);
+}
+
 .card-hover-play-btn {
   background: var(--sd-grad) !important;
   box-shadow: 0 8px 24px rgba(139, 92, 246, 0.55) !important;

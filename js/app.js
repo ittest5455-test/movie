@@ -1910,6 +1910,49 @@ function initMovieStreamApp() {
       };
     }
 
+    const shareOrigin = (window.location.origin.includes("localhost") || window.location.origin.includes("127.0.0.1") || window.location.protocol === "file:")
+      ? "https://free-moviesnew.pages.dev"
+      : window.location.origin;
+    const shareUrl = `${shareOrigin}/#play-${movie.id}`;
+    const shareText = `🎬 ดูเรื่อง ${movie.titleTh || movie.titleEn || ""} ฟรี HD พากย์ไทย ที่ MovieStream`;
+
+    const shareLineBtn = document.getElementById("modalShareLineBtn");
+    if (shareLineBtn) {
+      shareLineBtn.onclick = () => {
+        const lineUrl = `https://social-plugins.line.me/lineit/share?url=${encodeURIComponent(shareUrl)}&text=${encodeURIComponent(shareText)}`;
+        window.open(lineUrl, "_blank", "noopener,noreferrer");
+      };
+    }
+
+    const shareFbBtn = document.getElementById("modalShareFbBtn");
+    if (shareFbBtn) {
+      shareFbBtn.onclick = () => {
+        const fbUrl = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(shareUrl)}`;
+        window.open(fbUrl, "_blank", "noopener,noreferrer");
+      };
+    }
+
+    const copyLinkBtn = document.getElementById("modalCopyLinkBtn");
+    if (copyLinkBtn) {
+      copyLinkBtn.onclick = async () => {
+        try {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            await navigator.clipboard.writeText(shareUrl);
+          } else {
+            const ta = document.createElement("textarea");
+            ta.value = shareUrl;
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand("copy");
+            document.body.removeChild(ta);
+          }
+          showToast("📋 คัดลอกลิงก์เรื่องนี้แล้ว! ส่งให้เพื่อนได้เลย", "success");
+        } catch (err) {
+          showToast("⚠️ ไม่สามารถคัดลอกอัตโนมัติได้", "error");
+        }
+      };
+    }
+
     
 
     if (detailsModal) {
