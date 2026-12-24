@@ -1024,17 +1024,17 @@ body {
   color: var(--sd-text);
 }
 
-/* ปุ่มแชร์บนการ์ดหนังหน้าแรก (ข้างปุ่มหัวใจ) */
+/* ปุ่มแชร์บนการ์ดหนังหน้าแรก (มุมขวาใต้ป้ายดาว กดง่ายไม่ชนปุ่มหัวใจ/จำนวนตอน) */
 .movie-share-btn {
   position: absolute;
-  bottom: 8px;
-  right: 42px;
-  width: 30px;
-  height: 30px;
+  top: 38px;
+  right: 8px;
+  width: 32px;
+  height: 32px;
   border-radius: 50%;
-  background: rgba(10, 10, 20, 0.78);
+  background: rgba(10, 10, 20, 0.82);
   backdrop-filter: blur(6px);
-  border: 1px solid rgba(255, 255, 255, 0.22);
+  border: 1px solid rgba(255, 255, 255, 0.25);
   color: #f8fafc;
   display: inline-flex;
   align-items: center;
@@ -1234,6 +1234,15 @@ body {
   }
   .movie-card-title {
     font-size: 0.84rem !important;
+  }
+  .modal-share-row {
+    width: 100%;
+    justify-content: flex-start;
+    gap: 8px;
+  }
+  .btn-share {
+    padding: 8px 14px;
+    font-size: 0.84rem;
   }
 }
 
