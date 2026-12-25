@@ -1,0 +1,7 @@
+name = "moviestream-daily-cron"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[triggers]
+# รันทุกวันเวลา 06:30 น. (เวลาไทย UTC+7 = 23:30 UTC)
+crons = ["30 23 * * *"]
