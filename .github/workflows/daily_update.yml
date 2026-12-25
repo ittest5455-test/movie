@@ -2,8 +2,8 @@ name: Daily Movie Auto-Update
 
 on:
   schedule:
-    # รันทุกวันเวลา 06:30 น. (เวลาประเทศไทย UTC+7 = 23:30 UTC)
-    - cron: '30 23 * * *'
+    # รันทุกวันเวลา 09:30 น. (เวลาประเทศไทย UTC+7 = 02:30 UTC)
+    - cron: '30 2 * * *'
   workflow_dispatch:
 
 permissions:
