@@ -1,6 +1,129 @@
 // ฐานข้อมูลภาพยนตร์รวม 24-HD และ GOSERIES4K ปี 2026 พากย์ไทย
 window.movies = [
   {
+    "titleTh": "The Grim Lover (2026) รักลืมตาย",
+    "titleEn": "The Grim Lover (2026) รักลืมตาย ตอนที่ 1-13",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-113653.jpg",
+    "backdrop": "images/clean_posters/wow-113653.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/cb0ceb7eeb99654ba3ac2f19493ec91e",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ไทย The Grim Lover (2026) รักลืมตาย นายเอกชีวิตต้องพลิกผันอย่างสิ้นเชิงเมื่อพระเอกที่เป็นคนรักประสบอุบัติเหตุเสียชีวิตก่อนถึงวันแต่ง",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ละครไทย",
+      "ละครไทย ย้อนหลัง",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 5 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/cb0ceb7eeb99654ba3ac2f19493ec91e",
+      "2": "https://getplay-cdn.com/embed/75a2075f75d8b34f02b9e3d188deb184",
+      "3": "https://getplay-cdn.com/embed/b7451aee46ee4e4f64f8d0e6ca1e3de4",
+      "4": "https://getplay-cdn.com/embed/06899496542f856873320b0308634519",
+      "5": "https://getplay-cdn.com/embed/55b9f0d39f379cd816586493f4e3db40"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-113653",
+    "postId": "113653",
+    "originalUrl": "https://wow-drama.com/the-grim-lover-2026/"
+  },
+  {
+    "titleTh": "Oxytoxin (2026) จุนใจไอดาว ( )",
+    "titleEn": "Oxytoxin (2026) จุนใจไอดาว ตอนที่ 1-10 (เต็มเรื่อง)",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-111926.jpg",
+    "backdrop": "images/clean_posters/wow-111926.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/7604f1ba21f20acfe8275d2cf542cf51",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ไทย Oxytoxin (2026) จุนใจไอดาว นางเอกในตอนนี้นั้นกำลังพยายามดึงผู้หญิงคนหนึ่งเข้ามาอยู่ในกลุ่มตัวเองเพราะมีใบหน้าถูกสเป็กต้องติดตามชม",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ละครไทย",
+      "ละครไทย ย้อนหลัง",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 8 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/7604f1ba21f20acfe8275d2cf542cf51",
+      "2": "https://getplay-cdn.com/embed/d6f17a0746e743b9fab9af84dd2b8dec",
+      "3": "https://getplay-cdn.com/embed/3c998b0240b38aa07fa2e39b1a566b35",
+      "4": "https://getplay-cdn.com/embed/b690ab96f3b0751f9e8b97b8012436f3",
+      "5": "https://getplay-cdn.com/embed/a5b163f234385838b6ff9fc0c7ae0dc0",
+      "6": "https://getplay-cdn.com/embed/5ccda8f9a2edf0ca216260518d34d8cf",
+      "7": "https://getplay-cdn.com/embed/5034ece3271563afc2eed6f15bdc8e19",
+      "8": "https://getplay-cdn.com/embed/3c7119787642ac64c4dab54de1c4bd5d"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-111926",
+    "postId": "111926",
+    "originalUrl": "https://wow-drama.com/oxytoxin-2026/"
+  },
+  {
+    "titleTh": "I Will Always Save You (2026) โปรดอยู่ในความคุ้มครองของป้องปืน",
+    "titleEn": "I Will Always Save You (2026) โปรดอยู่ในความคุ้มครองของป้องปืน",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-115032.jpg",
+    "backdrop": "images/clean_posters/wow-115032.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/80028e1b3d4314a92dc019a4d37a659e",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ไทย I Will Always Save You (2026) โปรดอยู่ในความคุ้มครองของป้องปืน ชีวิตของนายเอกไม่เคยสงบสุขอีกเลยหลังจากที่เขากลายมาเป็นพยานคนสำ",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ละครไทย",
+      "ละครไทย ย้อนหลัง",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 2 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/80028e1b3d4314a92dc019a4d37a659e",
+      "2": "https://getplay-cdn.com/embed/4d9619fc9f595be51d02b4b92407e677"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-115032",
+    "postId": "115032",
+    "originalUrl": "https://wow-drama.com/i-will-always-save-you-2026/"
+  },
+  {
     "titleTh": "Under Her Rules ใต้เงาจันทรา (2026)",
     "titleEn": "Under Her Rules ใต้เงาจันทรา (2026)",
     "year": 2026,
@@ -745,39 +868,6 @@ window.movies = [
     "originalUrl": "https://wow-drama.com/gunshot-2026/"
   },
   {
-    "titleTh": "I Will Always Save You (2026) โปรดอยู่ในความคุ้มครองของป้องปืน",
-    "titleEn": "I Will Always Save You (2026) โปรดอยู่ในความคุ้มครองของป้องปืน",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-115032.jpg",
-    "backdrop": "images/clean_posters/wow-115032.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/80028e1b3d4314a92dc019a4d37a659e",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ไทย I Will Always Save You (2026) โปรดอยู่ในความคุ้มครองของป้องปืน ชีวิตของนายเอกไม่เคยสงบสุขอีกเลยหลังจากที่เขากลายมาเป็นพยานคนสำ",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ละครไทย",
-      "ละครไทย ย้อนหลัง",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/80028e1b3d4314a92dc019a4d37a659e"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-115032",
-    "postId": "115032",
-    "originalUrl": "https://wow-drama.com/i-will-always-save-you-2026/"
-  },
-  {
     "titleTh": "Kiss Me, Remember? (2026) จำเลยจุ๊บ",
     "titleEn": "Kiss Me, Remember? (2026) จำเลยจุ๊บ",
     "year": 2026,
@@ -854,90 +944,6 @@ window.movies = [
     "id": "wow-111916",
     "postId": "111916",
     "originalUrl": "https://wow-drama.com/love-bound-2026/"
-  },
-  {
-    "titleTh": "Oxytoxin (2026) จุนใจไอดาว ( )",
-    "titleEn": "Oxytoxin (2026) จุนใจไอดาว ตอนที่ 1-10 (เต็มเรื่อง)",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-111926.jpg",
-    "backdrop": "images/clean_posters/wow-111926.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/7604f1ba21f20acfe8275d2cf542cf51",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ไทย Oxytoxin (2026) จุนใจไอดาว นางเอกในตอนนี้นั้นกำลังพยายามดึงผู้หญิงคนหนึ่งเข้ามาอยู่ในกลุ่มตัวเองเพราะมีใบหน้าถูกสเป็กต้องติดตามชม",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ละครไทย",
-      "ละครไทย ย้อนหลัง",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 7 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/7604f1ba21f20acfe8275d2cf542cf51",
-      "2": "https://getplay-cdn.com/embed/d6f17a0746e743b9fab9af84dd2b8dec",
-      "3": "https://getplay-cdn.com/embed/3c998b0240b38aa07fa2e39b1a566b35",
-      "4": "https://getplay-cdn.com/embed/b690ab96f3b0751f9e8b97b8012436f3",
-      "5": "https://getplay-cdn.com/embed/a5b163f234385838b6ff9fc0c7ae0dc0",
-      "6": "https://getplay-cdn.com/embed/5ccda8f9a2edf0ca216260518d34d8cf",
-      "7": "https://getplay-cdn.com/embed/5034ece3271563afc2eed6f15bdc8e19"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-111926",
-    "postId": "111926",
-    "originalUrl": "https://wow-drama.com/oxytoxin-2026/"
-  },
-  {
-    "titleTh": "The Grim Lover (2026) รักลืมตาย",
-    "titleEn": "The Grim Lover (2026) รักลืมตาย ตอนที่ 1-13",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-113653.jpg",
-    "backdrop": "images/clean_posters/wow-113653.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/cb0ceb7eeb99654ba3ac2f19493ec91e",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ไทย The Grim Lover (2026) รักลืมตาย นายเอกชีวิตต้องพลิกผันอย่างสิ้นเชิงเมื่อพระเอกที่เป็นคนรักประสบอุบัติเหตุเสียชีวิตก่อนถึงวันแต่ง",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ละครไทย",
-      "ละครไทย ย้อนหลัง",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 4 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/cb0ceb7eeb99654ba3ac2f19493ec91e",
-      "2": "https://getplay-cdn.com/embed/75a2075f75d8b34f02b9e3d188deb184",
-      "3": "https://getplay-cdn.com/embed/b7451aee46ee4e4f64f8d0e6ca1e3de4",
-      "4": "https://getplay-cdn.com/embed/06899496542f856873320b0308634519"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-113653",
-    "postId": "113653",
-    "originalUrl": "https://wow-drama.com/the-grim-lover-2026/"
   },
   {
     "titleTh": "เลิฟรัก ฮักข้าวซอย Love @ Fifty First Bite (2026)",
@@ -1572,6 +1578,49 @@ window.movies = [
     "originalUrl": "https://wow-drama.com/beneath-the-lies-2026/"
   },
   {
+    "titleTh": "Purple Dahlia (2026) ไฟรักใต้เงาลวง",
+    "titleEn": "Purple Dahlia (2026) ไฟรักใต้เงาลวง",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-115208.jpg",
+    "backdrop": "images/clean_posters/wow-115208.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/88111fc9beb9ae9fcff6d2d31382af53",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ Purple Dahlia (2026) ไฟรักใต้เงาลวงพากย์ไทยนางเอกในตอนนี้นั้นต้องลุกขึ้นยืนเพื่อปกป้องตัวเองแต่ก็ต้องเลือกที่จะสู้กับคนใน",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ซีรีส์จีน",
+      "ซีรีส์จีน พากย์ไทย",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 6 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/88111fc9beb9ae9fcff6d2d31382af53",
+      "2": "https://getplay-cdn.com/embed/102b4153def287ece70cdd5a48f45002",
+      "3": "https://getplay-cdn.com/embed/83715bb4e5117fd17b2fc19f1e53b4b5",
+      "4": "https://getplay-cdn.com/embed/43535c2ab905e67830ff639278408af6",
+      "5": "https://getplay-cdn.com/embed/67eb55c0b5f982620f62bb552f50e065",
+      "6": "https://getplay-cdn.com/embed/7369d731cc763a27ebdcccb8380e2263"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-115208",
+    "postId": "115208",
+    "originalUrl": "https://wow-drama.com/purple-dahlia-2026/"
+  },
+  {
     "titleTh": "The Forgotten Concubine's Revenge แค้นเลือดล้างบัลลังก์",
     "titleEn": "The Forgotten Concubine's Revenge แค้นเลือดล้างบัลลังก์",
     "year": 2026,
@@ -1755,47 +1804,6 @@ window.movies = [
     "id": "wow-113267",
     "postId": "113267",
     "originalUrl": "https://wow-drama.com/daughter-of-a-concubine-2026/"
-  },
-  {
-    "titleTh": "Purple Dahlia (2026) ไฟรักใต้เงาลวง",
-    "titleEn": "Purple Dahlia (2026) ไฟรักใต้เงาลวง",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-115208.jpg",
-    "backdrop": "images/clean_posters/wow-115208.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/88111fc9beb9ae9fcff6d2d31382af53",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ Purple Dahlia (2026) ไฟรักใต้เงาลวงพากย์ไทยนางเอกในตอนนี้นั้นต้องลุกขึ้นยืนเพื่อปกป้องตัวเองแต่ก็ต้องเลือกที่จะสู้กับคนใน",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ซีรีส์จีน",
-      "ซีรีส์จีน พากย์ไทย",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 5 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/88111fc9beb9ae9fcff6d2d31382af53",
-      "2": "https://getplay-cdn.com/embed/102b4153def287ece70cdd5a48f45002",
-      "3": "https://getplay-cdn.com/embed/83715bb4e5117fd17b2fc19f1e53b4b5",
-      "4": "https://getplay-cdn.com/embed/43535c2ab905e67830ff639278408af6",
-      "5": "https://getplay-cdn.com/embed/67eb55c0b5f982620f62bb552f50e065"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-115208",
-    "postId": "115208",
-    "originalUrl": "https://wow-drama.com/purple-dahlia-2026/"
   },
   {
     "titleTh": "You Are My Fateful Love เธอคือรักแท้ที่รอคอย",
