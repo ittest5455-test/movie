@@ -1504,17 +1504,29 @@ def push_to_github():
     try:
         check_git = subprocess.run(["git", "status"], cwd=BASE_DIR, capture_output=True, text=True)
         if check_git.returncode == 0:
-            # เพิ่มเฉพาะไฟล์ข้อมูลภาพยนตร์, sitemap และภาพโปสเตอร์คลีน เพื่อไม่ให้อัปเดตไฟล์อื่นปะปน
-            git_targets = ["js/movies.js", "sitemap.xml"]
+            # อัปเดตเวอร์ชันแคชของ js/movies.js ใน index.html อัตโนมัติ
+            index_path = os.path.join(BASE_DIR, "index.html")
+            if os.path.exists(index_path):
+                ver_tag = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=7))).strftime("%Y%m%d_%H%M")
+                with open(index_path, "r", encoding="utf-8") as f:
+                    idx_html = f.read()
+                new_idx_html = re.sub(r'js/movies\.js\?v=[0-9_]+', f'js/movies.js?v={ver_tag}', idx_html)
+                if new_idx_html != idx_html:
+                    with open(index_path, "w", encoding="utf-8") as f:
+                        f.write(new_idx_html)
+
+            # เพิ่มเฉพาะไฟล์ข้อมูลภาพยนตร์, sitemap, index.html และภาพโปสเตอร์คลีน เพื่อไม่ให้อัปเดตไฟล์อื่นปะปน
+            git_targets = ["js/movies.js", "sitemap.xml", "index.html"]
             if os.path.exists(os.path.join(BASE_DIR, "images", "clean_posters")):
                 git_targets.append("images/clean_posters")
             subprocess.run(["git", "add"] + git_targets, cwd=BASE_DIR, check=True)
             status = subprocess.run(["git", "status", "--porcelain"] + git_targets, cwd=BASE_DIR, capture_output=True, text=True).stdout
             
             if status.strip():
-                now_str = datetime.datetime.now().strftime("%Y-%m-%d %H:%M")
+                now_str = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=7))).strftime("%Y-%m-%d %H:%M")
                 commit_msg = f"Auto update movies database & sitemap [{now_str}]"
                 subprocess.run(["git", "commit", "-m", commit_msg], cwd=BASE_DIR, check=True)
+                subprocess.run(["git", "pull", "--rebase", "--autostash", "origin", repo_branch], cwd=BASE_DIR, capture_output=True, text=True)
                 push_res = subprocess.run(["git", "push", "origin", repo_branch], cwd=BASE_DIR, capture_output=True, text=True)
                 if push_res.returncode == 0:
                     print("✅ [Git] อัปโหลดข้อมูลภาพยนตร์ขึ้น GitHub สำเร็จเรียบร้อย!")
