@@ -1393,8 +1393,12 @@ function initMovieStreamApp() {
           list = [...list].sort((a, b) => (parseInt(b.year) || 0) - (parseInt(a.year) || 0));
         }
 
+        const baseTitle = (window._rawGridTitle || gridTitle.textContent).replace(/\s*\(\d+\s*เรื่อง\)\s*$/, "").trim();
+        const typeSuffix = typeMode === "movie" ? " • หนังโรง" : (typeMode === "series" ? " • ซีรีส์" : "");
+        const displayTitle = `${baseTitle}${typeSuffix} (${list.length} เรื่อง)`;
+
         window._isApplyingGridSubFilter = true;
-        renderGridView(window._rawGridTitle || gridTitle.textContent, list);
+        showGridView(displayTitle, list);
         window._isApplyingGridSubFilter = false;
       };
 
