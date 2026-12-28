@@ -9,7 +9,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/cb0ceb7eeb99654ba3ac2f19493ec91e",
     "sourceType": "embed",
     "description": "ซีรี่ส์ไทย The Grim Lover (2026) รักลืมตาย นายเอกชีวิตต้องพลิกผันอย่างสิ้นเชิงเมื่อพระเอกที่เป็นคนรักประสบอุบัติเหตุเสียชีวิตก่อนถึงวันแต่ง",
-    "rating": 8.7,
+    "rating": 7.8,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -50,7 +50,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/7604f1ba21f20acfe8275d2cf542cf51",
     "sourceType": "embed",
     "description": "ซีรี่ส์ไทย Oxytoxin (2026) จุนใจไอดาว นางเอกในตอนนี้นั้นกำลังพยายามดึงผู้หญิงคนหนึ่งเข้ามาอยู่ในกลุ่มตัวเองเพราะมีใบหน้าถูกสเป็กต้องติดตามชม",
-    "rating": 8.7,
+    "rating": 7.9,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -97,7 +97,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/80028e1b3d4314a92dc019a4d37a659e",
     "sourceType": "embed",
     "description": "ซีรี่ส์ไทย I Will Always Save You (2026) โปรดอยู่ในความคุ้มครองของป้องปืน ชีวิตของนายเอกไม่เคยสงบสุขอีกเลยหลังจากที่เขากลายมาเป็นพยานคนสำ",
-    "rating": 8.7,
+    "rating": 9.1,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -132,7 +132,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/4dfcf5c26eb7de420842d6b7cd6e6872",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Under Her Rules ใต้เงาจันทรา (2026) นางเอกในตอนนี้นั้นเพิ่งได้งานมาใหม่แต่ดันมาเจอกับบุคคลที่คาดไม่ถึงซึ่งเคยพบเจอกันเมื่อสองปีก่อน",
-    "rating": 8.7,
+    "rating": 7.2,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -179,7 +179,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/c9f6f48897638df3da1f14755fa39371",
     "sourceType": "embed",
     "description": "ซีรี่ส์ไทย The Hidden Shadows (2026) แรงเงา นางเอกในตอนนี้นั้นตัดสินใจสวมบทบาทมาเป็นน้องสาวฝาแฝดของตัวเองเพื่อทวงคืนความยุติธรรมให้ได้",
-    "rating": 8.7,
+    "rating": 5.9,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -246,7 +246,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/6a7b9500679f86789d0dea3176393e2f",
     "sourceType": "embed",
     "description": "ซีรี่ส์ไทย อีกาสมาคม The Crow Club (2026) บาร์ลับที่เป็นแหล่งรวมตัวของกลุ่ม อีกา คนแปลกนอกคอกที่รับจ้างจัดการปัญหาทุกรูปแบบทำให้พวกเขา",
-    "rating": 8.7,
+    "rating": 7.6,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -307,7 +307,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/1f70e743d1717fca67f3213313b573b9",
     "sourceType": "embed",
     "description": "ซีรี่ส์ไทย Lovers Gangsters (2026) หงเสนคลุกฝุ่น พระเอกในตอนนี้นั้นกำลังรู้สึกสับสนในชีวิตหลังจากที่ได้มีโอกาสมาเจอกับน้องชายของศัตรู",
-    "rating": 8.7,
+    "rating": 7.4,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -356,7 +356,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/f315129b814a94461af86c8b470e9b1c",
     "sourceType": "embed",
     "description": "ซีรี่ส์ไทย Love Me to Hurt Me (2026) รัก = ร้าย นางเอกในตอนนี้นั้นได้มีโอกาสกลับมาเจอรักเก่าอีกครั้งจึงพยามที่จะแก้แค้นเขาให้ได้ต้องติดตาม",
-    "rating": 8.7,
+    "rating": 8.4,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -403,7 +403,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/e1685f43b5634a046347676bbd477088",
     "sourceType": "embed",
     "description": "ซีรี่ส์ไทย The Chemistry (2026) จ๊าบเจน พระเอกตกหลุมรักนางเอกตั้งแต่เราเห็นด้วยความที่มีนิสัยที่แตกต่างกันแต่ก็ดันเจอเรื่องเข้าต้องติดตามชม",
-    "rating": 8.7,
+    "rating": 8.2,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -452,7 +452,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/2386b3da1b6eb4725d84e23bfbf91f14",
     "sourceType": "embed",
     "description": "ซีรี่ส์ไทย Loveless Heroine (2026) วันทองไร้ใจ นางเอกที่จู่ๆก็ต้องมาใช้ชีวิตอยู่ในร่างของวันทองตัวละครจากวรรณคดีชื่อดังที่มีจุดจบอันน่าเศร้า",
-    "rating": 8.7,
+    "rating": 7.9,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -499,7 +499,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/dda144a412c6be305616b41d79e47c1b",
     "sourceType": "embed",
     "description": "ซีรี่ส์ไทย Lust The Series (2026) ลุ่มหลง สังคมที่เงินและอำนาจสามารถซื้อได้ทุกอย่างนายเอกต้องกลายเป็นคนที่ถูกพ่อแท้ๆขายให้กับพระเอกนักธุรกิจ",
-    "rating": 8.7,
+    "rating": 7.8,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -534,7 +534,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/1d69ec3d5d06d5c0c2ac96d457b95301",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Scarlet Heart Ullavee ปาฏิหาริย์ข้ามกาลเวลา นางเอกในตอนนี้นั้นพยายามที่จะเอาตัวรอดจากเมืองแห่งนี้ไปให้ได้แม้ว่าจะเป็นเรื่องที่ยากก็ตาม",
-    "rating": 8.7,
+    "rating": 6.1,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -595,7 +595,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/ca64539b8fe48abadf2e10262aef9db7",
     "sourceType": "embed",
     "description": "ละครไทย Motherland (2026) เก็บแผ่นดิน พระเอกในตอนนี้นั้นสูญเสียคนที่ตัวเองรักไปถึงสองคนทำให้เขานั้นปิดใจและเสียใจเป็นอย่างมากต้องติดตามชม",
-    "rating": 8.7,
+    "rating": 8.0,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -674,7 +674,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/0345e8b76e251fbdae68a4f01922cba4",
     "sourceType": "embed",
     "description": "ละครไทย The Soulmate Rings (2026) แหวนรักข้ามเวลา พระเอกในตอนนี้นั้นได้ยันเวลากลับไปในช่วงสมัยสงครามโลกครั้งที่สองเช่นเดียวกันกับนางเอก",
-    "rating": 8.7,
+    "rating": 8.2,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -753,7 +753,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/cb1e2ed97489203768453b4abea28adf",
     "sourceType": "embed",
     "description": "ซีรี่ส์ไทย My Secret Boyfriends (2026) แฟนลับครับผม แดนเจอความวุ่นวายเป็นอย่างมากหลังจากที่เขานั้นต้องมามายุ่งเกี่ยวกับผู้ชายสามคนที่ชอบตน",
-    "rating": 8.7,
+    "rating": 6.2,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -798,7 +798,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/ad928ef41161e59ae5847c3cecf71154",
     "sourceType": "embed",
     "description": "ซีรี่ส์ไทย Hook Your Heart (2026) ศึกวันชิงใจ นายเอกในตอนนี้นั้นพยายามอย่างมากในการเอาชีวิตรอดจากการเป็นพ่อเลี้ยงเดี่ยวได้และทำงานอย่างหนัก",
-    "rating": 8.7,
+    "rating": 7.0,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -835,7 +835,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/fdba24384f2079db0dfe63ad9f6a70e2",
     "sourceType": "embed",
     "description": "ซีรี่ส์ไทย Gunshot (2026) ผมหลงรักฆาตกร พระเอกตำรวจหนุ่มที่ต้องเข้ามาเกี่ยวข้องนายเอกผู้มีเบื้องหลังบางอย่างที่ไม่อาจเปิดเผยได้ความใกล้ชิด",
-    "rating": 8.7,
+    "rating": 8.2,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -876,7 +876,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/6e7102b0aae2f9ed658da183b183e577",
     "sourceType": "embed",
     "description": "ซีรี่ส์ไทย Kiss Me, Remember? (2026) จำเลยจุ๊บ ในตอนนี้นั้นความสัมพันธ์ของทั้งคู่ค่อนข้างที่จะกำกวมเพราะนายเอกนั้นช่วยเหลือเขาเอาไว้จากการ",
-    "rating": 8.7,
+    "rating": 7.8,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -909,7 +909,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/a0f9f3108181015f1cf8918bdd322701",
     "sourceType": "embed",
     "description": "ซีรี่ส์ไทย Love Bound (2026) รักนี้ตีตรา นางเอกในตอนนี้นั้นกำลังรู้สึกสับสนกับตัวเองเป็นอย่างมากหลังจากที่สูญเสียคนรักแถมยังโดนหักหลังอีกด้วย",
-    "rating": 8.7,
+    "rating": 7.8,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -954,7 +954,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/f5134355b0f3c7029ceb0c02f0d1e96f",
     "sourceType": "embed",
     "description": "ซีรี่ส์ไทย เลิฟรัก ฮักข้าวซอย Love @ Fifty First Bite (2026) พระเอกหนุ่มเมืองกรุงที่ต้องเดินทางกลับมารับผิดชอบรีสอร์ตของครอบครัวซึ่งกำลัง",
-    "rating": 8.7,
+    "rating": null,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -997,7 +997,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/635b3e839e15b3cbb0f82ca8bacc82cd",
     "sourceType": "embed",
     "description": "ซีรี่ส์ไทย Love on Hire (2026) รับจ้างเลิกรัก นางเอกในตอนนี้นั้นพยายามอย่างมากในการจับตาดูผู้หญิงคนหนึ่งที่พังงานแต่งของตัวเองต้องติดตามชม",
-    "rating": 8.7,
+    "rating": 7.7,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -1048,7 +1048,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/69bb385393caf736f9c8607f99d08d46",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Built in Love ก่อร่างสร้างเลิฟ เมื่อหญิงสาวที่ไม่ถูกชะตากันต้องมาทำงานร่วมกันพวกเขาจะเจอกับอุปสรรคอย่างไรในการ ทำโปรเจกต์ร่วมกัน",
-    "rating": 8.7,
+    "rating": 7.8,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -1097,7 +1097,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/1f737056c648ec3f644665f6560919b4",
     "sourceType": "embed",
     "description": "ซีรี่ส์ สี่เสือแดนสยาม: ผ่าหัวใจโจร The Outlaws: Hidden Legends พระเอกกำลังตกอยู่ในสถานการณ์ที่ลำบากเพราะโดนตัดสินประหารชีวิตจากการถูกใส่ร้าย",
-    "rating": 8.7,
+    "rating": 5.6,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -1140,7 +1140,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/f6ea4a0929f0e77acd3303009c7a0217",
     "sourceType": "embed",
     "description": "ซีรี่ส์ไทย LOVEx3 (2026) หลักสูตร (รัก) ภาคบังคับ พระเอกในตอนนี้นั้นไม่กล้าที่จะสารภาพรักนางเอกซึ่งเป็นเพื่อนสนิทตัวเองที่แอบชอบมานาน",
-    "rating": 8.7,
+    "rating": 7.1,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -1201,7 +1201,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/64f0d3d03b47c58b612401ad40687d68",
     "sourceType": "embed",
     "description": "ซีรี่ส์ไทย Good Boy Series (2026) จิรภัทรจะเป็นเด็กดี นายเอกย้อนเวลากลับมาช่วงอายุ 17 อีกครั้งและต้องการที่จะแก้ไขชีวิตตัวเองให้ดีขึ้น",
-    "rating": 8.7,
+    "rating": null,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -1252,7 +1252,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/f703234890f7c58249957eb0fc520bae",
     "sourceType": "embed",
     "description": "ซีรี่ส์ไทย Fool in Love (2026) คนโง่รักเข(ล)า พระเอกในตอนนี้นั้นเข้าหานายเอกด้วยความไม่จริงใจเมื่อความลับถูกเปิดเผยจะทำอย่างไรต้องติดตามชม",
-    "rating": 8.7,
+    "rating": 9.1,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -1323,7 +1323,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/9d1c37ffda3e911cb17738fdfd606e5f",
     "sourceType": "embed",
     "description": "ซีรี่ส์ไทย The Rules (2026) กฎหลังเที่ยงคืน นางเอกในตอนนี้นั้นพยายามทำทุกอย่างเพื่อออกตามหาพี่ชายตัวเองที่ตอนนี้นั้นหายตัวไปอย่างไร้ร่องรอย",
-    "rating": 8.7,
+    "rating": 6.8,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -1370,7 +1370,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/21e7f60f58af48e4d634633be89cf7e5",
     "sourceType": "embed",
     "description": "ซีรี่ส์ไทย Empress of Flames (2026) เพลิงพระนาง การต่อสู้เพื่ออำนาจและการทวงคืนบัลลังก์แห่งเมืองทิพย์หลังราชวงศ์ทิพยวงศ์ที่เคยถูกโค่นล้มเมื่อ",
-    "rating": 8.7,
+    "rating": 5.6,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -1413,7 +1413,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/388e320f657f4855fe6fa863b5062d23",
     "sourceType": "embed",
     "description": "ซีรี่ส์ไทย หอตัวดี The D Dorm (2026) พระเอกตัดสินใจประกาศขาย หอตัวดี แต่กลับต้องเจอกับเงื่อนไขสุดประหลาดเพราะก่อนจะขายหอได้เขาต้องช่วยอากง",
-    "rating": 8.7,
+    "rating": 7.6,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -1468,7 +1468,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/abfd63d6bcf554c1e63b69975b39da4f",
     "sourceType": "embed",
     "description": "ซีรี่ส์ไทย Police in Love ที่รักสารวัตรเธียร์ พระเอกในตอนนี้นั้นจำเป็นที่จะต้องแต่งงานแก้เคล็ดเพราะตัวเองกำลังประสบกับปัญหาบางอย่างนั่นเอง",
-    "rating": 8.7,
+    "rating": 7.5,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -1523,7 +1523,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/ea259a2a043316a4be437fbb11fbed23",
     "sourceType": "embed",
     "description": "ซีรี่ส์ไทย ตะวันลวง Beneath the Lies (2026) นางเอกเข้ามาในสองพี่น้องนั้นทุกอย่างเริ่มเปลี่ยนแปลงไปจากเดิมที่เคยเป็นจะเป็นอย่างไรต้องติดตามชม",
-    "rating": 8.7,
+    "rating": 6.6,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -1586,7 +1586,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/a73f53b730e1eb5deacbfa50f3ac7760",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Phoenix Rising from the Faint Moon (2026) ปริศนารักทะลุมิติ นางเอกในตอนนี้นั้นต้องพยายามปรับตัวเป็นอย่างมากหลังจากที่ได้มา",
-    "rating": 8.7,
+    "rating": null,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์จีน",
@@ -1647,7 +1647,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/f66247cdc69caec902161b72e24ce23e",
     "sourceType": "embed",
     "description": "ซีรี่ส์จีน Daughter of a Concubine (2026) เล่ห์รักลูกอนุ นางเอกหญิงสาวผู้เป็นบุตรอนุภรรยาแกล้งทำเป็นตาบอดมานานถึงแปดปีเพื่อปกปิดตัว",
-    "rating": 8.7,
+    "rating": 6.2,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์จีน",
@@ -1692,7 +1692,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/88111fc9beb9ae9fcff6d2d31382af53",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Purple Dahlia (2026) ไฟรักใต้เงาลวงพากย์ไทยนางเอกในตอนนี้นั้นต้องลุกขึ้นยืนเพื่อปกป้องตัวเองแต่ก็ต้องเลือกที่จะสู้กับคนใน",
-    "rating": 8.7,
+    "rating": null,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์จีน",
@@ -1735,7 +1735,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/be49950d603199fee022237e35c3fbae",
     "sourceType": "embed",
     "description": "ซีรี่ส์ The Forgotten Concubine&#039;s Revenge (2026) แค้นเลือดล้างบัลลังก์ นางเอกนางกำนัลที่ต้องเผชิญกับความสูญเสียครั้งใหญ่หลังลูกสาวผู้",
-    "rating": 8.7,
+    "rating": null,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์จีน",
@@ -1822,7 +1822,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/12ffd0e53009fa20ae4c108196f43f35",
     "sourceType": "embed",
     "description": "ซีรี่ส์ You Are My Fateful Love เธอคือรักแท้ที่รอคอย พระเอกตอนนี้ได้เข้ามาในชีวิตของนางเอกช่วงเวลาที่นางเอกนั้นเจอกับความลำบากพอดี",
-    "rating": 8.7,
+    "rating": 7.4,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์จีน",
@@ -1913,7 +1913,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/f8662a17791cb203316ea1437df49df3",
     "sourceType": "embed",
     "description": "ซีรี่ส์จีน The Melody of Love (2026) ลำนำหัวใจใต้จันทรา โลกที่มนุษย์และวิญญาณแห่งดนตรีมีความเกี่ยวข้องกันนางเอกจึงตัดสินใจสละพลัง",
-    "rating": 8.7,
+    "rating": 7.4,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์จีน",
@@ -2024,7 +2024,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/b839117cb21899a373423c8bafbde6d4",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Yunchu&#039;s Vengeance (2026) เมฆาบัญชารักพากย์ไทยนางเอกในตอนนี้นั้นตัดสินใจที่จะเดินเส้นใหม่ในการแก้แค้นอดีตสามีของตัวเองและ",
-    "rating": 8.7,
+    "rating": 7.9,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์จีน",
@@ -2103,7 +2103,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/80b7059f8a42d1c6bc42c309dee2a318",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Not Yours (2026) เมื่อผมไม่ใช่ พากย์ไทย ในตอนนี้นั้นในเอกตัดสินใจมาอยู่ข้างกายพระเอกเพื่อชดใช้หนี้ที่แม่ตัวเองก่อขึ้นมาต้องติดตาม",
-    "rating": 8.7,
+    "rating": 6.5,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์จีน",
@@ -2140,7 +2140,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/702218cfd5e4bf176b62e6d1c78d2da0",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Vow of Autumn ฝากรักปลายฤดูใบไม้ร่วง นางเอกตัดสินใจที่จะเปิดใจอีกครั้งหลังได้มีโอกาสมารู้จักกับพระเอกในฐานะน้องชายเพื่อนสนิท",
-    "rating": 8.7,
+    "rating": 7.9,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์จีน",
@@ -2215,7 +2215,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/e94f2a39e66a22f336b92a101dd6bcea",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Her Willing Subject สยบรักใต้ชายกระโปรงพากย์ไทยนางเอกและพระเอกไม่สามารถอยู่ร่วมกันได้จนกระทั่งเกิดเหตุการณ์ไม่คาดฝันขึ้น",
-    "rating": 8.7,
+    "rating": null,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์จีน",
@@ -2294,7 +2294,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/9b925c7f2cb59f156eed86d142b71d7a",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Blossom in Darkness (2026) บุปผาในห้วงฝัน พระเอกในตอนนี้นั้นถูกผู้คนเข้าใจผิดว่าเป็นจอมมารที่ชั่วร้ายและถูกปิดผนึกเอาไว้ต้องติดตาม",
-    "rating": 8.7,
+    "rating": 8.1,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์จีน",
@@ -2385,7 +2385,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/84894ee2f8ab882cd76bbde1d75f2c1f",
     "sourceType": "embed",
     "description": "ซีรี่ส์จีน River of No Return (2026) สองนครสิบห้าวันพากย์ไทยพระเอกในตอนนี้นั้นกำลังเดินทางเพื่อไปยังเมืองหลวงเพราะได้ทราบข่าวร้าย",
-    "rating": 8.7,
+    "rating": 6.4,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์จีน",
@@ -2468,7 +2468,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/41d897ba7b16aca242552577c58b1264",
     "sourceType": "embed",
     "description": "ซีรี่ส์จีน My Loong (2026) คำสาปรักมังกร ชะตาชีวิตของนางเอกเปลี่ยนไปหลังถูกส่งไปสังเวยที่หุบเหวมังกรและบังเอิญปลดผนึกพระเอกเจ้ามังกร",
-    "rating": 8.7,
+    "rating": 7.7,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์จีน",
@@ -2547,7 +2547,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/5a53912efe2ce00179e10a65a1be204f",
     "sourceType": "embed",
     "description": "ซีรี่ส์จีน Tigers Sniff the Rose (2026) พยัคฆ์หลงกลิ่นบุปผา นางเอกในตอนนี้นั้นกำลังใช้พระเอกเป็นหมากในเกมของตัวเองด้วยเหตุผลบางอย่าง",
-    "rating": 8.7,
+    "rating": 7.3,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์จีน",
@@ -2658,7 +2658,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/9ece0ba521b9bf28e9ae21b3e362badb",
     "sourceType": "embed",
     "description": "ซีรี่ส์ The Vanishing Beauty 2026 เมื่อชีวิตไม่เหมือนฝัน นางเอกในตอนนี้นั้นกำลังเผชิญกับปัญหาในชีวิตคู่อย่างมากและเธอจะแก้ปัญหาอย่างไร",
-    "rating": 8.7,
+    "rating": 7.4,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์จีน",
@@ -2745,7 +2745,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/7eaf76cc86d4dd1c11d0aec98a10a27d",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Small Town Remedy (2026) วอร์ดรักฮีลใจ พระเอกในตอนนี้นั้นตัดสินใจที่จะกลับมาที่บ้านของตัวเองเพื่อทำงานต่อในท้องถิ่นต้องติดตาม",
-    "rating": 8.7,
+    "rating": 8.8,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์จีน",
@@ -2834,7 +2834,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/a33a23b5351376239ddd3ef5c6e1d4d9",
     "sourceType": "embed",
     "description": "ซีรี่ส์จีน Too Young To Love (2026) ชายกระโปรงในวันวาน นางเอกพยายามที่จะชวนให้พระเอกนั้นตั้งวงดนตรีด้วยกันและจะสำเร็จหรือไม่ต้องชม",
-    "rating": 8.7,
+    "rating": 7.8,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์จีน",
@@ -2913,7 +2913,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/ee3703e04630f90412ae82b2cfa128c0",
     "sourceType": "embed",
     "description": "ซีรี่ส์จีน Sunshine through the Rain แดดใสในวันฝนพรำ พระเอกในตอนนี้นั้นกลับมาเรียนอีกครั้งหลังจากที่สุขภาพดีขึ้นและมาเป็นคู่แข่งกับนางเอก",
-    "rating": 8.7,
+    "rating": 8.5,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์จีน",
@@ -2992,7 +2992,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/1052464fc8f8fad9a54355c3ca4246bc",
     "sourceType": "embed",
     "description": "ซีรี่ส์จีน When I Meet the Moon เอื้อมรักคว้าจันทร์ นางเอกได้กลับมาเจอกับพระเอกใหม่หลังจากที่ไม่ได้เจอกันมานานและความเข้าใจผิดก็ยังคงค้างคา",
-    "rating": 8.7,
+    "rating": 6.7,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์จีน",
@@ -3077,7 +3077,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/1c2cfe5252910e7ad861ee05cd3c098d",
     "sourceType": "embed",
     "description": "ซีรี่ส์Against the Current (2026) หอมรักมิรู้เลือนพากย์ไทยเป็นซีรี่ส์จีน แนวโรแมนติก ดราม่า ย้อนยุค มี 47 ตอน พร้อมให้รับชมแล้ว",
-    "rating": 8.7,
+    "rating": 8.2,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์จีน",
@@ -3202,7 +3202,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/09827e5869a94856788256108ee08924",
     "sourceType": "embed",
     "description": "ซีรี่ส์ The Story of Minglan (2019) ตำนานหมิงหลัน นางเอกในตอนนี้นั้นได้มีโอกาสมารู้จักกับพระเอกซึ่งเป็นลูกขุนนางผู้ที่เต็มไปด้วยความสามารถ",
-    "rating": 8.7,
+    "rating": 7.7,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์จีน",
@@ -3379,7 +3379,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/e5a1232e0273d7039c4fe2b00ccc4a3a",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Where the Mask Ends (2026) ปลดหน้ากาก นางเอกในตอนนี้นั้นพยายามเอาตัวเองให้รอดจากจวนตระกูลพระเอกเพราะทุกอย่างเต็มไปด้วยการแข่งขัน",
-    "rating": 8.7,
+    "rating": 7.9,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์จีน",
@@ -3470,7 +3470,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/3c5ea62310d91f6524b72d0508b2c3e9",
     "sourceType": "embed",
     "description": "ซีรี่ส์จีน Blossom through the Cloud บินสู่กลางใจฉัน พระเอกในตอนนี้นั้นได้มีโอกาสมาเจอกับนางเอกอีกครั้งในระยะเวลาสามปีที่ไม่เจอกัน",
-    "rating": 8.7,
+    "rating": null,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์จีน",
@@ -3549,7 +3549,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/3efe851f2fd62bc40e9dbc824f1ec7b5",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Fired Up! (2026) สูตรลับ ดับไฟแค้น พระเอกพยายามที่จะกอบกู้ชื่อเสียงของครอบครัวตัวเองเอาไว้ให้ได้โดยการรักษาร้านอาหารต้องชม",
-    "rating": 8.7,
+    "rating": 6.1,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์จีน",
@@ -3604,7 +3604,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/ba9e0c751272ce49968025c5a23421aa",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Irreplaceable (2026) กลเกมเหนือโชคชะตา นางเอกเธอนั้นเป็นหญิงสาวผู้เข้มแข็งจากบาดแผลในอดีตต้องฝ่าฟันอุปสรรคในวงการที่ปรึกษา",
-    "rating": 8.7,
+    "rating": 7.1,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์จีน",
@@ -3675,7 +3675,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/3ff3525eeb8e66fabfb74a41fd3f865b",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Shadow Punisher เทพมือปราบเงาปีศาจ พากย์ไทย พระเอกตอนนี้รีบดำเนินการสืบสวนเกี่ยวกับคดีขององค์ชายสี่ที่ได้เสียชีวิตไปด้วยเหตุผลลึกลับ",
-    "rating": 8.7,
+    "rating": 7.9,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์จีน",
@@ -3766,7 +3766,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/64bd39ce3d5e2bc192a92b8a8c37c01c",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Royal Betrothal (2026) ฝ่าบาททรงพระเจริญหมื่นปี พระเอกในตอนนี้พยายามปกปิดตัวการของตัวเองแต่นางเอกกับสามารถรับรู้ได้ต้องชม",
-    "rating": 8.7,
+    "rating": 6.7,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์จีน",
@@ -3861,7 +3861,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/7e45e57e45a022531dc4c1da27333293",
     "sourceType": "embed",
     "description": "ซีรี่ส์จีน Ash (2026) เถ้าบุหรี่ พากย์ไทย พระเอกในตอนนี้นั้นเริ่มรู้สึกว่าตัวเองนั้นไม่สามารถที่จะขาดนายเอกไปได้เลยจะเป็นอย่างไรต้องติดตามชม",
-    "rating": 8.7,
+    "rating": 7.1,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์จีน",
@@ -3910,7 +3910,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/f043901612a32bcd72e83c2686e19204",
     "sourceType": "embed",
     "description": "ซีรี่ส์ A Prophet (2026) แผนการพยากรณ์พากย์ไทยพระเอกชายหนุ่มผู้เคยมีชีวิตสุขสบายกลับต้องสูญเสียครอบครัวจากแผนร้ายที่เกี่ยวพันกับ",
-    "rating": 8.7,
+    "rating": 7.8,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์จีน",
@@ -3989,7 +3989,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/8fa6328d2a53217498c5b7d939619eac",
     "sourceType": "embed",
     "description": "ซีรี่ส์ The Map of Truth กลยุทธ์พ่อหมอสายมู พากย์ไทย พระเอกกำลังสืบสวนเกี่ยวกับคดีหนึ่งที่ไปเชื่อมโยงเกี่ยวกับคดีลึกลับบางอย่างต้องติดตามชม",
-    "rating": 8.7,
+    "rating": 5.5,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์จีน",
@@ -4060,7 +4060,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/d6ff369f09903522893fe44b2a045f0f",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Sinful Marriage (2025) พันธนาการรัก วิวาห์บาป พากย์ไทย นางเอกยอมรับความผิดที่ตนไม่ได้ก่อเพื่อปกป้องคนรักจนต้องเข้าสู่การแต่งงานที่ไม่",
-    "rating": 8.7,
+    "rating": 7.5,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์จีน",
@@ -4138,7 +4138,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/be54271cbd9945dc34f5b0fd51438bf8",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Spring of The Blade คมวสันต์ซ่อนรัก นางเอกเริ่มที่จะก้าวเข้าสู่อำนาจและได้มีโอกาสมาเจอกับพระเอกอีกครั้งหลังจากที่ไม่เจอมานาน",
-    "rating": 8.7,
+    "rating": 7.0,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์จีน",
@@ -4229,7 +4229,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/b78f1095b9768b6d731316e71b9e1661",
     "sourceType": "embed",
     "description": "เรื่องย่อ : ซีรี่ส์เกาหลีเรื่อง ศึกชิงมณีศักดิ์สิทธิ์ พ [&hellip;]",
-    "rating": 8.7,
+    "rating": 7.2,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์เกาหลี",
@@ -4276,7 +4276,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/48d1c5feeedcb43b800b2222212e0277",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Gift (2026) ของขวัญพากย์ไทยพระเอกพยายามเข้ามาเปลี่ยนแปลงชีวิตของนักกีฬาเบสบอลที่โรงเรียนแห่งหนึ่งที่ตอนนี้อยู่ในอันดับที่",
-    "rating": 8.7,
+    "rating": 7.4,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์เกาหลี",
@@ -4323,7 +4323,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/785038046e72fa0c82b3dc23d8c9b3bb",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Tantara (2026) คนบันเทิงเริงฝัน นางเอกหญิงสาวผู้เติบโตจากครอบครัวยากจนแต่ไม่ยอมให้โชคชะตามาขวางกั้นความฝันในการก้าวเข้าสู่วง",
-    "rating": 8.7,
+    "rating": 8.0,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์เกาหลี",
@@ -4398,7 +4398,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/deb905b68b3a97d55a7f546df06ed6df",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Nine to Six (2026) เมื่อหัวใจเริ่มทำงานพากย์ไทยนางเอกเธอเป็นผู้จัดการฝ่ายกฎหมายสาวที่ให้ความสำคัญกับงานเป็นสิ่งแรกและไม่",
-    "rating": 8.7,
+    "rating": 7.2,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์เกาหลี",
@@ -4449,7 +4449,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/04cbbe72e3fd5ac587534c0d0277ce06",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Signal 2 (2026) สัญญาณลับ ล่าข้ามเวลา 2 พระเอกในตอนนี้นั้นกำลังเผชิญกับปัญหาใหญ่เมื่อเพื่อนที่ตัวเองเคยสนิทกลับเปลี่ยนแปลงกระทันหัน",
-    "rating": 8.7,
+    "rating": 8.4,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์เกาหลี",
@@ -4494,7 +4494,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/1168ff9c603b5832eac63dbc2813f6ee",
     "sourceType": "embed",
     "description": "ซีรี่ส์ One of a Kind Romance พี่ดาราเขาเป็นติ่งหนู นางเอกล้มเลิกความฝันเดิมในการเป็นนักเขียนเพื่อเป็นผู้จัดให้กับดาราอย่างพระเอก",
-    "rating": 8.7,
+    "rating": 6.2,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์เกาหลี",
@@ -4539,7 +4539,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/232a57920de6c50936d40944cf8e29f5",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Oh! My Guard นี่ฉันอยากมีบอดี้การ์ดหรือนี่ นางเอกเข้าไปอยู่ในนิยายเรื่องโปรดของตัวเองและพยายามที่จะปกป้องพระเอกจากปัญหาต่างๆ",
-    "rating": 8.7,
+    "rating": 6.7,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์เกาหลี",
@@ -4594,7 +4594,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/82799988f1be213ff49da2e0a86dcd49",
     "sourceType": "embed",
     "description": "ซีรี่ส์ The Perfect Lie รักซ่อนลวงพากย์ไทยพระเอกตอนนี้ระแวงนางเอกไม่เหมือนแรกเจอเพราะว่าทั้งคู่นั้นดันมีความทรงจำที่ไม่เหมือนกัน",
-    "rating": 8.7,
+    "rating": 6.6,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์เกาหลี",
@@ -4649,7 +4649,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/c021c4e45cbe21eebf7daf6021a4a100",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Final Table สงครามนักปรุงพากย์ไทยพระเอกในตอนนี้นั้นกลับมาที่เกาหลีเพื่อเข้าร่วมการแข่งขันทำอาหารและกอบกู้ชื่อเสียงของร้าน",
-    "rating": 8.7,
+    "rating": 6.7,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์เกาหลี",
@@ -4704,7 +4704,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/c5b7a59f68d52cf73a5f304e41699b01",
     "sourceType": "embed",
     "description": "ซีรี่ส์ การแต่งงานครั้งใหม่ของจักรพรรดินี (2026)พากย์ไทยความสัมพันธ์ของนางเอกและสามีของตัวเองที่แต่งงานกันมานานต่างคนต่างมีอำนาจ",
-    "rating": 8.7,
+    "rating": null,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์เกาหลี",
@@ -4755,7 +4755,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/39be734ff8584a5ba00bcf81bde06b4f",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Love in Disguise รักต้องสงสัยพากย์ไทยนางเอกตอนนี้ได้สอบสวนเกี่ยวกับคดีการตายของเลขาพระเอกโดยมีพระเอกเป็นผู้ต้องสงสัย",
-    "rating": 8.7,
+    "rating": 7.7,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์เกาหลี",
@@ -4810,7 +4810,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/0d4dad65b51ae0ea13c0216fc4aca35b",
     "sourceType": "embed",
     "description": "ซีรี่ส์ The Blue Road ถนนสายสีน้ำเงินพากย์ไทยพระเอกต้องรีบดำเนินการเร่งด่วนในการสืบสวนเกี่ยวกับเหตุการณ์ฆาตกรรมที่ได้เกิดขึ้น",
-    "rating": 8.7,
+    "rating": 7.0,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์เกาหลี",
@@ -4857,7 +4857,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/ecfc486b7c8d91d29e72444fe5a593fd",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Recipe for Love (2026) สูตรรัก...สั่งใจให้รัก นางเอกเกิดความลำบากลำบากใจมากๆหลังจากที่แม่ตัวเองพยายามที่จะให้เธอนั้นเป็นแพทย์ให้ได้",
-    "rating": 8.7,
+    "rating": 6.0,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์เกาหลี",
@@ -4988,7 +4988,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/8a3eb2c25abf889b8889392c1ef1c8e4",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Between Steps (2026) ก้าวรักทีละนิด พระเอกซึ่งเป็นอดีตนักว่ายน้ำที่ต้องยุติความฝันหลังสูญเสียขาขวาจากมะเร็งกระดูกจึงตัดสินใจ",
-    "rating": 8.7,
+    "rating": 7.0,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์เกาหลี",
@@ -5043,7 +5043,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/84415fc06510c3dcc310ac12a0826cd7",
     "sourceType": "embed",
     "description": "ซีรี่ส์ OK Let’s Get Divorced (2026) โอเคเราหย่ากันเถอะ พระเอกในตอนนี้นั้นพยายามที่จะทำอะไรบางอย่างเพื่อชีวิตคู่ตัวเองต้องติดตามชม",
-    "rating": 8.7,
+    "rating": 5.9,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์เกาหลี",
@@ -5098,7 +5098,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/d63aab39126ad4a8d338e477e68e9b66",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Make Me Tingle เสียวนัก เดี๋ยวรักเข้าให้พากย์ไทยตอนนี้นางเอกได้ตัดสินใจก้าวจากกรอบชีวิตเดิมของตัวเองเพื่อท้าทายความสามารถ",
-    "rating": 8.7,
+    "rating": 7.9,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์เกาหลี",
@@ -5149,7 +5149,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/12b129874bbbc0425f7a984be2373aeb",
     "sourceType": "embed",
     "description": "ซีรี่ส์ A Love Other than Yours (2026) เมื่อหัวใจมีใครอีกคน นางเอกในตอนนี้นั้นเกิดความอ่อนไหวกับรุ่นน้องในที่ทำงานของตัวเองต้องติดตาม",
-    "rating": 8.7,
+    "rating": 6.2,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์เกาหลี",
@@ -5208,7 +5208,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/3f927531f918cfc9d6832a42b0a9be4b",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Going to You at a Speed of 493 km หวดเต็มสปีด นางเอกกลับมาเล่นกีฬานี้ใหม่อีกครั้งแต่ก็ต้องเจอกับอุปสรรคเมื่อปมเดิมกลับมาเล่นงาน",
-    "rating": 8.7,
+    "rating": 7.7,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์เกาหลี",
@@ -5270,7 +5270,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/ebdd6bc13c1a21c14aa3999197f9232a",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Take Charge of My Heart ชาร์จรัก สปาร์กเลิฟ พากย์ไทย พระเอกบังเอิญเจอกับนางเอกยังไม่ได้ตั้งใจและในครั้งนี้ดูเหมือนว่าจะเกิดเรื่องขึ้น",
-    "rating": 8.7,
+    "rating": 7.4,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์เกาหลี",
@@ -5321,7 +5321,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/04553753f0ba01d25815d54ede25e32c",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Play Me (2026) ซ้อมรัก เล่นใจ พระเอกในตอนนี้นั้นได้มีโอกาสมาเจอกับรักแรกของตัวเองอีกครั้งอยากคาดไม่ถึงจะเป็นอย่างไรต้องรับชม",
-    "rating": 8.7,
+    "rating": 6.9,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์เกาหลี",
@@ -5368,7 +5368,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/cc657eba3dccf986da17cea9450a24a7",
     "sourceType": "embed",
     "description": "ซีรี่ส์ กลลับจับปม From Now On, Showtime!พากย์ไทยพระเอกได้เข้าไปพัวพันเกี่ยวกับคดีชนแล้วหนีและมีนางเอกเข้ามาช่วยเหลือในคดีนี้",
-    "rating": 8.7,
+    "rating": 7.5,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์เกาหลี",
@@ -5430,7 +5430,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/5f56c7d21a1cc411f26b0591988c4a39",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Flower of Evil 2020 บุปผาปีศาจพากย์ไทยพระเอกดูเป็นคนรักครอบครัวเป็นอย่างมากแต่เขานั้นมีความลับบางอย่างที่กำลังปิดบังเอาไว้",
-    "rating": 8.7,
+    "rating": 8.5,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์เกาหลี",
@@ -5492,7 +5492,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/71490dff599301ea8a5df252ee2a98b3",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Flex X Cop Season 2 คุณชายสายสืบ ซีซั่น 2 พระเอกได้มีโอกาสทำงานในฐานะการเป็นตำรวจสืบสวนอย่างเต็มตัวและต้องเจอภารกิจสุดยาก",
-    "rating": 8.7,
+    "rating": 7.8,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์เกาหลี",
@@ -5551,7 +5551,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/cb5e65c11808b352da5abb866202d1e6",
     "sourceType": "embed",
     "description": "ซีรี่ส์ One Dollar Lawyer (2022) ทนายพันวอนพากย์ไทยพระเอกทนายความมากฝีมือที่มีเอกลักษณ์เฉพาะตัวรับว่าความให้ลูกความด้วยค่าจ้าง",
-    "rating": 8.7,
+    "rating": 8.0,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์เกาหลี",
@@ -5605,7 +5605,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/c3daf2fa8949f6c6dd0f251fbda7635d",
     "sourceType": "embed",
     "description": "ซีรี่ส์ The WONDER fools (2026) คนมหัศจรรย์พลังรั่ว พากย์ไทย ช่วงปลายยุค 1990 เมืองแฮซองตกอยู่ท่ามกลางกระแสหวาดกลัวก่อนเข้าสู่ปี 2000 เมื่อ",
-    "rating": 8.7,
+    "rating": 7.6,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์เกาหลี",
@@ -5652,7 +5652,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/8ce5fadf04f6a514814e596de0af6824",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Love In Sync (2026) ใจเชื่อมรัก พากย์ไทย พระเอกเป็นคนที่เห็นอกเห็นใจผู้อื่นเป็นอย่างมากซึ่งแตกต่างจากนางเอกที่มีนิสัยตรงกันข้าม",
-    "rating": 8.7,
+    "rating": 6.4,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์เกาหลี",
@@ -5699,7 +5699,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/f15ce1730e73f563449861f06a11fa9c",
     "sourceType": "embed",
     "description": "ซีรี่ส์เกาหลี The Affair Was Just The Beginning ชู้ลับอำพรางเลือด นางเอกพระยาปกปิดความลับบางอย่างของครอบครัวตัวเองที่อาจจะเป็นปัญหา",
-    "rating": 8.7,
+    "rating": 7.6,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์เกาหลี",
@@ -5746,7 +5746,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/fee928bad6089f6b5454cbc7400cfa08",
     "sourceType": "embed",
     "description": "ซีรี่ส์เกาหลี Made in Korea Season 2 (2026) พากย์ไทย แบคกีแทอาศัยแผนการสกปรกกำจัดพระเอกที่เป็นอัยการก่อนก้าวขึ้นเป็นผู้มีอำนาจและขยายอิทธิพล",
-    "rating": 8.7,
+    "rating": 7.2,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์เกาหลี",
@@ -5789,7 +5789,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/7b27ce91d3ae61d91e5ee46536395eb5",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Now, We Are Breaking Up (2021) เลิกรา แต่ไม่เลิกรัก นางเอกหัวหน้าทีมออกแบบในบริษัทแฟชั่นชื่อดังผู้ทุ่มเทให้กับงานและไม่เชื่อว่าความ",
-    "rating": 8.7,
+    "rating": 6.4,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์เกาหลี",
@@ -5851,7 +5851,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/a43395f891cfbda8e511201636b7a564",
     "sourceType": "embed",
     "description": "ซีรี่ส์เกาหลี The Scandal (2026) ฉาวโฉ่โชซอนพากย์ไทยพระเอกในตอนนี้นั้นเดิมพันกับนางเอกด้วยเหตุผลบางอย่างและทำให้เขาสนใจเธอขึ้นมา",
-    "rating": 8.7,
+    "rating": 6.0,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์เกาหลี",
@@ -5898,7 +5898,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/34dae78b4e76a8db6fb2ef6a74efe7c6",
     "sourceType": "embed",
     "description": "ซีรี่ส์ The Husband (2026) คืนล่าก่อนหย่า พากย์ไทย พระเอกพยายามตามหาภรรยาของตัวเองที่ได้หายตัวไปก่อน จะเกิดการหย่ากันขึ้นมาต้องติดตามชม",
-    "rating": 8.7,
+    "rating": 7.0,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์เกาหลี",
@@ -5953,7 +5953,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/ace1b725f000ad7761a60027d13401b1",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Dream to You (2026) เติมฝันในใจเธอ พากย์ไทย พระเอกในตอนนี้นั้นประสบความสำเร็จในขณะที่นางเอกนั้นยังคงอยู่ที่เดิมจนทำให้เธอโกรธเขามากๆ",
-    "rating": 8.7,
+    "rating": 7.0,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์เกาหลี",
@@ -6008,7 +6008,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/e6e51794f52712765720b3636d8b844d",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Political Lupin (ลูแปงสาว ล้วงเกมการเมือง) จอมโจรแห่งโลกการเมือง นางเอกพยามวางแผนกับเพื่อนตัวเองเพื่อโจรกรรมทรัพย์สินของนักการเมือง",
-    "rating": 8.7,
+    "rating": 7.5,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์ญี่ปุ่น",
@@ -6057,7 +6057,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/b44c87d5357c3ee781ebad8b485d936e",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Extraordinary Attorney Minami มินามิ ทนายอัจฉริยะ นางเอกตอนนี้นั้นได้รับอคติจากผู้คนรอบข้างเพียงเพราะเธอนั้นเป็นภาวะออทิสติกสเปกตรัม",
-    "rating": 8.7,
+    "rating": 7.1,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์ญี่ปุ่น",
@@ -6108,7 +6108,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/015b662d5ae8efdc674d81357be1384e",
     "sourceType": "embed",
     "description": "ซีรี่ส์ญี่ปุ่น Kidnap Game (2026) เกมลักพาตัว คน 7 คนจาก 7 เมืองทั่วเอเชียต้องตกเป็นผู้เล่นในเกมลักพาตัวที่ไม่มีใครรู้จุดประสงค์พวกเขา",
-    "rating": 8.7,
+    "rating": 6.3,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์ญี่ปุ่น",
@@ -6155,7 +6155,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/9c3319160ebe36376165d3cc36822e8f",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Vivant S2 (2026) ตายไม่ได้ ซีซั่น2 พากย์ไทย พระเอกกลับมารันวงการเดิมของตัวเองอีกครั้งหลังจากมีสัญญาณเตือนบางอย่างโผล่ขึ้นมาใหม่",
-    "rating": 8.7,
+    "rating": 7.0,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์ญี่ปุ่น",
@@ -6214,7 +6214,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/5634fedcbc9e9e99d8a9abd5f3957a91",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Red Light Elegy (2026)พากย์ไทยนางเอกตัดสินใจที่จะย้ายมาอยู่กับพระเอกแต่แล้วก็ดันมีแฟนแฟนเก่าของเธอกลับมาใหม่อีกครั้ง",
-    "rating": 8.7,
+    "rating": 7.5,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์ญี่ปุ่น",
@@ -6255,7 +6255,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/49cfedf0465113313b3f5744bedfdeb6",
     "sourceType": "embed",
     "description": "ซีรี่ส์ มีใครพูดถึงผมรึเปล่า (Did Someone Happen to Mention Me?) พระเอกในตอนนี้นั้นรู้สึกว่าชื่อเสียงเดิมที่เคยมีกับหายไปอย่างนั่นเหลือเชื่อ",
-    "rating": 8.7,
+    "rating": 7.7,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์ญี่ปุ่น",
@@ -6302,7 +6302,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/3bb924ebe784d8591ddc46cfb795f0fa",
     "sourceType": "embed",
     "description": "ซีรี่ส์ญี่ปุ่น Goodbye Noir (2026) ปิดคดีรัตติกาลพากย์ไทยเหตุการณ์หนึ่งได้เกิดขึ้นในเมืองแห่งหนึ่งย่านที่เต็มไปด้วยผู้คนและคดี",
-    "rating": 8.7,
+    "rating": 6.3,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์ญี่ปุ่น",
@@ -6355,7 +6355,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/50a84a6352a103a92af7decdb1140390",
     "sourceType": "embed",
     "description": "ซีรี่ส์ สวยพลาสติก (2026) Plastic Beauty นางเอกเป็นคนที่ชอบช่วยเหลือผู้อื่นเป็นทุนเดิมอยู่แล้วเมื่อได้มาทำงานที่นี่ก็ตอบโจทย์มากขึ้น",
-    "rating": 8.7,
+    "rating": 6.9,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์ญี่ปุ่น",
@@ -6402,7 +6402,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/2f9767c9785d129bfb6a424ece8fca87",
     "sourceType": "embed",
     "description": "ซีรี่ย์ญี่ปุ่น Get Ready (2023) ทีมหมอเถื่อน ทีมแพทย์อัจริยะซึ่งเป็นทีมที่มีคนเก่งเกือบทั้งหมดการรักษาของพวกเขาจะแตกต่างจากปกติมากๆ",
-    "rating": 8.7,
+    "rating": 7.3,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์ญี่ปุ่น",
@@ -6452,7 +6452,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/11ee1ed43286bfac11a508579a1d3c55",
     "sourceType": "embed",
     "description": "ซีรี่ส์ First Cry (2026) เสียงแรกแห่งชีวิต พากย์ไทย นางเอกเป็นคนที่สูญเสียการได้ยินข้างนึงแต่ก็ยังทำหน้าที่ในการเป็นแพทย์ที่ดีเสมอมาต้องชม",
-    "rating": 8.7,
+    "rating": 7.2,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์ญี่ปุ่น",
@@ -6503,7 +6503,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/58c573b15389878c07a662ee7295acfd",
     "sourceType": "embed",
     "description": "ซีรี่ส์ญี่ปุ่น Crossroad (2026) ทีมฉุกเฉิน หัวใจไม่ยอมแพ้ นางเอกในตอนนี้นั้นกำลังเจอกับความท้าทายในวิชาชีพของตัวเองหลังจากที่เพิ่งย้ายแผนก",
-    "rating": 8.7,
+    "rating": 7.5,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์ญี่ปุ่น",
@@ -6552,7 +6552,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/10668884c02f1d8c76f8fbc9a7b2a051",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Dr.Ashura (2025) หัตถ์อาชูระ พากย์ไทย นางเอกเป็นมือหนึ่งในโรงพยาบาลแห่งนี้ในการเป็นแพทย์ฉุกเฉินที่ดีที่สุดจะเป็นอย่างไรต้องติดตาม",
-    "rating": 8.7,
+    "rating": 7.6,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์ญี่ปุ่น",
@@ -6604,7 +6604,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/5ff597dbf6b15a2137a1741c674f4f25",
     "sourceType": "embed",
     "description": "ซีรี่ส์ S&amp;X (TV Series 2026) พากย์ไทย นางเอกในตอนนี้นั้นได้มีโอกาสกลับมาเจอกับพระเอกอีกครั้งที่เป็นรักแรกของตัวเองจะเป็นอย่างไรนั้นต้องชม",
-    "rating": 8.7,
+    "rating": 5.6,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์ญี่ปุ่น",
@@ -6649,7 +6649,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/0db2404ff1573ce3ac780c849c01c857",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Vivant (2023) ตายไม่ได้ พากย์ไทย พระเอกในตอนนี้นั้นกำลังโดนเล็งจากตำรวจกลุ่มนึงที่คิดว่าเค้าเป็นคนวางระเบิดและเขาจะเอาตัวรอดได้ยังไง",
-    "rating": 8.7,
+    "rating": 7.0,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์ญี่ปุ่น",
@@ -6699,7 +6699,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/bd52e4959423446705bab0aecbed85cf",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Soul Mate โซล เมท (2026) พากย์ไทย สองมิตรภาพได้เกิดขึ้นท่ามกลางความเจ็บปวดภายในจิตใจเรื่องราวของพวกเขาจะสิ้นสุดอย่างไรต้องติดตามชม",
-    "rating": 8.7,
+    "rating": 7.7,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์ญี่ปุ่น",
@@ -6746,7 +6746,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/dc212eac0213c731c5672e338c7ed8fa",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Stingers: Undercover Verification Unit สติงเกอร์ส: หน่วยลับจับวายร้าย พากย์ไทย ตอนนี้นางเอกพยายามอย่างมากในการสร้างผลงานดีดี ให้ได้",
-    "rating": 8.7,
+    "rating": null,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์ญี่ปุ่น",
@@ -6798,7 +6798,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/719c5b4ee10900ed5b2f3b1513cac901",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Sins of Kujo (2026) คุโจยอดทยานบาป พากย์ไทย พระเอกในตอนนี้นั้นดูเหมือนว่าจะกำลังเป็นอันตรายหลังจากที่ไปทำคดีบางอย่างต้องติดตามชม",
-    "rating": 8.7,
+    "rating": 7.1,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์ญี่ปุ่น",
@@ -6849,7 +6849,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/d74d62bd5c94b6c2f7c06a8e9028eaf8",
     "sourceType": "embed",
     "description": "ซีรี่ส์ My Precious (2026) เหนือรักแลกปรารถนา พากย์ไทย ในตอนนี้นั้นนางเอกเริ่มตัดสินใจที่จะโกหกสามีของตัวเองเพื่อความอยู่รอดต้องติดตามชม",
-    "rating": 8.7,
+    "rating": 7.8,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์ญี่ปุ่น",
@@ -6900,7 +6900,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/1be668524d4741536959e55f77abaae7",
     "sourceType": "embed",
     "description": "ซีรี่ส์ The Silent Service ยุทธการใต้สมุทร พากย์ไทย พระเอกตอนนี้นั้นพยายามที่จะสร้างเรือที่ร่วมมือกับสหรัฐและต้องการทำให้เป็นเพียงแค่ของตน",
-    "rating": 8.7,
+    "rating": 6.3,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์ญี่ปุ่น",
@@ -6946,7 +6946,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/efa44c2995f98e446394fbc725100aff",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Last Samurai Standing (2025) ศึกซามูไรผู้พิชิต พากย์ไทย พระเอกในตอนนี้จำเป็นที่จะจะต้องเข้าร่วมรายการสุดอันตรายเพื่อแลกกับเงินก้อนโต",
-    "rating": 8.7,
+    "rating": 7.5,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์ญี่ปุ่น",
@@ -6988,7 +6988,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/5cd7cc7dcf1eb9708072787cac1405f9",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Alice in Borderland อลิสในแดนมรณะ ซีซั่น 3 (2025) พากย์ไทย หลังจากที่พระเอกตัดสินใจกลับมาอีกอีกครั้งเค้าก็ต้องเจอกับเกมที่ยากขึ้น",
-    "rating": 8.7,
+    "rating": 7.8,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์ญี่ปุ่น",
@@ -7030,7 +7030,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/8940f8dbf6681795e0941a786875b39a",
     "sourceType": "embed",
     "description": "ซีรี่ส์ First Love Affair: Can I Call This My First Love? รักได้ไหม หัวใจต้องห้าม พากย์ไทย นางเอกมีโอกาสรู้จักพระเอกในฐานะของคนที่เหมือนกัน",
-    "rating": 8.7,
+    "rating": 7.1,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์ญี่ปุ่น",
@@ -7081,7 +7081,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/176e0d7bde34452a430e4f4f73043e88",
     "sourceType": "embed",
     "description": "ซีรี่ส์ A Calm Sea and Beautiful Days with You 2025 พากย์ไทย นางเอกต้องมาแต่งงานกับภาพถ่ายที่ไม่มีเจ้าบ่าวอยู่ในงานทำให้เธอค่อนข้างจะกังวลใจ",
-    "rating": 8.7,
+    "rating": 7.8,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์ญี่ปุ่น",
@@ -7131,7 +7131,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/70c76f15273a2c58a3ea68caf9cecfc5",
     "sourceType": "embed",
     "description": "ซีรี่ส์ The Broken&#039;s Love รักครั้งใหม่หัวใจห้ามพัง พากย์ไทย เมื่อนางเอกถูกจับได้ว่าตัวเองเป็นชู้ทำให้เธอนั้นค่อนข้างตกใจมากๆกับเรื่องนี้",
-    "rating": 8.7,
+    "rating": 8.2,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์ญี่ปุ่น",
@@ -7186,7 +7186,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/d7a7ddc10505b4dc98431577bee6fdaf",
     "sourceType": "embed",
     "description": "ซีรี่ส์ญี่ปุ่น My One Night Rule (2025) กฎวันไนต์ หัวใจห้ามรัก พากย์ไทย หลังจากเลิกกับแฟนไป เธอก็ไม่เคยที่จะคบกับใครอีกเลยจนมาเจอกับพระเอก",
-    "rating": 8.7,
+    "rating": 7.9,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์ญี่ปุ่น",
@@ -7233,7 +7233,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/78f60bbfc7bd65d60890196d38b67505",
     "sourceType": "embed",
     "description": "ซีรี่ย์ Tokyo Holiday (2025) โตเกียว ฮอลิเดย์ พากย์ไทย พระเอกได้มาเจอกับนางเอกซึ่งเป็นหญิงสาวที่เป็นเจ้าของร้านขนมญี่ปุ่นที่มีนิสัยเหมือนกัน",
-    "rating": 8.7,
+    "rating": 6.8,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์ญี่ปุ่น",
@@ -7287,7 +7287,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/fcfc3628e356c04e1296516e673f8848",
     "sourceType": "embed",
     "description": "ซีรี่ส์ If I Hook Up with Sabae, It’s Over (2024) พากย์ไทย พระเอกในตอนนี้นั้นได้ไปปรึกษากับนางเอกเกี่ยวกับคนที่ตัวเองชอบเพื่อให้เธอช่วย",
-    "rating": 8.7,
+    "rating": 4.2,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์ญี่ปุ่น",
@@ -7333,7 +7333,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/6917f1b57ad3d465ae02d910e4bd8719",
     "sourceType": "embed",
     "description": "ซีรี่ส์ญี่ปุ่น Subscription Girls (2023) รักนี้มีค่าบริการ พากย์ไทย นางเอกในตอนนี้นั้นเริ่มที่จะหันมาทำธุรกิจการเป็นแฟนสมัครแบบสมาชิกขึ้นมา",
-    "rating": 8.7,
+    "rating": 5.2,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์ญี่ปุ่น",
@@ -7379,7 +7379,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/0c49555e29ebd03bffc7acfb83ba7dc1",
     "sourceType": "embed",
     "description": "ซีรี่ส์ This Is the Way I Like It กำหนดรักให้โดนใจ พากย์ไทย ทั้งนางเอกและพระเอกเพิ่งเลิกกับแฟนมาใหม่ใหม่ทั้งคู่นั้นก็ได้มีโอกาสมารู้จักกัน",
-    "rating": 8.7,
+    "rating": 6.8,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์ญี่ปุ่น",
@@ -7426,7 +7426,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/0696b1deba4ee4fd817c109c0a7ddccf",
     "sourceType": "embed",
     "description": "ซีรี่ส์ โกลเดนคามุย ล่านักโทษในฮอกไกโด พากย์ไทย หลังจากที่พระเอกนั้นสามารถรอดชีวิตกันจากการทำภารกิจเดิมได้ตอนนี้นั้นก็ดันต้องรับภารกิจใหม่",
-    "rating": 8.7,
+    "rating": null,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์ญี่ปุ่น",
@@ -7474,7 +7474,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/8faf18ddb7cbf2241c7529b836e3b124",
     "sourceType": "embed",
     "description": "ซีรี่ส์ญี่ปุ่น Girl XX (2023) บทเรียนรักสาว XX พากย์ไทย นางเอกในตอนนี้กำลังเจอกับปัญหาของความรักเป็นอย่างมากเพราะมีสไตล์ที่ต่างกันกับอีกฝ่าย",
-    "rating": 8.7,
+    "rating": 6.3,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์ญี่ปุ่น",
@@ -7520,7 +7520,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/f2d6abf5ed4df6c183bd098fd8b317ff",
     "sourceType": "embed",
     "description": "ซีรี่ส์ The Road to Splendor พราวพร่างบุปผาตระการ นางเอกตอนนี้กำลังโดนใส่ร้ายจากตระกูลของตัวเองว่าเป็นชู้ทำให้โดนบังคับลงโทษขึ้นมา",
-    "rating": 8.7,
+    "rating": null,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์จีน",
@@ -7623,7 +7623,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/dad9946a7321093c8692d417c829397e",
     "sourceType": "embed",
     "description": "ซีรี่ส์ The Fixers (2026) เดอะ ฟิกเซอร์ส: คู่หูล้างเงื่อนงำ พระเอกอดีตนักเลงที่ชีวิตตกต่ำและเต็มไปด้วยหนี้สินได้เข้ามาเป็นสมาชิกของ ชิงเหอ",
-    "rating": 8.7,
+    "rating": 5.7,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์จีน",
@@ -7674,7 +7674,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/14d2a4cb315171d5ba29b51981f447ef",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Dazzling (2026) พราว | เปล่งรักประกายฝัน พากย์ไทย นางเอกเกิดจุดเปลี่ยนในชีวิจจึงจำเป็นจะต้องย้ายที่อยู่ไปพักกับพระเอกที่เป็นลูกของน้า",
-    "rating": 8.7,
+    "rating": 8.0,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์จีน",
@@ -7765,7 +7765,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/59a15a0940887a2360bf4c817257350c",
     "sourceType": "embed",
     "description": "ซีรี่ส์ The Early Spring (2026) ฤดูใหม่นี้มีเพียงสองเรา พากย์ไทย นางเอกได้มีโอกาสรู้จักกับพระเอกและสานต่อความรู้สึกดีๆให้กันจนเกิดเรื่อง",
-    "rating": 8.7,
+    "rating": 8.1,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์จีน",
@@ -7844,7 +7844,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/a58c82db13a19caa28242d31e981ddbf",
     "sourceType": "embed",
     "description": "ซีรี่ส์จีน Pull Strings (2026) ศิษย์พี่อย่าเคร่งนักเลย พระเอกในตอนนี้นั้นได้มีโอกาสย้อนมิติเข้าไปโลกที่เต็มไปด้วยความสนุกต้องติดตามชม",
-    "rating": 8.7,
+    "rating": 7.3,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์จีน",
@@ -7935,7 +7935,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/3a438a3ed38cbcac86a23e1845b2c396",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Princess Zhaoyang องค์หญิงเจาหยาง (2026) นางเอกในตอนนี้นั้นกลายเป็นที่โปรดปรานของฮ่องเต้และเป็นมือขวาขององค์รัชทายาทอีกด้วย",
-    "rating": 8.7,
+    "rating": 6.8,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์จีน",
@@ -8038,7 +8038,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/2e064b550935ec9fe592e92f76164199",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Spring Over Phoenix Pond (2026) หงส์คืนบัลลังก์แค้น พระเอกและนางเอกรักกันมากๆจนได้แต่งงานกันแต่ในคืนนั้นดันเกิดการสูญเสียขึ้น",
-    "rating": 8.7,
+    "rating": null,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์จีน",
@@ -8111,7 +8111,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/2750a2bae6f987970ac92f86843591e8",
     "sourceType": "embed",
     "description": "เรื่องย่อ: กับดักจับลวง\r\n บอกเล่าเรื่องราวของ มุนแจ หนุ่มนักเขียนนิยายผู้ใช้ชีวิตอย่างสันโดษ และเก็บตัวมานาน ต้องเผชิญหน้ากับเหตุการณ์ต่างๆ ทั้งเรื่องราวที่เหนือความคาดหมาย ทว่าเมื่อจู่ๆเขาไม่สามารถยืนยันตัวตนของตนเองได้ ทั้งโทรศัพท์ที่สามารถปลดล็อกด้วยลายนิ้วมือกลับไม่รู้จำ เจ้าของทรัพท์สินทุกอย่างเปลี่ยนไปและเพื่อนเพียงคนเดียวที่คอยช่วยเหลือก็หายตัวไปอย่างไร้ร่องรอย ไม่นานนัก มุนแจ กลับพบว่ามีบุคคลลึกลับกลับถูกเรียกว่าหนู ไม่ได้ขโมยทั้งชื่อ ชีวิต และตัวตนของเขาไปอย่างแนบเนียน ทำให้เขากลายเป็นคนไร้ตัวตนในสายตาของทุกคน เพื่อทวงคืนความยุติธรรมชีวิตของตนเอง เขากลับเริ่มออกตามล่าว่าใครเป็นคนอยู่เบื้องหลังแผนการครั้งนี้ ระหว่างทางทุกอย่างกลับทำให้เขาต้องเข้ามาร่วมมือกับ โนจา เจ้าหนี้นอกระบบผู้เยือกเย็นและอันตราต ซึ่งตามล่าเขามาหลายปีหลังจากมุนแจหายตัวไปพร้อมกับหนี้ก้อนโต ทั้งสองมีเป้าหมายต่างกันอย่างสิ้นเชิง ทั้งสองมีเป้าหมายต่างกัน แต่กลับต้องจับมือกันเพื่อไล่ล่าผู้เป็นต้นเหตุของทุกสิ่ง เมื่อการตัดสินใจสืบสวนดำเนินลึกลงเรื่อยๆ ความจริงที่ถูกซ่อนเอาไว้เริ่มเปิดเผย พร้อมเกมหลอกลวงที่เต็มไปด้วยการหักมุม การทรยศ และการตั้งคำถามว่าแท้จริงแล้ว ตัวตน ของคนเราสามารถถูกช่วงชิงไปได้ง่ายเพียงใด ซีรีส์จะพาผู้ชมติดตามการไล่ล่าทางจิตวิทยาอันเข้มข้น ที่ไม่มีใครไว้ใจใครได้จนถึงวินาทีสุดท้าย  \r\n",
-    "rating": 8.8,
+    "rating": 6.8,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -8161,7 +8161,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/2cd8eabd0ee6ad98e31c748015bb3d58",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Blossoms of Power (2026) บุหงาซ่อนคม พากย์ไทย นางเอกได้มาอยู่ในร่างของหญิงสาวที่มีอำนาจทำให้เธอต้องการเปลี่ยนตัวเองเพื่อรักษาผู้อื่น",
-    "rating": 8.7,
+    "rating": 7.9,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์จีน",
@@ -8264,7 +8264,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/4de0ba43302ad1a6f115853d38761a91",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Zhan Zhao Adventures จั่นเจาตะลุยยุทธภพ พากย์ไทย พระเอกและนางเอกที่จะร่วมกันเดินทางเพื่อจุดประสงค์ของตัวเองที่ได้วางเอาไว้ตั้งแต่แรก",
-    "rating": 8.7,
+    "rating": 7.0,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์จีน",
@@ -8369,7 +8369,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/48088b49414ca334278bc38dfd55ed8f",
     "sourceType": "embed",
     "description": "ซีรี่ส์จีน Mystic Nine (2026) เก้าสกุล พากย์ไทย พระเอกในตอนนี้นั้นสูญเสียสมาชิกของกลุ่มจากเหตุการณ์ที่ไม่คาดฝันทำให้เขาตามหาอย่างบ้าคลั่ง",
-    "rating": 8.7,
+    "rating": 6.7,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์จีน",
@@ -8462,7 +8462,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/1bb85ac2e0f7076381718d7af04d501e",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Blooms for Her (2026) วสันต์รักผลิบาน พากย์ไทย นางเอกตกอยู่ในสถานการณ์ที่ต้องเลือกว่าใครที่คู่ควรกับเธอมากที่สุดและเธอจะทำอย่างไรต่อ",
-    "rating": 8.7,
+    "rating": 6.6,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์จีน",
@@ -8547,7 +8547,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/d954a696ea029d80c0b11be08ebc77cf",
     "sourceType": "embed",
     "description": "ซีรี่ส์ LOVE CLASS 3 เลิฟคลาส ภาค 3 พากย์ไทย ความสัมพันธ์ของพวกเขาได้เริ่มต้นขึ้นอีกครั้งหลังจากที่ห่างหายและเลือกใช้ตามเส้นทางชีวิตของตัวเอง",
-    "rating": 8.7,
+    "rating": 6.4,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์เกาหลี",
@@ -8610,7 +8610,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/8786aae7788d60a74e6c3cbc278bcef2",
     "sourceType": "embed",
     "description": "เรื่องย่อ: ท่านประธานกำมะลอ | 아파트 \r\n  “เรื่องราวเหลือเชื่อของหนุ่มธรรมดาที่พยายามไตร่เต้าขึ้นมาเป็นประธานใหญ่ผู้ทรงเกียรติ” พัคแฮกัง ที่เป็นหันหน้าแก๊งอันธพาล ที่ใช้ชีวิตอย่างในโลกสีเทาและกานทวงหนี้ปวันๆ จากอำนาจในพื้นที่ที่ไม่มีใครสามารถกล้าต่อกร แต่เมื่อมีชายหนุ่มที่เปรียบเสมือนพ่อของเขาที่กำลังตกอยู่กับสถานการณ์คับขัน และต้องใช้เงินก้อนมหาศาล พัคแฮกัง จึงเข้ามาวางแผยครั้งใหญ่ด้วยการสมัครรับเลือกตั้งเป็น (ประธานฝ่ายนิติบุคคล) ของตึกสูงแห่งหนึ่ง โดยมีเป้าหมายลับคือการการเข้าถึงเงินกองทุนซ่อมบำรุงมูลค่ามหาศาล ที่ถูกซ่อนอยู่กับโครงการที่กำลังสร้างขึ้น อย่างไรก็ตามการวางแผนเพื่อปล้นเงินกองนี้กลับทำให้เขาต้องค้นพบกับการเชื่อมโยงเครือข่ายของการ (คอร์รัปชัน) การทุจริต ของเหล่าผู้มีอิทธิพลที่แสวงหาแต่ผลประโยนช์ เพราะเหตุนี้เองกลับทำให้เขาต้องเข้ามาร่วมมือกับ คังฮาริ หญิงสาวผู้ใฝ่ฝันอยากเป็นทนายความ และเหล่าเพื่อนบ้าน เพื่อการเปิดโปรงเบื้องหลังการช่อโกงกินฝังรากฐานลึกในอพาร์เมนต์แห่งนี้ พร้อมการเผชิญหน้ากับทนายความสาวผู้มีเป้าหมายครอบครองเงินกองทุนก้อนเดียวกัน จากชีวิตของชายหนุ่มที่หวังเพียงแค่การหาเงินก้อนโต แต่ต้องกลับกลายเป็นฮีโร่ที่เข้ามาปกป้องบ้าน เพื่อการหลบหลีกต่อผู้มีอำนาจ และการหักเหลี่ยมเฉือนคมที่ได้เกิดขึ้นในครั้งนี้  แต่แล้วท่ามกลางการเมืองที่ติดอยู่ภายใตอพาร์เมนต์ ซึ่งเป็นการเปลี่ยนแปลงจากสนามเล็กๆ สู่การผันตัวเป็นของการเดิมพันในครั้งนี้\r\n",
-    "rating": 8.8,
+    "rating": 7.1,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -8664,7 +8664,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/bac9de44f52dd8161936d2b13822602e",
     "sourceType": "embed",
     "description": "ซีรี่ส์ A Shop for Killers (ร้านลับนักฆ่า) ซีซัน 2 (2026) พากย์ไทย นางเอกพยายามที่จะค้นหาคำตอบเกี่ยวกับความเป็นอยู่เดิมทีของคุณอาตัวเอง",
-    "rating": 8.7,
+    "rating": 8.0,
     "genres": [
       "ยอดนิยม 2026",
       "พากย์ไทย",
@@ -8712,7 +8712,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/a41f8af102526175451bc899ba8d63d4",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Reborn Rookie (2026) มือใหม่หัดแค้น พากย์ไทย พระเอกในตอนนี้พยายามที่จะแก้ไขสิ่งที่มันถูกต้องให้ดีขึ้นกว่าเดิมและเขาจะทำอย่างไรต่อไป",
-    "rating": 8.7,
+    "rating": 7.6,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์เกาหลี",
@@ -8767,7 +8767,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/e2608c9ce404810f7a2d75bc6f777998",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Overdo 2026 รักเกินแค้น/หากวินาทีนั้นไม่พบเธอ พากย์ไทย นางเอกกลับมาอีกครังหลังจากที่จากพระเอกไปนานถึง 2 ปี แต่เธอมาพร้อมกับความแค้น",
-    "rating": 8.7,
+    "rating": 6.3,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์จีน",
@@ -8864,7 +8864,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/e963f04ecfa7cf397bdb6768f74ce448",
     "sourceType": "embed",
     "description": "เรื่องย่อ: เจอกันที่ออฟฟิศพรุ่งนี้นะ! | 내일도 출근\r\n เล่าเรื่องของ ชาจียุน พนักงานสาวที่ทำงานมาเข้าสู่ปีที่ 7 จนเริ่มรู้สึกหมดไฟทั้งในหน้าที่การงานและชีวิตส่วนตัว เมื่อเธอต้องเผชิญหน้ากับความกดดันในบริษัท และการเปลี่ยนแปลงภายในองค์กร จนทำให้ ชาจียุนย้ายเข้ามทำงานใต้การดุแลของห้วหน้าหนุ่มผู้แสนเย็นชาอย่าง คังชีอู ที่เขากลับมองว่าเธอเป็นคนเลวร้ายน้อยที่สุด ในสถานการณ์ที่เขากำลังเผชิญอยู่ แม้ว่า คังชีอู ผู้จัดการที่ขึ้นชื่อในเรื่องเข้มงวด และเข้ายากสุดๆ ทว่าเมื่อทั้งสองต้องจำยอมร่วมงานกันอย่างใกล้ชิดมากขึ้นเรื่อยๆ จากความสัมพันธ์ที่เริ่มต้นขึ้นมาจากความอึดอัดและการปะทะกันอยู่ตลอดเวลาจากการปะทะคารม กลับค่อยๆพัฒนาเป้นความสัมพันธ์มากขึ้นเรื่อยๆ และทุกอย่างกลับเป็นความเข้าใจ ความไว้วางใจ พร้อมกำลังใจอันสำคัญให้ซึ่งกันและกัน แต่แล้วท่ามกลางความวุ่นวายของวัยทำงาน ความฝันในอาชีพ และความรักที่ค่อยๆ ก่อตัวมากขึ้นเรื่อยๆอย่างไม่คาดคิด\r\n",
-    "rating": 8.8,
+    "rating": 7.1,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -8918,7 +8918,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/93914d4f20318f91aaae9f7ac198a651",
     "sourceType": "embed",
     "description": "ซีรี่ส์ No Tail to Tell (2026) เรื่องของจิ้งจอกสาวไร้หาง พากย์ไทย นางเอกไม่อยากมีความรักจึงพยายามหักห้ามใจตัวเองอย่างมากจนกระทั่งมาเจอพระเอก",
-    "rating": 8.7,
+    "rating": 6.4,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์เกาหลี",
@@ -8973,7 +8973,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/882cb60dbf7cf0200e6b584ff5d8aa51",
     "sourceType": "embed",
     "description": "ซีรี่ส์เกาหลี Doctor on the Edge (2026) หมอติดเกาะรักติดเธอ พากย์ไทย พระเอกในตอนนี้นั้นได้มีโอกาสเปลี่ยนแปลงตัวเองหลังจากที่ทำงานที่ใหม่",
-    "rating": 8.7,
+    "rating": 6.9,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์เกาหลี",
@@ -9028,7 +9028,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/7d79f3cecdcf37522b4aeec415c861b9",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ Genius Girlfriend (2026) แฟนสาวอัจฉริยะ พากย์ไทย เรื่องราวของหนุ่มนักเรียนที่ไม่ค่อยสนใจเรื่องเรียน แต่กลับต้องมาเจอกับนางเอกสาวอัจฉริยะที่เพิ่งย้ายเข้ามาและกลายเป็นคู่แข่งของเขา แม้ทั้งคู่จ...",
-    "rating": 8.8,
+    "rating": 7.3,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -9116,7 +9116,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/31ea2f94bd151d3501906bd44563a946",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ Love Has Fireworks (2026) เมื่อรักส่องประกาย พากย์ไทย นางเอกถูกแฟนบอกเลิกกะทันหัน ทำให้แผนชีวิตพังและประสบปัญหาทางการเงิน จึงเปิดบ้านให้เช่า ก่อนที่พระเอกซึ่งต้องการพิสูจน์ตัวเองจะย้ายเข้ามา...",
-    "rating": 8.8,
+    "rating": 7.3,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -9319,7 +9319,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/91846f6da28d4526f4d9f914111cdfc9",
     "sourceType": "embed",
     "description": "ดูหนังฝรั่ง Spider Man Brand New Day (2026) สไปเดอร์แมน แบรนด์ นิว เดย์ พากย์ไทย หลังจากทุกคนลืมตัวตนที่แท้จริงของเขา สไปเดอร์แมนจึงใช้ชีวิตอย่างโดดเดี่ยวและคอยช่วยเหลือผู้คนในเมืองอย่างเงียบ ๆ แต่เมื...",
-    "rating": 8.8,
+    "rating": 7.8,
     "genres": [
       "ยอดนิยม 2026",
       "ดูซีรี่ย์พากย์ไทย",
@@ -9750,7 +9750,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/e2324c3824bc1f69df40929f8f4a9afa",
     "sourceType": "embed",
     "description": "ดูหนังฝรั่ง หวัดดีครับ รับกระทืบ Brawlers (2026) พากย์ไทย นาอิม ชายหนุ่มที่ต้องการช่วยชีวิตสุนัขคู่ใจ จึงจำเป็นต้องหาเงินก้อนใหญ่ด้วยการเข้าสู่วงการนักสู้ใต้ดินในเมืองมาร์กเซย รับงานใช้กำลังแลกค่าจ้าง...",
-    "rating": 8.8,
+    "rating": 6.0,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -10115,7 +10115,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/ba9606ab8c344ba308f8ce508dcc044a",
     "sourceType": "embed",
     "description": "เรื่องย่อ-จอมโจรลูแปง ซีซั่น 4\r\n เป็นอีกหนึ่งเรื่องราวต่อซีซั่นแรก พร้อมการบอกเล่าเรื่องราวของ อัสซาน ดิออป ผู้มีชีวิตอยู่ในคุกมานานนับ 4 ปี จนกระทั่งมีการพ้นโทษ และการตั้งใจกลับมาเริ่มต้นชีวิตครั้งใหม่ อย่างสงบสุขพร้อมหน้ากับครอบครัว ในเมื่อการปรากฎตัวสของเขาเอง กลับเป็นการลอกเลียนแบบแผนการใชีชีวิตอย่างเงียบๆ แต่ต้องพังลงไปเมื่อกลุ่มคนที่ป้นอสชญกรลอกเลียนแบบ พร้อมการก่อเหตุปล้นโดยใช้สไตล์ และกลโกงถอกแบบมาจาก อาร์แซน ลูแปง จนทำให้ทุกอย่างกลางเป็นอัสซานถูกป้ายยาความผิดพลาดในครั้งนี้ กลับต้องตกเป็นเป้าหมายที่ต้องสงสัยอีกครั้ง และนี่เองกลับเป็นการกลับมาทวงคืนความยุติธรรมของเขาอีกครั้ง และพร้อมก้าวเข้ามาสู่วงการจอมโจรสุภาพบุรุษอีกครั้ง เพื่อการออกตามล่าและงัดเหลี่ยมกับตัวลอมที่กำลังลอยนวนอยู่ในตอนนี้ พร้อมทั้งการพิสูจน์ความบริสุทธิ์ของตังเองในกรุงปารีส เพราะเหตุนี้เองเรื่องราวทั้งหมดจึงเริ่มวุ่นวายมากขึ้นเรื่อยๆ \r\n",
-    "rating": 8.8,
+    "rating": 7.5,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -10161,7 +10161,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/041f964752bdb5cb8dbbb65ce58937a4",
     "sourceType": "embed",
     "description": "ดูหนังฝรั่ง Apocalypse Z: New World อะโพคาลิปซิส เซต้า: โลกใหม่ (2026) พากย์ไทย เมื่อโลกถูกฝูงซอมบี้เข้ายึดครอง พระเอกและกลุ่มเพื่อนต้องร่วมกันปกป้องผู้รอดชีวิต แต่เมื่อเสบียงอาหารเริ่มขาดแคลน พวกเขาจ...",
-    "rating": 8.8,
+    "rating": 5.1,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -10790,7 +10790,7 @@ window.movies = [
     "videoUrl": "https://dohd007.com/embed/9fd22b298ddbf55c7d1c8d940a15cedb",
     "sourceType": "embed",
     "description": "เรื่องย่อ-เดอะ เทอร์มินอล ลิสต์: ดับมือสังหาร 2💥\r\n บอกเล่าเรื่องราวของ เจมส์ รีช ผู้บังคับบัญชาหน่วย ที่ต้องพยายามเอาตัวรอดจากการตายในครั้งก่อน จากแผนการปฏิบัติการลับในครั้งก่อน แต่แล้วเขาต้องจับลูกทีมขึ้นมาอีกครั้ง เมื่อการเดินทางกลับย้านเกิด รีช ต้องเริ่มเจาะตัวเองขึ้นมาแบบลึกลับ จนกระทั่งทุกอย่างเริ่มเผยหลักฐานมากขึ้นเรื่อยและเบื้องหลังแผนสมคบคิดระดับชาติ ที่พร้อมเชื่อมโยงถึงแก๊งอาชญากรรมข้ามชาติ และทหารช้นสูงในกระทรวง ต่างกันนั้นกลับมีศัตรูในเงามืดได้ออกมาตามฆ่าล้างครอบครัว พร้อมเอาตัวเขาเองเป็นประกันครั้งใหญ่อีกครั้ง เมื่อการตัดสินใจที่เขาจึงเขียนรายชื่อคนที่มีส่วนเกี่ยวข้องทั้งหมดลงในหลังรูปภาพของลูกสาว จนกระทั่งเรื่องราวทุกอย่างคือการออกตามล่าฆ่าล้างแค้นทุกคน พร้อมการจดร้ายชื่อออกมาอย่างโหดเหี้ยม และนี่เองจึงเป็นความสนุกของซีซั่นสองที่จะมาถึง\r\n",
-    "rating": 8.8,
+    "rating": 7.9,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -11930,7 +11930,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/1d531eb762dee09ce7afd8f29b787c28",
     "sourceType": "embed",
     "description": "ซีรี่ส์ไทย Khlung (2026) คลึง นางเอกหญิงสาวที่พยายามใช้ชีวิตต่อหลังสูญเสียครอบครัวต้องกลับมาเผชิญหน้ากับตงหยางชายผู้เชื่อมโยงกับเหตุการณ์ใน",
-    "rating": 8.7,
+    "rating": 5.5,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -11977,7 +11977,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/ca1d6ee9488c56827c7d4f17b7027dcd",
     "sourceType": "embed",
     "description": "เรื่องย่อ-วิกฤตวิชั่น👥🖤\r\n เรื่องราวหลังจากได้รับการประกอบร่างขึ้นมาใหม่ วิชั่น หรือ ไวต์วิชั่น (White Vision) ต้องใช้ชีวิตหลบซ่อนจากผู้ที่ต้องการจับตัวเขาไปเป็นอาวุธ ท่ามกลางความทรงจำที่ยังหลงเหลืออยู่ เขาพยายามค้นหาคำตอบว่าตัวเองเป็นใคร และควรมีชีวิตอยู่ต่อไปเพื่อจุดประสงค์ใด วิชั่นจึงหันไปสำรวจระบบปัญญาประดิษฐ์ที่ฝังอยู่ภายในตัวเอง ไม่ว่าจะเป็น F.R.I.D.A.Y., E.D.I.T.H. และ J.A.R.V.I.S. รวมถึงอัลตรอน (Ultron) ศัตรูเก่าที่เต็มไปด้วยความอันตราย แต่ชีวิตที่เคยสงบกลับพังทลาย เมื่อมีค่าหัวถูกตั้งขึ้นเพื่อตามล่าตัวเขา วิชั่นจึงต้องหลบหนีไปพร้อมกับโทมัส เชพเพิร์ด (Thomas Shepherd) เด็กหนุ่มปริศนาที่อาจเกี่ยวข้องกับทอมมี่ ลูกชายของเขาในอดีต ระหว่างการเดินทาง วิชั่นต้องเผชิญหน้ากับความจริงเกี่ยวกับตัวตนของตัวเอง พร้อมต่อสู้กับอิทธิพลของอัลตรอนที่อาจเปลี่ยนแปลงความคิดและการตัดสินใจของเขาไปตลอดกาล การเดินทางครั้งนี้จึงไม่ใช่เพียงการเอาชีวิตรอดจากผู้ไล่ล่า แต่เป็นการค้นหาความหมายของการมีชีวิต ความทรงจำ และความเป็นมนุษย์ ท่ามกลางปริศนาที่อาจเชื่อมโยงเขากับครอบครัวที่สูญเสียไป วิชั่นจะสามารถค้นพบตัวตนที่แท้จริงของตัวเองได้หรือไม่ ต้องติดตามในซีรี่ย์ซูเปอร์ฮีโร่จาก Marvel\r\n",
-    "rating": 8.8,
+    "rating": 7.6,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -12219,7 +12219,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/49c0088d66da2ee7d581e307b838a1c4",
     "sourceType": "embed",
     "description": "เรื่องย่อ-ปาฏิหาริย์ในห้องฉุกเฉิน\r\n เมื่อเรื่องราวความวุ่นวายที่กำลังจะเกิดขึ้นในช่วงเวลานี้เหล่านี้ พร้อมทุกอย่างกลับทำให้เหล่าทีมแพทย์ฉุกเฉิน ที่ต้องต้อนรับนักศุกษาแพทยคืคนใหม่เข้ามาโปรไฟล์ธรรมดาๆ คนหนึ่งเข้ามาสู่ทีมระดับอีลิทหลังจากการตัดสินใจอันเด็ดเดี่ยว แต่แล้วเมื่อพวกเขาได้ร่วมมือกับเศสคนไข้วิกฤสารพัดรูปแบบพร้อมการแข่งขันกับเวลา และการเผชิญหน้ากับจริยธรรมทางการแพทย์ การเติบโตของชีวิต และการแย้งชิงดีชิงเด่นในโรงพยาบาลแห่งนี้ สำหรับความสนุกของซีรี่ย์เรื่องนี้ที่ยังเป้นอีกหนึ่งการนำแสดงของเหล่านักแสดงชื่อดังของวงการบันเทิงเลยก็ว่าได้ พร้อมเสิร์ฟความสนุกให้แฟนๆได้รับชมกันแล้วในวันที่ 12 พฤศจิกายน 2026 เพียง 8 ตอนเท่านั้น พร้อมสาดความสนุกและความเข้มข้นของซีรี่ย์เรื่องนี้ไปพร้อมกันกับเราต่อได้ที่ดูซีรี่ย์ G4\r\n",
-    "rating": 8.8,
+    "rating": 7.0,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -12265,7 +12265,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/800d941c479fdaf9113b7cbf25b8adf3",
     "sourceType": "embed",
     "description": "เรื่องย่อ-งานสนุก จะตาย\r\n เรื่องราวของ บยอนฮยอกจุน ชายหนุ่มที่กำลังเผชิญกับปัญหาหนี้สินอย่างหนัก จนแทบมองไม่เห็นหนทางที่จะหลุดพ้นจากความทุกข์ยาก กระทั่งวันหนึ่งเขาได้พบกับประกาศรับสมัครงานจากสำนักงานจัดหางานลึกลับที่ชื่อว่า Spider Staffing Agency ซึ่งเสนอค่าตอบแทนสูงถึง 50 เท่าของค่าแรงขั้นต่ำต่อชั่วโมง ข้อเสนอนี้ทำให้เขาตัดสินใจก้าวเข้าสู่โลกของการทำงานที่ไม่เหมือนใคร โดยหารู้ไม่ว่ารายได้ก้อนโตที่รออยู่ต้องแลกมาด้วยความเสี่ยงถึงชีวิต เมื่อเริ่มงาน ฮยอกจุนกลับต้องเผชิญกับเหตุการณ์เหนือธรรมชาติสุดสยองในสถานที่ทำงานที่ดูเหมือนธรรมดา ไม่ว่าจะเป็นกะกลางคืนในร้านสะดวกซื้อที่กลายเป็นสนามเอาชีวิตรอด หรือภารกิจอื่น ๆ ที่เต็มไปด้วยสิ่งลี้ลับและความน่าสะพรึงกลัว ยิ่งเขาพยายามหาเงินมากเท่าไร ก็ยิ่งต้องเข้าไปพัวพันกับอันตรายมากขึ้นเท่านั้น ขณะเดียวกัน ยอนจู เจ้าหน้าที่สืบสวนคดีอุบัติเหตุจากการทำงาน ก็เริ่มขุดคุ้ยความผิดปกติที่เกิดขึ้นภายในสำนักงานจัดหางานแห่งนี้ ส่วน จียุน น้องสาวของฮยอกจุน แม้จะเป็นคนที่เชื่อว่าความยากจนน่ากลัวกว่าผี แต่เมื่อเห็นพี่ชายมีพฤติกรรมเปลี่ยนไป เธอจึงเริ่มสงสัยและพยายามค้นหาความจริงเช่นกัน\r\n",
-    "rating": 8.8,
+    "rating": 6.9,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -13678,7 +13678,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/a45fca2e48ed11722dbe2f2f367caf61",
     "sourceType": "embed",
     "description": "ซีรี่ส์My Chef in Crime (2026) เหตุเกิดที่คุณเชฟ นางเอกในตอนนี้นั้นได้เข้ามาช่วยเหลือเพื่อนตัวเองที่กำลังโดนกล่าวหาว่าเป็นฆาตกรในคดีฆาตกรรม",
-    "rating": 8.7,
+    "rating": 8.5,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -13725,7 +13725,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/ae8f02d3657b37fe9797189c21a7f137",
     "sourceType": "embed",
     "description": "ซีรี่ส์ไทย Third Person (2026) ถ้อยรัก คำลวง นางเอกที่ต้องใช้ชีวิตหลังอุบัติเหตุที่ทำให้ความทรงจำในช่วง 4 ปีที่ผ่านมาหายไปแม้จะมีนาเดียคอย",
-    "rating": 8.7,
+    "rating": 6.3,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -13776,7 +13776,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/f74e08f5feeeab814f2e88415787bd9a",
     "sourceType": "embed",
     "description": "ซีรี่ส์ไทย Khemjira Forever (2026) เขมจิราต้องรอดตลอดกาล พระเอกและนายเอกในตอนนี้นั้นมีชีวิตเป็นไปได้ด้วยดีอย่างมากแต่แล้วดันมาเกิดเรื่องราว",
-    "rating": 8.7,
+    "rating": null,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -13815,7 +13815,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/4c69f50f80b14c82480faeb46ad8b245",
     "sourceType": "embed",
     "description": "เรื่องย่อ-Blade Runner 2099 (2026)\r\n เรื่องราวเริ่มต้นขึ้นกับ “โครา” หญิงสาวที่พยายามหลบหนีจากอดีตอันเลวร้ายและมองหาหนทางเริ่มต้นชีวิตใหม่อีกครั้ง เธอตัดสินใจรับตัวตนใหม่ในฐานะ “เบลดรันเนอร์” เจ้าหน้าที่ผู้มีหน้าที่ไล่ล่าเหล่า “เรพลิแคนต์” สิ่งมีชีวิตสังเคราะห์ที่หลบหนีออกจากระบบ ทว่าระหว่างปฏิบัติภารกิจ เธอกลับได้พบกับ “โอลเวน” เรพลิแคนต์ที่กำลังเผชิญหน้ากับช่วงเวลาสุดท้ายของชีวิต ทั้งสองต้องร่วมมือกันออกตามล่าเหล่าเรพลิแคนต์ที่หายตัวไปอย่างเป็นปริศนา แต่ยิ่งสืบค้นมากเท่าไหร่ ภารกิจที่ดูเหมือนเป็นเพียงการตามจับผู้หลบหนีกลับกลายเป็นจุดเริ่มต้นของการเปิดโปงความลับครั้งใหญ่ พวกเธอค่อย ๆ ค้นพบเบื้องหลังอันดำมืดของโลกที่เต็มไปด้วยการควบคุม การหลอกลวง และความทะเยอทะยานของผู้มีอำนาจ ซึ่งอาจส่งผลกระทบต่ออนาคตของผู้คนทั้งเมือง ท่ามกลางอันตรายที่รายล้อม ความจริงเกี่ยวกับอดีตและตัวตนของแต่ละคนเริ่มถูกเปิดเผย ขณะที่เส้นแบ่งระหว่างมนุษย์กับสิ่งประดิษฐ์ก็ค่อย ๆ เลือนหายไป เมื่อความไว้วางใจกลายเป็นสิ่งที่หาได้ยาก โคราและโอลเวนจะสามารถค้นพบความจริงที่ถูกปกปิดไว้ และเอาชีวิตรอดจากโลกที่เต็มไปด้วยความลับและอันตรายครั้งนี้ได้หรือไม่? \r\n",
-    "rating": 8.8,
+    "rating": 6.6,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -13898,7 +13898,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/b42ff5f2920589fba258f0dfa3ebfec6",
     "sourceType": "embed",
     "description": "เรื่องย่อ-สาวทรงเสน่ห์ PRIDE AND PREJUDICE (2026)\r\n บอกเล่าเรื่องราวของ เอลิซาเบธ เบนเน็ต หญิงสาวผู้มีความสามารถ และมีความคิดเป็นของตัวเอง เมื่อความแกร่งและไม่ยอมแพ้ให้ใครมากำหนดชีวิต กลับต้องมาพบกับ มิสเตอร์ดาร์ซี่ ชายหนุ่มผู้มั่งคั่งและดูเย่อหยิ่งตั้งแต่แรกเห็น ทั้งคู่เริ่มสานต่อความสัมพันธ์ด้วยความไม่ลงรอยกันตั้งแต่ต้น ต่างเริ่มอคติที่มีต่อกัน แต่เมื่อเวลาผ่านไปนานนับปี ทั้งสองเริ่มพบเจอกับเหตุการณ์ต่างๆ กลับทำให้ความรู้สึกของทั้งสองเริ่มเปลี่ยนแปลงมากขึ้นเรื่อยๆ ต่างกันนั้น เจน พี่สางเพียงคนเดรียวของเธอกลับตกหลุมรัก มิตเตอร์บิงลีย์ ในท่ามกลางความรัก และความแตกต่างจากฐานะ ข่างเรื่องราวไม่ดีต่อครอบครัว รวมไปถึงแรงกดดันจากสังคม ที่พยายามบีบบังคับให้เธอต้องเรียนรู้ที่จะมองเห็นความจริงใจ ของตัวเขาเองและทั้งสองกลับเริ่มสานต่อความสัมพันธ์ของเธอให้สมบูรณ์แบบมากยิ่งขึ้น \r\n",
-    "rating": 8.8,
+    "rating": 6.6,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -13940,7 +13940,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/cc1af904993128c34c016774e972d3cb",
     "sourceType": "embed",
     "description": "บอกเล่าเกี่ยวกับความรักและความแค้นของหญิงสาวธรรมดาอย่าง “หนิงซี” (จ้าวเจียหมิ่น)หลังจากที่ชีวิตของเธอต้องประสบกับความเลวร้ายเพราะถูกลอบวางยาในค่ำคืนหนึ่งและเมื่อตื่นมาก็พบว่าตัวเองนอนอยู่บนเตียงกับผู้ชายที่ไม่รู้จักเพราะคิดว่าเป็นคนรักของตัวเองหลังจากควาามเจ็บปวดอย่างสาหัวเธอหนีไปเยียวยาจิตใจที่ต่างประเทศกระทั่ง 5 ปีต่อมา “หนิงซี” กลับมาอีกครั้งโชคชะตาดลบันดาลให้เธอบังเอิญได้พบกับ “ลู่ซิงเถียว” (จ้าวอี้ชิน) นักลงทุนหนุ่มมาดนิ่งพ่อหม้ายลูกติดที่เพอร์เฟ็กต์และดูอบอุ่นจากการช่วยชีวิตเด็กน้อยหน้าตาน่ารักซึ่งเป็นลูกชายของเขาเอาไว้ เขาจึงตอบแทนเธอด้วยการมอบโอกาสให้เธอได้ทำความฝันนั่นคือการเป็นนักแสดงซึ่งถือว่าเขาคือคนที่ปูทางชีวิตครั้งใหม่ให้กับเธออีกครั้งหลังจากที่เขาได้รับรู้ถึงอดีตที่ผิดพลาดอันแสนเจ็บปวดใจของ “หนิงซี” ทั้งสองตัดสินใจหาเบาะแสคนที่ทำร้ายเธอเมื่อครั้งอดีตก่อนจะพบว่าเบื้องหลังทั้งหมดคือฝีมือของน้องสาววต่างแม่กับอดีตคนรักที่ร่วมมือกันทรยศหักหลัง ท่ามกลางการแก้แค้นความสัมพันธ์ระหว่างทั้งคู่ได้เริ่มต้นสู่ความรักอันแสนเร้าร้อนด้วยเช่นกัน",
-    "rating": 8.8,
+    "rating": 6.6,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -14002,7 +14002,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/c905cfd7c73c4c7843df3bd633db8215",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ออนไลน์ Lost Track of Time (2022) ลืมเลือนเวลา พากย์ไทย บอกเล่าเรื่องราวของหญิงสาวที่ได้เข้าสู่เส้นทางแห่งอำนาจ แต่แล้วโชคชะตากลับเล่นตลกเพราะชายที่นางรักเห็นนางเป็นแค่หมากตัวหนึ่งเพื่อทำให้ตัวเองขึ้นสู่จุดสูงสุดแห่งบัลลังก์มังกร การเลือกเดินในเส้นทางที่ผิดในครั้งนี้ทำให้นางต้องเสียลูกชาย เสียพี่น้อง ข้ารับใช้และคนในครอบครัวไป แต่สุดท้ายเหมือนสวรรค์เมตตานางทำให้นางได้กลับมาย้อนและแก้ไขอดีตอีกครั้ง!!",
-    "rating": 8.8,
+    "rating": 7.0,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -14092,7 +14092,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/37525da6e4218dc656475c089ce435f3",
     "sourceType": "embed",
     "description": "ประกาศิตหงสา ซีรีส์จีนย้อนยุคเล่าถึงเรื่องราวในยุคราชวงศ์เหลียงตะวันออก สาวน้อยนามเย่เหนียงจือ(เหอหงซาน)ได้เข้ามาในวังพร้อมกับกลุ่มนักแสดงเพื่อร่วมแสดงถวายในงานวันเกิดของไทเฮา แต่แล้วนางกลับถูกองค์หญิงผู้มีความทะเยอทะยานกล่าวหาว่าเป็นกบฎ และกักขังนางไว้ เย่เหนียงจือได้รับความช่วยเหลือจากนายทหารเว่ยกว่าง(สวีเจิ้งซี) ทำให้นางตกหลุมรักเขาตั้งแต่แรกเห็นและไม่อาจจะลืมเขาได้",
-    "rating": 8.8,
+    "rating": 5.0,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -14204,7 +14204,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/e1a3f698768de4f5988bc73930aca845",
     "sourceType": "embed",
     "description": "แม่ทัพอยู่บน ข้าอยู่ล่าง (Oh My General) เป็นซีรี่ย์ที่ดัดแปลงมาจากนวนิยายเรื่อง (General Above I Am Below) ของ จวี๋ฮัวซ่านหลี่ เนื้อหากล่าวถึงเรื่องราวความรักระหว่าง เยี่ยเจา แม่ทัพหญิงผู้องอาจแห่งราชวงศ์ซ่งเหนือที่ใช้ชีวิตเยี่ยงชายชาติทหาร ทั้งยังนำทัพปราบปรามข้าศึกในสนามรบจนสร้างผลงานโดดเด่นเป็นที่เลื่องลือตั้งแต่วัยเยาว์ และ จ้าวอวี้จิ่น อ๋องแห่งหนานผิง (พระราชนัดดาของฮ่องเต้) ผู้มีรูปโฉมงดงามราวกับอิสตรี ซ้ำยังมีพรสวรรค์ด้านศิลปะ การร่ายรำ และตัดเย็บ โชคร้ายที่ร่างกายอ่อนแอมาตั้งแต่เด็กจึงถูกมารดาเลี้ยงดูแบบประคบประหงม ทำให้ถูกมองว่าเป็นคนไม่เอาถ่าน ชอบมั่วสุมกับเพื่อน และทำตัวเสเพลไปวันๆ",
-    "rating": 8.8,
+    "rating": 7.7,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -14354,7 +14354,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/1f20748553e3ac2cf3187608ba073454",
     "sourceType": "embed",
     "description": "ซีรี่ย์จีน Go Go Squid 2 | DT.Appledog Time นายเย็นชากับยัยปลาหมึก ภาค2 (2021) อู๋ไป๋ กัปตันทีม K & K ด้วยความสามารถในการแข่งขัน E-Sport จึงทำให้เขานั้นกลายเป็นผู้เล่นดาวรุ่งที่อายุน้อยที่สุดของการแข่งขันE-Sport ระดับประเทศ และอู๋ไป๋นั้นมีไอดอลที่ทำให้เขานั้นสนใจในการแข่งขันก็คืออ้ายฉิง(นำแสดงโดย หลี่อี้ถง)หัวหน้าทีม SP ซึ่งเป็นเทพเจ้าแห่งการแข่งขันE-Sportในระดับตำนาน ซึ่งอู๋ไป๋นั้นชื่น ชมในฝีมือของเธอมาก และแล้วจากที่ชื่นชอบก็เริ่มเปลี่ยนสถานะไปเป็นแอบรักเข้าอย่างจัง ความรักของพวกเขาทั้งสองจะเป็นอย่างไร และพวกเขาจะสามารถคว้าแชมป์โลกได้หรือไม่ ก็ตองมารอรับชมกันนะคะ",
-    "rating": 8.8,
+    "rating": 7.1,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -14460,7 +14460,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/29dc6cf6b3bbea758cb4c55d3f552cef",
     "sourceType": "embed",
     "description": "ซีรีส์เรื่องนี้ดัดแปลงมาจากนวนิยายชื่อ พบเธอครั้งแรกอีกครั้ง ของ อิ่งจ้าว ซึ่งเล่าเรื่องราวของ ฉีชุนเจียว หญิงสาวนักกีฬาที่บังเอิญกลายร่างเป็น กู้ชิงเฉียว บุตรสาวเจ้าของโรงสุราในยุคโบราณ โดยไม่ทันตั้งตัว ในการเดินทางครั้งนี้ เธอได้พบกับตัวละครสำคัญหลายคน เช่น ต้วนอวี้ ลู่จือเจิง และ ร่วนซื่อฉง ซึ่งร่วมกันผจญภัยข้ามกาลเวลา เพื่อตามหาวิญญาณและสมบัติที่ซ่อนอยู่ ในท้ายที่สุด นอกจากการผจญภัยที่เต็มไปด้วยความลุ้นระทึก พวกเขายังได้ค้นพบความรักในครอบครัว ความรักโรแมนติก และมิตรภาพที่แน่นแฟ้น ทั้งหมดนี้นำไปสู่การเรียนรู้และยอมรับตัวตนที่ไม่สมบูรณ์แบบของแต่ละคน พร้อมกับการค้นหาทิศทางชีวิตของพวกเขา เรื่องราวนี้เต็มไปด้วยความเบาสมอง โรแมนติก และสร้างแรงบันดาลใจให้กับผู้ชม",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -14562,7 +14562,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/94e1f10c260ce63e80b610cbced0b8e2",
     "sourceType": "embed",
     "description": "เรื่องย่อ-เหวลึกไร้จุดจบ | 深渊无间 มื่อเรื่องราวความลับที่ถูกฝังไว้ในหมู่บ้านเล็กๆแห่งหนึ่ง ที่เริ่มปรากฎความจริงมากขึ้นเรื่อยๆ บอกเล่าเรื่องราวของเจ้าหน้าที่ตำรวจ หลี่เฉิง ผู้เปื่อมไปด้วยความยุติธรรม เมื่อเขาต้องเผชิญหน้ากับเรื่องราวความซับซ้อน ระหว่างผู้ต้องหาหลากหลายประเภท ด้วยการสืบสวนกลับทำให้เขาต้องค่อยๆ เข้ามาเปิดเผยเรื่องราวอันแสนเศร้า ความรัก และเรื่องราวเกี่ยวกับครอบครัว ที่ไม่ต่างจากมิตรภาพขอความซื่อสัตย์ ที่ทุกอย่างต่างจบลงไปด้วยความเลวร้าย ที่มีเส้นแบ่งบ่างๆเอาไว้ ด้วยการตัดสินใจครั้งสำคัญ พร้อมนำทุกอย่างเข้ามาสู่การไถบาปของใครบางคนเพียงเท่านั้น สุดท้ายแล้วซีรี่ย์เรื่องนี้จะจบลงอย่างไรเราไปลุ้นกับต่อได้ที่ ดูซีรี่ย์ออนไลน์G4 ในความสนุกของซีรี่ย์เรื่องนี้ที่สามารถรับชมกันแล้วในวันที่ 9 กันยายน 2026 จำนวน 18 ตอนเพียงเท่านั้น พร้อมเสิรืความสนุกให้แฟนๆได้รับชมกันแล้ว ทั้งนี้แล้วยังได้นักแสดงนำเรื่องอย่าง เหรินเจียหลุน, ฉิน จุน เจี๋ย, หวังยันฮุย, หนี่ฮองเจี๋ย ต่างได้เข้ามาร่วมสร้างสรรค์ผลงานความสนุกให้กับซีรี่ย์เรื่องนี้ พร้อมความสนุกที่เป็นอีกหนึ่งการกำกับของ “หลิวไห่ปัว” ผู้กำกับมากประสบการณ์ ต่างเข้ามาร่วมดัดแปลงจากนิยายชื่อเดียวกันนักเขียนเซินหลัน",
-    "rating": 8.8,
+    "rating": 7.5,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -14624,7 +14624,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/018838ed493e6e6b3370d69c6bf3ff25",
     "sourceType": "embed",
     "description": "นายพลผู้หล่อเหลาและกล้าหาญ “เซียวฉู่อี้” (รับบทโดย โจวจวินเหว่ย)และ เด็กสาวผู้มีชีวิตแสนอาภัพ “ลู่อวิ๋นซี” (รับบทโดย หลี่มู่เฉิง) ที่ติบโตมาด้วยกันในฐานะคู่รักตั้งแต่วัยเด็ก ในวันที่ทั้งสองกำลังจะได้ครองรักกัน “เซียวฉู่อี้” ถูกดึงเข้าไปสู่สนามรบอย่างไม่ตั้งตัวโดยที่เขาไม่รู้ว่า “ลู่อวิ๋นซี” กำลังท้องเธอเฝ้ารอการกลับมาของคนรักตลอดสามเดือนก็ยังไม่มีวี่แววจนในที่สุดก็ได้รับข่าวว่าเขาได้เสียชีวิตในสนามรบนางไม่มีทางเลือกจึงยอมแต่งงานกับลูกพี่ลูกน้องของ “เซียวฉู่อี้” อย่าง “โจวเยี่ยนอวี้” (รับบทโดย สวีฮ่าวเสียง) ที่คอยดูแลนางแทนเขามาตลอด อีกหกปีต่อมาหลังจากเขารอดพ้นความตายและกลายเป็นแม่ทัพใหญ่เขากลับมาและพบว่าคนรักของตัวเองแต่งงานใหม่แถมแม่ของเขายังเสียชีวิตไปแล้วกลายเป็นความเข้าใจผิดระหว่างสองคนบนเส้นทางแห่งอารมณ์ความรักและความแค้นซึ่งได้เข้าไปพัวพันกับรักสามเส้าและความรักต้องห้ามที่กำลังจะเริ่มต้นขึ้นครั้งนี้\r\n",
-    "rating": 8.8,
+    "rating": 6.4,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -14738,7 +14738,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/e947badd51a261fe9c2b827bce2369f9",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์จีน เรื่อง Immortal samsara (2022) อวลกลิ่นละอองรัก แนวซีรีส์ : เทพเซียน, พีเรียด, โรแมนติก, แฟนตาซี, ประวัติศาสตร์ เป็นเรื่องราวรักความรักพันปีระหว่างเทพเซียน ภูติดอกบัว เหยียนตั้น (รับบทโดย หยางจื่อ) เดิมทีเป็นดอกบัวสี่กลีบซึ่งถือเป็นตัวยาสำคัญมาแต่โบราณ เธอและพี่สาวฝาแฝด จื่อซี (รับบทโดย เมิ่งจื่ออี้) กลายร่างเป็นคน และได้มีโอกาสพบกับ อิ้งยวน (เฉิงอี้) เทพผู้สูงศักดิ์ เดิมที เหยียนตั้น คิดจะใช้หัวใจของเธอแลกกับชีวิต อิ้งยวนตี้จวิน แต่คิดไม่ถึงว่าเขากลับลืมเธอและความผูกพันเมื่อ 900 ปีก่อน จนหมดสิ้น",
-    "rating": 8.8,
+    "rating": 6.8,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -14894,7 +14894,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/ef1948a71b351001e211ae35de13fa61",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ คำลวงแสนรัก พากย์ไทย คำโกหกแสนงดงาม เป็นซีรีส์โรแมนติกที่กำกับโดย หลี่ฮุ่ยจู (ผู้กำกับจากซีรีส์ อุ่นรัก เจ้าชายคลายหนาว) โดยมีนักแสดงนำมากฝีมืออย่าง เฉินซิงซวี่ จากเรื่อง ปฏิบัติการนักล่าสไนเปอร์ และ จางอวี่ซี จากเรื่อง ปลดผนึกหัวใจหวนรัก. ซีรีส์เรื่องนี้ดัดแปลงจากนวนิยายชื่อเดียวกันของ เอ้อร์เยว่เซิง ซึ่งเนื้อเรื่องจะพาผู้ชมไปสัมผัสกับความรักและการเสียสละท่ามกลางสถานการณ์ที่ท้าทาย เรื่องราวเกิดขึ้นในพื้นที่ภัยพิบัติทางตะวันตกเฉียงใต้ของจีน ที่ซึ่งทีมแพทย์กู้ภัยและอาสาสมัครได้เข้ามาช่วยเหลือผู้ประสบภัย ฉินเฝ่ย (รับบทโดย จางอวี่ซี) นักแสดงหญิงที่ถูกวิจารณ์ว่าเข้าร่วมทีมอาสาสมัครเพื่อสร้างภาพลักษณ์ แต่เมื่อเวลาผ่านไป ทุกคนได้เห็นความเสียสละและความทุ่มเทที่แท้จริงของเธอ ในระหว่างการทำงานร่วมกัน สิงจือจื่อ (รับบทโดย เฉินซิงซวี่) หัวหน้าทีมแพทย์ เริ่มสังเกตเห็นถึงความเข้มแข็งและน้ำใจของฉินเฝ่ย ความผูกพันของทั้งสองจึงค่อยๆ ก่อตัวขึ้นอย่างลึกซึ้งฉินเฝ่ยยังได้ค้นพบว่าครั้งหนึ่งเมื่อเธอประสบอุบัติเหตุระหว่างการแข่งขันเต้น แพทย์หนุ่มที่เคยช่วยชีวิตเธอในตอนนั้นก็คือสิงจือจื่อนั่นเอง โชคชะตาได้นำพาให้ทั้งคู่มาพบกันอีกครั้ง ทั้งสองต่างเป็นกำลังใจให้กันและกันในการทำงานและชีวิตส่วนตัวซีรีส์นี้นำเสนอเรื่องราวความรักที่เต็มไปด้วยความทุ่มเทและความเสียสละ ทั้งการทำงานเพื่อช่วยชีวิตคนอื่นและการพยายามประคับประคองความสัมพันธ์ในชีวิตส่วนตัว ฉากที่ฉินเฝ่ยกล่าวกับสิงจือจื่อว่า คุณช่วยชีวิตด้วยชีวิต คุณสัญญาว่าจะกลับมาอย่างปลอดภัย ถึงจะเป็นคำโกหกฉันก็เชื่อ เป็นการแสดงถึงความไว้วางใจและความเชื่อมั่นอย่างลึกซึ้งระหว่างทั้งสองคำโกหกแสนงดงาม ถ่ายทอดความรักในแบบที่ทั้งหวานและเจ็บปวด พร้อมกับการสะท้อนถึงความสำคัญของการเสียสละเพื่อผู้อื่นในช่วงเวลาวิกฤต",
-    "rating": 8.8,
+    "rating": 5.7,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -14996,7 +14996,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/477d5e1112bfc30d0e50263422a01854",
     "sourceType": "embed",
     "description": "เรื่องราวความรักที่เกิดขึ้นท่ามกลางศักดิ์ศรี คำลวง และการแย่งชิงความเป็นผู้นำของวงการแฟชั่นจีนใน Because Of You เพราะเธอคือรัก",
-    "rating": 8.8,
+    "rating": 6.4,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -15138,7 +15138,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/2739472fa4566f5ffe51374c103fd027",
     "sourceType": "embed",
     "description": "สำหรับซีรี่ย์โรแมนติก สืบสวนสอบสวน  ลึกลับ ดราม่าชีวิต “เธอคือเพลงรักฤดูหนาว” (Love Song in Winter) บอกเล่าเรื่องราวที่เกิดขึ้นกับ “ลู่เหยียน” (แสดงนำโดย ซุนเชียน) เธอเป็นหมอวิสัญญีในโรงพยาบาลชื่อดังแห่งหนึ่งและบ่อยครั้งที่ “ลู่เหยียน” มองเห็นและสื่อสารกับวิญญาณคนตายได้ กระทั่งวันช่วงที่เธอเข้าทำงานในตอนกลางคืนเธอได้บังเอิญพบกับวิญญาณของ “เติ้งม่าน” (แสดงนำโดย เหอหงซาน) เพื่อนร่วมวิทยาลัยที่เสียชีวิตไปนานแล้วตั้งแต่วันนั้นเป็นต้นมา เรื่องแปลกๆ ก็เกิดขึ้นรอบตัวของเธออย่างต่อเนื่อง ขณะเดียวกันเธอก็ได้กลับมาพบกกับอดีตคนรักสมัยเรียนมหาลัยที่เลิกรากันไปเมื่อหลายปีก่อนอย่าง “เจียงเฉิงอี้” (นำแสดงโดย หวงจิ่งอวี๋) โดยไม่คาคดิดซึ่งตอนนี้เขากลายเป็นตำรวจนักสืบที่กำลังติดตามคดีฆาตรกรรมต่อเนื่อง ด้วยอาชีพที่เกี่ยวข้องกันให้พวกเขาต้องมาไขคดีลึกลับนี้ร่วมกัน ก่อนที่ความจริงของการพัวพันและความลับที่ซ่อนเอาไว้เมื่อ 8 ปีจะค่อยปรากฏออกมาเรื่อยๆ ท่ามกลางการคลี่คลายคดีมากมายความสัมพันธ์ของพวกเขาก็ก่อตัวขึ้นเช่นกัน สุดท้ายความรักจะหวนคืนและไขข้อผิดพลาดได้หรือไม่อย่างไรไปดูกัน \r\n",
-    "rating": 8.8,
+    "rating": 7.3,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -15238,7 +15238,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/7aff9790ccb741293f39394ae99b938e",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์จีน เรื่อง Back From the Brink (2023) ล่าหัวใจมังกร พากย์ไทย บอกเล่าเรื่องราวของมังกรดำอย่าง “เทียนเย่า” (รับบทโดย โหวหมิงฮ่าว) เขานั้นถูกหญิงสาวที่เขารักที่สุดหักหลัง โดยการที่นางเอากระดูกมังกรมาเลาะเส้นเอ็น และผนึกไว้ทั้งสี่ทิศ ทำให้ตอนนั้น “เทียนเย่า” ได้รับบาดเจ็บปางตาย ถึงแม้ว่าร่างกายของเขาจะพังทลายแต่ยังโชคดี ที่วิญาณของเขายังสามารถฟื้นคืนมาได้ จากนั้นต่อมา “เทียนเย่า” ได้เฝ้ารอคอยเวลาที่เขาจะสามารถนำเอา  กระดูกมังกรที่หายไปกลับคืนมาให้ได้ จากนั้นเมื่อเวลาผ่านไปนานนับหลายปี “เทียนเย่า” ได้พบกับหญิงสาวนางหนึ่งเธอมีนามว่า “เยี่ยนหุย” (รับบทโดย โจวเหย่) การปรากฎตัวของนางให้ครั้งนี้ เหมือนกับว่าฟ้าประทานของมีค่าที่สุดมาให้กับเขา เพราะนอกจากนางจะมี มังกรอยู่ในตัวและสามารถทำลายผนึก นำชิ้นส่วนมังกรของเทียนเย่าที่ถูกขโมยไปกลับมาได้แล้ว ทั้งสองยังร่วมเผชิญหน้ากับสิ่งต่างๆที่แสนอันตรายไปด้วยกันตลอดทาง ทำให้พวกเขานั้น เริ่มมีความสัมพันธ์ที่ลึกซึ่งต่อกันมากขึ้น และทำให้มังกรดำผู้ผิดหวังจากความรักในครั้งนั้น กลับมาเริ่มพัฒนาผูกพันธ์ลึกซึ้งกับ “เยี่ยนหุย” อีกครั้งจากนั้นเรื่องราวของทั้งสองจึงเกิดมาเป็นความรักที่ไม่เคยมีมาก่อน...",
-    "rating": 8.8,
+    "rating": 7.8,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -15348,7 +15348,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/d23b8019744b87bf8d20b7c489fc8717",
     "sourceType": "embed",
     "description": "ซีรี่ย์จีน เรื่อง Lighter & Princess (2022) จุดไฟให้ฉันอบอุ่นเธอ Zhu Yun ถูกเรียกว่า “เด็กเลว” ในไม่ช้า ขณะที่เธอเริ่มชีวิตในวิทยาลัย การบุกรุกของ Li Wei ทำให้โลกกลับด้าน เขาได้รับการยกย่องจาก Zhu Yun ว่าเป็นลูกชายที่ร่ำรวย โง่เขลา และไร้ความสามารถ แต่ตัวตนที่แท้จริงของเขาคือนักเรียนรับเข้าเรียนพิเศษที่ได้รับการยอมรับจากโรงเรียน และเป็นอัจฉริยะด้านการเขียนโปรแกรมที่หายาก หลังจากการเผชิญหน้ากันหลายครั้ง ทั้งสองมีความซาบซึ้งซึ่งกันและกัน",
-    "rating": 8.8,
+    "rating": 8.2,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -15450,7 +15450,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/40437877d64bca8e2e1e4a14e509fe9a",
     "sourceType": "embed",
     "description": "เรื่องย่อ: มังกรหยก : คัมภีร์นพเก้า🌸🍃✨\r\n จากเรื่องราวความรักและความแค้นของหญิงสาวคนหนึ่ง ที่สูญเสียครอบครัว และเมื่อเธอได้เข้ามาพัวพันกับคัมภีร์วิชาชั้นสูง บอกเล่าเรื่องราวของหญิงสาวคนหนึ่ง เหมยรั่วฮัว ที่สูญเสียทุกอย่างไปแบบกระทันหัน พร้อมการสังหารหมู่จากตระกูลขุนนาง และนี่เองจึงเป็นจุดเริ่มต้นการแก้แค้น พร้อมแรงผลักดันทว่าโชคชะตากลับทำให้เธอต้องเข้ามาเป็นศิษย์คนสำคัญของสำนักหลวงแห่งเกาะเถาฮัว จากความแค้นกลับทำให้เธอเปลี่ยนชื่อพร้อมชีวิตใหม่ขึ้นมาอีกครั้งพร้อมอยู่กับชื่อ เหมยเซาเฟิง และการใช้ชีวิตครั้งใหม่ ทว่าเมื่อเธอได้เข้ามาอยู่กับ เฉินเสวียนเฟิง ใหญ่ของสำนักที่เขาแอบชอบเธอตั้งแต่แรกพบ ทว่า เหมยรั่วฮัว กลับติดอยู่กับการฝึกฝนการต่อสู้อย่างไร้ที่ติ เพื่อนำความสามารถเข้ามาแก้แค้นอย่างสมบูรณ์แบบ ทว่าเมื่อทุกอย่างกลับทำให้เธอเข้ามาสู่โคจรอันโหดร้าย พร้อมการก้าวเข้ามาสู่อำนาจและเส้นทางการต่อสู้เพียงเท่านั้น จนกระทั่งจุดเปลี่ยนชะตากรรม กลับทำให้ทั้งสองเข้ามาพัวพันกับความลับเกี่ยวกับ (คัมภีร์นพเก้า) ซึ่งนำพาอุปสรรค และการแลกเปลี่ยนชีวิตของพวกเขาทั้งสองไปตลอดกาล \r\n \r\n",
-    "rating": 8.8,
+    "rating": 9.0,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -15496,7 +15496,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/a66601cb7181429e205fb961652fd5c0",
     "sourceType": "embed",
     "description": "เตรียมตัวเตรียมให้พร้อม ที่จะมาพบกับซีรี่ย์เรื่องใหม่ที่ไดรับความนิยมกันเป็นอย่างมาก เพราะเป็นเป็นอีกหนึ่งเรื่องแยกจากมังกรหยก โอวหยางเฟิงได้เข้าร่วมงานแต่งของพี่ชาย ก่อนจะจากเมืองออกมาใช้ชีวิตท่ามกลางทะเลทรายอันร้อนระอุ เพื่อเอาชีวิตรอด เขาเปิดร้านน้ำชาเล็ก ๆ ที่เริ่มมีชื่อเสียงในหมู่นักเดินทาง ทุกปีเขาจะได้พบกับหวงเย่าซือ เพื่อนสหายผู้เป็นพ่อค้าสุราที่นำสุรามาให้เป็นประจำ ทั้งสองต่างไว้เนื้อเชื่อใจกัน และร่วมกันปลูกต้นดอกท้อกลางทะเลทรายอันแห้งแล้ง แต่เมื่อวันหนึ่งหวงเย่าซือกลับจำเขาไม่ได้ ความทรงจำและมิตรภาพเก่าก็เริ่มเลือนหาย สถานที่แห่งนั้นจึงได้ถูกขนานนามว่า “เกาะรักแดนดอกท้อ” แห่งทะเลทราย.\r\n",
-    "rating": 8.8,
+    "rating": 6.7,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -15542,7 +15542,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/ae63967c2421d458ffea7730d0747f9e",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์จีนออนไลน์ เรื่อง Poisoned Love (2020) ลืมฝันร้าย ด้วยใจแห่งรัก เรื่องย่อ : เรื่องราวของหญิงสาวฟางเหยียน ผู้มีพรสวรรค์ในการพากย์เสียง แต่มีอาการป่วยทางจิตและเธอบังเอิญได้พบกับโปรดิวเซอร์ภาพยนตร์สือเมิ่งที่สามารถช่วยรักษาอาการป่วยของเธอได้ แต่เธอกลับเข้าใจผิดคิดว่าเป็นสืออีพี่ชายของสือเหมิ่ง (ทำไมถึงเข้าใจผิดนะเหรอ... คือว่าตอนที่นางเอกเรานั้นกำลังเดินละเมออยู่นั้น ก็ได้ลื่นจะล้มก็ได้พระเอกเข้ามาช่วยประคอง แล้วนางเอกเราก็มองเห็นชุดสีขาวราง ๆ ซึ่งพระเอกและพระรองก็ดันใส่ชุดเหมือนกัน ก็เลยทำให้นางเอกเราเข้าใจผิดนั่นเอง) เรื่องราวที่ทั้งสามคนเติบโตร่วมกันไปท่ามกลางความเข้าใจผิดและคลี่คลายปมไปด้วยกัน พรหมลิขิตที่เฝ้าคอย คนที่จะสามารถช่วยเธอออกจากโรคประหลาดจะเป็นใครนะ รอติดตามกันด้วย ผู้งานดีทั้งนั้นเลย\r\n\r\n",
-    "rating": 8.8,
+    "rating": 7.3,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -15620,7 +15620,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/0925139b908ccc06c7a5abf26b95c2c9",
     "sourceType": "embed",
     "description": "เรื่องย่อ: สมบัติลับเอาเทอร์แบงค์ส ซีซัน 5\r\n “เมื่อเดอะแก๊งต้องออกเดินทางล่าสมบัต และนี่เองจึงเป็นจุดเริ่มต้นของความวุ่นวายเหล่านี้” บอกเล่าเรื่องเรื่องราวจากเหตุการณครั้งก่อน เมื่อพวกเขาต่างต้องเข้ามาจบเจอการสูญเสียครั้งหใญ่ จนทำให้มีคนเสียชีวิตจากน้ำมือของคนคนหนึ่งเพียงเท่านั้น แต่แล้วสถานการณ์เลวร้ายมากยิ่งขึ้นเมื่อ แชนดเลอร์ ยังคงหลบหนี แต่ในขณะเดียวกันนั้น ก็ไล่ล่าพวกเขาอย่างไม่ลดละ ส่วนเหล่าผู้คนที่ยังคงพยายามกีดกันไม่ให้กลับไปใช้ชีวิตที่บ้านเกิดได้อีก ทว่าเหล่าศัตรูกลับเข้ามารุมล้อมจากทุกทิศทาง พร้อมทำให้เดอะแก๊งจึงต้องกลับมารวมตังกันอีกครั้ง แม่ต่างจะไม่เต็มใจกันเท่าไหร่นัก ซึ่งเคยเป็นศัตรูสำคัญของพวกเขา ก็ต้องเข้ามาร่วมมือกันอย่างไม่เต็มใจ ความสัมพันธ์ระหว่างทุกคนจึงเต็มไปด้วยความระแวงและความขัดแย้ง แต่พวกเขาไม่มีทางเลือกอื่นหากต้องการเอาตัวรอด และนี่ก็เป็นอีกหนึ่งภารกิจสุดท้ายที่ต่างต้องพบเจอกับการผจญภัยของกลุ่ม พร้อมยังเป็นการเดิมพันครั้งใหญ่ ของมิตรภาพ ความรัก การแก้แค้น และการล่าสมบัติเดินทางครั้งสุดท้าย พร้อมบทสรุปเรื่องราวทุกอย่าง  พวกเขาจะได้กลับบ้านพร้อมชัยชนะ หรือจะต้องสูญเสียทุกอย่างไปพร้อมกัน \r\n",
-    "rating": 8.8,
+    "rating": 7.5,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -15670,7 +15670,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/0688161d669fcb7aafd9b55e09df449e",
     "sourceType": "embed",
     "description": "ซีรี่ย์จีนเรื่อง เพชฌฆาตสับอสูร เสี่ยวหลิง (อันเยว่ซี) ถูกร่างทรงคนหนึ่งทักว่าเธอกำลังถูกปีศาจไล่ล่าดวงวิญญาณอยู่ มีวิธีเดียวที่จะรักษาชีวิตของเธอได้ คือต้องไปพบกับ เฉาเยี่ยนปิง (วังตงเฉิน) ขุนพลส่งวิญญาณประจำถนนหลั่วซา เสี่ยวหลิง จึงตัดสินใจเดินทางไปหาเฉาเยี่ยนปิง โดยไม่คาดคิดมาก่อนว่าการเดินทางครั้งนี้จะกลายเป็นจุดเริ่มต้นของการผจญภัยในโลกวิญญาณอันน่าตื่นเต้นและระทึกใจ",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -15748,7 +15748,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/953a7e801cf2872e0acd44a9cd908e32",
     "sourceType": "embed",
     "description": "ดูซีรีย์ออนไลน์ ดูซีรีย์จีน พากย์ไทย Yanxi Palace Princess Adventures (2019) เล่ห์รักวังต้องห้าม เจ้าหญิงผจญภัย เล่ห์รักวังต้องห้าม- เจ้าหญิงผจญภัย  องค์หญิงผู้เด็ดเดี่ยวแห่งราชวงศ์ชิงต้องรับมือกับไส้ศึกและผู้ที่จ้องล้างแค้นต่อราชวงศ์ของเธอ ขณะที่ต้องเผชิญกับเรื่องราวความรักที่เต็มไปด้วยเล่ห์กลสุดสลับซับซ้อน",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -15790,7 +15790,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/49311b5477394f26a5f325ab0a003811",
     "sourceType": "embed",
     "description": "พล็อตเรื่อง สู่ห้วงเมฆา Love in The Clouds\r\n หมิงอี้ หญิงสาวผู้ตกเป็นเหยื่อของการใส่ร้าย ต้องหลบหนีเอาชีวิตรอดหลังถูกวางยาพิษร้ายแรง เธอมีเวลาเพียงไม่นานก่อนพิษจะแผ่ซ่านถึงขีดสุด หนทางเดียวที่จะรอดได้คือต้องหายาถอนพิษให้พบ ยาที่ถูกสร้างขึ้นและเก็บซ่อนไว้อย่างลึกลับ เพื่อตามเบาะแส หมิงอี้ปลอมตัวเป็นนางรำ แทรกซึมเข้าไปในจวนของ จี้ปั๋วไจ๋ ราชเสนาบดีหนุ่มผู้เยือกเย็น สุขุม และไม่เคยมีใครล่วงรู้ตัวตนที่แท้จริงของเขา ชายผู้อยู่เบื้องหลังเครือข่ายพิษร้ายในวังหลวง เมื่อทั้งสองต้องมาร่วมมือกันท่ามกลางเกมการเมืองที่เต็มไปด้วยอันตราย ความลับ และการทรยศ ความรู้สึกบางอย่างที่ไม่ควรเกิดกลับค่อย ๆ ก่อตัวขึ้น ท่ามกลางการผลัดกันวางหมาก ลับไหวพริบ และเปิดโปงเบื้องหลังของกันและกัน หมิงอี้เผยตัวตนในฐานะนักรบมากฝีมือ ไม่ได้เป็นเพียงหญิงสาวผู้อ่อนแออย่างที่ใครเห็น ในขณะที่จี้ปั๋วไจ๋เริ่มเผยหัวใจที่เขาซ่อนเร้นไว้มานาน แต่ยิ่งใกล้กันเท่าไหร่ ศัตรูจากทั้งในวังหลวงและเงามืดเบื้องหลังก็เริ่มรุกเข้ามาไม่หยุด เมื่อความจริงอาจทำลายความเชื่อใจ...",
-    "rating": 8.8,
+    "rating": 5.1,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -15892,7 +15892,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/5242e10ce781840f7fbab02f966a6edf",
     "sourceType": "embed",
     "description": "บอกเล่าเกี่ยวกับ “กู้ชิง” (รับบทโดย หลิวซือซือ) ที่เกิดมาในครอบครัวแพทย์หลังจากที่นางรอดพ้นจากชะตากรรมอันโหดร้ายมาได้นางจึงเปลี่ยนชื่อ “เย่ผิงอัน” ก่อนจะได้เข้าไปพัวพันกับคดีเก่าที่เป็นความลับและยังถูกกล่าวหาว่ารักษาคนไข้ด้วยวิธีการที่แปลกประหลาดบงการจิตใจและปลุกปั่นความกลัวจนนางต้องกลายเป็นแพทย์สาวผู้พเนจรระหว่างเดินทางไปเรื่อยๆจนถึงเมืองฉางอันที่เต็มไปด้วยความลับและชะตาก็พาให้นางเข้าไปพัวพันกับคดีอีกครั้งหลังจากเกิดเหตุฆาตรกรรมระทึกขวัญปริศนาที่ทำให้เธอต้องกลายเป็นแพะรับบาปในคดีนี้เพราะเป็นคนสุดท้ายที่อยู่กับผู้ตาย ในขณะเดียวกัน “หยวนเส้าเฉิง” (รับบทโดย โต้วเซียว) ผู้พิพากษระดับปลายแถวผู้ทะเยอทะยานแต่มีฐานะยากจนทำให้ผู้คนไม่ยอมนับถือที่ตอนนี้กำลังหิวกระหายทั้งชื่อเสียงและอำนาจจึงคว้าโอกาสนี้เอาไว้เพื่อความก้าวหน้าโดยที่เขาไม่รู้เลยว่านี้คือหมากที่ “เย่ผิงอัน” ใช้ที่ใช้ในเกมการแก้แค้น อย่างไรก็ตามทั้งสองได้ร่วมไขคดีเพื่อตามหาผู้อยู่เบื้องหลังผ่านการชิงไหวชิงพริบไปมาจนในที่สุดก็สามารถไขคดีได้สำเร็จพร้อมกับความรักก็เกิดขึ้นท่ามกลางแผนการอันซับซ้อนของนางในครั้งนี้ด้วยซึ่งบทสรุปจะเป็นอย่างไรต่อไปรอชมไปพร้อมกัน",
-    "rating": 8.8,
+    "rating": 6.9,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -15982,7 +15982,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/97c15e5eba62e6b4abfa80cd7e2368cf",
     "sourceType": "embed",
     "description": "เรื่องย่อ The Princess’s Gambit ลวงเล่ห์เสน่ห์ดอกท้อ 2025 วันนี้ทางเราจะมานำเสนอซีรี่ย์เรื่องใหม่ ที่กำลังมีกระแสมาในตอนนี้ และจะมาบอกเล่าเรื่องราวเกี่ยวกับบรรยากาศการเมือง การวางแผนที่เข้มข้น จนทำให้เรื่องไม่ใช่แค่รักหวาน แต่เต็มไปด้วยกลยุทธ์การเมือง ทั้งคู่พระ-นาง Liu Xueyi–Meng Zi Yi มีทั้งความขัดแย้งและเติมเต็มกันดี มักได้ฉากที่รู้สึกถึงพลังร่วม พระเอกแข็งกร้าวแต่จงรักภักดี ดูเป็นผู้ใหญ่ ส่วนพระนางมีเสน่ห์ไหวพริบดี ตรงตามสไตล์ ชมกับการรอคอยอย่างแท้จริง และมีการวางปมเรื่องที่มีแผนลวง การเมือง และการสมรู้ร่วมคิดได้อย่างละเอียดยิบในฉากการเคลื่อนไหว ที่ทำออกมาได้อย่างสมอารมณ์ที่แท้จริง การประชดประชัน ได้เพิ่มสีสัน และจุดอ่อน ที่เป็นสื่อกลางเรื่องในแต่ละจังหวะ ให้เข้าถึงอารมณ์ในยุตสมัยโบราณจีนได้ดีมาก โดยรวมแล้วถ้าหากใครชื่นชอบแนวหลอกลวง เรื่องราวของโลกถูกแบ่งเป็นสามอาณาจักรใหญ่ เว่ย, หวู่ และเจ้า ราชวงศ์เจ้าอยู่ภายใต้การควบคุมของฮองเฮาลั่ว Empress Lv องค์หญิงเจียงเถาหวา (Meng Zi Yi) ไม่พอใจกับการปกครอง เพื่อหลบเลี่ยงและหาทางช่วยอาณาจักร เจียงเถาหวาจึงยอมแต่งงานทางการเมืองกับอาณาจักรเว่ย ในตอนแรกเธอถูกจุดชนวนให้สงสัยว่ามีชู้กับเสนาบดีเสิ่น เหตุการณ์เริ่มต้นอย่างระหด เสิ่นไจ้เย่ (Liu Xueyi) เป็นเสนาบดีผู้แข็งกร้าวแต่รักชาติหลังจากที่ถูกใส่ร้าย เจียงเถาหวายอมเป็นสนมของเสิ่นเพื่ออยู่รอด แต่แล้วเธอกลับถูกวางยา ต้องตามหายาแก้โดยมีเงื่อนไขในการช่วยเขาเขาสร้างกับดักให้เธอ แต่กลับตะลึงเมื่อเธอกล้าเสี่ยงชีวิตเพื่อเอาชีวิตรอดทั้งสองต้องอยู่ร่วมในเรือนใหญ่ของเขา และเธอพบอุปสรรคจากภรรยาและน้องสาวของเขาเองเจียงเถาหวาใช้เล่ห์เหลี่ยมในแบบที่เติบโตมาจากราชวังเจ้าเธอแฝงตัวหาข้อมูลเพื่อเอายาแก้พิษ จนเสิ่นจับตา พัฒนาการความสัมพันธ์เกิดขึ้นระหว่างเย็นชา แข็งกร้าว กับเจ้าองครักษ์เลือดร้อน เมื่อรู้ว่าฮองเฮาลั่ววางแผนล้มล้างมกุฎราชกุมารเจียงเถาหวาจึงเสนอแผนช่วยเสิ่นต่อสู้ทางการเมือง ทั้งสองจับมือกันเปิดโปงแผนชั่วร้ายต่อหน้าจักรพรรดิทำให้มกุฎราชกุมารฝ่ายตะวันออกถูกล้มจนพ่ายแพ้ แต่การเมืองไม่จบง่าย เรื่องราวยิ่งเข้มข้นขึ้น เสิ่นต้องต่อสู้กับขุนนางทุจริตในวัง เจียงต้องพยายามรักษายาแก้ที่ได้มา ความร่วมมือก่อเกิดความใกล้ชิดมีการหักหลังอย่างคาดไม่ถึงในวังหลังจักรพรรดิแต่งตั้งเสิ่นให้เป็นกุนซือสูง เจียงกลับมาเป็นแรงผลักดันสำคัญด้านการปกครอง มีฉากการต่อสู้และวางแผนกลยุทธ์ให้เห็นตลอด 36 ตอน ความรักก่อตัวกลางสงครามการเมืองมีฉากเลิฟซีนสายวังหลังพอดี ไม่หวานเลี่ยน แต่น่าลุ้น มีเส้นเรื่องตัวรอง เช่น ลูกพี่ลูกน้อง ใกล้ชิดกับพวกผู้ดี เคมีของคู่พระนางมีพลังและประเด็นความสัมพันธ์ที่น่าติดตาม สรุป: เรื่องไม่ใช่แค่คู่รักแต่งงานทางการเมือง แต่เป็นการต่อสู้เพื่อชาติด้วยหัวใจ ยุทธศาสตร์การเมือง สำหรับเรื่องนี้คือคำตอบที่ดีที่สุด",
-    "rating": 8.8,
+    "rating": 8.0,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -16084,7 +16084,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/5c9522df268b8eddd54eb68016e68f29",
     "sourceType": "embed",
     "description": "เรื่องย่อ-The temperature of love (2017) ลิมิเต็ดซีรี่ย์\r\n บอกเล่าเรื่องราวของ “อีฮยอนซู” หญิงสาวผู้ใฝ่ฝันอยากเป็นนักเขียนบทละครโทรทัศน์ เธอตัดสินใจลาออกจากงานประจำเพื่อเดินตามความฝัน แม้เส้นทางจะเต็มไปด้วยอุปสรรคและความผิดหวังก็ตาม วันหนึ่งเธอได้รู้จักกับชายหนุ่มที่ใช้ชื่อออนไลน์ว่า Good Soup ซึ่งแท้จริงแล้วคือ อนจองซอน เชฟหนุ่มผู้มีความฝันอยากเป็นเชฟอาหารฝรั่งเศสและเปิดร้านอาหารเป็นของตัวเอง ทั้งสองเริ่มต้นจากการพูดคุยธรรมดา ก่อนที่ความสัมพันธ์จะพัฒนาเป็นความรักเมื่อได้พบหน้ากัน แต่ถึงแม้หัวใจจะตรงกัน ช่วงเวลาและความพร้อมในชีวิตกลับไม่เคยเป็นใจ เมื่อทั้งคู่ต่างต้องเลือกเส้นทางความฝันของตัวเอง จนสุดท้ายความสัมพันธ์ต้องจบลงอย่างไม่สมบูรณ์ เวลาผ่านไป 5 ปี โชคชะตาก็นำพาให้ทั้งสองกลับมาพบกันอีกครั้ง ในวันที่ต่างคนต่างเติบโตและมีหน้าที่การงานเป็นของตัวเอง แต่ความรู้สึกเก่า ๆ ที่เคยมีให้กันกลับยังไม่เคยจางหายไป\r\n",
-    "rating": 8.8,
+    "rating": 7.1,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -16154,7 +16154,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/43251bf239de915474752572a24db171",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ออนไลน์ เรื่อง Miraculous Brothers (2023) พี่น้องปาฏิหาริย์ พากย์ไทย ซีรีส์แนวลึกลับเกี่ยวกับมิตรภาพอันอบอุ่นและตีแผ่ความเป็นมนุษย์ผ่านเรื่องราวของ ดงจู ชายหนุ่มที่กระหายอยากเป็นนักเขียนขายดีแต่มีหนี้สินเต็มไปหมด เมื่อวันหนึ่งได้พบ คังซาน หนุ่มน้อยความจำเสื่อมแต่มีพลังพิเศษในการอ่านใจคนได้ ชีวิตทั้งคู่ต่างได้เรียนรู้ครั้งใหม่และครั้่งใหญ่อีกครั้งไปด้วยกัน",
-    "rating": 8.8,
+    "rating": 7.5,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -16216,7 +16216,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/bc93f7478292f0ed6a51cc8baf48e6d6",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ออนไลน์ ซีรี่ย์เกาหลี เรื่อง my name (2021) พ่อของยุนจีอู (ฮันโซฮี) ต้องเสียชีวิตลงอย่างกะทันหันเพราะใครบางคน เธอจึงพยายามตามหาความจริงและแก้แค้นใครก็ตามที่เป็นต้นเหตุให้พ่อเธอต้องตาย ทำให้เธอตัดสินใจเข้าร่วมแก๊งค้ายาเสพติดของชเวมูจิน (พัคฮีซุน) และด้วยความช่วยเหลือจากชเวมูจินในการค้นหาต้นเหตุการตายของพ่อ ยุนจีอูจึงยอมแฝงตัวเข้าไปทำงานในหน่วยสืบสวนยาเสพติดของกรมตำรวจโดยมีเจ้าพ่อแก๊งค้ายาเสพติดคอยชักใยเธอ",
-    "rating": 8.8,
+    "rating": 7.8,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -16262,7 +16262,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/f9ddaf6b433cc8e7d0ea5d9990e383ac",
     "sourceType": "embed",
     "description": "เรื่องย่อ Dear X เหลี่ยมมายามรณะ\r\n บอกเล่าเรื่องราวของหญิงสาวตัวแม่ในวงการบันเทิง “แบคอาจิน” ผู้ที่มีลักษณะนิสัยต่อต้านสังคม ด้วยภายนอกที่เธอเป็นคนสุภาพเรียบร้อยและอ่อนโยน เมื่อทุกอย่างที่ที่สื่อถึงให้คนภายนอกได้รับรู้ที่เป็นเพียงหน้ากากที่โหดร้ายของปีศาจที่ติดอยู่กับเธอ จากทัศนคติที่ต้องอดทนต่อความรุนแรงภายในครอบครัว และเพื่อการอยู่รอดจากสิ่งเร้าต่างๆและพร้อมเรียนรู้ที่จะอยุ่กับอารมณ์ที่ซับซ้อน แต่ด้วยรูกลักษณ์ที่สวยงามและความเชี่ยวชาญของเธอจึงทำให้“คิมยูจอง” ได้กลายเป็นนางเอกหน้าใหม่ของวงการ ในความวุ่นวายและความสับสนยังดีที่เธอมี “จุนซอ” อยู่เคียงข้างเธอมาโดยตลอด และพร้อมทำทุกอย่างเพื่อเธอ เพราะเหตุนี้เอง “จุนซอ” จึงเป็นเพียงคนเดียวที่เธอไว้ใจมาโดยตลอด แต่แล้วแบคอาจินที่ถูกเขาคิดแค่ว่าจะเข้ามาทำร้ายเธอให้ล่าสลายเท่านั้นเอง และเรื่องราวชีวิตของนักแสดงสาวชื่อดังจะมีจุดลงเอยอย่างไรเราไปรับชมพร้อมๆกัน\r\n",
-    "rating": 8.8,
+    "rating": 7.6,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -16316,7 +16316,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/76b247d91afba1edf2fdcd5c2abb65ae",
     "sourceType": "embed",
     "description": "ดูซีรีย์เกาหลี ออนไลน์ เรื่อง Doctor John (2019) หมอหัตถ์เทวดา ชาโยฮันเป็นแพทย์ด้านวิสัญญีวิทยา เขาเป็นคนหยิ่งแต่เขาเป็นอัจฉริยะในการทำงาน คังชิยองเป็นผู้อยู่อาศัยของวิสัญญีวิทยาที่ทำงานร่วมกับ ชาโยฮันเธอเป็นคนฉลาดอบอุ่นและตั้งใจฟังคนไข้ของเธอ คนที่มีอาการปวดเฉียบพลันหรือเรื้อรังลึกลับมาโรงพยาบาล ที่นั่นชาโยฮันและคังชิยองพยายามค้นหาสาเหตุของความเจ็บปวดของพวกเขา",
-    "rating": 8.8,
+    "rating": 8.0,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -16410,7 +16410,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/cd7036c94c19108e718570cc9976923a",
     "sourceType": "embed",
     "description": "Touch Your Heart เป็นซีรีส์แนวโรแมนติกคอมเมดี้จากช่อง tvN โดยบอกเล่าเรื่องราวของท็อปสตาร์สาว โอยุนซอ (รับบทโดย ยูอินนา) ที่ตกอับหลังจากเผชิญข่าวฉาวกับทายาทตระกูลเศรษฐี เธอไปแอบได้ยินมาว่านักเขียนที่อยากให้เธอได้รับบทนำบทต่อไปมีโอกาสจะเป็นบทเลขาของทนายความ เธอจึงหาหนทางในการเข้าทำงานเพื่อเก็บเกี่ยวประสบการณ์มาใช้ในการแสดงเพื่อหาหนทางในการกลับไปทวงบังลังก์ท็อปสตาร์ ",
-    "rating": 8.8,
+    "rating": 7.6,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -16472,7 +16472,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/208ecc78a91f2677b0fd6c74c265f7da",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์เกาหลี ออนไลน์ เรื่อง High Class (2021) เป็นซีรี่ย์แนวลึกลับเข้มข้น ที่เล่าเรื่องราวเกี่ยวกับการโกหกและการหลอกลวงแสนอันตราย ที่ซุกซ่อนอยู่ภายใต้ชีวิตอันแสนสมบูรณ์แบบของเหล่าบรรดาผู้หญิงที่ใช้ชีวิตในระดับท็อป 0.1% ในสังคมเกาหลี ซึ่งเรื่องราวจะวนเวียนอยู่ท่ามกลางกลุ่มผู้ปกครองไฮโซในโรงเรียนนานาชาติชั้นนำประจำเกาะเชจู",
-    "rating": 8.8,
+    "rating": 5.6,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -16534,7 +16534,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/a486a3ce434215e1c0429fc92d3d5060",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ออนไลน์ เรื่อง The Fabulous (2022) หรู เริ่ด เชิด โสด บอกเล่าเรื่องราวของ เพื่อนซี้สี่คนวิ่งตามฝันในแวดวงแฟชั่นที่เต็มไปด้วยการแข่งขัน ทั้งยังต้องแบ่งรับแบ่งสู้กับงานอันหนักหนา ปัญหาความรักยากจะตัดสินใจ และปาร์ตี้สุดเหวี่ยงในยามค่ำคืน",
-    "rating": 8.8,
+    "rating": 6.9,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -16580,7 +16580,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/e00c821d6b71ca1c3eeba595342708d3",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์เกาหลี เรื่อง Chimera (2021) เจ้าหน้าที่สืบสวน ชาแจฮวาน (พัคแฮซู) ต้องค้นหาความจริงเกี่ยวกับ คดี Chimera คดีระเบิดและคดีฆาตกรรมที่เกิดขึ้นเมื่อ 35 ปีที่แล้ว ที่กลับมาเกิดขึ้นอีกครั้งในปัจจุบัน",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -16642,7 +16642,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/2d86201b0004501cfba487c66314a2b6",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์เกาหลี Branding in Seongsu (2024) สวิตช์รัก สลับร่าง (พากย์ไทย) บอกเล่าเรื่องราวของ คิมจีอึน รับบทเป็น คังนาออน หัวหน้าทีมการตลาดที่อายุน้อยที่สุด เธอสามารถทำให้ทุกงานที่เธอวางแผนไว้สำเร็จได้ทั้งหมด เธอเป็นสาวบ้างานและเพื่อที่จะก้าวไปสู่ความสำเร็จ เธอจึงยอมที่จะละทิ้งมิตรภาพตลอดจนกระทั่งความรัก แต่ทว่าเธอกลับต้องมาพัวพันกับอินเทิร์นหนุ่ม โซอึนโฮ ด้วยอุบัติเหตุที่ไม่ตั้งใจในเวลาเพียงชั่วข้ามคืน...",
-    "rating": 8.8,
+    "rating": 6.5,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -16720,7 +16720,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/f71faf8a8a0f510d00deb3d9a0a4ac4a",
     "sourceType": "embed",
     "description": "ซีรี่ย์เกาหลี เรื่อง Bloody Heart (2022) จะเล่าเรื่องราวการเผชิญหน้าทางการเมืองระหว่าง อีแท และ พัคกเยวอน โดย อีแท ได้ก้าวขึ้นมาเป็นกษัตริย์ของโชซอนและใฝ่ฝันถึงการปกครองโดยระบอบสมบูรณาญาสิทธิราชย์ (ระบบการปกครองที่กษัตริย์ที่อำนาจเบ็ดเสร็จ) แตกต่างจากพ่อของพระองค์ที่เป็นกษัตริย์ที่อ่อนแอ\r\n\r\n",
-    "rating": 8.8,
+    "rating": 7.3,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -16782,7 +16782,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/4a68105b08fedd5db74e0e6ced775639",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์เกาหลี เรื่อง Good Doctor ฟ้าส่งผมมาเป็นหมอ พากย์ไทย เป็นละครด้านการแพทย์ที่ทำเรตติ้งถล่มทลายในเกาหลีใต้ การันตีด้วยรางวัลคุณภาพมากมาย ไม่ว่าจะเป็นรางวัลบทละครยอดเยี่ยมจากเวที โคเรีย ดราม่า อะวอร์ดส์ ประจำปี 2013 นอกจากนี้ ยังคว้ารางวัลสุดยอดนักแสดงคู่ขวัญ (จูวอน-มูน แชวอน), นักแสดงนำชายขวัญใจชาวเน็ต  (จูวอน),  นักแสดงนำหญิงขวัญใจประชาชน (มูน แชวอน), สุดยอดนักแสดงแห่งปี (จูวอน - คัดเลือกโดยเหล่าผู้กำกับ), รางวัลนักแสดงชายมากฝีมือสำหรับละครที่มีความยาวปานกลาง-ยาว (จู ซังวุก) และรางวัลสุดยอดนักแสดงชายมากฝีมือสำหรับละครที่มีความยาวปานกลาง-ยาว (จูวอน) จากเวที เคบีเอส ดราม่า อะวอร์ดส์ ประจำปี 2013 อีกด้วย",
-    "rating": 8.8,
+    "rating": 8.0,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -16852,7 +16852,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/dd70bf28336f397b1660f02c6af125fc",
     "sourceType": "embed",
     "description": "ดูซีรี่ยืเกาหลี เรื่อง The Veil (2021) ล่าฝังแค้น พากย์ไทย ว่าด้วยเรื่องราวของ ฮันจีฮยอก (รับบทโดย นัมกุงมิน) เจ้าหน้าที่ภาคสนามฝีมือดีประจำหน่วยข่าวกรองแห่งชาติเกาหลี (NIS) ซึ่งหายตัวไประหว่างปฏิบัติหน้าที่ล่าแก๊งค้ายาเสพติดที่เมืองตานตง ประเทศจีน พร้อมกับเพื่อนร่วมงานอีกสองชีวิตคือ โอคยองซอก (รับบทโดย ฮวังฮี) และคิมดงอุค (รับบทโดย โจบกแร)             \r\nเวลาล่วงเลยไปกว่าหนึ่งปี ฮันจีฮยอกปรากฏตัวขึ้นอีกครั้งในฐานะเชลยบนเรือค้าทาส ผมเผ้าและหนวดเครารุงรัง เนื้อตัวมีรอยแผลเป็นจากการถูกทรมานอย่างหนัก ซ้ำร้ายความทรงจำของเขาระหว่างหนึ่งปีที่ผ่านมากลับหายไปจากการถูกฉีดสารเคมีบางประเภทเข้าสู่ร่างกาย เหตุการณ์สุดท้ายที่เขาจำได้นั่นคือเพื่อนร่วมงานทั้งสองถูกฆ่าตายอย่างทารุณหลังบุกทลายรังของแก๊งค้ายา เรื่องราวจะลงงเอยอย่างไร ติดตามได้ในซีรี่ย์ The Veil (2021)",
-    "rating": 8.8,
+    "rating": 6.4,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -16906,7 +16906,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/4c5de7b30d12c433d295206ecb8d5fe0",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ออนไลน์ เรื่อง A Superior Day (2022) อยู่ดีๆวันนึง นักดับเพลิง อีโฮชอล (จินกู) ก็ได้รับข้อความที่บอกว่า ฉันจะบอกตัวตนที่แท้จริงของฆาตกรให้นายรู้ ซึ่งมาพร้อมกับภาพฆาตกรและเหยื่อที่ถูกฆ่า โฮชอลสังเกตุเห็นว่าชายในภาพนั้นก็คือ ควอนชีอู (อีวอนกึน) ซึ่งอาศัยอยู่ห้องข้างๆเขา ต่อมาโฮชอลได้รับอีกข้อความซึ่งบอกว่า จงฆ่าควอนชีอู ภายใน 24 ชม. ไม่อย่างนั้นจะไม่ได้เจอลูกสาวอีกเลย",
-    "rating": 8.8,
+    "rating": 5.9,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -16952,7 +16952,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/9dcee38f1281410c18f9f62fb3d34e03",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์เกาหลี ซีรี่ย์ออนไลน์ เรื่อง Twenty Five Twenty One (2022) ยี่สิบห้า ยี่สิบเอ็ด ซีรีส์เรื่องนี้จะเริ่มจากยุคปัจจุบัน นาฮีโด (รับบทโดย คิมแทรี) ที่ตอนนี้เป็นคุณแม่ลูกหนึ่ง เธอเป็นนักกีฬาฟันดาบที่มีชื่อเสียง จนวันหนึ่ง ลูกสาวของนาฮีโด ได้ไปเจอเข้ากับไดอารี่ที่แม่ของเธอเคยเขียนไว้ในสมัยวัยรุ่น ซึ่งซีรีส์จะพาเราย้อนกลับไปในยุค 90 เพื่อเล่าเรื่องราวชีวิตวัยรุ่นของนาฮีโด เริ่มที่นาฮีโดตอนอายุ 17 ตอนนั้นเธอเป็นนักกีฬาฟันดาบ และอยู่ในชมรมฟันดาบของโรงเรียน เธอมีฝันที่จะเป็นนักกีฬาฟันดาบที่ประสบความสำเร็จให้ได้",
-    "rating": 8.8,
+    "rating": 8.5,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -17083,7 +17083,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/e9aa586f7dc9ac831db2a5e121945630",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ออนไลน์ เรื่อง  Man In A Veil ปาฏิหาริย์พลิกลิขิตฟ้า ชีวิตคือการเดินทางที่ยากลำบากและต้องต่อสู้ดิ้นรน เมื่อต้องเผชิญหน้ากับอุปสรรคนานา เราก็หวังว่าสักวันหนึ่งจะมีปาฏิหาริย์เกิดขึ้นเพื่อช่วยให้เราผ่านพ้นความทุกข์ยากนั้นไปให้ได้ ซีรีส์เรื่องนี้บอกเล่าถึงปาฏิหาริย์ในยามยากเช่นนั้น แม่คนหนึ่งที่ถูกใส่ร้ายว่าเป็นฆาตกร ภรรยาที่หนีไปหลังจากขโมยสมบัติ และชายคนหนึ่งที่เจอหลักฐานที่ตามหามาโดยตลอด แต่ดูเหมือนว่าเมื่อหลักฐานนั้นหายไปอีกครั้ง เขากลับได้พบกับปาฏิหาริย์แทน",
-    "rating": 8.8,
+    "rating": 5.3,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -17323,7 +17323,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/3181e0e0e09d099e1fb195240215b671",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ออนไลน์ เรื่อง Doctor Lawyer (2022) บอกเล่าเรื่องราวของ โซจีซอบ รับบทเป็น ฮันอีฮัน ทนายความทางการแพทย์ ผู้เคยเป็นศัลยแพทย์อัจฉริยะที่เชี่ยวชาญทั้งศัลยกรรมทั่วไปและศัลยกรรมทรวงอก เมื่อ 4 ปีก่อน เขาเป็นศัลยแพทย์มือหนึ่งของโรงพยาบาลมหาวิทยาลัยบันซอก เขาเป็นแพทย์หนุ่มที่คอยมอบพลังและทำให้เพื่อนร่วมงานของเขาสบายใจ แม้ว่าจะทำงานอย่างหนัก และเมื่อเขาได้กลายมาเป็นทนายความทางการแพทย์ เขาได้ไล่ตามความจริงที่อยู่เบื้องหลังเหตุการณ์ลึกลับเกี่ยวข้องกับเขาเมื่อ 4 ปีก่อนที่ทำให้เขาต้องเปลี่ยนเส้นทางอาชีพของตัวเอง",
-    "rating": 8.8,
+    "rating": 7.3,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -17385,7 +17385,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/4bbd4194efd0afabc0a11690237b1947",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ออนไลน์ เรื่อง Connect (2022) บอกเล่าเรื่องราวของ ฮาดงซู (รับบทโดย จองแฮอิน) ชายหนุ่มผู้เกิดมาด้วยสปีชีส์ คอนเนกต์ ที่ผิดแผกจากมนุษย์ทั่วไป นอกจากจะอยู่อย่างไม่มีวันตายแล้ว อวัยวะทุกส่วนในร่างกายของเขายังสามารถเชื่อมต่อกลับคืนฟื้นฟูสู่สภาพปกติ แม้จะถูกตีรันฟันแทงให้หลุดแยกออกจากกันก็ตาม กระทั่งวันหนึ่งชีวิตที่ถูกมองเป็นสัตว์ประหลาดของฮาดงซูได้เริ่มเปลี่ยนไป เมื่อเขาสูญเสียดวงตาข้างหนึ่งให้กับแก๊งค้าอวัยวะเถื่อน แล้วพบว่ามันถูกนำไปปลูกถ่ายให้กับฆาตกรสุดอื้อฉาว ฮาดงซูจึงต้องออกไล่ล่าทวงคืนดวงตาที่หายไป แม้เส้นทางครั้งนี้จะพาเขาไปเผชิญหน้ากับอันตรายที่ยากเกินรับมือ",
-    "rating": 8.8,
+    "rating": 6.5,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -17427,7 +17427,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/78118a4c369e4c160140721dc042e78c",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์เกาหลี เรื่อง Moonshine (2021) ซีรีส์เรื่องดังกล่าวจะเล่าเรื่องราวที่มีฉากหลังเกิดขึ้นระหว่างยุคที่มีกฎหมายข้อห้ามที่แข็งแกร่งที่สุดในประวัติศาสตร์โชซอน ที่จะถ่ายทอดให้เห็นถึงความปรารถนาของมนุษย์ และพิสูจน์ว่าการห้ามไม่ใช่ทางเลือกที่ดีที่สุด\r\n\r\n",
-    "rating": 8.8,
+    "rating": 6.4,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -17489,7 +17489,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/ceb3c83bd540e8ccce41fda1bd272e3c",
     "sourceType": "embed",
     "description": "ในที่สุดการรอค่อยก็มาถึง เมือซีรี่ย์เกาหลีเรื่อง Tale of the Nine Tailed 2020 ตำนานรักจิ้งจอกเก้าหาง ได้ออกพากย์ไทยให้ได้รับชมกันแบบเมามัน หลังจากใช้ชีวิตอยู่มาเป็นพันปี อียอนก็ต้องมาจัดการพวกภูติผีปีศาจที่อยู่ระหว่างโลกหลังความตายและโลกมนุษย์ นัมจีอาเป็นโปรดิวเซอร์รายการเรื่องราวลึกลับ ทั้งสองมาเจอกันที่งานแต่งงานแล้วก็ดูเหมือนจะเจอกันอยู่เรื่อย ๆ หลังจากนั้น หรือนี่จะเป็นโชคชะตา หรือว่าทั้งสองจะมีความหลังบางอย่างอยู่นะ",
-    "rating": 8.8,
+    "rating": 7.9,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -17551,7 +17551,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/cc7af2db276c385c34d41ff214e20626",
     "sourceType": "embed",
     "description": "สายลับพี่เลี้ยง เรื่องราวที่เกี่ยวกับ โซจีซบ จะมาในคราบชายข้างบ้านของนางเอกโกแอริน (รับบทโดยจองอินซอน) คุณแม่ลูกสองที่กำลังสืบหาเงื่อนงำการตายของสามี เรื่องราวสุดลึกลับที่มีแต่ปมปริศนาให้ทั้งสองช่วยกันตามสืบ จนรู้ถึงเบื้องลึกเบื้องหลังว่า เรื่องนี้เกี่ยวพันถึงระดับชาติ!\r\nคิมบน หน่วยสืบราชการลับมือหนึ่ง สามปีก่อนเขาทำภารกิจลับไม่สำเร็จ และผู้หญิงที่เขารักก็มาเสียชีวิตจากไป จากนั้นเป็นต้นมาเขากลายเป็นคนเก็บตัว ไม่สุงสิงกับใคร จนเมื่อได้พบกับโกเอริน สาวข้างบ้านที่สูญเสียสามีไปอย่างกะทันหัน ทั้งคู่จึงร่วมมือกันค้นหาความจริง ถึงเบื้องหลังการเสียชีวิตของสามีเธอ\r\n",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -17613,7 +17613,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/ec55712ebd2c56eff1854b37d65ca5c8",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์เกาหลี เรื่อง Daily Dose of Sunshine (2023) รับแดดอุ่น กรุ่นไอรัก พากย์ไทย เป็นเรื่องราวในแผนกจิตเวชและผู้คนในนั้น เล่าถึงพยาบาลสาว จองดาอึน (รับบทโดย พัคโบยอง) เธอที่รักในอาชีพที่ทำและไม่เคยท้อแท้เลยแม้แต่น้อย วันหนึ่งได้รับคำสั่งให้ย้ายจากการประจำที่แผนกอายุรกรรมไปยังแผนกจิตเวช ไม่ว่าเธอจะพบพาลเรื่องอะไรมาหรือแม้กระทั่งในแผนกใหม่ เธอก็รู้สึกว่าทุกอย่างคือการผจญภัยและทำงานอย่างตั้งใจทุกครั้ง...",
-    "rating": 8.8,
+    "rating": 8.1,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -17667,7 +17667,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/234a8d99094d16fb08706f09312886bb",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์เกาหลีออนไลน์ เรื่อง  Kingdom 2  ผีดิบคลั่ง บัลลังก์เดือด 2 สำหรับซีซั่น 2 จะดำเนินเรื่องราวต่อจากซีซั่นแรก เล่าถึง องค์รัชทายาทอีชาง (รับบทโดย จูจีฮุน) ที่ยังคงต่อสู้กับกองทัพซอมบี้เพื่อปกป้องประชาชน แต่ก็ได้ตัดสินใจเดินทางกลับไปยังเมืองฮันยางเพื่อค้นหาต้นตอของโรคระบาด  ในขณะที่ โจฮักจู (รับบทโดจ รยูซึงรยง) กระหายอำนาจมากขึ้นเรื่อย ๆ ความขัดแย้งทางการเมืองและการแย่งชิงอำนาจจึงเกิดขึ้น ด้าน ซอบี (รับบทโดย แบดูนา) ยังคงพยายามค้นหาสมุนไพรคืนชีพ พวกเขาจะสามารถต่อสู้กับเหล่าซอมบี้ และเอาชีวิตรอดชีวิตจากศึกนองเลือดในครั้งนี้หรือไม่ และใครจะเป็นผู้ที่ได้ครองบัลลังก์",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -17709,7 +17709,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/27205119da139359602a4e5d7a4936a2",
     "sourceType": "embed",
     "description": "ซีรี่ย์เกาหลี Alchemy of Souls Season 2 (2022) เล่นแร่แปรวิญญาณ ภาค 2 พากย์ไทย | จำนวน 10 (ตอนจบ) แนวซีรีส์ : แฟนตาซี โรแมนติก ดรามา แอ็คชัน เป็นเรื่องราวของ อีแจอุค รับบทเป็น จางอุก นายน้อยตระกูลจาง ผู้ถือกำเนิดมาพร้อมดวงดาวแห่งกษัตริย์ หลังจากถูก มูด็อก นางอันเป็นที่รักแทงดาบตัดขั้วหัวใจเมื่อ 3 ปีก่อนจนตายไป แต่ด้วยพลังของหินน้ำแข็งได้ปลุกเขาให้ฟื้นจากความตาย จนกลายเป็นนักล่าปีศาจผู้แปรวิญญาณที่แข็งแกร่งที่สุดของอาณาจักรแดโฮ ด้วยดาบเล่มที่ใช้ปักอกของเขานั่นเอง...",
-    "rating": 8.8,
+    "rating": 8.7,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -17759,7 +17759,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/47aeac59bc217f953038431a16ec84f0",
     "sourceType": "embed",
     "description": "ซีรี่ส์ไทย Oops! Mysterious Sounds (2026) ความสัมพันธ์ของทั้งคู่ในตอนนี้นั้นดูเหมือนว่าจะเริ่มเปลี่ยนแปลงไปท่ามกลางสิ่งที่ต้องการสืบหา",
-    "rating": 8.7,
+    "rating": 7.5,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -17810,7 +17810,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/7eebf32361bfa53b0208bac9154e736f",
     "sourceType": "embed",
     "description": "เรื่องย่อ-Percy Jackson and the Olympians 3\r\n เรื่องราวและการเริ่มต้นของสองพี่น้องมนุษย์กึ่งเทพของ เพอร์ซีย์ แอนนาเบ็ธ และ ธาเลีย ที่กำลังเดินทางไปโรงเรียนประจำเวสต์โอเวอร์เพื่อการปรับตัวรับกับ เบียงกา และเพื่อนสนิทอย่างนิโค ดิ แองเจโล สองพี่น้องสายเดือดใหม่ที่ถูกค้นพบ ทว่าเมื่อการลักพาตัว แอนนาเบ็ธ กับระหว่าการต่อสู้กับอสูรร้ายจนทำให้ทุกคนต่างเสียสละพุ่งเข้าขวาง จนทำให้ทุกคนตกหน้าผไปพร้อมกับตัวร้ายทั้งหมด จนทำให้เธอหายตัวไปอย่างปริศนา จนทำให้เรื่องราวและจุดจบของซีรี่ย์เรื่องนี้จะจบลงอย่างไรเราไปรับชมกันต่อได้ที่ ดูซีรี่ย์G4 สามารถรับชมพร้อมกันได้บนช่องทาง 23 พฤศจิกายน 2026 เพียยง 8 ตอนเท่านั้น พร้อมพากย์ไทยให้แฟนๆได้รับชมกันแล้วพร้อมยังได้นักแสดงนำเรื่องอย่าง วอล์กเกอร์ สโคเบลล์, ลีอาห์ ซาวา เจฟฟรีส์, อาเรียน ซิมฮาดรี, ชาร์ลี บุชเนลล์, ทามารา สมาร์ท, ลีวาย คริสโซพูลอส พร้อมนักแสดงคนอื่นๆอีกมากมาย ที่ได้เข้ามาร่างรับบทบาทความสนุกให้กับซีรี่ย์เรื่องนี้แล้ว>>  \r\n",
-    "rating": 8.8,
+    "rating": 7.0,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -17856,7 +17856,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/8d5002ae882a379006e8082423be9277",
     "sourceType": "embed",
     "description": "เรื่องย่อ- Merry Berry Love เมื่อชีวิตที่เคยรุ่งโรจน์ต้องพังทลายลงในชั่วข้ามคืน อี ยูบิน นักออกแบบพื้นที่ชาวเกาหลีใต้ผู้ประสบความสำเร็จ จึงตัดสินใจเดินทางมายังเกาะเล็ก ๆ อันเงียบสงบในประเทศญี่ปุ่น เพื่อเริ่มต้นชีวิตใหม่อีกครั้ง ที่นั่นเขาได้พบกับ ชิราฮามะ คาริน หญิงสาวชาวสวนผู้มุ่งมั่นทุ่มเทให้กับการปลูกสตรอว์เบอร์รี แม้ต้องเผชิญกับโรคลึกลับที่คอยบั่นทอนร่างกายของเธอ แต่แล้วเมื่อทั้งสองได้มาพบกันอีกครั้ง ต่างได้เติบโตมาจากวัฒนธรรมกลับเริ่มต้นมาด้วยความเข้าใจผิด จนนำไปสู่เรื่องราวความวุ่นวาย ที่ค่อยๆเปลี่ยนเป็นความสัมพันธ์ของทั้งคู่ จากคนแปลกหน้าที่เจอหน้ากับทีไรต้องมีเรื่องทุกครั้ง ทุกอย่างจึงเริ่มกลายเป็นคนที่เริ่มเข้ามาเติมเต็มความรู้สึกของกันและในท่ามกลางบรรยากาศอันแสนงดงาม พร้อมการปลูกไร่สตรอว์เบอร์รีที่เต็มไปด้วยความหวัง แต่ในขณะเดียวกันนั้น ปาร์ค คูนัม ชายหนุ่มที่เดินทางเข้ามาอยู่ในเกาะแห่งนี้ ต่างได้ตัดสินใจเข้ามาปักหลักอยู่ต่อพร้อมตกหลุมรัก มิซึโนะ มาริ สามผู้รักในการอ่านไพ่ทาโรต์ที่สามารถ เข้ามาทำนายเรื่องราวความรักแก่ผู้อื่นได้ แต่กลับไม่สามารถคาดเดาเส้นทางชีวิตของจนเองได้อย่างเช่นเดี่ยวกัน แต่สุดท้ายแล้วชีวิตของคนทั้งสองจะลงเองกันอย่างไปเราไปรับชมกันต่อได้ที่ ดูซีรี่ย์G4",
-    "rating": 8.8,
+    "rating": 7.0,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -17906,7 +17906,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/a960e1dd4f62861b9e358bc9f49b77b7",
     "sourceType": "embed",
     "description": "เรื่องย่อ-สัญญาณลับจากอดีต The Second Signal\r\n  เมื่อนักวิเคราะห์หนุ่งอย่าง พัคแฮยอง และ ชาซูฮยอน ตำรวจหญิงผู้มีประสบการณ์ ทั้งสองจึงต้องกลับมาสานต่อเรื่องราว ที่เกี่ยวข้องกับพันกับอดีตอีกครั้ง จากวิทยุสื่อสารปริศนาที่เคยเชื่อมโยงคนต่างช่วงเวลากลับมาส่งสัญญาณอีกครั้ง เพียงเพราะเรื่องราวการติดต่อข้ามเวลาที่เคยช่วยให้พวกเขาเขาคลี่คลายคดีเลือดเย็น และพร้อมที่จะเปลี่ยนแปลงชะตากรรมของผู้คน ที่กำลังนำทางไปสู่เหตุการณ์ครั้งใหม่ แต่การกลับมาของพวกเขากลับเป็นสัญญาณและจุดเริ่มต้น ที่ได้มอบจุดจบอย่างที่พวกเขาไม่เคนคาดคิดกันมาก่อน ต่างกันนั้น เบกึมจู ชายหนุ่มจากอดีตที่เข้ามามีส่วนเกี่ยวข้อง กับเหตุการณ์ครั้งนี้ ที่กลับกลายเป็นกุญแจครั้งสำคัญกับเรื่องราวอันซับซ้อนมากขึ้นเรื่อยๆ จากเรื่องราวในอดีตที่สื่อถึงเรื่องราวในปัญจุบันที่เริ่มถูกเชื่อมโยงหากันอีกครั้ง สุดท้ายแล้วซีรี่ย์เรื่องนี้จะจบลงอย่างไรเราไปรับชมกันต่อได้ที่ ดูซีรี่ย์G4\r\n",
-    "rating": 8.8,
+    "rating": 4.9,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -17940,7 +17940,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/f1878d9a174ea2586f91de6cff4a56a8",
     "sourceType": "embed",
     "description": "เรื่องย่อ-ฆาตกรรมในกาลิเซีย\r\n  บอกเล่าเรื่องราวความวุ่นวของเมืองปาโซส ซึ่งเป็นหมู่บ้านอันเงียบสงบในแคว้นกาลินเซียของประเทศสเปน ซึ่งกำลังเผชิยหน้ากับคลื่นคดีงัดแงะปล้มบ้านที่สร้างความหงาดกลัวให้กับคนในพื้นที่ แต่แล้วเหตุการณ์กับเริ่มทวีความรุนแรงมากขึ้นเรื่อยๆ แต่แล้ว ไอรีน ซึ่งเป็นชาวเมืองได้รับการบาดเจ็บสาหัว จาการลอบสังหารคนในหมู่บ้าน ในขณะเดียวกันนั้นการพักรักษาตัวของเธอ และการต่อสู้เพื่อการมีชีวิตรอดอยู่โรงพยาบาล ทุกคนต่างปักใจเชื่อว่าเป็นฝีมือของโจรขึ้นบ้านตามกระแสข่าวก่อนหน้า ทว่า เอเลียส นายสิบแห่งหน่วยพิทักษ์พลเรือน กลับสังเกตเห็นสิ่งผิดปกติ และการปักใจเชื่อว่า อานิเซโต สามีของเหยื่อที่ภายนอกดูเหมือน จะเป็นคู่รักที่สมบูรณ์แบบโดยแท้จริงแล้วทั้งสองกลับเป็นผู้อยู่ในเบื้องหลังเหตุการณ์ความวุ่นวายในครั้งนี้ ด้วยอุปสรรคสำคัญคือไม่ใช่การไม่ยอมแพ้คนจากหลักฐานของเขาเลย ที่ติดอยู่ในขณะที่ตัวของผู้ต้องสงสัยยังคงลอยนวลและชีวิตของ ไอรีน ที่ยังติดอยู่บนเส้นด้าย พร้อมทำให้ เอเลียส จึงต้องเดินหน้าเพื่อการเปิดโปงความจริงที่เก็บซ่อนเอาไว้อย่างนานแสนนาน และการปลดล็อคหน้ากากของครอบครัวที่แสนอบอุ่น     \r\n",
-    "rating": 8.8,
+    "rating": 6.4,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -17976,7 +17976,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/32c52a89726ce316942c025d3f6b64ab",
     "sourceType": "embed",
     "description": "เรื่องราวของซีรี่ย์ เมื่อหัวใจห่างไกลรัก | Love in the Edge of Divorce จะพาทุกคนไปพบกับความสัมพันธ์ของประธานบริษัทฟู่ผู้มีนิสัยจอมบงการอย่าง “ฟู่เยี่ยนเฉิง” (นำแสดงโดย เหรินซื่อหาว )ที่รับช่วงบริหารธุรกิจต่อจากคุณปู่ด้วยวัยเพียง 24 ปีด้วยหัวคิดอันเฉียบแหลมทำให้เขาประสบความสำเร็จบนเส้นทางธุรกิจที่มีอายุน้อยที่สุด ส่วน “เซิ่งเหมียน” (นำแสดงโดย หลี่ซิงเหยา) เธอที่เพิ่งเรียนจบจากต่างประเทศและกลับมาช่วยธุรกิจครอบครัวที่ตอนนี้กำลังแย่ ก่อนที่จะได้ช่วยชีวิตปู่ของ “ฟู่เยี่ยนเฉิง” เอาไว้จากเหตุการณ์หนึ่งเขาจึงยื่นข้อเสนอเพื่อเป็นการตอบแทนเธอด้วยเงินจำนวน 300 ล้านแต่ทว่าต้องแต่งงานกับ “ฟู่เยี่ยนเฉิง” เธอไม่มีทางเลือกเพราะต้องการเงินไปช่วยครอบครัวจึงยอมเป็นภรรยาแบบปลอมๆ พวกเขามีนัดอย่าร้างกันหลายครั้งเแต่ก็ไม่เคยพบกันเลย จนวันหนึ่งมที่ทั้งสองดันเผลอไปมีความสัมพันธ์แบบวันไนท์สแตนด์ เมื่อได้รู้ว่าผู้หญิงที่เขาลึกซึ้งในวันนั้นคือภรรยาและเธอกำลังตั้งครรภ์เขารู้สึกผิดและเสียใจจึงพยายามทำทุกวิถีทางเพื่อให้ได้เธอคืนมา และนี้ก็คือเรื่องราวความรักที่กำลังจะเริ่มต้นขึ้น",
-    "rating": 8.8,
+    "rating": 6.6,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -18068,7 +18068,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/a6f79eab0e53c375432a55e5077a252e",
     "sourceType": "embed",
     "description": "เรื่องย่อ-Bloodhounds\r\n เรื่องราวในภาคต่อยังคงทวีความเข้มข้น เมื่อ “คิมกอนอู” และ “ฮงอูจิน” ต้องกลับเข้าสู่โลกมืดของธุรกิจเงินกู้นอกระบบที่อันตรายยิ่งกว่าเดิม\r\nหลังจากพยายามเริ่มต้นชีวิตใหม่ ทั้งสองกลับถูกดึงเข้าไปพัวพันกับเครือข่ายอาชญากรรมขนาดใหญ่โดยไม่อาจหลีกเลี่ยง องค์กรลึกลับที่ทรงอิทธิพลและโหดเหี้ยมกว่าที่เคย กลายเป็นศัตรูที่ยากจะรับมือ พวกเขาจึงไม่มีทางเลือก นอกจากลุกขึ้นต่อสู้เพื่อเอาชีวิตรอดและปกป้องคนสำคัญ การต่อสู้ครั้งนี้ไม่ได้มีแค่เรื่องเงิน แต่ยังเกี่ยวพันถึงศักดิ์ศรีและความยุติธรรม ระหว่างทาง ทั้งสองได้พบพันธมิตรใหม่ผู้มีอดีตลึกลับ ที่เข้ามาเสริมแผนโค่นล้มอำนาจมืด ในขณะที่ศัตรูเองก็ฉลาดและโหดร้ายมากขึ้น พร้อมใช้ทุกวิธีเพื่อกำจัดพวกเขา มิตรภาพและความสัมพันธ์ของทั้งคู่ถูกทดสอบ เมื่อความสูญเสียเริ่มเข้าใกล้มากขึ้นเรื่อย ๆ สุดท้ายแล้วเรื่อราวทั้งหมดจะจบลงอย่างไรเราไปรับชมพร้อมๆกันค่ะ>>\r\n",
-    "rating": 8.8,
+    "rating": 8.2,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -18509,7 +18509,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/7f1678aad7aa80bfc41a0f8f17c1061d",
     "sourceType": "embed",
     "description": "เรื่องย่อ-ด็อกเตอร์เอ็กซ์ จากหมอฝีมือดี ที่เข้ามาเสาะหาเรื่องราวเบื้องหลังความลึกลับของโรงพยาบาลแห่งนี้ เมื่อมี คเยซูจอง แพทย์สาวผู้มีความสามารถและไม่เชื่อต่ออำนาจทางการเมือง หรือเคสVip ที่ผ่านการรักษาผ่านโรงพยาบาลแห่งนี้ แต่แล้วเมื่อเธอได้กลับเข้ามาเติบเต็มช่องว่างในการวางแผนสัลยกรรมที่เกี่ยวกับโรงพยาบาล (กูซอง) ภายใต้ฐานะหมอรับจ้าง ทว่าความเชื่อมั่นและทักษะความสามารถของเธอ ที่เชื่อมั่นในฝีมือการผ่าตัดที่หมอในโรงพยาบาลแห่งนี้ไม่สามารถมาแทนที่เธอได้ ด้วยฝีมือและความสามารถกลับทำให้เธอต้องพยายามหลบหลีกกับการต่อรอง แต่เพื่อการพิสูจนืตัวตนของเธอเอง จนทำให้ตนเองได้มองเห็นคุณค่าทางการแพทย์ เมื่อความไม่เป็นธรรมกลับทำให้เธอต้องเผชิญหน้ากับเหล่ามาเฟียข่าว ที่เป็นอีกหนึ่งกลุ่มเหล่าผู้มีอำนาจที่ฝังรากติดอยู่ในโรงพยสบาล ทุกอย่างกลับเต็มไปด้วยการทุจริตต่างๆ เพราะเหตุนี้เองกลับทำให้ คเยซูจอง ต้องลุกขึ้นสู้และพร้อมเปิดดปงผู้ผู้เบื้องหลังในเกมโกมินาจครั้งนี้ เพื่อการทวงคืนความยุติธรรมกลับคืนมาอีกครั้ง สุดท้ายจากชีวิตของหญิงสาวคนนี้จะสามารถต่อสู้เหล่าผู้มอำนาจได้หรือไม่ สำหรับวีรี่ย์เรื่องนี้ต้องบอกเลยว่าไม่ควรพลาดในการรับชมอย่างแน่นอน ทั้งการเล่าเรื่อง การแสดง โดยรวมแล้วซีรี่ย์เรื่องนี้ไม่ทำให้คนดูต้องผิดหวังอย่างแน่นอน สานต่อความสนุกของเรื่องไปพร้อมกันกับเราต่อได้ที่ดูซีรี่ยืออนไลน์G4",
-    "rating": 8.8,
+    "rating": 7.5,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -18720,7 +18720,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/a7181408ed90c8d765a7b6cc4d7a13ae",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Head 2 Head ไหนใครว่าพวกมันไม่ถูกกัน พระเอกเกิดอุบัติอุบัติเหตุซึ่งเรื่องนั้นเกิดมาจากนายเอกทำให้ทั้งคู่ต้องอยู่ที่เดียวกันตลอดเวลา",
-    "rating": 8.7,
+    "rating": 7.9,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -18774,7 +18774,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/09c306ebb22b3ee53a406744aa60315b",
     "sourceType": "embed",
     "description": "ซีรี่ส์ You Maniac เดี๋ยวจะรักซะให้บ้า พระเอกโดนท้าจากเพื่อนให้มาจีบนายเอกเพราะเป็นคนที่เข้าถึงได้ยากมากๆพระเอกจึงตอบรับเพราะคิดว่าทำได้",
-    "rating": 8.7,
+    "rating": 7.8,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -19212,7 +19212,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/af7c2d4bba6cf16ea63d63ac623edac0",
     "sourceType": "embed",
     "description": "เรื่องย่อ-Sword & Silence\r\n เมื่อเรื่องราวจากประวัติศาตรืที่เกิดขึ้นในช่วงปลายศตวรรษ์ช่วยที่ 7 อันวุ่นวาย ที่พร้อมเล่าถึงการสร้างสงครามอันดุเดือดของอาณาจักรโกกูรยอ/ชิลลา/แพ็กเจ และราชวงศ์ถัง ที่พร้อมปะทะกันในทุกช่วงเวลาเพียงเพราะความขัดแย้งมาจาก คิม บ็อบมิน เจ้าชายผู้แสนเย้นชาแต่กลับมีนิสัยมองการไกลที่แตกแยกจากผู้อื่น เมื่ออำนาจจากกำมือ คิมชุนชู กษัตริย์องค์ที่ 29 แห่งชิลลา ผู้ที่กำลังเตฺบดตมาจากท่ามกลางเรื่องราวการสร้างสงครามการเมืองจากบิดา และการเรียนรู้ทั้งด้านการเมืองและกองทหารของบิดาผู้เป็นแม่ทัพ คิมยูชิน เพื่อก้าวขึ้นแท่นแห่งการเป็นกษัตริย์องค์คนใหม่องค์ที่ 30 แห่งชิลลา ซึ่งต่างเป็นสานสัมพันธ์จากอาณาจักรธุระกิจแห่งนี้ สุดเรื่องราวและจุดจบบทสุดท้ายแล้วซีรี่ย์เรื่องนี้จะจบลงอย่างไรเราไปรับชมกันต่อได้ที่ดูซีรี่ย์ออนไลน์G4 พร้อมเสิร์ฟความสุกให้แฟนๆได้รับชมกันแล้วในวันที่ 14 พฤศจิกายน 2026 นี้ Ka>>\r\n",
-    "rating": 8.8,
+    "rating": 8.3,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -19258,7 +19258,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/00693ff92e379599f7f1944e9b968c95",
     "sourceType": "embed",
     "description": "ซีรี่ส์ไทย สำรับฆาตกร Murder in The Kitchen (2026) นางเอกหญิงสาวผู้สูงศักดิ์ผู้มีพรสวรรค์ด้านการทำอาหารเธอใช้ชีวิตในการตามหาความจริงเกี่ยวกับ",
-    "rating": 8.7,
+    "rating": 7.0,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -19375,7 +19375,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/2b87f09467cffddc192097a33fd3055e",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Lovers of the Red Sky (2021) รอยรักลิขิตเลือด พากย์ไทย แม้ว่าพระเอกนั้นจะตาบอดแต่นางเอกนั้นเกือบตกหลุมรักในตัวของเค้าตั้งแต่แรกเห็น",
-    "rating": 8.7,
+    "rating": 7.6,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์เกาหลี",
@@ -19437,7 +19437,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/09951e9fdef9d7c681f2959c6a48fd26",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Always Meet Again (2026) มูฟใจไปหาเธอ พากย์ไทย นายเอกได้มีเวลากลับไปแก้ไขอดีตของตัวเองรวมไปถึงของพระเอกอีกด้วยต้องติดตามชม",
-    "rating": 8.7,
+    "rating": 7.0,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์เกาหลี",
@@ -19814,7 +19814,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/f045158e6d5697d8f394576c9b69b80c",
     "sourceType": "embed",
     "description": "ดูหนังอินเดีย Reporting Live (2026) รายงานสด พากย์ไทย เรื่องราวของช่างภาพมืออาชีพและนักข่าวสาวที่ไม่ถูกชะตากัน แต่ต้องมาทำงานร่วมกันจนเข้าไปพัวพันกับคดีลักลอบขนทรายผิดกฎหมาย ทั้งคู่จึงต้องร่วมมือกันเอ...",
-    "rating": 8.8,
+    "rating": 5.8,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -19848,7 +19848,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/9223a962b8c51bae63e058a43557f584",
     "sourceType": "embed",
     "description": "เรื่องย่อ-ซีซี่ จักรพรรดินีแห่งรัก\r\n ออกตัวแรงส่งท้ายปีกันหน่อยกับซีรี่ย์เรื่องชื่อดังอย่างเรื่อง The Empress ซีซี่ จักรพรรดินีแห่งรัก ซึ่งเป็นอีกหนึ่งเรื่องที่มาในแนว ดรแมนติก ดราม่า คอมเมดี้ พร้อมการบอกเล่าเรื่องราวความรัก และความวุ่นวายในช่วงเวลานเดียวกัน ต่างกันนั้นกลับทำให้ ฟรันซ์ ที่จมดิ่งอยู่กับความรู้สึกในครั้งก่อน เพียงเพราะความพ่ายแพ้ในสงคราม และหันไปหาหญิงอื่น ซิซี ที่พยายามประคองความสัมพันธ์ และเสนอทางออกที่เกี่ยวกับทางการเมืองที่กำลังโดนเพิกเฉยในช่วงเวลานี้ และนี่เองจึงเป็นจุดเริ่มต้นความสัมพันธ์ของทั้งคู่ได้เริ่มขึ้น จากการเมืองและหัวใจที่เด็ดขาด ด้วยสุภาพที่ทรุดโทรมและทนต่อความกดดันในวังไม่ไหว จนทำให้ ซิซี ตัดสินใจหนีออกจากกรุงเวียงนา เพื่อเข้ามาไปรักษาตัวบนเกาะห่างไกล พร้อมทำให้ถ่านไฟเก่าประทุรุนแรงมากยิ่งขึ้น จนกระทั่งเธอได้มาพบกับ เคานต์ ผู้นำหนุ่งชาวฮังการีที่อยู่ในพื้นที่อยู่ห่างไกล ในความใกล้ชิดกับทำให้คนทั้งสองเริ่มมีแรงดึดดูดมายิ่งขึ้น จากถ่ายไฟเก่าที่กำลังประทุ ซิซี จึงต้องเลือกระหว่างหน้าที่ในฐานะจักรพรรดินี หรือ เสรีภาพ ของหัวใจที่เธอต้องการมาตลอดชีวิต \r\n",
-    "rating": 8.8,
+    "rating": 7.8,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -19890,7 +19890,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/b0cb625660acb058495426ee2b3c12dd",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Life after Life สองภพหวนคะนึง หนึ่งวาสนา นางเอกดันวิญญาณของพระเอกโดยไม่ได้ตั้งใจทำให้เธอนั้ต้องรีบต่างหากเพื่อช่วยความผิดในครั้งนี้",
-    "rating": 8.7,
+    "rating": 8.4,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์จีน",
@@ -19970,7 +19970,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/3b56eb4e6f61e9d6cd4cc3e7921439c0",
     "sourceType": "embed",
     "description": "ซีรี่ส์เกาหลี Flex X Cop 2024 หลังจากที่พระเอกได้เข้าไปพัวพันกับคดีหนึ่งขึ้นมาเขาก็ได้กลายมาเป็นตำรวจทีมนักสืบอาชญากรรมร่วมกับนางเอก",
-    "rating": 8.7,
+    "rating": 7.8,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์เกาหลี",
@@ -20064,7 +20064,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/d5f4daf001a27970f1b439b1283cfaa6",
     "sourceType": "embed",
     "description": "ดูซีรีย์ออนไลน์ ดูซีรีย์จีน พากย์ไทย My Girlfriend สะกดใจให้เจอเธอ  ติงเสี่ยวโหรวเป็นผู้หญิงธรรมดาคนหนึ่ง วันหนึ่งบังเอิยได้มาเจอกับฉือซิ่น ทั้งสองคนเกิดเรื่องเข้าใจผิดกันต่าง ๆ นา ๆ เลยต่างก็เกลียดกันและกัน แต่คิดไม่ถึงเลยว่าโชคชะตาเล่นตลกให้ทั้งสองคนต้องได้เจอกันบ่อย ๆ หลังจากที่ทั้งสองได้เจอกันบ่อย คลุกคลีกันมากขึ้น เลยต่างฝ่ายต่างค้นพบอะไรบางอย่างของในตัวของอีกคน บ้านซีรี่ย์สิ่งนั้นจะเป็นอะไร",
-    "rating": 8.8,
+    "rating": 5.7,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -20150,7 +20150,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/26e75b1b804f84297f78d5df14f5be64",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์จีน เรื่อง A Journey to Love (2023) ข้ามภูผาหาญท้าลิขิตรัก พากย์ไทย บอกเล่าเรื่องราวของ เหรินรุ่ย (รับบทโดย หลิวซือซือ) อดีตทูตซ้ายของหน่วยรักษาวังจื่ออี้แห่งอาณาจักรอัน ที่ได้รับโอกาสเข้าร่วมคณะต้อนรับองค์จักรพรรดิแห่งอาณาจักรหวู่ ร่วมกับ หนิงหยวนโจว (รับบทโดย หลิวอวี่หนิง) ปรมาจารย์หลีเต้าเหอแห่งอาณาจักรหวู่ องค์หญิงหยางหลิง (รับบทโดย ฟางอี้หลุน) หนุ่มอัจฉริยะหยวนลู่ (รับบทโดย หวังอี้หยาง) และทหารรักษาพระองค์ เฉียนจ้าว (รับบทโดย หวังจื่อเจ๋อ)\r\nในการเดินทางครั้งนี้ เหรินรุ่ยได้พบกับอุปสรรคมากมาย ทั้งการแย่งชิงอำนาจ แผนการร้าย และการต่อสู้ระหว่างสองอาณาจักร แต่ด้วยจิตใจที่เด็ดเดี่ยวและมุ่งมั่น เหรินรุ่ยก็ผ่านพ้นอุปสรรคเหล่านั้นมาได้ ขณะเดียวกัน เธอก็เริ่มมีความรู้สึกพิเศษให้กับหนิงหยวนโจว ทั้งสองคนจึงเริ่มสานสัมพันธ์และตกหลุมรักกันในที่สุด...",
-    "rating": 8.8,
+    "rating": 7.9,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -20260,7 +20260,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/5fd12c47a5e1532a4b16b922d32f6e30",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Mr. Fanboy (2026) รักสุดใจนายแฟนบอย พระเอกเป็นนักแสดงชื่อดังที่มีอคติต่อนายเอกที่เป็นแฟนคลับที่เข้าใจผิดจากเหตุการณ์ในอดีตที่เกิดขึ้น",
-    "rating": 8.7,
+    "rating": 8.3,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -20315,7 +20315,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/bcb3710840da88cb35c145370559229c",
     "sourceType": "embed",
     "description": "สำหรับเรื่องราวของซีรี่ย์ “เมื่อรักเลือนจาก” (What Comes After Love) เป็นการผสมผสานระหว่างเกาหลีและญี่ปุ่นแนว โรแมนติก/ เมโลดราม่า /ดราม่า ขยี้อารมณ์ บอกเล่าเหตุการณ์ที่เกิดขึ้นเมื่อ 5 ปีก่อนหน้านี้หลังจากที่ “ชเวฮง” (นักแสดงนำ ) ได้ไปจากประเทศญี่ปุ่นและ “จุนโกะ” (นักแสดงนำ) ซึ่งในตอนนี้เขามทำงานในบริษัทสำนักพิมพ์ของพ่อและมีอายุของเขาก็ใกล้เข้าเลข 3 ขึ้นทุกที โดยในช่วงไม่กี่ปีที่ผ่านมาเขาได้พยายามอย่างหนักเพื่อจะลืมความทรงจำเกี่ยวกับ “จุนโกะ” แต่ทว่าตอนนี้เธฮเองกลายเป็นนักเขียนชื่อดังและได้เดินทางมาที่เกาหลีเพื่อทำหารโปรโมทที่ตอนนี้กลายเป็นนักเขียนชื่อดัง มาเกาหลีเพื่อโปรโมทหนังสือใหม่ทำให้เขาต้องเผชิญกับอดีตและความจำนั้นอีกครั้ง เรื่องราวความรัก ความเจ็บปวดเมื่อได้กลับมาพบกันกลับพบว่าทั้งสองยังคงต้องการและโหยหาซึ่งกันและกันอยู่ยิ่งไปกว่านั้นคือความทรงจำทุกอย่างราวกับว่ามันไม่เคยจางหายไปจากหัวใจของทั้งคู่เลย สุดท้ายความรักระหว่างทั้งสองจะกลับมาเหมือนเดิมได้หรือไม่นั้นตามไปลุ้นกัน \r\n",
-    "rating": 8.8,
+    "rating": 7.7,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -20357,7 +20357,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/dcfbc2c492711718e2f01a79b3f899ad",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์เกาหลี เรื่อง Castle in the Time (2023) ละลายหัวใจด้วยไออุ่นรัก พากย์ไทย เป็นการเล่าเรื่องราวของ “สวี่เจิน” (รับบทโดย พัคมินยอง) หญิงสาวผู้มีทั้งความรน่ารักสดใสอยู่ในตัวเองและมักจะมองมองโลกในแง่ดีเสมอ เธอไม่เคยยอมแพ้ให้กับเรื่องอะไรง่ายๆ โดยเฉพาะปัญหาความสัมพันธ์ของพ่อและแม่ที่กำลังป่วยหนักซึ่งเธอต้องการแก้ไขมากที่สุดในตอนนี้ทำให้ “สวี่เจิน” ไม่รอช้าที่จะตัดสินใจเข้าไปสมัครงานในทีมผลิตภาพยนตร์ที่แม่ของเธอเป็นผู้กำกับอยู่และบังเอิญเข้าไปอยู่ในเหตุการณ์ที่นักแสดงหนุ่มสุดหล่อซึ่งกำลังมาแรงอย่าง “กู้ฉือจวิน” (รับบทโดย จางเจ๋อฮั่น) กำลังทะเทาะกันกับแฟนเก่า เพื่อรักษาภาพลักษ์และกลัวความลับจะรั่วไหลออกไป “กู้ฉือจวิน” จึงหาวิธีกลั่นแกล้ง สวี่เจิน ทุกอย่างเพื่อให้เธอนั้นออกไปจากบริษัทให้ได้แต่ทว่าเธอกลับต่อสู้จนถึงที่สุด...",
-    "rating": 8.8,
+    "rating": 8.1,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -20528,7 +20528,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/f7ffc849f5d16a371e57fe3fcfec6377",
     "sourceType": "embed",
     "description": "ซีรี่ย์เกาหลีย้อนยุค แฟนตาซี โรแมนติก คอมเมดี้ สยองขวัญ ว่าด้วยเรื่องราวของอีมูกีปีศาจงูยักษ์ในตำนานพื้นบ้านของเกาหลีที่พยายามเข้าสิงร่างของ “ยุนกัป” (รับบทโดย ยุกซองแจ) ข้าราชการหนุ่มรูปงามและอัธยาศัยดีซึ่งเคยเป็นรักแรกของ “ยอรี” (รับบทโดย โบนา) หลานสาวเพียงคนเดียวของตระกูลร่างทรงเก่าแก่ที่สืบทอดกันมารุ่นสู่รุ่นซึ่งเธอเองยังสัมผัสพิเศษในการสื่อสารกับวิญญาณได้ อย่างไรก็ตาม“ยอรี”ปฏิเสธโชคชะตาในการสืบทอดการเป็นร่างทรงและหันมาทำงานด้านการทำแว่นตา และตอนี้เธอทนไม่ได้ที่ต้องเห็นชายคนรักตกอยู่ท่ามกลางความอันตราย ทำให้ทั้งสองออกเดินทางเข้าวังหลวงเพื่อหาทางปลดปล่อยวิญญาณปีศาจอีมูกีซึ่งมีชะตากรรมร่วมกันมาในอดีต แต่ทว่าทั้งเธอและคนรักกลับต้องเผชิญหน้ากับเหล่ากองทัพภูตผีและอสูรกายมากมายที่มีความอาฆาตแค้นต่อราชวงศ์โชซอน ขณะที่กษัตริย์ “อีซอง” ก็ได้พบกับเหตุการณ์อันน่าสะพรึงกลัวในวังซึ่งแต่ละเหตุการณ์ล้วนมีความเชื่อมโยงกับวิญญาณผีร้ายทั้งสิ้น งานนี้ ยุนกั๊บ ยอรี และพระเจ้าอีซอง จึงต้องมาช่วยกันไขปริศนาว่าเบื้องหลังของพลังแห่งความชั่วร้ายนี้เกิดจากอะไรกันแน่",
-    "rating": 8.8,
+    "rating": 6.7,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -20590,7 +20590,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/f5cc77f2a02e732a8cfaec7b997dd29b",
     "sourceType": "embed",
     "description": "ซีรี่ส์ไทย มเหสีน้อย Oops! I&#039;m the Concubine (2026) นางเอกในตอนนี้นั้นตัดสินใจที่จะเข้าวังหลวงเพื่อคัดเลือกเป็นมเหสีแต่ก็ดันผิดแผนต้องติดตาม",
-    "rating": 8.7,
+    "rating": 7.0,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -20778,7 +20778,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/e1a67afab5a16639c05bd6ce388742df",
     "sourceType": "embed",
     "description": "ซีรี่ส์ บ้านขุมนรก (Hell Home) ครอบครัวแห่งหนึ่งที่ภายนอกดูสมบูรณ์แต่ในความสิ่งเหล่านั้นเกือบเต็มไปด้วยเรื่องราวการแตกหักมากมายต้องติดตามชม",
-    "rating": 8.7,
+    "rating": 5.5,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -20991,7 +20991,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/635f0e9732b60fa92342bc0dee736068",
     "sourceType": "embed",
     "description": "เรื่องย่อ-พิราบเงา ซีซั่น 2\r\n สำหรับเพื่อนๆคนไหนที่กำลังมองหาซีรี่ย์ที่มาในแนว แอ็คชั่น และการเอาชีวิตรอด พร้อมการบอกเล่าเรื่องราวของ ขณะเดียวกัน มิสซิส รีด ผู้ที่คอยควบคุมและมอบหมายภารกิจให้กับเฮเลน กลับต้องเผชิญกับเกมอำนาจภายในองค์กร Black Doves เมื่อมีแผนการลับบางอย่างกำลังคืบคลานเข้ามาเพื่อสั่นคลอนตำแหน่งและอิทธิพลของเธอ เหตุการณ์ครั้งนี้ทำให้เฮเลนต้องหวนกลับมาร่วมมือกับ แซม ยัง (Ben Whishaw) มือสังหารมากฝีมือที่ครั้งหนึ่งเคยเป็นนักฆ่าคนสำคัญ แต่ปัจจุบันกลับต้องใช้ชีวิตอย่างยากลำบากและรับงานเล็ก ๆ น้อย ๆ เพื่อเอาตัวรอด การกลับมาพบกันของทั้งคู่จึงนำไปสู่ภารกิจครั้งใหม่ที่เต็มไปด้วยความเสี่ยง เมื่อเบื้องหลังเหตุการณ์ต่าง ๆ ซ่อนเงื่อนงำและความลับที่ยากจะคาดเดาเอาไว้ พวกเขาต้องเผชิญหน้ากับศัตรูที่ยังคงตามหลอกหลอนจากอดีต รวมถึงการหักหลังจากคนที่เคยไว้วางใจ ท่ามกลางเกมสายลับและแผนสมคบคิดที่ซับซ้อนขึ้นทุกขณะ เฮเลนกับแซมจะสามารถค้นพบความจริงและหยุดยั้งแผนการร้ายได้หรือไม่ ก่อนที่ทุกอย่างจะสายเกินไป!\r\n",
-    "rating": 8.8,
+    "rating": 7.2,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -21033,7 +21033,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/76cdb44aca438eafaf6472eb63561c54",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ Follow My Dear General (2026) ปล่อยใจไปตามท่านแม่ทัพ พากย์ไทย นางเอกเป็นหญิงสาวผู้เก่งกาจ ได้รับความเคารพจนก้าวขึ้นเป็นแม่ทัพ นำกองทัพออกรบและคว้าชัยชนะกลับมา แต่เมื่อกลับถึงที่มั่น เธอกลับถ...",
-    "rating": 8.8,
+    "rating": 7.2,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -21127,7 +21127,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/ae4d3bb7aaf4376489a3eb18f2cb123e",
     "sourceType": "embed",
     "description": "ซีรี่ส์ไทย บัลลังก์มาร The Legacy (2026) นางเอกในตอนนี้นั้นตัดสินใจเข้ามาอยู่ในในบ้านของพระเอกแต่ก็ต้องเจอกับความวุ่นวายที่คาดไม่ถึง",
-    "rating": 8.7,
+    "rating": 6.6,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -21182,7 +21182,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/299f1d7a75cf261b18263c479534b970",
     "sourceType": "embed",
     "description": "ดูหนังญี่ปุ่น Sakamoto Days (2026) ซากาโมโตะ เดย์ส พากย์ไทย พระเอกเป็นนักฆ่าฝีมือฉกาจระดับตำนานที่ใครต่างก็เกรงกลัว แต่เขากลับเลือกทิ้งอดีตเพื่อใช้ชีวิตเรียบง่ายกับหญิงสาวที่รัก ทว่าความสงบสุขกลับพังล...",
-    "rating": 8.8,
+    "rating": 7.5,
     "genres": [
       "ยอดนิยม 2026",
       "ดูซีรี่ย์พากย์ไทย",
@@ -21512,7 +21512,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/f83849cc88fcf028370a37cb5d801518",
     "sourceType": "embed",
     "description": "ดูหนังอินเดีย Best of the Best (2026) ที่สุดของที่สุด พากย์ไทย สองสาวก้าวสู่ชีวิตมหาวิทยาลัยที่ UCLA และเข้าร่วมทีมเต้นบอลลีวูดฟิวชัน ก่อนต้องฝ่าฟันทั้งการซ้อมหนัก ความขัดแย้ง และการแข่งขันระดับประเทศ...",
-    "rating": 8.8,
+    "rating": 5.2,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -21577,7 +21577,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/c32bfa62fe540f5ac6aa3e40a38f9b89",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์จีน เรื่อง The Bionic Life (2023) ไขคดีปริศนามนุษย์ไบโอนิค ประเภท สืบสวน ดราม่า แฟนตาซี โลกอนาคต เล่าเรื่องราวของโลกอนาคตที่เกิดขึ้นปี 2035 มีการพัฒนาอย่างรวดเร็วของมนุษย์ไบโอนิคทำให้เกิดปัญหาได้ก่อให้เกิดความกังวลต่อของสาธารณชน เมืองซีหนานก่อตั้งศูนย์วิจัยหมิงโหมวเพื่อค้นหาและระบุตัวตนมนุษย์ไบโอนิค เฉิงนั่ว ชายหนุ่มผู้สุขุมเยือกเย็นผู้ทำงานในหน่วยงานแห่งนี้ได้ร่วมมือกับนักจิตวิทยาสาว อันชิว ทำงานด้วยกันหลังเผชิญหน้ากับความเป็นความตาย ทั้งสองจึงร่วมมือกันเพื่อไขปริศนาของสิ่งมีชีวิตทั้งหมด โลกมนุษย์ไบโอนิค ชะตากรรมของมนุษย์และมนุษย์ไบโอนิค",
-    "rating": 8.8,
+    "rating": 6.9,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -21762,7 +21762,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/4dec9a0a608a492e92c665aaf1dd43bb",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์เาหลี เรื่อง Narco-Saints (2022) นักบุญนาร์โค นักธุรกิจพลเรือนที่ไม่มีทางเลือกนอกจากต้องร่วมมือกับหน่วยปฏิบัติการลับของหน่วยข่าวกรองแห่งชาติเพื่อจับกุมเจ้าพ่อยาเสพติดชาวเกาหลีที่เข้าควบคุมซูรินาเมในอเมริกาใต้\r\n\r\n",
-    "rating": 8.8,
+    "rating": 7.3,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -21804,7 +21804,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/11d0bb60159b3e112ffce0494a2ec616",
     "sourceType": "embed",
     "description": "ซีรี่ส์ไทย Make It Right (2026) รักออกเดิน พระเอกในตอนนี้นั้นพยายามอย่างมากในการเข้าหาเพื่อนผู้ชายคนหนึ่งที่น่าจะเปลี่ยนแปลงตัวเขาได้",
-    "rating": 8.7,
+    "rating": 7.2,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -21859,7 +21859,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/f1325dfc0060ca72f70fa0a6f42c954e",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Octo: Mind Investigator Akari Shinno S2 ยอดนักสืบอารมณ์8สี ปี2 พากย์ไทย นางเอกเป็นคนที่มีความสามารถในการสัมผัสสิ่งที่ผู้อื่นนั้นไม่",
-    "rating": 8.7,
+    "rating": 5.8,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์ญี่ปุ่น",
@@ -21912,7 +21912,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/b3177295fb0188a6bc3a2098857490df",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Reverse (2026) จิตไม่ลืมแค้น พากย์ไทย นางเอกในตอนนี้นั้นพยายามที่จะรื้อฟื้นความทรงจำของตัวเองเพื่อตามหาคำตอบเรื่องราวบางอย่าง",
-    "rating": 8.7,
+    "rating": 5.2,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์เกาหลี",
@@ -21959,7 +21959,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/41300928f0b383deefbca451fc2cae71",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Phantom Lawyer (2026) ทนายผีเข้าผีออก พากย์ไทย พระเอกในตอนนี้นั้นถือว่าก็มีความลำบากเป็นอย่างมากในฐานะทนายความหน้าใหม่ต้องติดตาม",
-    "rating": 8.7,
+    "rating": 7.6,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์เกาหลี",
@@ -22087,7 +22087,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/cd0e5b9c9caedfa5cf76c664bb7fb5fe",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Legend of Zu Mountain ศึกเทพยุทธภูผาซู พากย์ไทย พระเอกมีสิ่งสำคัญบางอย่างที่อยู่ในร่างซึ่งใครๆนั้นก็อยากได้สิ่งนั้นมาเป็นของตัวเอง",
-    "rating": 8.7,
+    "rating": 6.6,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์จีน",
@@ -22228,7 +22228,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/a808ad8b53a08e3e57ce6ebade302311",
     "sourceType": "embed",
     "description": "ซีรี่ส์เกาหลี Climax (2026) สุดจุดเดือด พากย์ไทย พระเอกในตอนนี้นั้นทะเยอทะยานที่อยากจะได้อำนาจการปกครองมาอยู่ในกำมือของตัวเองให้ได้",
-    "rating": 8.7,
+    "rating": 6.9,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์เกาหลี",
@@ -22343,7 +22343,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/6e8c06e46f50914ab7876320880b9f1d",
     "sourceType": "embed",
     "description": "ดูหนังฝรั่ง Greenland 2: Migration (2026) กรีนแลนด์ 2: ฝ่าชะตา โลกาวินาศ พากย์ไทย จอห์น อัลลี และลูกชาย ต้องออกจากหลุมหลบภัยในกรีนแลนด์หลังไม่สามารถใช้เป็นที่พักพิงได้อีกต่อไป ทั้งสามจึงเริ่มต้นการเดิ...",
-    "rating": 8.8,
+    "rating": 5.2,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -22499,7 +22499,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/a3b8302314b32173d68a49930f4fcc3e",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ The Practical Guide to Love (2026) เดตที่ชอบกับคนที่ใช่ พากย์ไทย นางเอกที่เคยผิดหวังเรื่องความรักหลายครั้ง ตัดสินใจใช้ระบบจับคู่เพื่อค้นหาคู่แท้ของตัวเอง จนมีชายหนุ่มสองคนที่แตกต่างกันมากเข้...",
-    "rating": 8.8,
+    "rating": 6.5,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -22555,7 +22555,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/1e0c1c0f080253c4385aad19574c600c",
     "sourceType": "embed",
     "description": "ดูซีรีส์ออนไลน์ ซีรี่ส์เกาหลี เรื่อง The King’s Affection: ราชันผู้งดงาม ได้ลงจอฉายไปแล้วเมื่อวานนี้(11 ต.ค. 2564) เป็นที่เรียบร้อย แน่นอนว่ากระแสซีรีส์ฮอตจนเรียดเรตติ้งผู้ชมได้ดีเยี่ยม โดยซีรีส์ได้เล่าถึงเรื่องราวของฝาแฝดฝ่ายหญิงที่ต้องสวมรอยเป็นองค์ชายรัชทายาทแทนแฝดชายผู้ล่วงลับ อีฮวี (พัคอึนบิน) จำต้องปิดบังตัวตนที่แท้จริงไว้ รวมไปถึงความรู้สึกที่เธอมีต่อ จองจีอุน (โรอุน) ที่เป็นพระอาจารย์ของเธอเองด้วย",
-    "rating": 8.8,
+    "rating": 5.4,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -22704,7 +22704,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/ca54aad13345dcb3b8a7319104e51f98",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ออนไลน์ ซีรี่ย์เกาหลี Doctor Prisoner (2019) คุกคลั่งแค้น  เป็นอีกหนึ่งผลงานมาสเตอร์พีซของนัมกุงมิน มาดเข้ม ฉลาดล้ำ ในบทหมอที่มีแค้นต้องชำระ ด้วยสมองอันปราดเปรื่อง หยอดด้านมืดของจิตลงไปให้สมน้ำสมเนื้อกับสองแสบที่ฉลาดร้ายเหลือกำลัง คิมบยองชอล และ ชเววอนยอง ที่มาของเกมขับเคี่ยวมันส์ๆซึ่งจะทำหัวใจผู้ชมเต้นตึ๊ดตึ๊ดจะขาดใจ อย่างกับอยู่กลางห้องผ่าตัดกันเลย",
-    "rating": 8.8,
+    "rating": 7.5,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -22841,7 +22841,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/f552876bcfa4deb1fe9645749dec2b50",
     "sourceType": "embed",
     "description": "ดูหนังฝรั่ง Facing El Chapo (2026) เผชิญหน้าเอล ชาโป พากย์ไทย พระเอกและเพื่อนร่วมงานกำลังปฏิบัติหน้าที่ตามปกติ ก่อนจะได้รับแจ้งให้สกัดรถต้องสงสัย แต่เมื่อไปถึงกลับพบว่าคนในรถคือผู้ต้องหาระดับโลกที่กำล...",
-    "rating": 8.8,
+    "rating": 6.7,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -22907,7 +22907,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/fd3935cc2030b98a205945e79653ca78",
     "sourceType": "embed",
     "description": "เรื่องย่อ-แครี่ สาวสยอง 2\r\n  เรื่องราวเกิดขึ้นในโรงเรียนมัธยมเบตส์ เมื่อ 23 ปีก่อน หลังจากเกิดโศกนาฎกรรมคืนวันพรอมของ แครี่ ไวท์ ผู้มีเรื่องราวชีวิตเกี่ยวข้องกับ เรเชล แลง ผู้เป็นเด็กสาวแปลกหน้าที่มีนิสัยหวาดระแวง พร้อมถูกเพื่อนร่วมชั้นกลั่นแกล้งมาโดยตลอด แต่แล้วเมื่อการเติบโตของ เรเชล ได้ถูกรับเลี้ยงจากแม่แท้ๆ ของเธอต้องเข้ารับการรักษาในโรงพยาบาลจิตเวช ด้วยความอบอุ่นและการใช้ชีวิตวัยรุ่นของเธฮกลับเป็น ลิซ่า เพื่อสนิทเพียงคนเดียวที่เข้ามาตัดสินใจจบชีวิตตัวเองอย่างกระทันหัน หลังจากถูก อีริค ผู้เป็นหนึ่งในกลุ่มนักกีฬาอเมริกันฟุตบอลสุดป๊อปของโรงเรียนหลอกลวงและล้อเลียนเรื่องความสัมพันธ์ ซึ่งจริง ๆ แล้วกลุ่มนักกีฬาชายนิสัยแย่พวกนี้มีเกมน่ารังเกียจที่แข่งกันสะสมแต้มจากการหลับนอนกับผู้หญิง เมื่อการเปิดโปรงความจริงทุกอย่างของ เรเชล ที่พยายามเรียกร้องความยุติธรรม ให้แก่ผู้เป็นเพื่อนโดยการเปิดโปงพฤติกรรมของกลุ่มเพื่อนกลุ่มนี้ ต่างกันนั้น ซู สเนลล์ ซึ่งเป็นอาจารย์ที่ปรึกษาซึ่งเป็นผู้รอดชีวิตเพียงคนเดียว จากเหตุการณ์นองเลือดตั้งแต่ซีซั่นแรก จนมาถึงซีซั่นปัจจุบันในครั้งนี้\r\n",
-    "rating": 8.8,
+    "rating": 4.9,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -23019,7 +23019,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/14e205a2b1f14fbbd9ff30fb13391692",
     "sourceType": "embed",
     "description": "ซีรี่ส์ไทย ข่มขลัง Khom Khlang (2026) สารวัตรหญิงจากกรุงเทพผู้เชื่อมั่นในเหตุผลและไม่เคยศรัทธาเรื่องลี้ลับต้องเข้ามารับผิดชอบคดีหัวหน้าขบวน",
-    "rating": 8.7,
+    "rating": 8.9,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -23464,7 +23464,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/e46c7670866e2828293f04d382fb8f42",
     "sourceType": "embed",
     "description": "เรื่องย่อ-City of Blood🩸🏛️\r\n เรื่องราวของสองพี่น้องที่พยายามตามหาคำตอบ/ตั้งคำถามในช่วงเวลาเดียวกัน จากโลกในอนาคตที่ทุกอย่างล้มสลายไปในพริบตา ต่างจากชนชั้นคนรวยหน้าเลือดที่ใช้เงินตัดทุกอย่างเพื่อความสะดวกสบาย ทว่าเมื่อชีวิตของสองพี่น้องคู่นี้พลัดพรากจากกันต้องกลับมาเจอกันอีกครั้ง พร้อมการเอาตัวรอดในท่ามกลางปมความขัดแย้งของคนบนโลก พร้อมการเปิดโปรงความลับอันดำมืดของสิ่งมีชีวิตที่ถูกเก็บซ่อนเอาไว้ ต่างกำลังแฝงตัวเข้ามาสู่อำนาจของเมืองแห่งนี้ สำหรับซีรี่ย์เรื่องนี้ต้องบอกเลยว่าไม่ควรพลาดในการรับชมอย่างแน่นอน ทั้งการเล่าเรื่อง การแสดง พร้อมตัวละครที่สื่ออารมณ์ออกมาได้เป็นอย่างดี โดยรวมแล้วซีรี่ย์เรื่องนี้ไม่ควรพลาดในการรับชมอย่างแน่นอน สามารถรับชมกันได้ตั้งแต่วันที่ 14 ตุลาคม 2026 จำนวน 8 ตอนเท่านั้น แถมยังได้นักแสดงแถวหน้าของวงการบันเทิงเข้ามาร่วมนำแสดงในเรื่อง และความสนุกของเรื่องที่สามารถรับชมกันได้แล้วบนช่องทาง ดูซีรี่ย์ออนไลน์G4\r\n",
-    "rating": 8.8,
+    "rating": 4.8,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -23510,7 +23510,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/493381ac9e9f6e474dcc63fde0d1bd43",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์จีน My Lovely Wife (2023) ภรรยาใบ้ผู้น่ารัก พากย์ไทย  “สวี่เนี่ยน”ที่ชีวิตของเธอต้องเจอกับมรสุมอย่างหนักหลังจากที่แม่ตายจากไปได้ไม่นานเธอก็กลายเป็นคนใบ้ซ้ำร้ายยังป่วยเป็น PTSD ส่วนพ่อก็แต่งงานใหม่แล้วพาแฟนซึ่งมีลูกติดรุ่นราวคราวเดียวกันเข้ามาอยู่ในบ้านด้วย นับตั้งแต่นั้นมาพ่อก็ไม่เคยสนใจใยดีอะไรเธออีกเลยและในแต่ละวันเธอต้องรับมือกับสองแม่ลูกนี้อยู่บ่อยครั้งด้วย จนกระทั่ง “สวี่เนี่ยน” ได้พบกับ “กู้หมิงเหยี่ยน” หัวหน้าชายผู้มีใจเด็ดเดี่ยว สุขุมเยือกเย็น และยังมีปมบางอย่างที่คล้ายกับเธออีกด้วย และนี้คือจุดเริ่มต้นของทั้งคู่ที่ต้องมาแต่งงานกันเพราะผลประโยชน์บางอย่าง จนกลายเป็นความใกล้ชิดที่ทำให้ทั้งคู่ค่อยๆตกหลุมรักกันขึ้นเรื่อยๆ อย่างไม่รู้ตัว",
-    "rating": 8.8,
+    "rating": 7.6,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -23584,7 +23584,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/e821939c591691fd1f45a08a34fb426b",
     "sourceType": "embed",
     "description": "ซีรี่ส์ไทย รักได้ไหม - Pls Love (2026) นางเอกในตอนนี้นั้นพยายามที่จะเปิดใจให้กับผู้หญิงคนหนึ่งมากๆแต่ก็ได้เจอกับเรื่องราวที่ผิดหวัง",
-    "rating": 8.7,
+    "rating": 8.3,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -23631,7 +23631,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/eaaba4098805d3bc7ca81227471f0240",
     "sourceType": "embed",
     "description": "ซีรี่ส์ไทย Dark Legacy (2026) มรดกมืด พระเอกในตอนนี้นั้นกำลังตามหาคำตอบเกี่ยวกับบุคคลที่ได้หายตัวไปอย่างเรื่อยๆในคฤหาสน์นี้ต้องติดตามชม",
-    "rating": 8.7,
+    "rating": 6.4,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -23710,7 +23710,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/ab41ef430a4d2a77199fbebf6c94849f",
     "sourceType": "embed",
     "description": "ดูหนังฝรั่ง Heart of the Beast หัวใจผจญไพร (2026) พากย์ไทย เรื่องราวของอดีตทหารหน่วยรบพิเศษที่ประสบอุบัติเหตุกับสุนัขคู่หูจนต้องติดอยู่ในป่าทุรกันดารท่ามกลางอากาศหนาวเหน็บและสภาพแวดล้อมที่โหดร้าย เขาจ...",
-    "rating": 8.8,
+    "rating": 7.0,
     "genres": [
       "ยอดนิยม 2026",
       "ดูซีรี่ย์พากย์ไทย",
@@ -23745,7 +23745,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/38fca96fe10d54633f027de6a6b0c0b8",
     "sourceType": "embed",
     "description": "เรื่องย่อ พลิกชะตาองค์หญิงกำมะลอ | 还珠 \r\n เรื่องราวเปิดมาที่ หลินซุยซุย หญิงสาวผู้ร่ำรวยในยุตปัจจุบัน แต่ด้วยความบังเอิญที่ทำให้เธอได้ทะลุมิติเข้าไปยังยุคโบราณที่ทุกอย่างเหมือนกับนิยายที่เธอได้เห็นผ่านๆตา ด้วยความสับสนและเธอจึงได้เข้ามาอยู่ในร่างของสาวใช้ผู้มีฐานะต่ำต้อย และเธอจึงได้เข้ามารับใช้ในตำหนักของฮ่องเต้ผู้ถูกเรียกว่าเขาเป็นคนน่ากลัวและเย็นชาเป็นอย่างมาก จากนั้นเองหญิสาวจึงพยายามที่จะเข้ามาเปลี่ยนแปลงเนื้อเรื่องที่ดูเหมือนว่าหญิงสาวจะเป็นคนที่ถูกรังแกอยู่ตลอดเวลา และพร้อมที่จะเข้ามาหาทางที่จะเข้ามาหลุดออกจากความวุ่นวายเหล่านี้ แต่แทนที่ทุกอย่างจะราบรื่นและอยู่ในทางที่ดีมากขึ้น แต่กับย่ำแย่ลงมากทุกทีเมื่อเธอได้เข้ามาพัวพันกับชายหนุ่มผู้ลึกลับที่ได้ปรากฎขึ้นมาอย่างกระทันหันที่ต้องสองก็ต้องเข้ามาช่วยกันแก้ปัญหาความวุ่นวายเหล่านี้ ทว่าเรื่องราวของทั้งสองคนนี้จะเป็นอย่างไรเราไปลุ้นพร้อมๆกันค่ะ สำหรับซีรี่ย์เรื่องนี้ก็เตรียมพร้อมออกอากาศแล้วตั้งแต่วันที่ 26 มกราคม 2026 โดยมีกันทั้งหมด 30 ตอน พร้อมาในรูปแบบพากย์ไทยให้แฟนๆได้รับชมไปพร้อมๆกันแล้วตั้งแต่วันนี้เป็นต้นไป สาต่อความสนุกและความเข้มข้นไปพร้อมกันกับพวกเราได้ที่ G4 ที่เราไดนำความสนุกมาไว้ที่ตรงนี้แล้ว\r\n",
-    "rating": 8.8,
+    "rating": 8.3,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -23835,7 +23835,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/5970f60867a6afa778a3dbf62a576228",
     "sourceType": "embed",
     "description": "ซีรี่ส์ไทย Fairway of Love (2026) รักออกรอบ นางเอกสาวผู้มุ่งมั่นตามฝันในวงการแฟชั่นถูกพ่อเรียกตัวกลับมารับช่วงดูแลสนามกอล์ฟที่กำลังขาดทุน",
-    "rating": 8.7,
+    "rating": 6.9,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -23882,7 +23882,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/719b7cf825df026b417ee0dd6ea9b080",
     "sourceType": "embed",
     "description": "ซีรี่ส์ไทย Juliet &amp; Juliet จูเลียตแอนด์จูเลียต (2026) นางเอกในตอนนี้นั้นโดนครอบครัวกีดกันไม่ให้คบกับคนที่ตัวเองชื่นชอบเพราะเป็นลูกสาวคู่อริ",
-    "rating": 8.7,
+    "rating": 5.9,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -23929,7 +23929,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/d9b669b8b1c345d1a5cb92bfa16ab5f5",
     "sourceType": "embed",
     "description": "ละคร อุบัติรักเกาะสวรรค์ : Treasure Lovers (TV Series 2026) พระเอกหนุ่มเจ้าสำราญที่ไม่สนใจการเรียนและใช้ชีวิตอย่างไร้จุดหมายจนถูกพ่อส่งไป",
-    "rating": 8.7,
+    "rating": 5.5,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -23994,7 +23994,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/7cda61a8ce5bed1f0ac8ae511b065957",
     "sourceType": "embed",
     "description": "ละครไทย หัวใจกาฝาก : A Parasite s Heart (TV Series 2026) ฮาทายาและรามิลต้องเข้าพิธีแต่งงานกันจากสถานการณ์ที่ไม่มีใครคาดคิดแม้ทั้งคู่จะกลาย",
-    "rating": 8.7,
+    "rating": 3.7,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -24314,7 +24314,7 @@ window.movies = [
     "videoUrl": "",
     "sourceType": "embed",
     "description": "เรื่องย่อ-ขุนนางหางแถว🎭\r\n สำหรับใครที่กำลังมองหาซีรี่ย์ที่มาในแนว คอมเมดี้ | ดราม่า | เกมหลอกลวง พร้อมการบอกเล่าเรื่องราวของชายหนุ่มผู้เคยล่ำซำที่กำลังถังแตก แต่แล้วเขากลับต้องจำยอมขายคฤหาสน์หรูของตระกูล เพียงเพราะการรักษาทรัพย์สินและศักดอ์ศรีที่หลงเหลือในช่วงเวลานี้ จากมหาเศรษฐีลึกลับคนหนึ่ง ที่ปรากฎตัวขึ้นมาพร้อมข้อเสนอสุดเย้ายวนใจ (เงิน) ที่สามารถทำได้แม้กระทั่งทุกอย่าง เพื่อการเป็นอยู่อย่างสมบูรณ์แบบ จากคนซื้อที่ต้องพยายามเก็บความลับ พร้อมคนวางแผนให้กับคนขาย และหากใครที่ชื่นชอบความสนุกของซีรี่ย์เรื่องนี้ บอกได้เลยว่าต้อง📌รอกันเลย สำหรับความสนุกของเรื่อง ที่พร้อมเสิร์ฟให้แฟนๆได้รับชมกันแล้วบนช่องทางซีรี่ย์ออนไลน์G4 \r\n",
-    "rating": 8.8,
+    "rating": 5.8,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -24349,7 +24349,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/9ee812892b2ca4a0507125e3ba99fbeb",
     "sourceType": "embed",
     "description": "ซีรี่ส์ หรูอี้ จอมนางเคียงบัลลังก์ (Ruyi’s Royal love in the palace 2018) พากย์ไทย เดิมทีนางเอกเป็นคนที่รักพระเอกมากๆแต่แล้วก็เริ่มเปลี่ยนไป",
-    "rating": 8.7,
+    "rating": 7.8,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์จีน",
@@ -24554,7 +24554,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/0bfbbdc8fce047030dbe20d947628dfc",
     "sourceType": "embed",
     "description": "ซีรี่ส์ I&#039;ll Do Better Next Life ชาติหน้าต้องดีกว่านี้ ซีซัน 3 พากย์ไทย การพัฒนาความสัมพันธ์ระหว่างทั้งคู่ยังไม่พัฒนาไปสักทีจนเกิดความลังเล",
-    "rating": 8.7,
+    "rating": 6.8,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์ญี่ปุ่น",
@@ -24767,7 +24767,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/c34435ecd19f0901f1b66fcf58d62424",
     "sourceType": "embed",
     "description": "เรื่องย่อ-คู่ซี้ทะลุมิติป่วนจวน บอกเล่าเรื่องราวของสองเพื่อนชี้ ที่บังเอิญทะลุมิติเข้ามาสู่นิยายแห่งความรัก จนกระทั่งความบังเอิญเหล่านี้กลับกลายเป็น เรื่องราวการกำหนดโชคชะตาการตายภายในช่วงค่ำคืนการแต่งงาน ทว่าทั้งสองกลับเริ่มต้นมาพร้อมการเปิดโปงแผนร้าย และการหาเงินเอาตัวรอด แต่แล้วด้วยเกิดเหตุการณ์อย่างคาดคิด เพียงเพราะเรื่องราวคดีเก่าที่กำลังผุดขึ้นมาอีกครั้ง พร้อมการเปิดโปงแผนก่อการร้าย เพื่อชะล้างมลทินให้แก่ครอบครัว พร้อมการเดิมพันครั้งใหญ่ในชีวิต สุดท้ายแล้วซีรี่ย์เรื่องนี้จะจบลงอย่างไรเราไปรับชมกันต่อได้ที่ ดูซีรี่ย์ออนไลน์G4",
-    "rating": 8.8,
+    "rating": 4.6,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -24845,7 +24845,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/9ea0bf5d8193b16532252ae3a7ecf088",
     "sourceType": "embed",
     "description": "เรื่องย่อ-จากตำหนักเย็นสู่หัวใจฮ่องเต้\r\n “เรื่องราวความรักที่ไม่ได้มาพร้อมความสมบูรณ์แบบ” บอกเล่าเรื่องราวของ “ลู่อวิ๋นหลัว” หญิงสาวยุคปัจจุบันที่ได้ย้อนเวลามาอยู่ในร่างของพระสนมผู้ถูกทอดทิ้ง และถูกส่งตัวไปใช้ชีวิตอย่างโดดเดี่ยวในตำหนักเย็น เธอจึงตัดสินใจไม่สนใจเรื่องแย่งชิงอำนาจในวัง แต่หันมาเปลี่ยนตำหนักร้างให้กลายเป็นพื้นที่ทำกินของตัวเอง ทั้งปลูกผัก เลี้ยงไก่ ทำอาหาร และหาทางสร้างรายได้เพื่อให้ชีวิตอยู่รอดอย่างสุขสบาย แต่แล้วเมื่อ ลู่อวิ๋นหลัว ผู้ไม่มีใครเหลียงเล กลับค่อยๆเข้ามาสร้างชีวิตครั้งใหม่จนตำหนักเย็น ที่ทำให้เธอเงียบเหงานกลายเป็นสถานที่เต้มไปด้วยการใช้ชีวิตแบบราบรื่น ขณะเดียวกันนั้นความสามารถของเธอกลับค่อยๆกลายเป็นความแปลกใหม่ของเธอมากยิ่งขึ้น พร้อมการดึงดุดความน่าสนใจจาก จี้อู๋เจวี๋ย อ่องเต้จากความสัมพันธ์ที่เริ่มต้นด้วยความเข้าใจผิดของคนทั้งสองคน ที่ค่อยๆกลายเป็นความผูกพันที่ทุกคนไม่คาดหวัง ท่ามกลางเรื่องราวความวุ่นวายในวังหลวง กลับเต็มไปด้วยความลับที่ยังรอคอยการเปิดโปรงความจริงทั้งหมด   \r\n",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -24923,7 +24923,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/da289c992af6292385479de5a097ca0c",
     "sourceType": "embed",
     "description": "ซีรี่ส์ไทย Moonshadow (2026) เงาใต้พระจันทร์ นางเอกในตอนนี้นั้นดันมีความสัมพันธ์อันลึกซึ้งกับผู้หญิงที่เพิ่งเคยเห็นหน้าแค่ครั้งเดียวต้องชม",
-    "rating": 8.7,
+    "rating": 7.0,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -24974,7 +24974,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/07d4ebaf3c848cc00b530d86e14e1194",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Sharehouse Cinderella (2024) รักบทใหม่ของยัยซินเดอเรลล่า พากย์ไทย นางเอกพยายามทำงานเพื่อใช้หนี้แทนแฟนของเธอที่หนีไปโดยไม่บอกกล่าว",
-    "rating": 8.7,
+    "rating": null,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์ญี่ปุ่น",
@@ -25058,7 +25058,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/5dd430b24f4984ecbf19519f13ee0414",
     "sourceType": "embed",
     "description": "เรื่องย่อ: สายลับคิมกลับมาแล้ว | 김부장⏳🎈 เรื่องราวเริ่มต้นที่ คิมบูจัง อดีตสายลับหนุ่มที่เรียกได้ว่าเขาเคยเป็นเจ้าหน้าที่มากฝีมือที่ไม่มีใครสามารถล้มเขาได้เลย ทั้งการเผชิญหน้ากับเรื่องราวสุดอันตรายมานักครั้งไม่ถ้วน เมื่อในอดีตการเป็นเจ้าหน้ามากฝีมือ ทว่าเมื่อเหตุการณ์นองเลือดกลับทำให้เขาสูญเสียทุกอย่างไปด้วยความบังเอิญ เมื่อเขาตัดสิ้นใจทิ้งชีวิตการเป้นสายลับเอาไว้กลับเบื้องหลัง เพื่อมาเปลี่ยนแปลงการใช้ชีวิตแบบคนธรรมดา พร้อมการเป็นพนักงานธนาคารเล็กๆแห่งหนึ่ง และเมื่อการใช้ชีวิตอันเงียบสงบในฐานะพ่อเลี้ยงเดี่ยวที่มีลูกสาวอย่าง มินจี ภายนอกเขาเป็นเพียงชายวัยกลางคนธรรมดา ที่ใช้ชีวิตอย่างเรียบง่ายและทุ่มเททุกอย่างเพื่อลูกสาวอันเป็นที่รัก แต่กลับไม่มีใครรู้ว่าเบื้องหลังความน่ากลัวของเขาเป็นอย่างไร และการมีตัวตนอยู่ของเขากลับเป้นดั่งระเบิดอยู่เสมอมา พร้อมการสร้างความปั่นป่วนได้ทุกเมื่อที่เขาต้องการ พร้อมการออกมาเปิดเผยความจริงทั้งหมด ในระหว่างการเดินทางกับทำให้เขาได้มาพบกับ ซองฮันซู อดีตสายลับและอดีตนักกีฬาเทควันโดทีมชาติที่ปัจจุบันเปิดสำนักสอนเทควันโด รวมถึง พัคจินชอล อดีตเพื่อนร่วมภารกิจที่มีความสามารถไม่แพ้กัน ทั้งสามต้องร่วมมือกันเปิดโปงเครือข่ายอาชญากรรมขนาดใหญ่ที่ซ่อนตัวอยู่เบื้องหลังการหายตัวไปของมินจี แต่ยิ่งทุกอย่างสืบลึกขึ้นมากเท่าไหร่ ความจริงกลับเริ่มทำร้ายเขามากขึ้นเรื่อยๆ เรียกได้ว่าเป้นอีกหนึ่งซีรี่ย์ที่ถูกหยิบขึ้นมาดัดแปลงจากเว็บตูนชื่อดัง ถ่ายทอดเรื่องราวของชายธรรมดาที่ต้องหวนคืนสู่โลกอันตรายที่เขาพยายามหนีจากมาทั้งชีวิต เมื่อคนที่เขารักที่สุดตกอยู่ในอันตราย",
-    "rating": 8.8,
+    "rating": 7.6,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -25108,7 +25108,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/f83ae198c0ef0e6cb256a65ed00764d7",
     "sourceType": "embed",
     "description": "เรื่องย่อ: Four Hands, Two Sonatas “เมื่อเรื่องราวความรักมาพร้อมกับการแก้แค้นที่กำลังเริ่มต้นขึ้น บอกเล่าเรื่องราวของ คัง บีโอ นักเรียนดีเด่นชั้นนำจากประเทศเกาหลี พร้อมมีความสามารถพิเศษ ที่น่าทึงพร้อมาจากครอบครัวที่สมบูรณ์แบบ และแรงกดดันที่ไม่สามารถทำผิดพลาดแม้แต่ครั้งเดียว หากจะรู้หรือไม่ว่าเบื้องหลักความสมบูรณ์แบบและความสำเร็จ กลับเต็มไปด้วยแรงกดดันพร้อมบทพิสูจน์ของตัวเอง โดยเฉพากการยอมรับความรักจากครอบครัว ทว่าชีวิตที่เริ่มสั่นคลอนเมื่อเขาได้มาพบกับ ชเวจองโย นักเรียนใหม่ที่พึ่งปรากฎตัวอยู่ในท่ามกลางความวุ่นวายเหล่านี้ ซึ่งทั้งสองต่างมีความสามารถที่คล้ายคลึงกันในด้านการเล่นเปียโนที่น่าทึง แต่ครอบครัวของทั้งสองที่แตกต่างกันอย่างสิ้นเชิง เพราะเขาเติบโตมากับชีวิตที่ยากลำบาก จนต้องละทิ้งความฝัน แม้ว่าเขาจะหลงรักการเล่นเปียโนมากนักก็ตาม เมื่อทั้งสองต้องเข้ามาเรียนอยู่โรงเรียนเดียวกัน ความสัมพันธ์ของทั้งสองเริ่มต้นมาจาก คู่แข่งที่มีแนวทางการ บีโอ ที่เคยเชื่อในการฝึกฝนและความสมบูรณ์แบบ ต่างจาก จองโย ผู้ใช้พรสวรรค์และสัญชาตญาณ ทางดนตรีที่ธรรมดาๆ และเมื่อการมาพบของคนทั้งสองต้องเผชิญหน้ากับข้อจำกัด ในขณะเดียวกันนั้น จองโย ที่ไค้นพบตัวตนของตนเอง และท่ามกลางการแข่งขันที่ยังมี ฮงแจอิน นักเรียนเอกวิโอลาผู้มีประสาทสัมผัสด้านการได้ยินที่ยอดเยี่ยม เธอกลับเป็นเพื่อนสนิท และคนค่อยสนับสนุน บีโอ อยู่เรื่อยมาความสัมพันธ์ของคนทั้งสามจึงค่อยๆพัฒนาไปพร้อมกับเรื่องราวเกี่ยวกับมิตร ความรัก ความฝัน และการแข่งขันที่ดุเดือด",
-    "rating": 8.8,
+    "rating": 8.5,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -25162,7 +25162,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/bbb7f6cf473df404410e42a34f421ea1",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์จีนสั้น แม่ทัพข้ามภพมาเป็นภรรยาเศรษฐี (พากย์ไทย) เป็นเรื่องราวของอดีตนักรบหญิงผู้เก่งกาจและน่าเกรงขาม ที่กลับมาใช้ชีวิตในโลกปัจจุบันในฐานะภรรยาของพระเอก หลังจากสลบในสนามรบ เธอนำความสามารถและป...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -25196,7 +25196,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/4baa4d58409c3f65696d175170b5d3a8",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์จีนสั้น นักรบผู้เหยียดหยามปล่อยพลัง (พากย์ไทย) เรื่องราวความวุ่นวายของพระเอก ผู้ที่เคยให้ความสำคัญกับการแต่งงานอย่างมาก แต่กลับถูกผู้คนเหยียดหยามและบังคับให้แต่งงานกับคนที่ไม่คู่ควร ด้วยความอ...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -25230,7 +25230,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/930c6cd324c8ea9bcd1cf56651fdf3fb",
     "sourceType": "embed",
     "description": "ดูรายการ Single’s Inferno ซีซั่น 5 โอน้อยออก ใครโสดตกนรก พากย์ไทย เป็นรายการเรียลลิตี้เกาหลีสุดฮิต ที่รวมหนุ่มสาวโปรไฟล์ดีมาหาคู่ โดยต้องทำภารกิจให้สำเร็จเพื่อแลกโอกาสพิเศษในการใช้เวลากับคนที่ชอบ ระหว...",
-    "rating": 8.8,
+    "rating": 7.5,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -25286,7 +25286,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/aad0cbe181e2897fb385c47027a38317",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น พลิกชะตานางเอกเป็นรักต้องห้าม (พากย์ไทย) นางเอกประสบอุบัติเหตุโดยไม่คาดคิด จนได้พบกับพระเอก ความสัมพันธ์ของทั้งคู่เริ่มจากความเข้าใจและค่อยๆ พัฒนา ท่ามกลางสัญญาที่ผูกมัดไว้ อนาคตของพวกเข...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -25320,7 +25320,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/17a597e0253ad92fb688088fd804650d",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น ไปยั่วดวงใจท่านอ๋องทำไม (พากย์ไทย) นางเอกประสบอุบัติเหตุจนเสียชีวิต แล้วมาเกิดใหม่ในร่างหญิงสาวนิสัยไม่ดีที่ใครๆ ก็ไม่ชอบ ต่อมาเธอแต่งงานกับพระเอกด้วยเหตุผลบางอย่าง แม้เขาไม่ชอบเธอในตอนแ...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -25354,7 +25354,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/7c779af162483831b4590ea894aa618d",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น พี่ข้างบ้านอยากเป็นผัวฉัน (พากย์ไทย) เรื่องราวความวุ่นวายของนางเอกที่ผิดหวังจากความรัก เพราะผู้ชายที่เธอชอบมีคนในใจอยู่แล้ว เธอจึงกลับมาใช้ชีวิตแบบเดิม ก่อนจะได้พบพี่ชายข้างบ้านอีกครั้ง ...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -25388,7 +25388,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/d239750198ca38c683cfea73eb14a6f4",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น เสเพลนักข้าจะจัดการให้ (พากย์ไทย) เรื่องราวของหญิงสาวผู้เก่งกาจจากยุคอดีตที่ทะลุมาสู่โลกปัจจุบันอันแปลกใหม่ เธอไม่ยอมถูกดูถูกหรือเหยียบย่ำ จึงลุกขึ้นสู้เพื่อตัวเอง จนพระเอกตกหลุมรักในตัว...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -25422,7 +25422,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/586b946475cd25410a3dae1e2f1521cb",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น สาวไทยข้ามภพป่วนใจแม่ทัพ (พากย์ไทย) นางเอกถูกดึงข้ามกาลเวลาไปยังแคว้นที่กำลังเกิดสงคราม และได้ร่วมมือกับแม่ทัพเหวินซวี่ ใช้ความรู้สมัยใหม่ช่วยผู้คนและฝ่าศึกการเมืองจนเกิดเป็นความรัก ทว่า...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -25456,7 +25456,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/3bb2b29bbcde2ae461c28baf31b84e4c",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ Unveil: Jadewind คดีพิศวง เสียงกระซิบในหมอก พากย์ไทย เรื่องราวเล่าถึงนางเอกและพระเอกที่ต้องมาทำงานร่วมกันเพื่อสืบหาคนร้ายที่ฆาตกรรมองค์หญิง นางเอกมีพลังอ่านใจคนได้ ส่วนพระเอกเชี่ยวชาญวรยุทธ ...",
-    "rating": 8.8,
+    "rating": 7.3,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -25556,7 +25556,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/447ccf3e2841123e18fd5da66c746aca",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น เริ่มจากความบังเอิญ ลงเอยด้วยการถูกรัก (พากย์ไทย) เรื่องราวของหญิงสาวที่ทุกข์ใจเพราะแม่ป่วยเป็นอัลไซเมอร์และกำลังจะลืมเธอ เธอทุ่มเททำงานอย่างหนักเพื่อความสำเร็จ จนวันหนึ่งได้ใกล้ชิดกับพร...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -25590,7 +25590,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/e76b257bd26eda7919b1c4485e099756",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น อภิเษกสมรสกับท่านอ๋องสายแบด (พากย์ไทย) นางเอกซึ่งเคยเป็นลูกผู้ดีในอดีตชาติ ถูกบังคับให้แต่งงานกับองค์ชายแต่กลับถูกหักหลังจนชีวิตพัง เมื่อได้เกิดใหม่อีกครั้ง เธอจึงมุ่งมั่นเปลี่ยนชะตาชีวิ...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -25624,7 +25624,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/3b32005cf7163fce2a9f89699d8dd9ce",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น เบบี๋ตัวตึงพลิกชะตาตระกูลแม่ (พากย์ไทย) นางเอกที่พยายามฝึกฝนจนกลายเป็นแม่ทัพและยอมสละชีวิตเพื่อบ้านเมือง เมื่อลืมตาขึ้นกลับมาอยู่ในร่างหญิงสาวที่ถูกคนรอบตัวรังแก เธอจึงใช้ความสามารถและปร...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -25658,7 +25658,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/f0f1a97342fc0a383464d2c93ad6b4fa",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น ถูกถอนหมั้นแล้วช่วยชีวิตซีอีโอสาว (พากย์ไทย) พระเอกถูกหมั้นหมายกับคู่หมั้นตามการจัดการของผู้ใหญ่ แต่ฝ่ายหญิงกลับดูถูกว่าเขาไร้ค่า ทว่าเมื่อพระเอกได้ช่วยชีวิตนางเอกและพิสูจน์ตัวเอง ความสา...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -25692,7 +25692,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/e0f061ef0702e321bbfb6a0aed500f24",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น อ้อมกอดอาทิตย์อุ่นหัวใจเธอผู้ไร้เสียง (พากย์ไทย) เรื่องราวความรักวุ่นๆ ของนางเอกที่เคยแต่งงานกับเพื่อนสมัยเด็ก แต่เลิกรากันไปแล้ว เธอมีปัญหาการพูดและการได้ยินจากอุบัติเหตุในวัยเด็ก ต่อมา...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -25726,7 +25726,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/b489dfba03dc315f034ad4d3ed946c78",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น ไม่เป็นแล้วฮูหยิน!ปล่อยสามีโฉดรอวันตาย (พากย์ไทย) นางเอกลาออกจากตำแหน่งเพื่อไปหายารักษาสามีที่ป่วยหนักนาน 3 ปี แต่เมื่อกลับมา กลับพบว่าสามีทรยศความรักของเธอ ทำให้นางเอกตัดสินใจลุกขึ้นแก้...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -25760,7 +25760,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/c1ee6e1fafb29eab86b49fe76b262a7c",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ Archives: The Nanyang Mystery บันทึกคดีแดนใต้ พากย์ไทย พระเอกและเพื่อนคู่หูคนสนิทร่วมกันสืบคดีปริศนาที่ปิดไม่ลงมานาน จนพบเบาะแสสำคัญที่เชื่อมโยงไปถึงเรือหนานอัน ทำให้ทั้งคู่ต้องเปลี่ยนเป้าหม...",
-    "rating": 8.8,
+    "rating": 7.0,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -25858,7 +25858,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/a7551baa5e72ec3b6fb8e4ca5fefef25",
     "sourceType": "embed",
     "description": "ดูหนังอินโด The Raid Duology ภาค 1-2 (2011-2014) ฉะทะลุตึกนรก ฉะระห่ำเมือง พากย์ไทย พระเอกได้รับภารกิจบุกกลุ่มพ่อค้ารายใหญ่ในตึกร้าง แต่กลับถูกตัดขาดจากโลกภายนอกและต้องเผชิญหน้ากับศัตรูจำนวนมาก ทำให้เ...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -25892,7 +25892,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/dbd224f6d7b78d9499cea507b638b3c5",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ Can This Love Be Translated (2026) ยากชะมัด รักภาษาอะไร พากย์ไทย ล่ามอัจฉริยะผู้โด่งดังได้รับหน้าที่เป็นล่ามส่วนตัวให้นักแสดงสาวชื่อดังระหว่างการทำงานในต่างประเทศ จากความสัมพันธ์แบบมืออาชีพค...",
-    "rating": 8.8,
+    "rating": 7.8,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -25948,7 +25948,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/8726dfc24c7567d2d6c45fd535661b87",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ Love Between Lines (2026) เกมรักข้ามบทบาท พากย์ไทย นางเอกจมอยู่กับภาวะซึมเศร้าหลังถูกคู่หมั้นทิ้ง เพื่อนจึงชวนเธอเล่นเกมเสมือนจริงที่พาเข้าสู่โลกยุคสาธารณรัฐจีนท่ามกลางหิมะ ที่นั่นเธอพบพระเอ...",
-    "rating": 8.8,
+    "rating": 8.2,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -26036,7 +26036,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/278953b78fe48f9d4a29dece390ced70",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ The Blood of Youth: Quest of Heroic Hearts ดรุณพเนจรท่องยุทธภพ ยอดยุทธ์ไร้เทียมทาน (2026) พากย์ไทย พระเอกเป็นเด็กกำพร้าที่ออกเดินทางเพื่อตามหาต้นตระกูลที่แท้จริงของตน โดยมีดาบปริศนาคู่กาย ระ...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -26116,7 +26116,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/50548b8d439606fb05a0911d87cfd39a",
     "sourceType": "embed",
     "description": "ดูซีรี่ส์จีนสั้น หงส์ไฟบรรลัยกัลป์ (2026) พากย์ไทย นางเอกเป็นองค์หญิงจากตระกูลใหญ่ผู้ทรงอำนาจ เป็นที่นับถือของผู้คน แต่กลับถูกกลุ่มคนไม่หวังดีวางแผนใส่ร้ายจนเธอสูญเสียชื่อเสียง ครอบครัว และทุกสิ่ง ก่อ...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -26150,7 +26150,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/a047d053f5e8f6d082d8c3e93a50614b",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์จีนสั้น นางพญาหงส์ (2026) พากย์ไทย นางเอกถูกคนใกล้ตัวหักหลังจนถูกทรมานและเสียชีวิต แต่เธอได้ย้อนกลับมาเริ่มใหม่อีกครั้ง เพื่อสืบหาผู้อยู่เบื้องหลังที่ทำร้ายเธอและครอบครัว เรื่องราวการแก้แค้นแ...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -26184,7 +26184,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/9f24ccd176c97d49ed42d0d712ebbbc0",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์จีนสั้น สตรีล้างชะตา (2026) พากย์ไทย นางเอกมีชีวิตที่น่าสงสาร โดยเฉพาะเรื่องความรักที่ไม่เคยมีสิทธิ์เลือกด้วยตัวเอง ต้องยอมรับชะตากรรมมาตลอด จนกระทั่งวันหนึ่งเธอเริ่มตระหนักถึงคุณค่าในตัวเอง ...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -26218,7 +26218,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/70cb96292d8dbaf843f3683d62708417",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์จีนสั้น วิวาห์หารัก (2026) พากย์ไทย เรื่องราวของนางเอกที่ตัดสินใจเซ็นสัญญาแต่งงานกับพระเอก และย้ายมาอยู่ด้วยกัน ทั้งคู่เริ่มต้นความสัมพันธ์ในฐานะคนแปลกหน้า เป็นเพียงการแต่งงานตามสัญญา ไม่มีคว...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -26252,7 +26252,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/6cca4edb7c14e98e2e12e8662584c586",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์จีนสั้น มังกรซ่อนคม (2026) พากย์ไทย เรื่องราวของตัวเอกที่เคยถูกผู้คนดูถูกเหยียดหยามมาโดยตลอด แต่เขาไม่ยอมแพ้และมุ่งมั่นฝึกฝนพัฒนาตัวเองอย่างหนัก จนวันหนึ่งเขากลายเป็นผู้ที่มีฝีมือเก่งกาจ เมื่...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -26286,7 +26286,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/77db06b41a95fee4581235bff039f0b8",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น คืนชีวาพลิกชะตาทวงแค้น (2026) พากย์ไทย นางเอกเป็นทายาทตระกูลร่ำรวย มีอำนาจและศักดิ์ศรีสูง แต่ในวันแต่งงานกลับพบว่าชายที่รักมีผู้หญิงอื่น เธอเสียใจอย่างหนักและตัดสินใจทำทุกทางเพื่อให้เขาร...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -26320,7 +26320,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/a9f9ba0c59d3da96a98d5ffeca229d0f",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น สาวน้อยร้อยเล่ห์ (2026) พากย์ไทย นางเอกเติบโตมากับครอบครัวบุญธรรมที่วุ่นวายและถูกบังคับให้แต่งงานเพื่อธุรกิจ เธอจึงวางแผนเข้าหาพระเอกเพื่อขอความช่วยเหลือ และเขาก็ยื่นมือมาช่วยเธอจริง เรื...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -26354,7 +26354,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/cc8e0590569f0ae11e8e6ff3dd4f0ece",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น ลูกในความลับพ่อมหาเศรษฐี (2026) พากย์ไทย นางเอกตั้งครรภ์จากความสัมพันธ์ชั่วคืนกับชายแปลกหน้า ซึ่งต่อมารู้ว่าเขาคือพระเอก หลังคลอดลูกและเลี้ยงดูตามลำพัง เธอกลับได้พบเขาอีกครั้ง พร้อมกับคว...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -26388,7 +26388,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/19696b8351eddbf752d4f2347e72a747",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น วันนี้ที่รอคอย (2026) พากย์ไทย พระเอกที่เคยเกิดในครอบครัวร่ำรวยต้องตกต่ำ หลังถูกแย่งอำนาจจากพี่ชายจนต้องหนีออกมาและพรากจากรักแรก ต่อมาเริ่มต้นชีวิตใหม่ด้วยการทำธุรกิจ จนกระทั่งนางเอกเดิน...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -26422,7 +26422,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/94b94b844b2c8b9dbbb784082c53ba4e",
     "sourceType": "embed",
     "description": "ดูละครสั้นจีน เกาะร้อนรัก (2026) พากย์ไทย นางเอกย้ายมาอยู่ที่เกาะและตกหลุมรักพระเอกตั้งแต่แรกพบ ทั้งสองเริ่มความสัมพันธ์กัน แต่หลังผ่านไปสามเดือนกลับเกิดปัญหาเมื่อนางเอกจำเป็นต้องเดินทางกลับไปยังสถานท...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -26456,7 +26456,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/dfef76615a5b7367ce2c9439216d148c",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ Spring Fever (2026) ใบไม้ผลิที่รอคอย พากย์ไทย เรื่องราวของชายหนุ่มผู้ยากจะคาดเดา ที่ได้พบกับคุณครูสาวเงียบขรึมในหมู่บ้าน แม้เธอจะเว้นระยะห่าง แต่ความสัมพันธ์ของทั้งคู่ค่อยๆ ก่อตัวขึ้น ท่ามกล...",
-    "rating": 8.8,
+    "rating": 7.2,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -26512,7 +26512,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/5e1aaf7335140cae445ece99625f4cce",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ Million-Follower Detective (2026) นักสืบขวัญใจมหาชน พากย์ไทย ตำรวจหนุ่มสืบคดีฆาตกรรมอินฟลูเอนเซอร์ชื่อดัง โดยเบาะแสทั้งหมดชี้ไปที่หญิงลึกลับ แม่มดบาบา ผู้ทำนายการตายได้แม่นยำ เขาต้องพิสูจน์ว...",
-    "rating": 8.8,
+    "rating": 6.0,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -26560,7 +26560,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/b101b8ee5b099823e60afe9b03c1e22d",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น ดุจจันทราเคียงวิมาน 2026 (พากย์ไทย) นางเอกต้องเผชิญสถานการณ์ลำบากท่ามกลางบ้านเมืองที่วุ่นวายจากการแย่งชิงอำนาจ จนเสี่ยงเกิดความแตกแยก แต่เธอไม่ได้อ่อนแออย่างที่ใครคิด ส่วนพระเอกที่มีส่วน...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -26594,7 +26594,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/41e8c21435c4cf321c73a30ac77383bd",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น ความรักที่ลุกโชน 2026 (พากย์ไทย) นางเอกได้พบพระเอกท่ามกลางความวุ่นวาย ความสัมพันธ์เริ่มจากความเข้าใจแต่ยากจะคาดเดาความรู้สึกของพระเอก ยิ่งเวลาผ่านไปความรักยิ่งร้อนแรง ทว่าอุปสรรคที่ไม่คา...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -26628,7 +26628,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/485b07aaf7868bb289ea2099ec70e446",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น หัวใจที่ได้เริ่มใหม่ 2026 (พากย์ไทย) นางเอกรับผิดแทนแฟนจนต้องติดคุก 3 ปี หลังพ้นโทษเธอได้ช่วยบริจาคเลือดให้ชายป่วยตามคำขอของคุณปู่ใจดี และมารู้ภายหลังว่าเขาคือพระเอกผู้หล่อและจิตใจดี จาก...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -26662,7 +26662,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/38b829e959c86a4cf7fe6a24fb17e179",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น เลห์รักทวงแค้น 2026 (พากย์ไทย) เรื่องราวของนางเอกผู้สูญเสียพ่อแม่ตั้งแต่เด็ก แม้จะมีลุงคอยดูแล แต่กลับพบว่าเขาหวังเพียงสมบัติของเธอ ทำให้เธอเริ่มรู้ทันและพยายามสร้างความสัมพันธ์กับผู้มีอ...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -26696,7 +26696,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/c8a22923e817c2ce1810b3abdaf943a8",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น แฟนเก่าที่รัก 2026 (พากย์ไทย) เรื่องราวของอดีตคนรักที่เคยรักกันมาก แต่ต้องเลิกราเพราะอุปสรรคมากมาย จนวันหนึ่งได้กลับมาเจอกันอีกครั้งในบทบาทที่เปลี่ยนไป ทว่าความรู้สึกเดิมอาจยังไม่จางหาย ...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -26730,7 +26730,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/e7dc29c9063d8226845e7903bfa798b7",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น พระชายาสุดบ็อง 2026 (พากย์ไทย) เรื่องราวของนางเอกที่ตั้งใจพัฒนาตัวเอง หวังเกิดใหม่อย่างเก่งกาจ แต่กลับทะลุมิติไปอีกโลกหนึ่งและกลายเป็นคนที่ไม่มีใครชอบ เธอจะเอาตัวรอดอย่างไร ต้องติดตามต่อ...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -26764,7 +26764,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/cd02ae7d4f5b2b4809d99da9c3f05f22",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น แพทย์หญิงเหนือชะตา 2026 (พากย์ไทย) เรื่องราวของนางเอกที่หลุดเข้าไปในโลกแปลกใหม่และต้องใช้ชีวิตอย่างยากลำบาก แม้ไม่ถนัดการเอาตัวรอด แต่เธอมีทักษะการรักษาในฐานะนักศึกษาแพทย์ และเริ่มช่วยเห...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -26798,7 +26798,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/d56337ad32e4df470e1cc4ce35b52572",
     "sourceType": "embed",
     "description": "ดูละครไทย The School (2026) ศักดินาวิทยาลัย พากย์ไทย เรื่องราวเกี่ยวกับโรงเรียนหรูที่เต็มไปด้วยคนดังและลูกหลานคนรวย แต่เกิดความวุ่นวายเมื่อกลุ่มเด็กยากจนเข้ามาเรียน ทำให้ถูกเหยียดชนชั้นและกลั่นแกล้งอย...",
-    "rating": 8.8,
+    "rating": 8.1,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -26850,7 +26850,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/828db6fa6a2c02defae69b661c312d08",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ How dare you (2026) ทะลุมิติตะลุยวังหลวง พากย์ไทย นางเอกทะลุมิติเข้าไปในโลกนิยาย รับบทหญิงสาวที่ติดอยู่ท่ามกลางการแย่งชิงอำนาจ และได้พบกับพระเอกซึ่งเป็นกษัตริย์ แต่กลับพบความจริงว่าพระเอกก็ท...",
-    "rating": 8.8,
+    "rating": 7.8,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -26946,7 +26946,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/2c796f189cf3dcb77fe8b0de07ee3463",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ Eternal Love of the Fox (2026) จิ้งจอกเก้าหางพานพบรัก พากย์ไทย นางเอกสาวกล้าหาญแฝงตัวเข้าไปในวังหลวงเพื่อตามหาพ่อที่หายไปเจอกับพระเอกขุนนางเย็นชาที่แท้คือจิ้งจอกเก้าหาง ทั้งสองร่วมมือสืบคดีแ...",
-    "rating": 8.8,
+    "rating": 6.2,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -27026,7 +27026,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/b8c4ee298e6028c64e9e18077917c91f",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ Affinity (2026) โอบรักแรงเสน่หา พากย์ไทย เป็นเรื่องราวความวุ่นวายของพระเอกและนางเอกที่ไม่เคยรู้จักกันมาก่อน แต่ถูกดึงเข้าหากันจากการบงการของพี่ชายนางเอก จนเกิดความสัมพันธ์ที่ซับซ้อน พร้อมปฏิ...",
-    "rating": 8.8,
+    "rating": 6.6,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -27138,7 +27138,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/ba4f8b892ab8c4e7e9f4c0ff6c9cdb5e",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ The Imperial Coroner S2 (2026) ฉู่ฉู่ มือชันสูตรฟ้าประทาน ภาค 2 พากย์ไทย นางเอกเป็นนักชันสูตรฝีมือเยี่ยม สร้างผลงานโดดเด่นจนได้รับรางวัลจากฮ่องเต้และได้แต่งงานกับพระเอกอย่างมีความสุข แต่เมื่...",
-    "rating": 8.8,
+    "rating": 7.7,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -27226,7 +27226,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/bd8c90a6e5a970de3df6ddb61424a411",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ My Page in the 90s (2026) วันที่หัวใจเผลอรัก พากย์ไทย นางเอกต้องเผชิญเหตุการณ์ไม่คาดฝันเมื่อจู่ ๆ เธอหลุดเข้าไปในอีกโลกหนึ่ง ซึ่งเป็นปี 1999 ทุกอย่างรอบตัวเปลี่ยนไปอย่างสิ้นเชิง ทั้งสังคม ผู...",
-    "rating": 8.8,
+    "rating": 7.2,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -27306,7 +27306,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/abb528c43dc2dda4732d4d2cd7eeed9b",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น เกิดใหม่แพ้ไม่เป็น 2026 (พากย์ไทย) เธอได้โอกาสย้อนกลับมาเริ่มต้นใหม่ จึงตัดสินใจหย่าจากคนที่เคยทำร้ายและเอาเปรียบ แม้ต้องเผชิญค่าชดใช้มหาศาลก็ไม่ยอมแพ้เธอใช้ความสามารถสร้างเส้นทางของตัวเ...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -27340,7 +27340,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/a6eda4699b2ab36fead17592df887709",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น วิวาห์เพิ่มพลัง 2026 (พากย์ไทย) พระเอกที่ใช้ชีวิตในโลกปัจจุบันมานาน จู่ ๆ ถูกทะลุมิติไปอีกโลกหนึ่งในร่างชายวัย 75 ปีผู้ทรงอำนาจ และต้องแต่งงานกับหญิงสาวที่ลูกสะใภ้ส่งมาให้ ซึ่งการแต่งงาน...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -27374,7 +27374,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/33c62307b44670bf7c781864aa363011",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น บุปผาสลับบัลลังก์ 2026 (พากย์ไทย) นางเอกที่ถูกพี่สาวทำร้ายจนตายในชาติก่อน ได้โอกาสกลับมาเกิดใหม่อีกครั้ง เธอวางแผนให้พี่สาวเดินซ้ำเส้นทางเดิมแทนตนเอง ส่วนเธอตั้งใจเริ่มต้นใหม่และตามหารัก...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -27408,7 +27408,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/6e5a10a1fadbfad7c415195267638751",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น ซ่อนดาว 2026 (พากย์ไทย) นางเอกถูกหักหลังจนโกรธแค้น แต่ไม่อาจแก้ไขอะไรได้และต้องตายอย่างมีมลทิน ทว่าเธอได้โอกาสกลับมาเกิดใหม่ในร่างใหม่ และครั้งนี้เธอต้องเลือกเส้นทางชีวิตด้วยตัวเองอีกครั...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -27442,7 +27442,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/a56103ae9bea7e852c44ff5ba1d18002",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น บุพเพอลเวง 2026 (พากย์ไทย) นางเอกถูกแฟนบอกเลิกหลังตรวจพบโรคบางอย่าง ทำให้เธอเสียใจและโกรธมาก จึงตัดสินใจแต่งงานกับชายพิการที่เพิ่งพบกัน แต่ภายหลังรู้ว่าเขามีฐานะร่ำรวย ความสัมพันธ์ครั้งน...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -27476,7 +27476,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/73fd1a7c80c77b60d23ab5970b04c7a3",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น อภินิหารมาเฟียข้ามภพ 2026 (พากย์ไทย) พระเอกอดีตมาเฟียที่เคยใช้ชีวิตสุขสบาย ถูกฟ้าผ่าแล้วย้อนเวลาไปอยู่ในโลกอดีตในฐานะโจร ต้องปรับตัวครั้งใหญ่ จนค้นพบว่าตนมีพลังดูดวงได้วันละครั้ง เขาจึงใ...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -27510,7 +27510,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/a85d22e0c6e327451f8d2ddf56575dc7",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น พันธนาการแห่งรัก 2026 (พากย์ไทย) นางเอกสูญเสียทุกอย่างในชีวิตจากเหตุการณ์บางอย่าง ทำให้ชีวิตเต็มไปด้วยความกดดัน ก่อนจะได้พบพระเอกและมีความสัมพันธ์กันแบบไม่ลึกซึ้งนัก ทว่าโชคชะตากลับพาให้...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -27544,7 +27544,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/fc8ecf7b95fe82536142eba1860eb20b",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น รักโดยที่เขาไม่รู้ 2026 (พากย์ไทย) เรื่องราวความรักวุ่น ๆ ของพระเอกกับนางเอกที่ถูกครอบครัวบังคับให้มาอยู่ร่วมกันแบบคลุมถุงชน ทั้งที่พระเอกเกลียดนางเอกมาก แต่นางเอกแอบรักพระเอกมาตั้งแต่สม...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -27578,7 +27578,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/ffbc17f079cf43eb62298db66df1ed0b",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น คู่รักชั่วข้ามคืน 2026 (พากย์ไทย) เรื่องราวของอาจารย์สาวมหาวิทยาลัยที่บังเอิญเจอกับชายหนุ่มที่เข้ามาจีบเธออย่างจริงจัง แม้ตอนแรกเธอจะไม่ชอบเขาเท่าไร แต่เมื่อความใกล้ชิดพัฒนาเป็นความสัมพั...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -27612,7 +27612,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/2711edec55f8a93f88b3a47f344035cf",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น ผู้ชายแย่งกันแต่ฉันเลือกอิสระ 2026 (พากย์ไทย) เรื่องราวความวุ่นวายของนางเอกที่ประสบอุบัติเหตุจนได้ย้อนเวลากลับไปแก้ไขชีวิต ครั้งนี้เธอกำลังจะได้แต่งงานกับชายหนุ่มยากจนที่ถูกผลักดันให้คู่...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -27646,7 +27646,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/e7cff7ec3f62838e7b2d67616b897dee",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น ย้อนเวลามาเปลี่ยนชีวิต 2026 (พากย์ไทย) พระเอกรู้สึกชีวิตลำบากหลังเลือกผู้หญิงคนหนึ่งเข้ามาในชีวิต แต่ถูกเธอหลอกใช้มานาน ระหว่างเดินทางไปที่หนึ่งเขาประสบอุบัติเหตุ และได้ย้อนเวลากลับไปช่ว...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -27680,7 +27680,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/e446d324a7d8473aa9b5175cd74eb4e8",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น วิวาห์ด่วนคุณสี่ผู้คลั่งรัก 2026 (พากย์ไทย) นางเอกถูกแม่เลี้ยงใส่ร้ายและไล่ออกจากบ้านจนหมดหนทางในชีวิต แต่เธอได้พบพระเอกผู้มีฐานะดีที่ยื่นมือช่วยเหลือและตัดสินใจแต่งงานกับเธอ ทำให้ชีวิตข...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -27714,7 +27714,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/570de5e77c2b16b3a4ea2b927c8ff882",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น ตะวันฉายปลายราตรีกาล 2026 (พากย์ไทย) พระเอกและนางเอกต่างมีอดีตวัยเด็กที่เจ็บปวด จากคนเคยสดใสกลายเป็นคนที่เต็มไปด้วยบาดแผลและลืมอดีตไม่ได้ ความไม่เข้าใจกันในช่วงแรกกลับค่อย ๆ เปิดทางให้ทั...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -27748,7 +27748,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/2ee7fd36df86286f8d67383cce7cc255",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ Our Dazzling Days (2026) วันที่เปล่งประกายของสองเรา พากย์ไทย เรื่องราวของกลุ่มเพื่อนสนิทที่เติบโตมาด้วยกันอย่างอบอุ่น เต็มไปด้วยความสนุกและความทรงจำในวัยเด็ก แต่เมื่อเข้าสู่วัยรุ่น พวกเขาต้อ...",
-    "rating": 8.8,
+    "rating": 6.8,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -27840,7 +27840,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/f867161e2107f04d04b06900a14bec7a",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น สวรรค์บัญชาการ 2026 (พากย์ไทย) พระเอกเดินทางไปยังชายแดนเหนือที่เต็มไปด้วยความวุ่นวาย ระหว่างทางต้องต่อสู้กับศัตรูมากมาย จนสุดท้ายสามารถเอาชนะทุกอุปสรรคและขึ้นเป็นผู้นำของชนเผ่าตัวเองได้ ...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -27874,7 +27874,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/9fb52a761d85fdf695b3ed9a4fea33fd",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ The Art of Sarah (2026) ซาร่าห์ เริ่ดลวงโลก พากย์ไทย หญิงสาวลึกลับสร้างตัวตนปลอมในชื่อ ซาร่าคิม จนกลายเป็นหัวหน้าสาขาเอเชียของแบรนด์ระดับโลก แต่ไม่มีใครเคยเห็นหน้าที่แท้จริงของเธอ จนวันหนึ่ง...",
-    "rating": 8.8,
+    "rating": 7.3,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -27922,7 +27922,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/b4f2a3116c4a40b0057f4a54fe8ba3d5",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ Boyfriend on Demand (2026) แฟนสมมติสะดุดรัก พากย์ไทย นางเอกเป็นนักออกแบบ WEBTOON ที่ทุ่มเทกับงาน วันหนึ่งเธอได้ของวิเศษที่พาเข้าไปอยู่ในโลกเสมือนจริงและได้พบความรักหลายรูปแบบ ขณะเดียวกันในโล...",
-    "rating": 8.8,
+    "rating": 7.3,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -27974,7 +27974,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/5d3c9f762618d4a8d6384546d94b9f32",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น 2002อีกครั้ง 2026 (พากย์ไทย) ชายคนหนึ่งได้ย้อนกลับไปในปี 2002 ด้วยความตั้งใจของตัวเอง เขาใช้ความรู้จากยุคปัจจุบันที่ยังจำได้มาปรับใช้ในการทำธุรกิจ จนทำให้ธุรกิจค่อย ๆ เจริญรุ่งเรือง ระหว...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -28008,7 +28008,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/e5a2d2e13efc6306daaaf6d2930e4913",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น แต่งผิดตัวแต่รักถูกองค์ 2026 (พากย์ไทย) เรื่องราวเริ่มจากการเลือกคู่แต่งงานของนางเอกและน้องสาวต่างแม่ โดยใช้วิธีโยนลูกบอลเลือกคู่ แต่ลูกบอลของนางเอกกลับไปตกใส่มือชายขอทานคนหนึ่ง ซึ่งจริง...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -28042,7 +28042,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/afc623ea736e8e879693a1ee04e75603",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น ทางเลือกใหม่ของเจ้าสาว 2026 (พากย์ไทย) นางเอกเคยแต่งงานกับองค์รัชทายาทที่มีเกียรติ แต่ชีวิตหลังแต่งงานกลับเต็มไปด้วยความทุกข์ ทั้งโดนดูถูกและเหยียดหยาม จนต้องตายไป ในชาติใหม่ เธอเลือกแต่...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -28076,7 +28076,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/07eba5dcd0b1e31fd67b82a25be50d5d",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น ลิขิตรักหมอเทวดา 2026 (พากย์ไทย) นางเอกทะลุมิติเข้ามาในร่างของหญิงสาวคุณหนูที่ถูกแม่เลี้ยงและน้องสาวต่างแม่คอยทำลายชีวิต แต่ครั้งนี้เธอจะไม่ยอมให้ใครทำร้ายอีก เธอใช้ความสามารถในการเป็นหม...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -28110,7 +28110,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/5d0e445722b7a08021064c4302d1e2f3",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น ผีเสื้อพ้นคราบ 2026 (พากย์ไทย) เป็นเรื่องราวของนางเอกและพระเอกที่ต้องมาอาศัยอยู่ด้วยกันด้วยเหตุผลบางอย่าง แม้ทั้งสองจะยังไม่ได้สนิทกันมากนัก แต่เมื่อมีเด็กคนหนึ่งเข้ามาในชีวิต พวกเขาจึงต...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -28144,7 +28144,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/0462aedaa6b38628cf63b772d3bd7625",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ Swords Into Plowshares (2026) คมดาบสยบพิภพ พากย์ไทย หลังสงคราม บ้านเมืองของพระเอกตกอยู่ในความวุ่นวาย ราษฎรเดือดร้อนและยากจน พระเอกจึงร่วมกับเพื่อนพยายามหาทางช่วยเหลือ แม้เจออุปสรรคมากมายแต่ไ...",
-    "rating": 8.8,
+    "rating": 8.2,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -28273,7 +28273,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/9b451e2a9fbde795774e87a849a4c3b1",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ Love Me (2026) ขอสักคนที่พร้อมจะรัก พากย์ไทย นางเอกเป็นสูตินรีแพทย์ที่เก่งและชีวิตมั่นคง แต่ไม่เคยสมหวังเรื่องความรักจนรู้สึกโดดเดี่ยว กระทั่งพระเอกเข้ามาในชีวิต ทำให้เธอเริ่มเปลี่ยนไปและมีโ...",
-    "rating": 8.8,
+    "rating": 4.3,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -28329,7 +28329,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/8770a3a0b0fafca12ca2339b04bdae5b",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น วิวาห์ลวงกลับกลายเป็นรัก 2026 (พากย์ไทย) พระเอกและนางเอกได้ตัดสินใจทำสัญญาแต่งงานหลอกๆเพื่อผลประโยชน์ของแต่ละฝ่ายแต่ใครจะไปคิดว่าท้ายที่สุดแล้วต่างคนจะเริ่มตกหลุกรักกันขึ้นมาจริงๆอย่างคา...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -28363,7 +28363,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/121580c9ce383950483e1446f55c55ff",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น ความลับของคืนนั้น 2026 (พากย์ไทย) เรื่องราวของนางเอกที่เผลอมีความสัมพันธ์ลึกซึ้งกับพระเอกโดยไม่ตั้งใจ ก่อนทั้งคู่จะกลับมาเจอกันอีกครั้งและพระเอกเริ่มตกหลุมรักจนคิดยกเลิกงานหมั้น แต่กลับก...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -28397,7 +28397,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/5d89959d65f434d371a66a1a8449f970",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น รักในวันที่สายไป 2026 (พากย์ไทย) เรื่องราวของพระเอกที่ยอมแต่งงานกับนางเอกเพื่อช่วยให้เธอลืมรักแรก แต่ความสัมพันธ์กลับไม่ราบรื่น เขาจึงตัดสินใจปล่อยเธอไปหาคนที่เธอรัก พร้อมเลือกเดินในเส้น...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -28431,7 +28431,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/415efedea1eb49a6ac7dcfd517366218",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น วิวาห์ปลอมป่วนใจ (2026) พากย์ไทย เรื่องราวเกี่ยวกับนางเอกและพระเอกที่เริ่มต้นความสัมพันธ์ด้วยการแต่งงานปลอม แต่กลับต้องเผชิญปัญหาที่คาดไม่ถึง เมื่อเกิดอุบัติเหตุทางรถยนต์ ทำให้ทั้งคู่ต้อ...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -28465,7 +28465,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/3a180036a7647d7d88c57405b183a453",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น คุณหนูหกยอดดวงใจตระกูลเทวะ (2026) พากย์ไทย นางเอกที่เคยเป็นทายาทตัวจริงและมีชีวิตสงบสุข กลับถูกไล่ออกจากตระกูลอย่างไร้เหตุผล ต้องเผชิญหน้ากับลูกเลี้ยงผู้เอาแต่ใจ ขณะเดียวกันเธอพยายามหาทา...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -28499,7 +28499,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/9df3fd26cd87e9970b119ccf18e10a72",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น รักเก่าข้างโต๊ะทำงาน 2026 (พากย์ไทย) นางเอกไปสมัครงานและได้เจอกับพระเอกซึ่งเป็นแฟนเก่า โดยมารู้ทีหลังว่าเขาคือนายจ้างใหม่ของเธอ พระเอกชอบหาเรื่องเพราะอดีตความรักที่ยังค้างคา และพยายามทำส...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -28533,7 +28533,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/b4cf6cdf22a79c7dddba90d7573cec81",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น ผู้ชายที่หัวใจไม่มีวันลืม 2026 (พากย์ไทย) นางเอกถูกคนรักหักหลังจนเสียใจอย่างหนัก ระหว่างนั้นพระเอกซึ่งเคยอุปการะเลี้ยงดูเธอในอดีตหลังจากถูกพ่อแม่แท้ๆทอดทิ้ง ได้กลับมาในชีวิตอีกครั้ง ความ...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -28567,7 +28567,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/5fd169a180b3547826952fedbeaac59a",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น สลับดวงรักท่านจอมพล 2026 (พากย์ไทย) นางเอกกับพระเอกเคยมีความสัมพันธ์ลึกซึ้งกันเมื่อ 7 ปีก่อนจนเธอตั้งครรภ์โดยไม่ตั้งใจ ปัจจุบันเธอถูกจัดฉากให้เป็นสาวใช้ และต้องมาเกี่ยวข้องกับงานแต่งของพ...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -28601,7 +28601,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/9538994d761f2d48aee869b4987d1b25",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น หัวใจไม่เคยอยู่ในแผน 2026 (พากย์ไทย) นางเอกเป็นนักเรียนยากจน ได้พบพระเอกที่ยื่นข้อเสนอให้เธอแต่เธอปฏิเสธเพราะศักดิ์ศรี ทำให้เข้าใจเขาผิด ภายหลังพระเอกพยายามอธิบายจนทั้งคู่ได้กลับมาเข้าใจ...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -28635,7 +28635,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/2867f73ca1272c5fd0981875ecd0b12e",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น สะไภ้สงครามเพลิง 2026 (พากย์ไทย) นางเอกช่วยชีวิตพระเอกไว้ ทำให้เขาติดบุญคุณและพาเธอกลับเข้าแก๊งของตัวเอง พร้อมตั้งใจจะแต่งงานด้วย พระเอกพยายามสอนให้เธอเข้มแข็งและฝ่าฟันอุปสรรค แต่ในเวลาเ...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -28669,7 +28669,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/cedb5941fcab41ecbd789d64a1827ad1",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์จีน Pursuit of Jade (2026) ล่าหยก พากย์ไทย เรื่องราวความวุ่นวายของความสัมพันธ์ระหว่างพระเอกและนางเอก ที่มีเป้าหมายเดียวกันคือ การแก้แค้น นางเอกสูญเสียพ่อ ส่วนพระเอกก็สูญเสียสิ่งสำคัญในชีวิต ร...",
-    "rating": 8.8,
+    "rating": 8.7,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -28781,7 +28781,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/6aba40c30ad42631bc485495312b623c",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ Bloody Flower (2026) คนแลกเลือด พากย์ไทย ชายคนหนึ่งเคยเรียนแพทย์ในมหาวิทยาลัยชื่อดังแต่เรียนไม่จบ และมีความสามารถหรืออาการบางอย่างที่แตกต่างจากคนทั่วไป ต่อมาเขาเริ่มทำวิจัยยาที่อ้างว่าสามารถ...",
-    "rating": 8.8,
+    "rating": 6.9,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -28829,7 +28829,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/518a777f234abb256bd78234162aebf7",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น จากนรกสู่สวรรค์ 2026 (พากย์ไทย) พระเอกที่เคยมีทุกอย่างในชีวิต ถูกใส่ร้ายจนต้องติดคุก สูญเสียทั้งทรัพย์สินและครอบครัว หลังจากนั้นเขาพยายามฝึกฝนตัวเองให้แข็งแกร่งขึ้น โดยมีอาเป็นที่พึ่งเพี...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -28863,7 +28863,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/3b0bbf79a2ff7e80a342eba55aa1c989",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น ที่รักเรามาคบกับเถอะ 2026 (พากย์ไทย) นางเอกตื่นขึ้นมาอย่างตกใจ พบว่าตัวเองอายุเพิ่มขึ้นอีก 8 ปี และมีครอบครัวแล้ว ทั้งสามี (พระเอก) และลูกหนึ่งคน จากคนที่เคยเข้มแข็งกลายเป็นคนอ่อนโยนในสา...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -28897,7 +28897,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/66f8bed284da9d030cb416d41f17f296",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น สัญญารักซ่อนแค้น 2026 (พากย์ไทย) นางเอกทะลุมิติเข้ามาในโลกนิยายและกลายเป็นภรรยาของพระเอก จากเดิมที่อ่อนแอ เธอเริ่มเข้มแข็งและสู้คนมากขึ้นด้วยประสบการณ์ของตัวเอง แต่เส้นทางนี้ไม่ได้ง่าย ท...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -28931,7 +28931,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/68fe393794633c04040f77721706eb84",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ Agent from Above (2026) สายลับฟ้าส่ง พากย์ไทย ชายหนุ่มผู้ได้รับพลังจากการทำพันธสัญญากับเหล่าเทพ ออกต่อสู้เพื่อปกป้องมนุษย์จากกลุ่มวายร้ายที่ใช้พลังในทางที่ผิด ระหว่างทางเขาต้องเผชิญบททดสอบมา...",
-    "rating": 8.8,
+    "rating": 6.4,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -28979,7 +28979,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/7b93c6d2c4757e27da533abd8d1ca780",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น เมียอ้วนพลิกฟื้นในยุค80 2026 (พากย์ไทย) เป็นเรื่องราวของนางเอกที่ย้อนเวลากลับไปในยุค 80 โดยไม่ตั้งใจ ต้องเผชิญชีวิตที่ลำบาก ทั้งรูปร่างและความสัมพันธ์กับสามีที่ไม่ดี เธอจึงใช้ความรู้จากอ...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -29013,7 +29013,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/fa7cb08db5c6b7be6b2e3c51f927bef7",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น คนบ้านข้าต้องได้กินดี 2026 (พากย์ไทย) นางเอกทะลุมิติมาอีกโลก แต่ถูกผู้คนรังเกียจเพราะนิสัยเดิมที่ร้าย เธอจึงพยายามใช้ความสามารถของตัวเองสร้างอาชีพและพัฒนาชีวิตใหม่ ท่ามกลางการพิสูจน์ตัวเ...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -29047,7 +29047,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/d73d3a3312d8ffc3c800ae559fee2d7e",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น นางฟ้าของสามี 2026 (พากย์ไทย) นางเอกใช้ชีวิตคู่กับพระเอกมาหลายปี ก่อนจะพบว่าเขามีชู้ เธอพยายามสืบหาความจริงแต่กลับถูกบีบให้เลิก จนเกิดเหตุทะเลาะรุนแรงที่ทำให้พ่อแม่ของเธอเสียชีวิต โชคชะต...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -29081,7 +29081,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/15570c8f8d930dd6b957d78ff1c43204",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ Generation to Generation (2026) ทิวากาลแห่งพิรุณโปรย พากย์ไทย พระเอกจำเป็นต้องปลอมตัวเป็นคนตระกูลฉางที่ถูกฆ่าล้างตระกูล นางเอกเชื่อเขาในตอนแรก ก่อนจะรู้ว่าเขาโกหกทุกอย่าง ยกเว้นความรักที่มีต...",
-    "rating": 8.8,
+    "rating": 7.1,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -29187,7 +29187,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/adedf710b4eef295e576ba06bbeb15f9",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น บอสแฟนเก่ากับแผนรักดอกไวโอเลต 2026 (พากย์ไทย) นางเอกไม่คาดคิดว่าพระเอกซึ่งเป็นแฟนเก่าที่เธอเคยทิ้ง จะกลายมาเป็นนายจ้างคนใหม่ ทำให้เธออึดอัดใจ ขณะที่พระเอกชอบหาเรื่องเธอบ่อย ๆ แต่จริง ๆ แ...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -29221,7 +29221,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/748e252af1f12570a9ad1e2efe5fd86a",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น ก้าวเล็กๆสู่ดวงดาว 2026 (พากย์ไทย) เรื่องราวการแต่งงานแบบจำเป็นของนางเอกและพระเอก แม้ไม่เต็มใจแต่ต้องแต่งเพื่อปิดบังความลับ ขณะที่อีกฝ่ายต้องซ่อนสถานะสมรสเพื่อเดินหน้าสู่วงการบันเทิง เรื...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -29255,7 +29255,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/fdb1cebd5b51e9603c2dd3dda767486d",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ Sirens Kiss (2026) จุมพิตไซเรน พากย์ไทย พระเอกกำลังเครียดจากการสืบคดีฉ้อโกงประกันภัยที่ยากมาก แม้เขาจะมีสถิติจับผู้ต้องหาสูงสุดในวงการก็ตาม โดยนางเอกซึ่งเป็นเซลล์ประกันกลายเป็นผู้ต้องสงสัยหล...",
-    "rating": 8.8,
+    "rating": 6.8,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -29311,7 +29311,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/93f31664d0ca4b1774aeba9e8bbfd9c5",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ Dream of Golden Years (2026) ยุคทองของคนมีฝัน พากย์ไทย นางเอกย้อนเวลากลับไปปี 1993 และอยู่ในร่างตัวเองตอนอายุ 18 ปี จากคนเคยร่ำรวยกลับต้องมาใช้ชีวิตอย่างยากจน แต่เธอไม่ยอมแพ้ พยายามปรับตัวแล...",
-    "rating": 8.8,
+    "rating": 7.9,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -29415,7 +29415,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/be0bc0c955e64e2cc4babd8b24c7f041",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น คู่หมั้นทรยศจูงมือรัชทายาท 2026 (พากย์ไทย) นางเอกรู้สึกเจ็บปวดและลำบากใจเมื่อพบว่าคู่หมั้นทรยศ แม้จะให้โอกาสหลายครั้งแต่ก็ไม่เป็นไปตามหวัง สุดท้ายเธอจึงตัดสินใจทำตามใจตัวเอง และเรื่องราว...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -29449,7 +29449,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/20ac78c86a88be0d07c720613c7d85ac",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น ดอกไห่ถังใต้บัลลังก์เลือด 2026 (พากย์ไทย) นางเอกต้องเผชิญความวุ่นวาย เมื่อช่วยเหลือหญิงที่สูญเสียสามีด้วยการมอบตำแหน่งให้ แต่กลับเกิดเรื่องไม่คาดคิด อีกทั้งยังค้นพบความจริงช็อกว่าสามีของ...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -29483,7 +29483,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/72facb08f3631c1898034f6de52f4edd",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น คุณแม่ยมทูตสู้เพื่อลูก 2026 (พากย์ไทย) นางเอกที่เคยเป็นมนุษย์และเสียชีวิตหลังคลอดลูก ได้กลายเป็นยมทูตในโลกแห่งความตาย ต่อมาเธอรู้ว่าลูกชายที่ยังมีชีวิตกำลังถูกทารุณจนเติบโตไปเป็นฆาตกร เธ...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -29517,7 +29517,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/ec4a89d325960c559c420b1f4aa52f21",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น ชีวิตที่พลิกผัน 2026 (พากย์ไทย) พระเอกต้องเผชิญความสัมพันธ์แตกร้าว เมื่อภรรยาของเขานอกใจไปมีสัมพันธ์กับเด็กที่เขาเคยอุปการะและส่งเสียจนเติบโต ด้วยความแค้น เขาจึงวางแผนเอาคืนทั้งคู่ให้ชดใ...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -29551,7 +29551,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/8f892b970c6fb70b7d40756c21af6852",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น ชะตาใหม่ของมกุฏราชกุมารี 2026 (พากย์ไทย) นางเอกตื่นขึ้นมาในโลกนิยายที่เคยอ่าน และพบว่าตัวเองเป็นตัวละครสมทบที่มีชะตาต้องตายด้วยน้ำมือสามี เธอจึงพยายามเปลี่ยนชะตาชีวิต ด้วยการเข้าใกล้องค์...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -29585,7 +29585,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/2ca212887263e0002aa2c17855e227de",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น ลูกรักถูกขโมยชีวิต 2026 (พากย์ไทย) เด็กที่เป็นลูกขององค์รัชทายาทถูกลอบทำร้ายและถูกทิ้งไว้ในป่าตั้งแต่เล็ก ก่อนจะได้รับการเลี้ยงดูจากนักปราชญ์ในหมู่บ้านเล็กๆ เมื่อเติบโตขึ้นเขามีความสามาร...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -29619,7 +29619,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/6482cac784df17909fdc6ad3d53f98b5",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น ศึกป่วนใจท่านประธาน 2026 (พากย์ไทย) นางเอกได้มาดูแลพระเอกซึ่งเป็นประธานบริษัทที่กำลังป่วยหนัก พร้อมช่วยเขาจัดการปัญหาภายในบริษัท จนทั้งคู่พบความผิดปกติบางอย่างที่ต้องร่วมกันแก้ไขต่อไป เร...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -29653,7 +29653,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/bd7c3e4dd94d99104c52636afcfd39fe",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น หมอเทวดาท่าจะดื้อ 2026 (พากย์ไทย) พระเอกผู้มีบุญคุณต่อครอบครัวนางเอกกำลังเสียใจจากการสูญเสียคู่หมั้นที่ไปแต่งงานกับคนอื่น ขณะที่ครอบครัวนางเอกต้องการตอบแทนเขา นางเอกจึงเข้ามามีบทบาทสำคัญ...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -29687,7 +29687,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/147158002933d48eeb00e2004054b346",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์เกาหลี Honour (2026) ทนายสามสาวฉาว พากย์ไทย ทนายสาวสามคนผู้มากความสามารถร่วมกันเปิดสำนักงานกฎหมาย โดยมุ่งช่วยเหลือผู้หญิงที่ถูกกระทำ แต่ในระหว่างทำคดี พวกเธอกลับต้องเผชิญกับอดีตที่พยายามลืม ซ...",
-    "rating": 8.8,
+    "rating": 7.2,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -29743,7 +29743,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/a2f3c88cfba38e585502b822436814c0",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ Veil of Shadows (2026) บันทึกเกล็ดจันทร์ พากย์ไทย นางเอกออกภารกิจตามล่าปีศาจอันตรายที่หลบหนี ระหว่างแทรกซึมเข้าไปในแหล่งของศัตรู เธอได้พบพระเอกที่ปลอมตัวมาเหมือนกัน และทั้งคู่ดูเหมือนมีเป้าห...",
-    "rating": 8.8,
+    "rating": 7.3,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -29833,7 +29833,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/2cdfb8856f091d5a8a2f1009cb28f4d0",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ Sunsets Secrets Regrets (2026) ความลับใต้ตะวันลับ พากย์ไทย คดีเมื่อ 5 ปีก่อนยังปิดไม่ได้เพราะหาความจริงไม่เจอ แต่ล่าสุดมีคดีใหม่ที่อาจเกี่ยวข้อง ทำให้ถูกหยิบมาสืบอีกครั้ง โดยนางเอกเป็นผู้รับ...",
-    "rating": 8.8,
+    "rating": 8.0,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -29921,7 +29921,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/02605ee4217b82fbc2482eb527717cb2",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น ลูกฉันคือเทพแห่งโชคลาภ 2026 (พากย์ไทย) นางเอกกำลังจะเกิดใหม่เป็นทารกในโลกมนุษย์ และตัดสินใจใช้ความรู้ของตัวเองช่วยแม่ที่กำลังถูกเอาเปรียบ ด้วยการแนะนำการลงทุนหุ้นเพื่อพลิกชีวิตและสร้างคว...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -29955,7 +29955,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/515684b7a18454d0fb6b6f19584ad207",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น หมอสูติคุมวังหลัง 2026 (พากย์ไทย) พระเอกซึ่งเป็นแพทย์ในโลกปัจจุบัน ย้อนเวลาไปอยู่ในอดีตและกำลังจะถูกประหารพร้อมพี่สะใภ้ แต่ด้วยความรู้ทางการแพทย์ เขาได้โอกาสช่วยรักษาสนมให้มีน้ำนมเลี้ยงล...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -29989,7 +29989,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/00d781e72f0131dcf1841398b293840f",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น รับบทตัวแทนดันเจอรักแท้ 2026 (พากย์ไทย) นางเอกถูกบังคับให้ทำสัญญาเป็นแฟนปลอมกับพระเอก ทำให้ต้องเจอสถานการณ์ยากลำบาก แต่เมื่อได้ใช้เวลาอยู่ร่วมกัน ทั้งคู่ค่อยๆ สร้างความสัมพันธ์ที่ดี จนพั...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -30023,7 +30023,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/869742f6420e21d854d76b90f7785d41",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น รปภ.พลังเทพฟาดเรียบพวกไฮโซ (2026) พากย์ไทย เรื่องราวของพระเอก รปภ. ฐานะไม่ดีที่มักถูกเอาเปรียบ จนเกิดอุบัติเหตุไม่คาดคิดและได้รับพลังวิเศษ ทำให้เขาแข็งแกร่งขึ้น ไม่ยอมให้ใครรังแกอีกต่อไป...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -30057,7 +30057,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/f2a2ca848136b2ff9a559a12333567a6",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ Love Story in the 1970s (2026) พึ่งพารักพักพิงฝัน พากย์ไทย นางเอกมีปัญหาครอบครัวจนต้องย้ายออกมาอยู่คนเดียว ชีวิตลำบากจึงขอให้พระเอกแต่งงานปลอมๆ ด้วย โดยมีข้อตกลงบางอย่าง พระเอกยอมช่วยเพราะเร...",
-    "rating": 8.8,
+    "rating": 8.4,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -30147,7 +30147,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/46ce89af67ac5fb4999b001c67648345",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น ใกล้แค่นี้แต่ไปต่อไม่ได้ 2026 (พากย์ไทย) นางเอกตกหลุมรักพระเอกที่ใครๆ มองว่าเป็นคนไม่ดี และพยายามช่วยให้เขาเปลี่ยนแปลงไปในทางที่ดีขึ้น ยิ่งเข้าใกล้กันมากเท่าไร เธอก็ยิ่งได้รู้จักตัวตนที่...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -30181,7 +30181,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/3c92047524936e4d7940c1664eeeb74c",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น วิวาห์กำมะลอซ่อนแผนคลั่งรัก 2026 (พากย์ไทย) นางเอกผิดหวังจากความรักเก่า เพราะแฟนยังลืมรักแรกไม่ได้ จึงตัดสินใจทำข้อตกลงแต่งงานกับพระเอกแบบไม่มีความรัก แต่แท้จริงแล้วพระเอกแอบรักนางเอกมาน...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -30215,7 +30215,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/0b5a67bfa2648b3388008b0eb28c6418",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ Love Phobia (2026) เอไอไขรัก พากย์ไทย นางเอกพัฒนาแอปหาคู่ด้วย AI เพื่อหาความรักที่แม่นยำ ขณะที่พระเอกเป็นนักเขียนที่ไม่เชื่อใน AI เรื่องความรัก ทั้งคู่ต้องมาทำงานร่วมกันแม้มีแนวคิดต่างกัน แล...",
-    "rating": 8.8,
+    "rating": 5.8,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -30263,7 +30263,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/c2616f7dbd3c85acffe09dfa23cacb96",
     "sourceType": "embed",
     "description": "ดูละครจีนสั้น ไม่แย่งกันแต่ยืนข้างกัน 2026 (พากย์ไทย) นางเอกที่ถูกสลับตัวตั้งแต่เด็ก จากชีวิตร่ำรวยต้องกลายเป็นลำบาก ก่อนจะได้กลับบ้านเกิดและพบว่ามีอีกคนมาใช้ชีวิตแทนเธอ แม้สถานการณ์ซับซ้อน เธอกลับไม่...",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -30297,7 +30297,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/3cb0589e08a427879d1933e82774f0f3",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ The Epoch of Miyu (2026) คำลวงซ้อนรัก พากย์ไทย นางเอกอดีตเคยเป็นหัวหน้ากลุ่มโจที่ไม่ได้มีเจตนาร้ายอย่างที่คนเข้าใจ แต่ปัจจุบันเธอใช้ชีวิตเป็นคนขายดอกไม้และพยายามปกปิดตัวตนที่แท้จริง ขณะเดียว...",
-    "rating": 8.8,
+    "rating": 6.8,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -30405,7 +30405,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/717769bceab874c7e240b51c4dc579f4",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ Never Forget Your Enemy (2026) ยังไงก็ใช่นาย พากย์ไทย นายเอกวัย 29 ประสบอุบัติเหตุจนความจำหายไปหลังอายุ 19 ทั้งที่ในอดีตเขากับพระเอกเป็นศัตรูกัน แต่ปัจจุบันพระเอกกลับอ้างว่าเป็นคนรัก ทำให้นา...",
-    "rating": 8.8,
+    "rating": 7.0,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -30453,7 +30453,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/7ad0f4be881be592588e4c5a316ba612",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ Bloom Life (2026) เพลงรักแห่งคัชการ์ พากย์ไทย นางเอกทำงานในเมืองใหญ่มาหลายปี จนตัดสินใจกลับบ้านเกิดที่เมืองคัชการ์ ซึ่งเต็มไปด้วยความทรงจำ เพื่อพักผ่อนจากความเหนื่อยล้า และตั้งใจจะพัฒนาบ้านเ...",
-    "rating": 8.8,
+    "rating": 7.5,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -30501,7 +30501,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/9963b061c728384f57ff1f5f3f35b053",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ Love Beyond the Grave (2026) ประทีปรักเหนือสองภพ พากย์ไทย นางเอกซึ่งเคยเป็นประมุข แต่สูญเสียประสาทสัมผัสทั้งห้า ได้พบพระเอกโดยบังเอิญและล่วงรู้ความลับของเขา ซึ่งอาจเป็นกุญแจเดียวที่จะทำให้เธ...",
-    "rating": 8.8,
+    "rating": 7.6,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -30613,7 +30613,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/0f8022f47995ac9b0479e7b0aa1a7ccf",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ Fate Chooses You (2026) คู่สรรสวรรค์สร้าง พากย์ไทย พระเอกกลับมาเกิดใหม่เป็นมนุษย์และต้องเผชิญความลำบาก จึงใช้นางเอกเป็นเครื่องมือช่วยฟื้นฟูตัวเอง ขณะที่นางเอกภายนอกดูอ่อนแอแต่จริงๆ แข็งแกร่ง...",
-    "rating": 8.8,
+    "rating": 7.1,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -30725,7 +30725,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/7a6d91d0899a38fa962b261aff4f24da",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ A Lover in the Mortal World (2026) เพียงพบพาน ดั่งภาพฝัน พากย์ไทย หลังจากครอบครัวถูกประหาร เหลือเพียงนางเอกกับน้องชายที่รอดชีวิต ทั้งคู่ต้องดิ้นรนเอาตัวรอด นางเอกพยายามหาทางไปช่วยน้องชาย ระห...",
-    "rating": 8.8,
+    "rating": 5.8,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -30801,7 +30801,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/f946e8bca16b24a7f1b1ab4e2d00d13a",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ Perfect Crown (2026) รักนี้มงลง พากย์ไทย เรื่องราวความรักที่เริ่มต้นจาก “สัญญาแต่งงาน” เมื่อ นางเอก ต้องการพิสูจน์ตัวเองและทำให้พ่อยอมรับ จึงตัดสินใจแต่งงานกับ พระเอก ผู้มีเชื้อสายราชวงศ์เพื...",
-    "rating": 8.8,
+    "rating": 7.8,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -30857,7 +30857,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/53291426789c80532128f1e935425cf8",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์จีน Light to the Night (2026) คำสารภาพคืนราตรี พากย์ไทย ตำรวจสืบสวนหนุ่มที่เพิ่งจบจากมหาวิทยาลัยตำรวจ ต้องเผชิญกับคดีการหายตัวไปของสามีภรรยาคู่หนึ่งร่วมกับคู่หูอาวุโส แต่การสืบสวนครั้งแรกกลับ...",
-    "rating": 8.8,
+    "rating": 7.0,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -30945,7 +30945,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/1bebe0c85c1681ddaf7beae0a7d50ddd",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ Sammy&#039;s Children&#039;s Day (2026) รักร้ายของนายมาเฟีย พากย์ไทย เรื่องราวของพระเอกที่ใฝ่ฝันจะหนีออกจากหมู่บ้านเล็กๆ ที่เต็มไปด้วยธุรกิจสีเทา จนวันหนึ่งเขาได้ใกล้ชิดกับนายเอกซึ่งเป็นมาเฟียในพื้นที...",
-    "rating": 8.8,
+    "rating": 7.2,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -30995,7 +30995,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/be780a18118bd8c7f27ab704837fa7d1",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ Gold Land (2026) แผนล่าท้าคนโลภ พากย์ไทย หญิงสาวที่หนีความวุ่นวายจากบ้านเกิด เข้ามาทำงานในเมืองใหญ่และมีชีวิตที่กำลังไปได้สวย พร้อมแฟนหนุ่มนักบิน แต่โชคชะตากลับพาให้เธอเข้าไปพัวพันกับชายปริศ...",
-    "rating": 8.8,
+    "rating": 7.2,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -31047,7 +31047,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/ece32c23214c57fc413be55609cdadce",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ Rebirth (2026) ฉู่เฉียวจอมใจจารชน 2 พากย์ไทย หลังรอดชีวิตจากการถูกกดขี่และทิ้งไว้ที่ทะเลสาบ นางเอกได้ถูกพระเอกรับมาอยู่ในการดูแล พร้อมฝึกฝนให้กลายเป็นจารชนผู้แข็งแกร่ง แต่เมื่อเธอถูกดึงเข้าไ...",
-    "rating": 8.8,
+    "rating": 6.6,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -31159,7 +31159,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/9650504f61fb661b5dec7aac2d42a109",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์จีน The Heir (2026) กงสีสีหมึก พากย์ไทย เรื่องราวของนางเอกที่พยายามทำงานอย่างหนัก เพื่อทวงคืนความยุติธรรมให้กับครอบครัว หลังเคยถูกทำลายธุรกิจจากคดีเกี่ยวกับการทำหมึก จนชีวิตพลิกผันจากความรุ่ง...",
-    "rating": 8.8,
+    "rating": 6.4,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -31275,7 +31275,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/87932462f20bed3518bda3d9d86f1673",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ A Splendid Match (2026) วาสนารักลิขิตใจ พากย์ไทย | คู่แท้ฟ้าประทาน นางเอกกลับสู่วังหลวงหลังถูกขับไล่ตั้งแต่เด็ก แต่กลับต้องเผชิญการทำร้ายและการหักหลัง จนลุกขึ้นมาแก้แค้น และได้พบพระเอกผู้มีเ...",
-    "rating": 8.8,
+    "rating": 7.8,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -31387,7 +31387,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/19d59a684121fc79e1146d2a2593a565",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ Ashes To Crown (2026) พลิกชะตาเหนือฟ้า พากย์ไทย นางเอกตัดสินใจแต่งงานกับชายที่พ่อไม่เห็นด้วย แต่กลับต้องเผชิญชีวิตแต่งงานอันแสนเศร้าเมื่อถูกสามีหลอกใช้ หลังได้รับโอกาสย้อนกลับมาแก้ไขอดีต เธอ...",
-    "rating": 8.8,
+    "rating": 6.8,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -31467,7 +31467,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/36b4318b93327cf075621a05c055ac42",
     "sourceType": "embed",
     "description": "ดูหนัง Husbands in Action (2026) คุณสามีส์ช่วยด้วย!พากย์ไทยเรื่องราวของตำรวจฝีมือดีที่กำลังอยู่ในช่วงขาขึ้นของชีวิต แต่กลับต้องเผชิญเหตุไม่คาดฝันเมื่ออดีตภรรยาของเขาถูกลักพาตัว เขาจึงออกตามหา...",
-    "rating": 8.8,
+    "rating": 6.2,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -31503,7 +31503,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/78ffba66061844eb3daebb1858bc630e",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์จีน Daughter of Fortune (2026) พลิกชะตาวิวาห์กิ่งทอง พากย์ไทย นางเอกได้รับโอกาสย้อนกลับมาแก้ไขชีวิตใหม่ จึงตัดสินใจแต่งงานกับกษัตริย์องค์ใหม่เพื่อรักษาอำนาจและความอยู่รอดของตนเอง แม้เส้นทางนี...",
-    "rating": 8.8,
+    "rating": 6.4,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -31583,7 +31583,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/552ade8f9c82e62516e6f84f89c9e41d",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ Bright Eyes (2026) เล่ห์รักนัยน์ตาแค้น พากย์ไทย นางเอกถูกสามีหักหลังจนตาบอด ชื่อเสียงพังทลาย และไม่อาจปกป้องครอบครัวได้ ก่อนจะถูกใส่ร้ายว่าเป็นกบฏจนทั้งตระกูลถูกสังหาร แต่เธอได้รับโอกาสย้อนเ...",
-    "rating": 8.8,
+    "rating": 7.2,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -31663,7 +31663,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/aafbdd5349bb24a3ebeb4b82feb1550b",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ The Legend of Rosy Clouds (2026) บุปผาคู่บัลลังก์ พากย์ไทย เรื่องราวการแย่งชิงอำนาจของผู้คนในเก้าแคว้นที่นำไปสู่ความวุ่นวายและความขัดแย้ง นางเอกเป็นหญิงสาวจากตระกูลที่ตกต่ำและมุ่งมั่นสร้างชี...",
-    "rating": 8.8,
+    "rating": 5.6,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -31767,7 +31767,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/c3a6b138ece3016a2333a1f82f9678e0",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ The Scarecrow (2026) หุ่นลวงเชือด พากย์ไทย พระเอกต้องจมอยู่กับความรู้สึกผิดจากคดีฆาตกรรมในอดีตที่มีการตัดสินลงโทษผู้บริสุทธิ์ผิดคน คดีที่ค้างคามานานกว่า 30 ปีนี้ทำให้เขาและนางเอกร่วมมือกันสื...",
-    "rating": 8.8,
+    "rating": 8.1,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -31823,7 +31823,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/f88ecd4112eabd2974cebac6ee60d232",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ The East Palace (2026) บูรพาอาถรรพ์ พากย์ไทย เรื่องราวของพระเอกที่ได้รับคำสั่งจากกษัตริย์ให้สืบเบื้องหลังคำสาปตำหนักในวังหลวงที่ยาวนาน 30 ปี จนได้พบกับนางเอกผู้ได้ยินเสียงวิญญาณ และทั้งสองต้...",
-    "rating": 8.8,
+    "rating": 7.2,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -31871,7 +31871,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/36139e6ecb4f2341d9fc421d6e092a64",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ Azure Spring (2026) คลื่นสีคราม พากย์ไทย เรื่องราวของอดีตนักกีฬาว่ายน้ำที่ต้องเลิกทำตามความฝันเพราะอุบัติเหตุ เธอย้ายไปใช้ชีวิตสงบที่หมู่บ้านริมทะเล ก่อนจะได้พบกับนักดำน้ำหนุ่ม ทั้งคู่ค่อย ๆ...",
-    "rating": 8.8,
+    "rating": 6.5,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -31915,7 +31915,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/3ce1c7d5212ce761f0d1e838de73fcf4",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ Road to success (2026) ดาวประกายพร่างพรายฝัน พากย์ไทย หลังกลับมายังบ้านเกิด นางเอกนักจิตวิทยาเริ่มต้นชีวิตใหม่ในฐานะครู พร้อมร่วมมือกับโค้ชหนุ่มช่วยเหลือนักเรียนกลุ่มท้ายแถวให้ค้นพบตัวเอง ก้...",
-    "rating": 8.8,
+    "rating": 6.9,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -32011,7 +32011,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/462de38562dbac45d1455f54dafa4bf8",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ The Eternal Fragrance (2026) หอมกลิ่นพันลี้ พากย์ไทย เรื่องราวของพระเอกที่ต้องการครอบครองของสำคัญซึ่งนำไปสู่เหตุการณ์ใหญ่ ระหว่างทางเขาได้พบกับนางเอก เด็กกำพร้าผู้อ่อนโยนที่เรียนสถาบันเดียวก...",
-    "rating": 8.8,
+    "rating": 6.2,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -32109,7 +32109,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/8a4564fb759f922699233a2ccd1b85be",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ The First Jasmine (2026) ชายาเคียงหทัย พากย์ไทย เรื่องราวของพระเอกและนางเอกที่ต่างซ่อนตัวตนที่แท้จริงไว้ภายใต้ภาพลักษณ์คนอ่อนแอและไร้พิษภัย แต่แท้จริงแล้วทั้งคู่ฉลาด เจ้าเล่ห์ และมีแผนการของ...",
-    "rating": 8.8,
+    "rating": 7.8,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -32221,7 +32221,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/3e5aed7cb125090a229d2541f294aca3",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ Key to the Phoenix Heart (2026) ชะตารักกระดูกปักษา พากย์ไทย นางเอกพยายามยกเลิกงานแต่งกับพระเอกที่ถูกบังคับให้แต่งงานกัน แต่เมื่อเวลาผ่านไปทั้งคู่เริ่มเข้าใจกันและร่วมมือกันเผชิญปัญหา เรื่องร...",
-    "rating": 8.8,
+    "rating": 7.5,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -32309,7 +32309,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/59d0daede83f4c6a6ec3fefc71f06b9b",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ Double Helix (2026) ปลายทางแห่งรัก พากย์ไทย เมื่อความรักในวัยเยาว์ถูกทำลายด้วยอำนาจ ครอบครัว และความเข้าใจผิด ลู่เฟิงกับเฉิงอี้เฉินได้กลับมาพบกันอีกครั้ง พร้อมโอกาสสุดท้ายที่จะเยียวยาบาดแผลใ...",
-    "rating": 8.8,
+    "rating": 7.5,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -32365,7 +32365,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/bbc3121786f3a12b3e05ce13585b4773",
     "sourceType": "embed",
     "description": "ดูหนัง 5 Centimeters Per Second (2026) ยามซากุระร่วงโรย พากย์ไทย ทากากิกับอาคาริผูกพันกันตั้งแต่วัยเด็ก ก่อนต้องแยกจากกันเพราะการย้ายบ้าน แม้จะสัญญาว่าจะกลับมาพบกัน แต่เมื่อเวลาผ่านไปทั้งคู่กลับเดินไป...",
-    "rating": 8.8,
+    "rating": 7.4,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -32399,7 +32399,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/4958401d7223cfd56a59ed8afcc92453",
     "sourceType": "embed",
     "description": "ดูหนังอินเดีย Blast (2026) ศึกเดือด ครอบครัวระห่ำ พากย์ไทย เรื่องราวของครอบครัวธรรมดาที่อาศัยอยู่ในบ้านหลังเล็ก ๆ แต่กลับมีฝีมือด้านศิลปะการต่อสู้ที่ไม่ธรรมดา เมื่อถูกกลุ่มนักธุรกิจเอาเปรียบ พวกเขาจึง...",
-    "rating": 8.8,
+    "rating": 7.4,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -32433,7 +32433,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/b6f444b53e95880be859890db3c0e39f",
     "sourceType": "embed",
     "description": "ดูหนังฝรั่ง The Wrecking Crew (2026) คู่พยัคฆ์เดือด เชือดเจ้าพ่อฮาวาย พากย์ไทย สองพี่น้องต่างแม่เดินทางไปเกาะฮาวายเพื่อสืบหาความจริงเบื้องหลังการเสียชีวิตของพ่อ แต่ความไม่ลงรอยกันทำให้การสืบสวนเต็มไปด...",
-    "rating": 8.8,
+    "rating": 6.4,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -32467,7 +32467,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/9be2626938632970c584f78a86de0894",
     "sourceType": "embed",
     "description": "ดูหนังอินเดีย Maa Behen (2026) เรื่องวุ่นๆ คุณแม่กับลูกสาว พากย์ไทย แม่ม่ายสุดแสบต้องกลับมาจับมือกับลูกสาวที่ห่างเหินกัน หลังพบศพเพื่อนบ้านจอมยุ่งในบ้าน ทั้งคู่จึงต้องช่วยกันปกปิดความจริงและหาทางหลบเล...",
-    "rating": 8.8,
+    "rating": 5.5,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -32501,7 +32501,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/01530f84b08a83cc9bbc12a320af7c88",
     "sourceType": "embed",
     "description": "ดูหนังจีน Thief Female Hero (2026) พากย์ไทย เสิ่นยวน หัวหน้าสำนักเทียนจีและจอมโจรสาวผู้ผดุงความยุติธรรม ออกตามหาขุมทรัพย์ราชวงศ์หมิงเพื่อไขปริศนาการหายตัวไปของพ่อ แต่ระหว่างทางต้องเผชิญคู่แข่งและอันตร...",
-    "rating": 8.8,
+    "rating": 5.4,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -32535,7 +32535,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/b5bce3be7e0cff2126836c3c965843ae",
     "sourceType": "embed",
     "description": "ดูหนังอินเดีย Vadh 2 (2026) ประหาร 2 พากย์ไทย ความสัมพันธ์ระหว่างผู้คุมเรือนจำรุ่นเก๋ากับนักโทษหญิงที่อยู่หลังลูกคุกมานานต้องสั่นคลอนเมื่อเกิดคดีสะเทือนขวัญและนักโทษหายตัวไปอย่างลึกลับ ทั้งคู่จึงต้องเ...",
-    "rating": 8.8,
+    "rating": 6.8,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -32569,7 +32569,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/638de4875705eadf0db71059efc9480e",
     "sourceType": "embed",
     "description": "ดูหนังฝรั่ง Supergirl (2026) ซูเปอร์เกิร์ล พากย์ไทย นางเอกที่ยังเจ็บปวดจากการสูญเสียคนรัก พยายามเข้มแข็งและใช้ชีวิตต่อไป จนได้พบหญิงสาวคนหนึ่งที่ทำให้หัวใจของเธอกลับมาเปิดอีกครั้ง เธอจึงตัดสินใจยื่นมื...",
-    "rating": 8.8,
+    "rating": 5.8,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -32603,7 +32603,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/7bc676714396829472ffefc5b8385ec9",
     "sourceType": "embed",
     "description": "ดูหนังจีน Blades of The Guardians (2026) ยอดยุทธดาบไร้พ่าย พากย์ไทย พระเอกรับหน้าที่คุ้มกันบุคคลสำคัญไปยังเมืองหลวง แต่กลับพบกองทัพหลวงและแผนการครั้งใหญ่ที่ทำให้เขาต้องเผชิญกับอันตราย จนต้องเลือกระหว่...",
-    "rating": 8.8,
+    "rating": 6.8,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -32637,7 +32637,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/33f9f36b59c756e84c9d3742b9ad8acb",
     "sourceType": "embed",
     "description": "ดูหนังจีน Per Aspera Ad Astra (2026) ฝ่าห้วงฝันสู่ดวงดาว พากย์ไทย เรื่องราวของพระเอกและทีมบนยานอวกาศที่เดินทางมานานกว่า 60 ปี ก่อนพบว่าระบบสร้างฝันทำให้ผู้คนติดอยู่ในความสุขจนไม่อยากตื่น พวกเขาจึงต้อง...",
-    "rating": 8.8,
+    "rating": 6.4,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -32671,7 +32671,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/a7e66d91105efe94a88d7b54bffa0d80",
     "sourceType": "embed",
     "description": "ดูหนังจีน Double Happiness (2026) วิวาห์สุขสันต์คูณสอง พากย์ไทย พระเอกต้องรับหน้าที่จัดงานแต่งให้คู่บ่าวสาวถึงสองงานในเวลาเดียวกัน เพื่อหลีกเลี่ยงการพบกันของพ่อแม่ที่หย่าร้าง แต่กลับเกิดเรื่องวุ่นวายไ...",
-    "rating": 8.8,
+    "rating": 7.3,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -32705,7 +32705,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/dc595b37c572c08635e8628b782fb32b",
     "sourceType": "embed",
     "description": "ดูซีรี่ย์ The Unusual Prosecutor (2026) อัยการจิตสัมผัส พากย์ไทย เปาซีเหริน อัยการผู้มีพลังสัมผัสความเจ็บปวดของคนอื่นผ่านการมองเห็น เขานำความสามารถนี้มาใช้เป็นกุญแจสำคัญในการไขคดีและช่วยเหยื่อ แม้ต้อง...",
-    "rating": 8.8,
+    "rating": 6.5,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -32787,7 +32787,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/7de899b276b202ebbb3030fe169232fa",
     "sourceType": "embed",
     "description": "ดูหนังเกาหลี Number one (2026) นับหนึ่งถึงมื้อแม่ พากย์ไทย ชายหนุ่มจากปูซานที่สูญเสียทั้งพ่อและพี่ชาย ต้องเผชิญกับปริศนาเลข 366 ที่ปรากฏขึ้นต่อหน้าและลดลงทุกครั้งที่เขากินอาหารฝีมือแม่ เมื่อเลขเข้าใกล...",
-    "rating": 8.8,
+    "rating": 6.4,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -32821,7 +32821,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/fdb71efaa106ddb4c31c3cd7695bca1e",
     "sourceType": "embed",
     "description": "ดูหนังอินโด Ghost in the Cell (2026) วัยหนุ่มคุกผี พากย์ไทย เรื่องราวของเหล่านักโทษในเรือนจำสุดโหดที่ต้องเผชิญหน้ากับวิญญาณอาฆาตซึ่งตามล่าพวกเขา จากศัตรูที่ไม่เคยลงรอยกัน พวกเขาจึงจำเป็นต้องจับมือกันเ...",
-    "rating": 8.8,
+    "rating": 6.4,
     "genres": [
       "ยอดนิยม 2026",
       "ดูซีรี่ย์พากย์ไทย",
@@ -32856,7 +32856,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/c0d2017f1e9d39eb09a1ffb6215d37cd",
     "sourceType": "embed",
     "description": "ดูหนังอินเดีย Gandhari แม่ผู้ล่าในเงามืด (2026) พากย์ไทย เรื่องราวของแม่ที่ต้องสูญเสียลูกสาวจากเหตุการณ์ลักพาตัว แม้เธอจะสูญเสียการมองเห็น แต่ยังไม่ยอมแพ้และพยายามทุกทางเพื่อตามหาความจริงและทวงคืนความ...",
-    "rating": 8.8,
+    "rating": 5.1,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -32890,7 +32890,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/cc51792f0dc480c25c2381497a5e7aa8",
     "sourceType": "embed",
     "description": "ดูหนังจีน Vanishing Point (2026) คดีลึกตึกลับ พากย์ไทย เรื่องราวของผู้คนในอพาร์ตเมนท์ที่ต้องหวาดกลัว หลังเกิดคดีปริศนาต่อเนื่องทั้งเด็กชายหายตัว หญิงสาวถูกทำร้าย และชายติดพนันที่พยายามซ่อนศพพ่อของตัวเ...",
-    "rating": 8.8,
+    "rating": 7.2,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -32924,7 +32924,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/a9a08de71f19c8e75c20876bf4b08915",
     "sourceType": "embed",
     "description": "ดูหนังเกาหลี Wild Sing (2026) ขาแดนซ์คืนเวทีขยี้ไมค์ พากย์ไทย เรื่องราวของคนทั้งสามที่กลับมารวมตัวกันเพื่อก่อตั้งวงและเดินหน้าสู่การเดบิวต์เป็นศิลปิน K-POP แต่เส้นทางกลับเต็มไปด้วยอุปสรรค ทั้งกระแสกดด...",
-    "rating": 8.8,
+    "rating": 6.0,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -32958,7 +32958,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/27c2a6a74733e3f29ccfe784b570757a",
     "sourceType": "embed",
     "description": "ดูหนังจีน Special Bodyguard (2026) บอดี้การ์ดพิเศษ พากย์ไทย เรื่องราวของอดีตบอดี้การ์ดหนุ่มที่ต้องกลายเป็นคนตกงานด้วยเหตุผลบางอย่าง ก่อนจะได้รับการติดต่อจากเพื่อนเก่าให้ช่วยตามหาอดีตเจ้านายที่หายตัวไป...",
-    "rating": 8.8,
+    "rating": 6.9,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -32992,7 +32992,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/1f772027e86c572b76320bb05a326c33",
     "sourceType": "embed",
     "description": "หนังอินเดีย Lust Stories 3 (2026) เรื่องรัก เรื่องใคร่ 3 พากย์ไทย เรื่องราวความรักของคู่รักสี่คู่ที่มีความสัมพันธ์แตกต่างกัน เมื่อการตัดสินใจลองทำสิ่งใหม่ ๆ นำไปสู่การเปลี่ยนแปลงครั้งใหญ่ในชีวิต โดยเฉ...",
-    "rating": 8.8,
+    "rating": 5.1,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -33026,7 +33026,7 @@ window.movies = [
     "videoUrl": "https://ok-hd.com/play/544bf09b621f931b873df0a8662a6d2a",
     "sourceType": "embed",
     "description": "ดูหนังจีน Almost Human (2026) แฟนสาวมนุษย์กล พากย์ไทย เรื่องราวของหญิงสาวผู้มีสองบุคลิก โดยด้านหนึ่งเธอเป็นคนอ่อนโยนและเรียบร้อยในสายตาคนรัก แต่อีกด้านกลับมีความคิดและพฤติกรรมที่แตกต่างอย่างสิ้นเชิง ค...",
-    "rating": 8.8,
+    "rating": 7.9,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์ใหม่ 2026",
@@ -33060,7 +33060,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/11cc9d2687c85aa8f6ce36059c391d2d",
     "sourceType": "embed",
     "description": "เรื่องย่อ-รอยรักรอยอาญา เล่าเรื่องของ เจียงเสี่ยวไป๋ ทนายความสาวจากยุคปัจจุบันที่เกิดเหตุไม่คาดฝันจนทะลุมิติไปยังแคว้นปัวเจวี๋ยในยุคโบราณ เมื่อกฎหมายและขนบธรรมเนียมในโลกแห่งนี้เต็มไปด้วยความอยุติธรรม เสี่ยวไป๋จึงนำความรู้ด้านกฎหมายที่มีมาต่อสู้เพื่อปกป้องชาวบ้าน โดยเฉพาะผู้คนที่ไม่มีอำนาจต่อรอง พร้อมท้าทายธรรมเนียมเก่าแก่บางอย่าง เช่น การขายภรรยาเพื่อชดใช้หนี้ และได้รับมอบหมายให้ช่วยปรับปรุงกฎหมายของแคว้นให้เป็นธรรมมากขึ้น ระหว่างการทำภารกิจ เธอได้พบกับ องค์ชายซือโจว ซึ่งในตอนแรกทั้งคู่เริ่มต้นจากความเข้าใจผิดและไม่ไว้วางใจกัน แต่เมื่อได้ร่วมเผชิญเหตุการณ์ต่าง ๆ ความสัมพันธ์กลับค่อย ๆ เปลี่ยนเป็นความผูกพันและความรัก ทว่าความรักของทั้งสองไม่ได้เกิดขึ้นอย่างราบรื่น เพราะภายในราชสำนักกำลังเกิดการต่อสู้แย่งชิงอำนาจและบัลลังก์ ทำให้เสี่ยวไป๋ต้องเผชิญทั้งเกมการเมือง กลลวง และอันตรายที่อาจกระทบถึงชีวิตของคนที่เธอรัก สุดท้ายแล้วเรื่องราวความวุ่นวายเหล่านี้จะเป้นอย่างไรรเรไปรับชมกันต่อได้ที่ ดูซีรี่ย์ออนไลน์G4",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -33138,7 +33138,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/144ddb359e5d618c89c16c255bde1885",
     "sourceType": "embed",
     "description": "เรื่องย่อ-มนตรากาลวาต บอกเล่าเรื่องราวของ ไปฉี่ ผู้เป็นแม่ทัพแห้งแคว้นฉินตีเมือง ประจำเมืองอิ่งตูแห่งย้านเมืองแคว้นฉู่กว่าสามแสนรายที่ต้องจ่ายแต่ทุกอย่างกลับเริ่มเกิดเนเรื่องความสงสัยมากขึ้นเรื่อยๆ เมื่อมีหญิงสาวคนหนึ่งปรากฎตัวขึ้นมาอีกครั้ง ฉู่หลี ที่ได้ย้อนเวลากลับมาอีกครั้ง ทุกอย่างกลับเริ่มเก็บซ่อนความจริงเอาไว้ ต่างได้ย้อนกลับไปเมื่อ 49 ปีก่อน ต่างต้องพยายามเผชิญหน้ากับโชคชะตาที่สามารถเปลี่ยนแปลงเขาได้ตลอดช่วงเวลา จนกระทั่งทุกอย่างเริ่มกลายเป็นความแปลกใหม่ วกเขาทั้งสองกลับเริ่มช่วยเหลือกันมากขึ้น ทว่าสายใยความรักของคนทั้งสองที่ไม่สามารถตัดกันได้ขาด เพียงเพราะเรื่องราวในครั้งก่อนที่เริ่มปรากฎความจริงขึ้นมาเรื่อยๆ สุดท้ายแล้วเรื่องราวชีวิตของคนทั้งสองคนนี้จะเป็นอย่างไรเราไปรับชมกันต่อได้ที่ดูซีรี่ย์G4",
-    "rating": 8.8,
+    "rating": null,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -33216,7 +33216,7 @@ window.movies = [
     "videoUrl": "https://torbo007.com/embed/b280d81540ac532edb54cf0271d322c9",
     "sourceType": "embed",
     "description": "เรื่องย่อ- 100 วันปฏิบัติการลวง บอกเล่าเรื่องราวของ อีกากยอง เรียกได้ว่าเป็นหญิงสาวฝีมือดีในด้านการลักขโมย ที่ใครๆต่างยกให้เธอเป็นตัวแม่มือโปรแห่งวงการเลยก็ว่าได้ แต่แล้วเมื่อเธอได้ทำข้อตกลงกับกลุ่มต่อต้านญี่ปุ่น เพียงเพราะการแอบแฝงตัวเข้ามาในพื้นที่สำนักงานราชกาลในเกาหลี แบบมาเข้ามาสู่การเป็นล่ามฝึกหัดเพื่อปฏิบัติภารกิจเพื่อการเป็นสายลับกำมะลอ แต่แล้วเมื่อระยะเวลาผ่านไปมากกว่า 100 วัน จนทำให้เธอคิดหาวิธีการเอาตัวรอดของ อีกากยอง แต่กลับต้องเข้ามาลำลึกมากขึ้นเรื่อยๆ ทุกอย่างกลับต่างจากการเป็นอยู่แบบเดิมที่เธอเคยพบเจอ และการเอาชีวิตรอดเข้ามาเดิมพัน ท่ามกลางความขัดแย้ง ต่อหน้าที่ และอุดมการณ์ที่เริ่มก่อตัวขึ้นในใจมากขึ้นเรื่อยๆ ในขณะเดียวกันนั้นต่างต้องพยายามประครองชีวิตแบบยากลำบากของเธอจนได้มาพบกับ คิมแทอุง ชายหนุ่มผู้แสนเย็นชา เมื่อเขาเข้ามาเป็นตัวแทนล่ามชาวเกาหลีผู้ถูกรับเลี้ยงโดยข้าราชการระดับสูงของชาวญี่ปุ่น ภายใต้เรื่องราวความวุ่นวายทุกอย่างกลับเต็มไปด้วยความลับ และการหักหลังทางการเมือง พร้อมความสัมพันธ์กลับเริ่มสั่นคลอนมากขึ้นเรื่อยๆ และความสัมพันธ์ที่ขึ้นอยู่อย่างเงียบเชียบในสถานที่ที่อันตรายที่ไม่อาจหลบหลีกได้",
-    "rating": 8.8,
+    "rating": 8.7,
     "genres": [
       "ดูซีรี่ย์พากย์ไทย",
       "ซีรีส์แนะนำใหม่ 2026",
@@ -34096,7 +34096,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/54ae32d50961c2cfc1090fd722339ebd",
     "sourceType": "embed",
     "description": "ซีรี่ส์ไทย Tunnel ปริศนาล่าข้ามเวลา (2019) พระเอกในตอนนี้นั้นได้เข้ามาในช่วงเวลา 30 ปีของเวลาอนาคตเค้าจะทำอย่างไรจะเป็นอย่างไรต้องติดตาม",
-    "rating": 8.7,
+    "rating": 8.2,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -35225,7 +35225,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/b5dc3de9b108ba3b2ea6c36e7073d009",
     "sourceType": "embed",
     "description": "ซีรี่ย์ Around 1/4 (2023) วัยรักหลากรส พากย์ไทย หลังจากที่พวกเขานั้นดันมีโอกาสมารู้จักกันสมัยวัยรุ่นจนตอนนี้นั้นก็ยังคงมาเป็นมิตรภาพเสมอมา",
-    "rating": 8.7,
+    "rating": 6.3,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์ญี่ปุ่น",
@@ -35275,7 +35275,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/4821e60ec8e75360087176c1b1d3efff",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Something Is Not Right แพ้เสียงในหัว(ใจ) พากย์ไทย พระเอกและนายเอกลองคบดูใจกันเล่นเล่นหนึ่งสัปดาห์จนนำไปสู่เรื่องราวของความสัมพันธ์",
-    "rating": 8.7,
+    "rating": 6.5,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์เกาหลี",
@@ -35321,7 +35321,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/e11043a1029ef34ca9f91656179aa956",
     "sourceType": "embed",
     "description": "ซีรี่ส์ A Dream of Splendor (2022) สามบุปผาลิขิตฝัน พากย์ไทย นางเอกในตอนนี้นั้นตัดสินใจจะเดินทางไปที่เมืองหลวงด้วยเป้าหมายที่สำคัญบางอย่าง",
-    "rating": 8.7,
+    "rating": 7.0,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์จีน",
@@ -35431,7 +35431,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/3c793d2df26c315d565bde70fbf8a4eb",
     "sourceType": "embed",
     "description": "ซีรี่ส์ไทย ผีตาโขน The Mask of Love (2025) นางเอกในตอนนี้นั้นโดนผีตัวหนึ่งสิงสถิตอยู่ในร่างหลังจากที่ได้สวมหน้ากากผีตาโขนอย่างไม่ได้ตั้งใจ",
-    "rating": 8.7,
+    "rating": 6.8,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -35541,7 +35541,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/d89a4b3495534b928c5a9718806a3e5e",
     "sourceType": "embed",
     "description": "ซีรี่ส์ไทย I See You พยาบาลพิเศษ เคสพิศวง (2016) นางเอกเป็นคนที่สัมผัสพิเศษในการมองเห็นวิญญาณได้ทำให้เธอเก็บความลับนี้ไว้เป็นอย่างดี",
-    "rating": 8.7,
+    "rating": 6.8,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -36462,7 +36462,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/1cfda2f73564ad740be6c3525dbf55d9",
     "sourceType": "embed",
     "description": "ซีรี่ส์ไทย เคว้ง The Stranded (2019) ซีซั่น 1 นักเรียนไฮโซจากโรงเรียนนานาชาติเดินทางมายังเกาะแห่งหนึ่งเพื่อฉลองกันอย่างสนุกสนานแต่เหตุการณ์",
-    "rating": 8.7,
+    "rating": 6.2,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -36536,7 +36536,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/83cc8a08c687296d35032577a1bc56d2",
     "sourceType": "embed",
     "description": "ซีรี่ย์ 3B The 3Bs You Shouldn&#039;t Date พากย์ไทย หลังจากนางเอกกลับบ้านยายตัวเองก็พบกับเรื่องราวที่น่าตกใจเมื่อตอนนี้บ้านนี้กลายมาเป็นแชร์เฮาส์",
-    "rating": 8.7,
+    "rating": 4.2,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์ญี่ปุ่น",
@@ -36587,7 +36587,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/860ffb0f4744183bc0cd7fa02e99fb17",
     "sourceType": "embed",
     "description": "ซีรี่ย์ Every Precious Moment 2023 แด่ความรักไม่ลบเลือน พากย์ไทย นางเอกในตอนนี้นั้นกำลังเจออุปสรรคอย่างหนักในด้านความรักเพราะคนรักกำลังป่วย",
-    "rating": 8.7,
+    "rating": 7.0,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์ญี่ปุ่น",
@@ -36636,7 +36636,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/47d96f48a753363dedb40c6f0ae125e7",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Absolute Value of Romance วุ่นนัก รักสัมบูรณ์ พากย์ไทย หลังจากที่ได้มีโอกาสสร้างงานเขียนตามความฝันของตัวเองเธอก็เริ่มเจอจุดเปลี่ยน",
-    "rating": 8.7,
+    "rating": 7.0,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์เกาหลี",
@@ -36699,7 +36699,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/55b856eabe6208749042e994837782f7",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Notes from the Last Row 2026 บันทึกจากหลังห้อง พากย์ไทย พระเอกตัดสินใจชวนนักศึกษาคนหนึ่งมาเป็นผู้เรียนตัวต่อตัวกับตัวเองต้องติดตาม",
-    "rating": 8.7,
+    "rating": 7.3,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์เกาหลี",
@@ -36742,7 +36742,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/22aaa12c30adcd27fee3bffc8a684de5",
     "sourceType": "embed",
     "description": "ซีรี่ส์จีน Ban Shu Legend (2017) ยอดหญิง ปันซู พากย์ไทย นางเอกพยายามที่จะออกเดินทางตามหาพ่อของตัวเองแต่กลับไม่พบร่องรอยใดใดเลยจนเจอข่าวร้าย",
-    "rating": 8.7,
+    "rating": 7.6,
     "genres": [
       "พากย์ไทย",
       "ซีรีส์จีน",
@@ -36857,7 +36857,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/842ae9c46f30dbdb3122c0b3727a9ccc",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Some Things Stay ร้านซ่อมความทรงจำ พระเอกในตอนนี้นั้นมีหน้าที่สำคัญในการซ่อมแซมเครื่องใช้ของคนอื่นที่คิดว่าพังแล้วให้กลับมาใหม่ได้",
-    "rating": 8.7,
+    "rating": 6.0,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -36914,7 +36914,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/616eccda3abbf31b484b4c11c833c939",
     "sourceType": "embed",
     "description": "ซีรี่ส์ไทย mr.kill มังงะสั่งตาย (2026) พระเอกในตอนนี้นั้น เป็นผู้ต้องสงสัยอันดับหนึ่งในคดีความการฆาตกรรมปริศนาจะเป็นอย่างไรต้องติดตามชม",
-    "rating": 8.7,
+    "rating": 8.2,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -36965,7 +36965,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/a72d4b1f2e4f758df6e28e82fb3097cb",
     "sourceType": "embed",
     "description": "ซีรี่ส์ไทย Be My Player Two (2026) ซอโซ่ล่ามธีร์ พระเอกในตอนนี้นั้นกำลังโดนเกมเมอร์หน้าใหม่หักได้อย่างคาดไม่ถึงจนทำให้เขาอยากออกตามหาให้ได้",
-    "rating": 8.7,
+    "rating": 7.1,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -37016,7 +37016,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/a12005570f42e3f303237fd8fdfb4800",
     "sourceType": "embed",
     "description": "ซีรี่ส์ไทย Class Crush Crisis (2026) เพื่อนสนิทระวังคิดไม่ซื่อ พระเอกได้มีโอกาสเข้ามาเรียนต่อในโรงเรียนชื่อดังที่เขานั้นต่างไม่คาดคิดมาก่อน",
-    "rating": 8.7,
+    "rating": 7.8,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -37063,7 +37063,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/08365fe139ba50478327312f565d0972",
     "sourceType": "embed",
     "description": "ละคร หลวงพ่อเสือ : Man of Virtue (TV Series 2026) พระเอกความจำเสื่อมหลังจากที่ตัวเองไปทำภารกิจสุดอันตรายมาและนางเอกก็เข้าใจในตัวของเขาผิด",
-    "rating": 8.7,
+    "rating": 5.4,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -37154,7 +37154,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/55029b42ed1ea1cf5d0290ad13e9ff27",
     "sourceType": "embed",
     "description": "ซีรี่ส์ Don&#039;t Be Too Emotional (2026) อย่าขอพี่เจน พระเอกในตอนนี้นั้นชอบในตัวของนายเอกมากๆแต่ในขณะเดียวกันก็เกิดปัญหาต้องติดตามชมกันที่นี่",
-    "rating": 8.7,
+    "rating": 7.4,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -37209,7 +37209,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/e478531cf5894e3c1981a2830c87ad82",
     "sourceType": "embed",
     "description": "ซีรี่ส์ไทย แสงดาว แสงศรัทธา (When Light Fades) หลังจากที่เกิดเหตุเหตุการณ์ทางการเมืองในครั้งนั้นชีวิตของนางเอกก็เริ่มเปลี่ยนแปลงไปโดยทันที",
-    "rating": 8.7,
+    "rating": 6.8,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -37256,7 +37256,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/e54dbe412d2f561c41418027405bd22d",
     "sourceType": "embed",
     "description": "ละครไทย ปราการแสงจันทร์ The Hidden Shadow (2026) หลังเหตุเฮลิคอปเตอร์ตก นางเอกหญิงสาวธรรมดากลับต้องกลายเป็นแขดรุณทายาทสาวผู้เสียชีวิตหลังถูก",
-    "rating": 8.7,
+    "rating": 5.9,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -37335,7 +37335,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/c480a84bc68122e1a715e8471dfefad2",
     "sourceType": "embed",
     "description": "ซีรี่ส์ไทย Love Destiny 2026 (บุพเพสันนิวาส) นายเอกได้ย้อนเวลากลับมาสู่สมัยอยุธยาแต่ดันมาอยู่ในร่างของคนที่ไม่เคยทำตัวดีจนโดนเกลียดไปด้วย",
-    "rating": 8.7,
+    "rating": 7.0,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -37386,7 +37386,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/2a5310447d8c205b477e5f266e7ddd72",
     "sourceType": "embed",
     "description": "ละคร Sky Castle (2026) วิมานอากาศ เมื่อชีวิตที่เพอร์เฟคต้องแลกมาด้วยการสูญเสียและอุปสรรคหลายหลายอย่างในชีวิตพวกเขาจะยังคงทำเหมือนเดิมหรือไม่",
-    "rating": 8.7,
+    "rating": 8.0,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -37449,7 +37449,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/0b3f197806d4f90cfd502617e00e5e3e",
     "sourceType": "embed",
     "description": "ซีรี่ส์ไทย NOUR The Series (2026) นูร์ พระเอกได้มีโอกาสดูแลคดีที่ตอนนี้ยัไม่คลี่คลายแต่ดูเหมือนว่าจะไปเชื่อมโยงกับการตายของพ่อตัวเองจนได้",
-    "rating": 8.7,
+    "rating": 6.2,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",
@@ -37500,7 +37500,7 @@ window.movies = [
     "videoUrl": "https://getplay-cdn.com/embed/a95c79708c0998fbc622cef289976086",
     "sourceType": "embed",
     "description": "ละครไทย Dear Enemy (2026) ทุกอณูฤทัย พระเอกในตอนนี้นั้นพยายามอย่างมากในการเข้าหานางเอกด้วยเหตุผลทางพินัยกรรมจนเกิดปัญหาหันขึ้นมาต้องติดตาม",
-    "rating": 8.7,
+    "rating": 7.2,
     "genres": [
       "พากย์ไทย",
       "ละครไทย",

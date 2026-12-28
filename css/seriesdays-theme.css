@@ -862,6 +862,12 @@ body {
   border-radius: 6px !important;
 }
 
+.card-badge-top-right.is-no-rating {
+  border-color: rgba(148, 163, 184, 0.28) !important;
+  color: #94a3b8 !important;
+  font-size: 0.64rem !important;
+}
+
 /* ป้ายจำนวนตอนซีรีส์ / เต็มเรื่อง มุมล่างซ้ายของโปสเตอร์ */
 .card-badge-ep {
   position: absolute;

@@ -840,7 +840,11 @@ function initMovieStreamApp() {
       ? `<div class="card-badge-new-ep">${movie.newEpLabel}</div>`
       : (isTopHot ? `<div class="card-badge-hot">HOT</div>` : '');
 
-    const ratingVal = movie.rating || "8.0";
+    const hasRating = movie.rating !== null && movie.rating !== undefined && movie.rating !== "" && parseFloat(movie.rating) > 0;
+    const ratingVal = hasRating ? parseFloat(movie.rating).toFixed(1) : "ไม่มีคะแนน";
+    const ratingBadgeHtml = hasRating
+      ? `<div class="card-badge-top-right"><svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg> ${ratingVal}</div>`
+      : `<div class="card-badge-top-right is-no-rating">ไม่มีคะแนน</div>`;
 
     const qualityTag = (movie.genres && movie.genres.includes("ละครไทย")) ? "HD ละคร" : "4K ULTRA";
 
@@ -874,13 +878,7 @@ function initMovieStreamApp() {
 
           <div class="card-badge-top-left">${qualityTag}</div>
 
-          <div class="card-badge-top-right">
-
-            <svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"></path></svg>
-
-            ${ratingVal}
-
-          </div>
+          ${ratingBadgeHtml}
 
           ${epBadgeHtml}
 
@@ -1322,14 +1320,15 @@ function initMovieStreamApp() {
           const rankNum = idx + 1;
           const rankClass = rankNum === 1 ? "rank-1" : rankNum === 2 ? "rank-2" : rankNum === 3 ? "rank-3" : "rank-other";
           const posterSrc = movie.poster || "";
-          const ratingVal = movie.rating || "8.0";
+          const hasRankRating = movie.rating !== null && movie.rating !== undefined && movie.rating !== "" && parseFloat(movie.rating) > 0;
+          const ratingLabel = hasRankRating ? `★ ${parseFloat(movie.rating).toFixed(1)}` : "ไม่มีคะแนน";
           const langLabel = (movie.sound && movie.sound.includes("ซับ")) ? "ซับไทย" : "พากย์ไทย";
           return `
             <div class="top-rank-card ${rankClass}" data-id="${movie.id}" tabindex="0" role="button" aria-label="อันดับ ${rankNum} ${movie.titleTh}">
               <div class="top-rank-number" aria-hidden="true">${rankNum}</div>
               <div class="top-rank-poster-box">
                 <img src="${posterSrc}" alt="${movie.titleTh}" loading="lazy" referrerpolicy="no-referrer">
-                <span class="top-rank-rating">★ ${ratingVal}</span>
+                <span class="top-rank-rating">${ratingLabel}</span>
                 <span class="top-rank-lang">${langLabel}</span>
                 <div class="top-rank-play-overlay">
                   <div class="card-hover-play-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg></div>

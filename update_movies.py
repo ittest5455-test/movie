@@ -1767,6 +1767,106 @@ def deduplicate_movie_list(movies):
     return merged_list
 
 
+def enrich_imdb_ratings(movies, force_recheck_fake=False):
+    """ดึงคะแนน IMDb จริงจาก datasets.imdbws.com + v3.sg.media-imdb.com (แคชใน imdb_cache.json) เรื่องไหนไม่มีใส่ None"""
+    import gzip, io
+    cache_path = os.path.join(BASE_DIR, "imdb_cache.json")
+    cache = {}
+    if os.path.exists(cache_path):
+        try:
+            with open(cache_path, "r", encoding="utf-8") as f:
+                cache = json.load(f)
+        except Exception:
+            cache = {}
+
+    def extract_en_query(m):
+        raw = f"{m.get('titleTh', '')} {m.get('titleEn', '')}"
+        raw = re.sub(r'\(?\s*20\d{2}\s*\)?', ' ', raw)
+        raw = re.sub(r'(?:season|ซีซั่น|ซีซัน|ภาค|ep\.?|ตอนที่)\s*\d+.*', ' ', raw, flags=re.IGNORECASE)
+        en = re.findall(r"[A-Za-z0-9'&:!\-\s]{3,}", raw)
+        best = max((s.strip(" -:|()") for s in en), key=len, default="")
+        best = re.sub(r'\s+', ' ', best).strip()
+        return best if len(best) >= 3 else ""
+
+    fake_sources = {"GOSERIES4K", "WOW-DRAMA", "MYSERIESHD"}
+    to_lookup = []
+    for m in movies:
+        src = m.get("source", "")
+        cur = m.get("rating")
+        is_fake = src in fake_sources and (cur is None or cur == 8.8 or cur == 8.7 or cur == 8.0 or cur == 7.5)
+        if not force_recheck_fake and not is_fake and cur is not None:
+            continue
+        if is_fake or cur is None:
+            q = extract_en_query(m)
+            if not q:
+                m["rating"] = None
+                continue
+            key = q.lower()
+            if key in cache:
+                m["rating"] = cache[key].get("rating")
+            else:
+                to_lookup.append((m, q, key))
+
+    if not to_lookup:
+        return movies
+
+    print(f"\n--- กำลังเช็คคะแนน IMDb จริง ({len(to_lookup)} เรื่อง) ---")
+    imdb_ratings = {}
+    try:
+        req = urllib.request.Request("https://datasets.imdbws.com/title.ratings.tsv.gz", headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=25) as resp:
+            raw_gz = resp.read()
+        with gzip.GzipFile(fileobj=io.BytesIO(raw_gz)) as gz:
+            for line in gz:
+                parts = line.decode("utf-8", errors="ignore").strip().split("\t")
+                if len(parts) >= 3 and parts[0].startswith("tt"):
+                    try:
+                        imdb_ratings[parts[0]] = round(float(parts[1]), 1)
+                    except Exception:
+                        pass
+        print(f"[*] โหลดฐานคะแนน IMDb สำเร็จ ({len(imdb_ratings):,} เรื่อง)")
+    except Exception as e:
+        print(f"[-] โหลดฐานคะแนน IMDb ไม่สำเร็จ: {e}")
+        return movies
+
+    unique_queries = list({key: q for _, q, key in to_lookup}.items())
+
+    def lookup_one(item):
+        key, q = item
+        try:
+            url = f"https://v3.sg.media-imdb.com/suggestion/x/{urllib.parse.quote(q.lower())}.json"
+            req = urllib.request.Request(url, headers={"User-Agent": HEADERS["User-Agent"]})
+            with urllib.request.urlopen(req, timeout=8) as r:
+                data = json.loads(r.read().decode("utf-8", errors="ignore"))
+            for d in (data.get("d") or []):
+                tid = d.get("id", "")
+                if tid.startswith("tt") and tid in imdb_ratings:
+                    return key, {"id": tid, "rating": imdb_ratings[tid]}
+            return key, {"id": None, "rating": None}
+        except Exception:
+            return key, {"id": None, "rating": None}
+
+    with concurrent.futures.ThreadPoolExecutor(max_workers=10) as ex:
+        for key, res in ex.map(lookup_one, unique_queries):
+            cache[key] = res
+
+    found_cnt = 0
+    for m, q, key in to_lookup:
+        val = (cache.get(key) or {}).get("rating")
+        m["rating"] = val
+        if val is not None:
+            found_cnt += 1
+
+    try:
+        with open(cache_path, "w", encoding="utf-8") as f:
+            json.dump(cache, f, ensure_ascii=False)
+    except Exception:
+        pass
+
+    print(f"[✓] เช็ค IMDb เสร็จสิ้น: พบคะแนนจริง {found_cnt}/{len(to_lookup)} เรื่อง (ที่เหลือตั้งเป็น ไม่มีคะแนน)")
+    return movies
+
+
 def notify_line_oa(added_new, updated_eps, total_movies, new_titles=None, updated_titles=None):
     """ส่งข้อความแจ้งเตือนสรุปผลการอัปเดตหนังเข้า LINE OA ของแอดมินอัตโนมัติ"""
     token = os.environ.get("LINE_CHANNEL_ACCESS_TOKEN", "ySRHeoP3bVm3bUAOCXut7lzYBos4SqvTI9epuhCA4ANq2wttPBnlbRa8quRXdxc1Kxc++6NFURm7f9pjRrEEX79w1Zanjkkf3EmASHBNRbo/PYP5HkkeeEYCr/IYC4XgOAnvzO8ne89JOkS94pz3zAdB04t89/1O/w1cDnyilFU=")
@@ -1902,6 +2002,9 @@ def main(auto_push=True):
 
     # ดันเรื่องที่มี EP ใหม่ขึ้นมาอยู่ด้านหน้าสุดของแท็บ "อัปเดตล่าสุด" ทันที
     deduped = updated_ep_items + other_items
+
+    # เช็คคะแนน IMDb จริงให้เรื่องที่ยังไม่มีคะแนนจริง (เรื่องไหนไม่มีตั้งเป็น None -> โชว์ว่า "ไม่มีคะแนน")
+    deduped = enrich_imdb_ratings(deduped)
     
     existing = deduped
     print(f"[*] คัดเลือกเวอร์ชันที่ดีที่สุดสำเร็จ! รวมทั้งหมด: {len(existing)} เรื่อง (ไม่มีเรื่องซ้ำ)")
