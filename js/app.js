@@ -836,7 +836,9 @@ function initMovieStreamApp() {
 
     const posterUrl = getProxyUrl(movie.poster) || placeholderSvg;
 
-    const hotBadgeHtml = isTopHot ? `<div class="card-badge-hot">HOT</div>` : '';
+    const hotBadgeHtml = movie.newEpLabel
+      ? `<div class="card-badge-new-ep">${movie.newEpLabel}</div>`
+      : (isTopHot ? `<div class="card-badge-hot">HOT</div>` : '');
 
     const ratingVal = movie.rating || "8.0";
 

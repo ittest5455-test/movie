@@ -1875,6 +1875,7 @@ def main(auto_push=True):
         print(f"  [-] ลบเรื่องซับไทยล้วน/ติดป้ายผิดที่ตกค้างออก {removed_subs} เรื่อง")
 
     old_id_set = {m.get("id") for m in cleaned_existing}
+    old_ep_counts = {m.get("id"): len(m.get("episodes", [])) for m in cleaned_existing}
     old_len = len(cleaned_existing)
     
     combined = all_new_items + cleaned_existing
@@ -1884,6 +1885,23 @@ def main(auto_push=True):
     updated_eps = 0
     added_titles = [m.get("titleTh") for m in deduped if m.get("id") not in old_id_set][:5]
     updated_titles = []
+    updated_ep_items = []
+    other_items = []
+
+    for m in deduped:
+        mid = m.get("id")
+        cur_eps = len(m.get("episodes", []))
+        if mid in old_ep_counts and cur_eps > old_ep_counts[mid]:
+            m["newEpLabel"] = f"NEW EP.{cur_eps}"
+            updated_eps += 1
+            updated_titles.append(f"{m.get('titleTh')} (EP.{cur_eps})")
+            updated_ep_items.append(m)
+        else:
+            m.pop("newEpLabel", None)
+            other_items.append(m)
+
+    # ดันเรื่องที่มี EP ใหม่ขึ้นมาอยู่ด้านหน้าสุดของแท็บ "อัปเดตล่าสุด" ทันที
+    deduped = updated_ep_items + other_items
     
     existing = deduped
     print(f"[*] คัดเลือกเวอร์ชันที่ดีที่สุดสำเร็จ! รวมทั้งหมด: {len(existing)} เรื่อง (ไม่มีเรื่องซ้ำ)")
