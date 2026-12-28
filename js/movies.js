@@ -1578,6 +1578,112 @@ window.movies = [
     "originalUrl": "https://wow-drama.com/beneath-the-lies-2026/"
   },
   {
+    "titleTh": "Phoenix Rising from the Faint Moon",
+    "titleEn": "Phoenix Rising from the Faint Moon",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-112643.jpg",
+    "backdrop": "images/clean_posters/wow-112643.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/a73f53b730e1eb5deacbfa50f3ac7760",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ Phoenix Rising from the Faint Moon (2026) ปริศนารักทะลุมิติ นางเอกในตอนนี้นั้นต้องพยายามปรับตัวเป็นอย่างมากหลังจากที่ได้มา",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ซีรีส์จีน",
+      "ซีรีส์จีน พากย์ไทย",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 15 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8",
+      "ตอนที่ 9",
+      "ตอนที่ 10",
+      "ตอนที่ 11",
+      "ตอนที่ 12",
+      "ตอนที่ 13",
+      "ตอนที่ 14",
+      "ตอนที่ 15"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/a73f53b730e1eb5deacbfa50f3ac7760",
+      "2": "https://getplay-cdn.com/embed/5257d465502933d41e387c4b7b6d8fc6",
+      "3": "https://getplay-cdn.com/embed/a4934a976f9eff0f58f0601750d55688",
+      "4": "https://getplay-cdn.com/embed/df762e5580391172e4228c48b8959758",
+      "5": "https://getplay-cdn.com/embed/384eeb8c98ca70ad03f567a529adcc32",
+      "6": "https://getplay-cdn.com/embed/34bc5e8b76ac10def8f18f752d9d434f",
+      "7": "https://getplay-cdn.com/embed/b0c9090be3fc1dbac7a17004aeb26112",
+      "8": "https://getplay-cdn.com/embed/3e2b1847627bde0cf74f4c59bb37dd5a",
+      "9": "https://getplay-cdn.com/embed/0b830c45ea96bd0506d584c26a8b3b45",
+      "10": "https://getplay-cdn.com/embed/1323d686cb9d31b4c47ef7e696229de3",
+      "11": "https://getplay-cdn.com/embed/cee892cf751bac4d306ed93ae3ab7418",
+      "12": "https://getplay-cdn.com/embed/cf29fba516a988ac21b088a616021672",
+      "13": "https://getplay-cdn.com/embed/de34bc332415ce5bab9688980709695e",
+      "14": "https://getplay-cdn.com/embed/26ea6ddf3eae1e77ae244396edb9b553",
+      "15": "https://getplay-cdn.com/embed/82b9d3eba7437ee57b7f2bb6e3735493"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-112643",
+    "postId": "112643",
+    "originalUrl": "https://wow-drama.com/phoenix-rising-from-the-faint-moon-2026/"
+  },
+  {
+    "titleTh": "Daughter of a Concubine (2026) เล่ห์รักลูกอนุ",
+    "titleEn": "Daughter of a Concubine (2026) เล่ห์รักลูกอนุ",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-113267.jpg",
+    "backdrop": "images/clean_posters/wow-113267.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/f66247cdc69caec902161b72e24ce23e",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์จีน Daughter of a Concubine (2026) เล่ห์รักลูกอนุ นางเอกหญิงสาวผู้เป็นบุตรอนุภรรยาแกล้งทำเป็นตาบอดมานานถึงแปดปีเพื่อปกปิดตัว",
+    "rating": 8.7,
+    "genres": [
+      "พากย์ไทย",
+      "ซีรีส์จีน",
+      "ซีรีส์จีน พากย์ไทย",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 7 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/f66247cdc69caec902161b72e24ce23e",
+      "2": "https://getplay-cdn.com/embed/30dfb0e9e65bec9c231718f448fafdef",
+      "3": "https://getplay-cdn.com/embed/b0c12cbcc978a0ebf7ff1b998f26dc1a",
+      "4": "https://getplay-cdn.com/embed/b4804b6a611e964b8c1c4af57ddb69ff",
+      "5": "https://getplay-cdn.com/embed/f5ea5676bb9de78ce5b17c4ac6f716d5",
+      "6": "https://getplay-cdn.com/embed/19c38f94ed2a3777ddad33838761ed91",
+      "7": "https://getplay-cdn.com/embed/9461d1699d6eee668264c9ece32fb661"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-113267",
+    "postId": "113267",
+    "originalUrl": "https://wow-drama.com/daughter-of-a-concubine-2026/"
+  },
+  {
     "titleTh": "Purple Dahlia (2026) ไฟรักใต้เงาลวง",
     "titleEn": "Purple Dahlia (2026) ไฟรักใต้เงาลวง",
     "year": 2026,
@@ -1706,104 +1812,6 @@ window.movies = [
     "id": "wow-111119",
     "postId": "111119",
     "originalUrl": "https://wow-drama.com/the-forgotten-concubines-revenge-2026/"
-  },
-  {
-    "titleTh": "Phoenix Rising from the Faint Moon",
-    "titleEn": "Phoenix Rising from the Faint Moon",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-112643.jpg",
-    "backdrop": "images/clean_posters/wow-112643.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/a73f53b730e1eb5deacbfa50f3ac7760",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ Phoenix Rising from the Faint Moon (2026) ปริศนารักทะลุมิติ นางเอกในตอนนี้นั้นต้องพยายามปรับตัวเป็นอย่างมากหลังจากที่ได้มา",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ซีรีส์จีน",
-      "ซีรีส์จีน พากย์ไทย",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 13 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8",
-      "ตอนที่ 9",
-      "ตอนที่ 10",
-      "ตอนที่ 11",
-      "ตอนที่ 12",
-      "ตอนที่ 13"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/a73f53b730e1eb5deacbfa50f3ac7760",
-      "2": "https://getplay-cdn.com/embed/5257d465502933d41e387c4b7b6d8fc6",
-      "3": "https://getplay-cdn.com/embed/a4934a976f9eff0f58f0601750d55688",
-      "4": "https://getplay-cdn.com/embed/df762e5580391172e4228c48b8959758",
-      "5": "https://getplay-cdn.com/embed/384eeb8c98ca70ad03f567a529adcc32",
-      "6": "https://getplay-cdn.com/embed/34bc5e8b76ac10def8f18f752d9d434f",
-      "7": "https://getplay-cdn.com/embed/b0c9090be3fc1dbac7a17004aeb26112",
-      "8": "https://getplay-cdn.com/embed/3e2b1847627bde0cf74f4c59bb37dd5a",
-      "9": "https://getplay-cdn.com/embed/0b830c45ea96bd0506d584c26a8b3b45",
-      "10": "https://getplay-cdn.com/embed/1323d686cb9d31b4c47ef7e696229de3",
-      "11": "https://getplay-cdn.com/embed/cee892cf751bac4d306ed93ae3ab7418",
-      "12": "https://getplay-cdn.com/embed/cf29fba516a988ac21b088a616021672",
-      "13": "https://getplay-cdn.com/embed/de34bc332415ce5bab9688980709695e"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-112643",
-    "postId": "112643",
-    "originalUrl": "https://wow-drama.com/phoenix-rising-from-the-faint-moon-2026/"
-  },
-  {
-    "titleTh": "Daughter of a Concubine (2026) เล่ห์รักลูกอนุ",
-    "titleEn": "Daughter of a Concubine (2026) เล่ห์รักลูกอนุ",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-113267.jpg",
-    "backdrop": "images/clean_posters/wow-113267.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/f66247cdc69caec902161b72e24ce23e",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์จีน Daughter of a Concubine (2026) เล่ห์รักลูกอนุ นางเอกหญิงสาวผู้เป็นบุตรอนุภรรยาแกล้งทำเป็นตาบอดมานานถึงแปดปีเพื่อปกปิดตัว",
-    "rating": 8.7,
-    "genres": [
-      "พากย์ไทย",
-      "ซีรีส์จีน",
-      "ซีรีส์จีน พากย์ไทย",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 5 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/f66247cdc69caec902161b72e24ce23e",
-      "2": "https://getplay-cdn.com/embed/30dfb0e9e65bec9c231718f448fafdef",
-      "3": "https://getplay-cdn.com/embed/b0c12cbcc978a0ebf7ff1b998f26dc1a",
-      "4": "https://getplay-cdn.com/embed/b4804b6a611e964b8c1c4af57ddb69ff",
-      "5": "https://getplay-cdn.com/embed/f5ea5676bb9de78ce5b17c4ac6f716d5"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-113267",
-    "postId": "113267",
-    "originalUrl": "https://wow-drama.com/daughter-of-a-concubine-2026/"
   },
   {
     "titleTh": "You Are My Fateful Love เธอคือรักแท้ที่รอคอย",
@@ -4228,7 +4236,7 @@ window.movies = [
       "ซีรีส์เกาหลี พากย์ไทย",
       "ซีรีส์ใหม่ 2026"
     ],
-    "duration": "ซีรีส์ 7 ตอนจบ",
+    "duration": "ซีรีส์ 8 ตอนจบ",
     "trailerUrl": "",
     "cast": [],
     "source": "WOW-DRAMA",
@@ -4239,7 +4247,8 @@ window.movies = [
       "ตอนที่ 4",
       "ตอนที่ 5",
       "ตอนที่ 6",
-      "ตอนที่ 7"
+      "ตอนที่ 7",
+      "ตอนที่ 8"
     ],
     "episodeUrls": {
       "1": "https://getplay-cdn.com/embed/b78f1095b9768b6d731316e71b9e1661",
@@ -4248,7 +4257,8 @@ window.movies = [
       "4": "https://getplay-cdn.com/embed/53d9e2112de1f521d18831fb76fc0882",
       "5": "https://getplay-cdn.com/embed/dd2e943ce761622fef0e19c7894b274a",
       "6": "https://getplay-cdn.com/embed/9653c7b2f1d5167d2eeff16eddfa154c",
-      "7": "https://getplay-cdn.com/embed/08d4eb64a912b56e8a4209c0b47e14e0"
+      "7": "https://getplay-cdn.com/embed/08d4eb64a912b56e8a4209c0b47e14e0",
+      "8": "https://getplay-cdn.com/embed/9924499901a8b554a291da41d5bad7fb"
     },
     "languages": [
       "Thai (พากย์ไทย)"
@@ -4273,7 +4283,7 @@ window.movies = [
       "ซีรีส์เกาหลี พากย์ไทย",
       "ซีรีส์ใหม่ 2026"
     ],
-    "duration": "ซีรีส์ 7 ตอนจบ",
+    "duration": "ซีรีส์ 8 ตอนจบ",
     "trailerUrl": "",
     "cast": [],
     "source": "WOW-DRAMA",
@@ -4284,7 +4294,8 @@ window.movies = [
       "ตอนที่ 4",
       "ตอนที่ 5",
       "ตอนที่ 6",
-      "ตอนที่ 7"
+      "ตอนที่ 7",
+      "ตอนที่ 8"
     ],
     "episodeUrls": {
       "1": "https://getplay-cdn.com/embed/48d1c5feeedcb43b800b2222212e0277",
@@ -4293,7 +4304,8 @@ window.movies = [
       "4": "https://getplay-cdn.com/embed/6c78fadec24acac34b721589f56af48d",
       "5": "https://getplay-cdn.com/embed/d50fd2fbe233e0e92eb0f517d68097db",
       "6": "https://getplay-cdn.com/embed/72d1dd76a93052e78efc1437d8e17b63",
-      "7": "https://getplay-cdn.com/embed/9272f46f42f0df0a457650008d05a4f3"
+      "7": "https://getplay-cdn.com/embed/9272f46f42f0df0a457650008d05a4f3",
+      "8": "https://getplay-cdn.com/embed/70989627b9ff0161ac6ceabfe4ace3b1"
     },
     "languages": [
       "Thai (พากย์ไทย)"
