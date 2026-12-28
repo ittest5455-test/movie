@@ -1,6 +1,148 @@
 // ฐานข้อมูลภาพยนตร์รวม 24-HD และ GOSERIES4K ปี 2026 พากย์ไทย
 window.movies = [
   {
+    "titleTh": "Kiss Me, Remember? (2026) จำเลยจุ๊บ",
+    "titleEn": "Kiss Me, Remember? (2026) จำเลยจุ๊บ",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-115025.jpg",
+    "backdrop": "images/clean_posters/wow-115025.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/6e7102b0aae2f9ed658da183b183e577",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ไทย Kiss Me, Remember? (2026) จำเลยจุ๊บ ในตอนนี้นั้นความสัมพันธ์ของทั้งคู่ค่อนข้างที่จะกำกวมเพราะนายเอกนั้นช่วยเหลือเขาเอาไว้จากการ",
+    "rating": 7.8,
+    "genres": [
+      "พากย์ไทย",
+      "ละครไทย",
+      "ละครไทย ย้อนหลัง",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 2 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/6e7102b0aae2f9ed658da183b183e577",
+      "2": "https://getplay-cdn.com/embed/e2c121d086afa69fed0f835cb806aff3"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-115025",
+    "postId": "115025",
+    "originalUrl": "https://wow-drama.com/kiss-me-remember-2026/",
+    "newEpLabel": "NEW EP.2"
+  },
+  {
+    "titleTh": "Oh! My Guard นี่ฉันอยากมีบอดี้การ์ดหรือนี่",
+    "titleEn": "Oh! My Guard นี่ฉันอยากมีบอดี้การ์ดหรือนี่",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-110251.jpg",
+    "backdrop": "images/clean_posters/wow-110251.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/232a57920de6c50936d40944cf8e29f5",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ Oh! My Guard นี่ฉันอยากมีบอดี้การ์ดหรือนี่ นางเอกเข้าไปอยู่ในนิยายเรื่องโปรดของตัวเองและพยายามที่จะปกป้องพระเอกจากปัญหาต่างๆ",
+    "rating": 6.7,
+    "genres": [
+      "พากย์ไทย",
+      "ซีรีส์เกาหลี",
+      "ซีรีส์เกาหลี พากย์ไทย",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 13 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8",
+      "ตอนที่ 9",
+      "ตอนที่ 10",
+      "ตอนที่ 11",
+      "ตอนที่ 12",
+      "ตอนที่ 13"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/232a57920de6c50936d40944cf8e29f5",
+      "2": "https://getplay-cdn.com/embed/a38301ea84bfc37d2a433fb49c9895db",
+      "3": "https://getplay-cdn.com/embed/4903beb5ab4ce2bd5f9798ac2d2c28f8",
+      "4": "https://getplay-cdn.com/embed/122798c2c3fa708290631395af076269",
+      "5": "https://getplay-cdn.com/embed/4b6b6b5759c9593f4fc67ea314a70a4a",
+      "6": "https://getplay-cdn.com/embed/b7eb69ceb5eb699ad6d33c11d58791d6",
+      "7": "https://getplay-cdn.com/embed/ff858e39e2ba169291cfc196332fdd5f",
+      "8": "https://getplay-cdn.com/embed/6d66301a09260d60d21997056db39c02",
+      "9": "https://getplay-cdn.com/embed/bca5d36c422c74c5b31ab5641ef44ea7",
+      "10": "https://getplay-cdn.com/embed/049ab9e6e010b423d74ef6bab849d8f5",
+      "11": "https://getplay-cdn.com/embed/f4afacf201af976ea45c257786c18730",
+      "12": "https://getplay-cdn.com/embed/b42c71b322612d9b7e5a8a7e11a28b85",
+      "13": "https://getplay-cdn.com/embed/3829512da64a27b01e49c985d6a80845"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-110251",
+    "postId": "110251",
+    "originalUrl": "https://wow-drama.com/oh-my-guard-2026/",
+    "newEpLabel": "NEW EP.13"
+  },
+  {
+    "titleTh": "One of a Kind Romance พี่ดาราเขาเป็นติ่งหนู",
+    "titleEn": "One of a Kind Romance พี่ดาราเขาเป็นติ่งหนู",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-111910.jpg",
+    "backdrop": "images/clean_posters/wow-111910.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/1168ff9c603b5832eac63dbc2813f6ee",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ One of a Kind Romance พี่ดาราเขาเป็นติ่งหนู นางเอกล้มเลิกความฝันเดิมในการเป็นนักเขียนเพื่อเป็นผู้จัดให้กับดาราอย่างพระเอก",
+    "rating": 6.2,
+    "genres": [
+      "พากย์ไทย",
+      "ซีรีส์เกาหลี",
+      "ซีรีส์เกาหลี พากย์ไทย",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 8 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/1168ff9c603b5832eac63dbc2813f6ee",
+      "2": "https://getplay-cdn.com/embed/15ef6e4887899232c5bdce009691f7c8",
+      "3": "https://getplay-cdn.com/embed/2a71fe085ddb62d9d5127a550acec3b1",
+      "4": "https://getplay-cdn.com/embed/fa4d01d829fe8989ce14952409b5f99c",
+      "5": "https://getplay-cdn.com/embed/b7a54b174e3f3129631b30fc89ca2aae",
+      "6": "https://getplay-cdn.com/embed/2ccd078ec9700f6b937914ea96ab4b56",
+      "7": "https://getplay-cdn.com/embed/72b1c9b78c592dc080e586f7dd96427f",
+      "8": "https://getplay-cdn.com/embed/82453aa3189ff99b0a59a5f0c24fd0b7"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-111910",
+    "postId": "111910",
+    "originalUrl": "https://wow-drama.com/one-of-a-kind-romance-2026/",
+    "newEpLabel": "NEW EP.8"
+  },
+  {
     "titleTh": "The Grim Lover (2026) รักลืมตาย",
     "titleEn": "The Grim Lover (2026) รักลืมตาย ตอนที่ 1-13",
     "year": 2026,
@@ -866,39 +1008,6 @@ window.movies = [
     "id": "wow-113283",
     "postId": "113283",
     "originalUrl": "https://wow-drama.com/gunshot-2026/"
-  },
-  {
-    "titleTh": "Kiss Me, Remember? (2026) จำเลยจุ๊บ",
-    "titleEn": "Kiss Me, Remember? (2026) จำเลยจุ๊บ",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-115025.jpg",
-    "backdrop": "images/clean_posters/wow-115025.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/6e7102b0aae2f9ed658da183b183e577",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ไทย Kiss Me, Remember? (2026) จำเลยจุ๊บ ในตอนนี้นั้นความสัมพันธ์ของทั้งคู่ค่อนข้างที่จะกำกวมเพราะนายเอกนั้นช่วยเหลือเขาเอาไว้จากการ",
-    "rating": 7.8,
-    "genres": [
-      "พากย์ไทย",
-      "ละครไทย",
-      "ละครไทย ย้อนหลัง",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ภาพยนตร์",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "เต็มเรื่อง"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/6e7102b0aae2f9ed658da183b183e577"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-115025",
-    "postId": "115025",
-    "originalUrl": "https://wow-drama.com/kiss-me-remember-2026/"
   },
   {
     "titleTh": "Love Bound (2026) รักนี้ตีตรา",
@@ -4484,106 +4593,6 @@ window.movies = [
     "id": "wow-113994",
     "postId": "113994",
     "originalUrl": "https://wow-drama.com/signal-2-2026/"
-  },
-  {
-    "titleTh": "One of a Kind Romance พี่ดาราเขาเป็นติ่งหนู",
-    "titleEn": "One of a Kind Romance พี่ดาราเขาเป็นติ่งหนู",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-111910.jpg",
-    "backdrop": "images/clean_posters/wow-111910.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/1168ff9c603b5832eac63dbc2813f6ee",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ One of a Kind Romance พี่ดาราเขาเป็นติ่งหนู นางเอกล้มเลิกความฝันเดิมในการเป็นนักเขียนเพื่อเป็นผู้จัดให้กับดาราอย่างพระเอก",
-    "rating": 6.2,
-    "genres": [
-      "พากย์ไทย",
-      "ซีรีส์เกาหลี",
-      "ซีรีส์เกาหลี พากย์ไทย",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 7 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/1168ff9c603b5832eac63dbc2813f6ee",
-      "2": "https://getplay-cdn.com/embed/15ef6e4887899232c5bdce009691f7c8",
-      "3": "https://getplay-cdn.com/embed/2a71fe085ddb62d9d5127a550acec3b1",
-      "4": "https://getplay-cdn.com/embed/fa4d01d829fe8989ce14952409b5f99c",
-      "5": "https://getplay-cdn.com/embed/b7a54b174e3f3129631b30fc89ca2aae",
-      "6": "https://getplay-cdn.com/embed/2ccd078ec9700f6b937914ea96ab4b56",
-      "7": "https://getplay-cdn.com/embed/72b1c9b78c592dc080e586f7dd96427f"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-111910",
-    "postId": "111910",
-    "originalUrl": "https://wow-drama.com/one-of-a-kind-romance-2026/"
-  },
-  {
-    "titleTh": "Oh! My Guard นี่ฉันอยากมีบอดี้การ์ดหรือนี่",
-    "titleEn": "Oh! My Guard นี่ฉันอยากมีบอดี้การ์ดหรือนี่",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-110251.jpg",
-    "backdrop": "images/clean_posters/wow-110251.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/232a57920de6c50936d40944cf8e29f5",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ Oh! My Guard นี่ฉันอยากมีบอดี้การ์ดหรือนี่ นางเอกเข้าไปอยู่ในนิยายเรื่องโปรดของตัวเองและพยายามที่จะปกป้องพระเอกจากปัญหาต่างๆ",
-    "rating": 6.7,
-    "genres": [
-      "พากย์ไทย",
-      "ซีรีส์เกาหลี",
-      "ซีรีส์เกาหลี พากย์ไทย",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 12 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8",
-      "ตอนที่ 9",
-      "ตอนที่ 10",
-      "ตอนที่ 11",
-      "ตอนที่ 12"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/232a57920de6c50936d40944cf8e29f5",
-      "2": "https://getplay-cdn.com/embed/a38301ea84bfc37d2a433fb49c9895db",
-      "3": "https://getplay-cdn.com/embed/4903beb5ab4ce2bd5f9798ac2d2c28f8",
-      "4": "https://getplay-cdn.com/embed/122798c2c3fa708290631395af076269",
-      "5": "https://getplay-cdn.com/embed/4b6b6b5759c9593f4fc67ea314a70a4a",
-      "6": "https://getplay-cdn.com/embed/b7eb69ceb5eb699ad6d33c11d58791d6",
-      "7": "https://getplay-cdn.com/embed/ff858e39e2ba169291cfc196332fdd5f",
-      "8": "https://getplay-cdn.com/embed/6d66301a09260d60d21997056db39c02",
-      "9": "https://getplay-cdn.com/embed/bca5d36c422c74c5b31ab5641ef44ea7",
-      "10": "https://getplay-cdn.com/embed/049ab9e6e010b423d74ef6bab849d8f5",
-      "11": "https://getplay-cdn.com/embed/f4afacf201af976ea45c257786c18730",
-      "12": "https://getplay-cdn.com/embed/b42c71b322612d9b7e5a8a7e11a28b85"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-110251",
-    "postId": "110251",
-    "originalUrl": "https://wow-drama.com/oh-my-guard-2026/"
   },
   {
     "titleTh": "The Perfect Lie (2026) รักซ่อนลวง",
