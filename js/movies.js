@@ -1,6 +1,46 @@
 // ฐานข้อมูลภาพยนตร์รวม 24-HD และ GOSERIES4K ปี 2026 พากย์ไทย
 window.movies = [
   {
+    "titleTh": "Hook Your Heart (2026) ศึกวันชิงใจ",
+    "titleEn": "Hook Your Heart (2026) ศึกวันชิงใจ",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-114180.jpg",
+    "backdrop": "images/clean_posters/wow-114180.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/ad928ef41161e59ae5847c3cecf71154",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ไทย Hook Your Heart (2026) ศึกวันชิงใจ นายเอกในตอนนี้นั้นพยายามอย่างมากในการเอาชีวิตรอดจากการเป็นพ่อเลี้ยงเดี่ยวได้และทำงานอย่างหนัก",
+    "rating": 7.0,
+    "genres": [
+      "พากย์ไทย",
+      "ละครไทย",
+      "ละครไทย ย้อนหลัง",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 4 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/ad928ef41161e59ae5847c3cecf71154",
+      "2": "https://getplay-cdn.com/embed/5d7f66259eeb9f8bcaf020e81b4bc84b",
+      "3": "https://getplay-cdn.com/embed/849e71e87a83b380669592aea7ec69ad",
+      "4": "https://getplay-cdn.com/embed/6dccac2aff2627c97b9180a002618553"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-114180",
+    "postId": "114180",
+    "originalUrl": "https://wow-drama.com/hook-your-heart-2026/",
+    "newEpLabel": "NEW EP.4"
+  },
+  {
     "titleTh": "Love Bound (2026) รักนี้ตีตรา",
     "titleEn": "Love Bound (2026) รักนี้ตีตรา ตอนที่ 1-8",
     "year": 2026,
@@ -45,8 +85,7 @@ window.movies = [
     ],
     "id": "wow-111916",
     "postId": "111916",
-    "originalUrl": "https://wow-drama.com/love-bound-2026/",
-    "newEpLabel": "NEW EP.8"
+    "originalUrl": "https://wow-drama.com/love-bound-2026/"
   },
   {
     "titleTh": "Gunshot (2026) ผมหลงรักฆาตกร",
@@ -89,280 +128,7 @@ window.movies = [
     ],
     "id": "wow-113283",
     "postId": "113283",
-    "originalUrl": "https://wow-drama.com/gunshot-2026/",
-    "newEpLabel": "NEW EP.6"
-  },
-  {
-    "titleTh": "Phoenix Rising from the Faint Moon",
-    "titleEn": "Phoenix Rising from the Faint Moon",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-112643.jpg",
-    "backdrop": "images/clean_posters/wow-112643.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/a73f53b730e1eb5deacbfa50f3ac7760",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ Phoenix Rising from the Faint Moon (2026) ปริศนารักทะลุมิติ นางเอกในตอนนี้นั้นต้องพยายามปรับตัวเป็นอย่างมากหลังจากที่ได้มา",
-    "rating": null,
-    "genres": [
-      "พากย์ไทย",
-      "ซีรีส์จีน",
-      "ซีรีส์จีน พากย์ไทย",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 16 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8",
-      "ตอนที่ 9",
-      "ตอนที่ 10",
-      "ตอนที่ 11",
-      "ตอนที่ 12",
-      "ตอนที่ 13",
-      "ตอนที่ 14",
-      "ตอนที่ 15",
-      "ตอนที่ 16"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/a73f53b730e1eb5deacbfa50f3ac7760",
-      "2": "https://getplay-cdn.com/embed/5257d465502933d41e387c4b7b6d8fc6",
-      "3": "https://getplay-cdn.com/embed/a4934a976f9eff0f58f0601750d55688",
-      "4": "https://getplay-cdn.com/embed/df762e5580391172e4228c48b8959758",
-      "5": "https://getplay-cdn.com/embed/384eeb8c98ca70ad03f567a529adcc32",
-      "6": "https://getplay-cdn.com/embed/34bc5e8b76ac10def8f18f752d9d434f",
-      "7": "https://getplay-cdn.com/embed/b0c9090be3fc1dbac7a17004aeb26112",
-      "8": "https://getplay-cdn.com/embed/3e2b1847627bde0cf74f4c59bb37dd5a",
-      "9": "https://getplay-cdn.com/embed/0b830c45ea96bd0506d584c26a8b3b45",
-      "10": "https://getplay-cdn.com/embed/1323d686cb9d31b4c47ef7e696229de3",
-      "11": "https://getplay-cdn.com/embed/cee892cf751bac4d306ed93ae3ab7418",
-      "12": "https://getplay-cdn.com/embed/cf29fba516a988ac21b088a616021672",
-      "13": "https://getplay-cdn.com/embed/de34bc332415ce5bab9688980709695e",
-      "14": "https://getplay-cdn.com/embed/26ea6ddf3eae1e77ae244396edb9b553",
-      "15": "https://getplay-cdn.com/embed/82b9d3eba7437ee57b7f2bb6e3735493",
-      "16": "https://getplay-cdn.com/embed/f5418831d0128a5c0c00411d88386019"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-112643",
-    "postId": "112643",
-    "originalUrl": "https://wow-drama.com/phoenix-rising-from-the-faint-moon-2026/",
-    "newEpLabel": "NEW EP.16"
-  },
-  {
-    "titleTh": "Daughter of a Concubine (2026) เล่ห์รักลูกอนุ",
-    "titleEn": "Daughter of a Concubine (2026) เล่ห์รักลูกอนุ",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-113267.jpg",
-    "backdrop": "images/clean_posters/wow-113267.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/f66247cdc69caec902161b72e24ce23e",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์จีน Daughter of a Concubine (2026) เล่ห์รักลูกอนุ นางเอกหญิงสาวผู้เป็นบุตรอนุภรรยาแกล้งทำเป็นตาบอดมานานถึงแปดปีเพื่อปกปิดตัว",
-    "rating": 6.2,
-    "genres": [
-      "พากย์ไทย",
-      "ซีรีส์จีน",
-      "ซีรีส์จีน พากย์ไทย",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 9 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8",
-      "ตอนที่ 9"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/f66247cdc69caec902161b72e24ce23e",
-      "2": "https://getplay-cdn.com/embed/30dfb0e9e65bec9c231718f448fafdef",
-      "3": "https://getplay-cdn.com/embed/b0c12cbcc978a0ebf7ff1b998f26dc1a",
-      "4": "https://getplay-cdn.com/embed/b4804b6a611e964b8c1c4af57ddb69ff",
-      "5": "https://getplay-cdn.com/embed/f5ea5676bb9de78ce5b17c4ac6f716d5",
-      "6": "https://getplay-cdn.com/embed/19c38f94ed2a3777ddad33838761ed91",
-      "7": "https://getplay-cdn.com/embed/9461d1699d6eee668264c9ece32fb661",
-      "8": "https://getplay-cdn.com/embed/9772cdc217c3f5cbd56cc84dad9d72db",
-      "9": "https://getplay-cdn.com/embed/c8e1c1fd4911b1bdb80c5820878832b6"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-113267",
-    "postId": "113267",
-    "originalUrl": "https://wow-drama.com/daughter-of-a-concubine-2026/",
-    "newEpLabel": "NEW EP.9"
-  },
-  {
-    "titleTh": "Oh! My Guard นี่ฉันอยากมีบอดี้การ์ดหรือนี่",
-    "titleEn": "Oh! My Guard นี่ฉันอยากมีบอดี้การ์ดหรือนี่",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-110251.jpg",
-    "backdrop": "images/clean_posters/wow-110251.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/232a57920de6c50936d40944cf8e29f5",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ Oh! My Guard นี่ฉันอยากมีบอดี้การ์ดหรือนี่ นางเอกเข้าไปอยู่ในนิยายเรื่องโปรดของตัวเองและพยายามที่จะปกป้องพระเอกจากปัญหาต่างๆ",
-    "rating": 6.7,
-    "genres": [
-      "พากย์ไทย",
-      "ซีรีส์เกาหลี",
-      "ซีรีส์เกาหลี พากย์ไทย",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 14 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8",
-      "ตอนที่ 9",
-      "ตอนที่ 10",
-      "ตอนที่ 11",
-      "ตอนที่ 12",
-      "ตอนที่ 13",
-      "ตอนที่ 14"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/232a57920de6c50936d40944cf8e29f5",
-      "2": "https://getplay-cdn.com/embed/a38301ea84bfc37d2a433fb49c9895db",
-      "3": "https://getplay-cdn.com/embed/4903beb5ab4ce2bd5f9798ac2d2c28f8",
-      "4": "https://getplay-cdn.com/embed/122798c2c3fa708290631395af076269",
-      "5": "https://getplay-cdn.com/embed/4b6b6b5759c9593f4fc67ea314a70a4a",
-      "6": "https://getplay-cdn.com/embed/b7eb69ceb5eb699ad6d33c11d58791d6",
-      "7": "https://getplay-cdn.com/embed/ff858e39e2ba169291cfc196332fdd5f",
-      "8": "https://getplay-cdn.com/embed/6d66301a09260d60d21997056db39c02",
-      "9": "https://getplay-cdn.com/embed/bca5d36c422c74c5b31ab5641ef44ea7",
-      "10": "https://getplay-cdn.com/embed/049ab9e6e010b423d74ef6bab849d8f5",
-      "11": "https://getplay-cdn.com/embed/f4afacf201af976ea45c257786c18730",
-      "12": "https://getplay-cdn.com/embed/b42c71b322612d9b7e5a8a7e11a28b85",
-      "13": "https://getplay-cdn.com/embed/3829512da64a27b01e49c985d6a80845",
-      "14": "https://getplay-cdn.com/embed/325c341f93baceb2faa09c0ec08bd854"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-110251",
-    "postId": "110251",
-    "originalUrl": "https://wow-drama.com/oh-my-guard-2026/",
-    "newEpLabel": "NEW EP.14"
-  },
-  {
-    "titleTh": "One of a Kind Romance พี่ดาราเขาเป็นติ่งหนู",
-    "titleEn": "One of a Kind Romance พี่ดาราเขาเป็นติ่งหนู",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-111910.jpg",
-    "backdrop": "images/clean_posters/wow-111910.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/1168ff9c603b5832eac63dbc2813f6ee",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ One of a Kind Romance พี่ดาราเขาเป็นติ่งหนู นางเอกล้มเลิกความฝันเดิมในการเป็นนักเขียนเพื่อเป็นผู้จัดให้กับดาราอย่างพระเอก",
-    "rating": 6.2,
-    "genres": [
-      "พากย์ไทย",
-      "ซีรีส์เกาหลี",
-      "ซีรีส์เกาหลี พากย์ไทย",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 9 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8",
-      "ตอนที่ 9"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/1168ff9c603b5832eac63dbc2813f6ee",
-      "2": "https://getplay-cdn.com/embed/15ef6e4887899232c5bdce009691f7c8",
-      "3": "https://getplay-cdn.com/embed/2a71fe085ddb62d9d5127a550acec3b1",
-      "4": "https://getplay-cdn.com/embed/fa4d01d829fe8989ce14952409b5f99c",
-      "5": "https://getplay-cdn.com/embed/b7a54b174e3f3129631b30fc89ca2aae",
-      "6": "https://getplay-cdn.com/embed/2ccd078ec9700f6b937914ea96ab4b56",
-      "7": "https://getplay-cdn.com/embed/72b1c9b78c592dc080e586f7dd96427f",
-      "8": "https://getplay-cdn.com/embed/82453aa3189ff99b0a59a5f0c24fd0b7",
-      "9": "https://getplay-cdn.com/embed/836f14e11cb3a0edcf3690fc8375c791"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-111910",
-    "postId": "111910",
-    "originalUrl": "https://wow-drama.com/one-of-a-kind-romance-2026/",
-    "newEpLabel": "NEW EP.9"
-  },
-  {
-    "titleTh": "Signal 2 (2026) สัญญาณลับ ล่าข้ามเวลา 2",
-    "titleEn": "Signal 2 (2026) สัญญาณลับ ล่าข้ามเวลา 2",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-113994.jpg",
-    "backdrop": "images/clean_posters/wow-113994.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/04cbbe72e3fd5ac587534c0d0277ce06",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ Signal 2 (2026) สัญญาณลับ ล่าข้ามเวลา 2 พระเอกในตอนนี้นั้นกำลังเผชิญกับปัญหาใหญ่เมื่อเพื่อนที่ตัวเองเคยสนิทกลับเปลี่ยนแปลงกระทันหัน",
-    "rating": 8.4,
-    "genres": [
-      "พากย์ไทย",
-      "ซีรีส์เกาหลี",
-      "ซีรีส์เกาหลี พากย์ไทย",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 8 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3",
-      "ตอนที่ 4",
-      "ตอนที่ 5",
-      "ตอนที่ 6",
-      "ตอนที่ 7",
-      "ตอนที่ 8"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/04cbbe72e3fd5ac587534c0d0277ce06",
-      "2": "https://getplay-cdn.com/embed/affccca23cd51aa576a1c3077d7000ef",
-      "3": "https://getplay-cdn.com/embed/59258f880aaf8baf054ed0adcfc160ce",
-      "4": "https://getplay-cdn.com/embed/a76f0b544a884e02e63547b149fc1a21",
-      "5": "https://getplay-cdn.com/embed/a6abc5a76b3751f69b94098013dde45b",
-      "6": "https://getplay-cdn.com/embed/f053db0f97183bcddeea56aefb412ff9",
-      "7": "https://getplay-cdn.com/embed/81af4a41bc24ccc710f434e03bc48dc2",
-      "8": "https://getplay-cdn.com/embed/cdc98db37bc4a6811e9bb70223c740e1"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-113994",
-    "postId": "113994",
-    "originalUrl": "https://wow-drama.com/signal-2-2026/",
-    "newEpLabel": "NEW EP.8"
+    "originalUrl": "https://wow-drama.com/gunshot-2026/"
   },
   {
     "titleTh": "Kiss Me, Remember? (2026) จำเลยจุ๊บ",
@@ -1189,43 +955,6 @@ window.movies = [
     "originalUrl": "https://wow-drama.com/my-secret-boyfriends-2026/"
   },
   {
-    "titleTh": "Hook Your Heart (2026) ศึกวันชิงใจ",
-    "titleEn": "Hook Your Heart (2026) ศึกวันชิงใจ",
-    "year": 2026,
-    "poster": "images/clean_posters/wow-114180.jpg",
-    "backdrop": "images/clean_posters/wow-114180.jpg",
-    "videoUrl": "https://getplay-cdn.com/embed/ad928ef41161e59ae5847c3cecf71154",
-    "sourceType": "embed",
-    "description": "ซีรี่ส์ไทย Hook Your Heart (2026) ศึกวันชิงใจ นายเอกในตอนนี้นั้นพยายามอย่างมากในการเอาชีวิตรอดจากการเป็นพ่อเลี้ยงเดี่ยวได้และทำงานอย่างหนัก",
-    "rating": 7.0,
-    "genres": [
-      "พากย์ไทย",
-      "ละครไทย",
-      "ละครไทย ย้อนหลัง",
-      "ซีรีส์ใหม่ 2026"
-    ],
-    "duration": "ซีรีส์ 3 ตอนจบ",
-    "trailerUrl": "",
-    "cast": [],
-    "source": "WOW-DRAMA",
-    "episodes": [
-      "ตอนที่ 1",
-      "ตอนที่ 2",
-      "ตอนที่ 3"
-    ],
-    "episodeUrls": {
-      "1": "https://getplay-cdn.com/embed/ad928ef41161e59ae5847c3cecf71154",
-      "2": "https://getplay-cdn.com/embed/5d7f66259eeb9f8bcaf020e81b4bc84b",
-      "3": "https://getplay-cdn.com/embed/849e71e87a83b380669592aea7ec69ad"
-    },
-    "languages": [
-      "Thai (พากย์ไทย)"
-    ],
-    "id": "wow-114180",
-    "postId": "114180",
-    "originalUrl": "https://wow-drama.com/hook-your-heart-2026/"
-  },
-  {
     "titleTh": "เลิฟรัก ฮักข้าวซอย Love @ Fifty First Bite (2026)",
     "titleEn": "เลิฟรัก ฮักข้าวซอย Love @ Fifty First Bite (2026)",
     "year": 2026,
@@ -1936,6 +1665,118 @@ window.movies = [
     "id": "wow-114057",
     "postId": "114057",
     "originalUrl": "https://wow-drama.com/desire-in-reverie-2026/"
+  },
+  {
+    "titleTh": "Phoenix Rising from the Faint Moon",
+    "titleEn": "Phoenix Rising from the Faint Moon",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-112643.jpg",
+    "backdrop": "images/clean_posters/wow-112643.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/a73f53b730e1eb5deacbfa50f3ac7760",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ Phoenix Rising from the Faint Moon (2026) ปริศนารักทะลุมิติ นางเอกในตอนนี้นั้นต้องพยายามปรับตัวเป็นอย่างมากหลังจากที่ได้มา",
+    "rating": null,
+    "genres": [
+      "พากย์ไทย",
+      "ซีรีส์จีน",
+      "ซีรีส์จีน พากย์ไทย",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 16 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8",
+      "ตอนที่ 9",
+      "ตอนที่ 10",
+      "ตอนที่ 11",
+      "ตอนที่ 12",
+      "ตอนที่ 13",
+      "ตอนที่ 14",
+      "ตอนที่ 15",
+      "ตอนที่ 16"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/a73f53b730e1eb5deacbfa50f3ac7760",
+      "2": "https://getplay-cdn.com/embed/5257d465502933d41e387c4b7b6d8fc6",
+      "3": "https://getplay-cdn.com/embed/a4934a976f9eff0f58f0601750d55688",
+      "4": "https://getplay-cdn.com/embed/df762e5580391172e4228c48b8959758",
+      "5": "https://getplay-cdn.com/embed/384eeb8c98ca70ad03f567a529adcc32",
+      "6": "https://getplay-cdn.com/embed/34bc5e8b76ac10def8f18f752d9d434f",
+      "7": "https://getplay-cdn.com/embed/b0c9090be3fc1dbac7a17004aeb26112",
+      "8": "https://getplay-cdn.com/embed/3e2b1847627bde0cf74f4c59bb37dd5a",
+      "9": "https://getplay-cdn.com/embed/0b830c45ea96bd0506d584c26a8b3b45",
+      "10": "https://getplay-cdn.com/embed/1323d686cb9d31b4c47ef7e696229de3",
+      "11": "https://getplay-cdn.com/embed/cee892cf751bac4d306ed93ae3ab7418",
+      "12": "https://getplay-cdn.com/embed/cf29fba516a988ac21b088a616021672",
+      "13": "https://getplay-cdn.com/embed/de34bc332415ce5bab9688980709695e",
+      "14": "https://getplay-cdn.com/embed/26ea6ddf3eae1e77ae244396edb9b553",
+      "15": "https://getplay-cdn.com/embed/82b9d3eba7437ee57b7f2bb6e3735493",
+      "16": "https://getplay-cdn.com/embed/f5418831d0128a5c0c00411d88386019"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-112643",
+    "postId": "112643",
+    "originalUrl": "https://wow-drama.com/phoenix-rising-from-the-faint-moon-2026/"
+  },
+  {
+    "titleTh": "Daughter of a Concubine (2026) เล่ห์รักลูกอนุ",
+    "titleEn": "Daughter of a Concubine (2026) เล่ห์รักลูกอนุ",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-113267.jpg",
+    "backdrop": "images/clean_posters/wow-113267.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/f66247cdc69caec902161b72e24ce23e",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์จีน Daughter of a Concubine (2026) เล่ห์รักลูกอนุ นางเอกหญิงสาวผู้เป็นบุตรอนุภรรยาแกล้งทำเป็นตาบอดมานานถึงแปดปีเพื่อปกปิดตัว",
+    "rating": 6.2,
+    "genres": [
+      "พากย์ไทย",
+      "ซีรีส์จีน",
+      "ซีรีส์จีน พากย์ไทย",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 9 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8",
+      "ตอนที่ 9"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/f66247cdc69caec902161b72e24ce23e",
+      "2": "https://getplay-cdn.com/embed/30dfb0e9e65bec9c231718f448fafdef",
+      "3": "https://getplay-cdn.com/embed/b0c12cbcc978a0ebf7ff1b998f26dc1a",
+      "4": "https://getplay-cdn.com/embed/b4804b6a611e964b8c1c4af57ddb69ff",
+      "5": "https://getplay-cdn.com/embed/f5ea5676bb9de78ce5b17c4ac6f716d5",
+      "6": "https://getplay-cdn.com/embed/19c38f94ed2a3777ddad33838761ed91",
+      "7": "https://getplay-cdn.com/embed/9461d1699d6eee668264c9ece32fb661",
+      "8": "https://getplay-cdn.com/embed/9772cdc217c3f5cbd56cc84dad9d72db",
+      "9": "https://getplay-cdn.com/embed/c8e1c1fd4911b1bdb80c5820878832b6"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-113267",
+    "postId": "113267",
+    "originalUrl": "https://wow-drama.com/daughter-of-a-concubine-2026/"
   },
   {
     "titleTh": "The Forgotten Concubine's Revenge แค้นเลือดล้างบัลลังก์",
@@ -4339,6 +4180,161 @@ window.movies = [
     "id": "wow-107882",
     "postId": "107882",
     "originalUrl": "https://wow-drama.com/sinful-marriage-2025/"
+  },
+  {
+    "titleTh": "Oh! My Guard นี่ฉันอยากมีบอดี้การ์ดหรือนี่",
+    "titleEn": "Oh! My Guard นี่ฉันอยากมีบอดี้การ์ดหรือนี่",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-110251.jpg",
+    "backdrop": "images/clean_posters/wow-110251.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/232a57920de6c50936d40944cf8e29f5",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ Oh! My Guard นี่ฉันอยากมีบอดี้การ์ดหรือนี่ นางเอกเข้าไปอยู่ในนิยายเรื่องโปรดของตัวเองและพยายามที่จะปกป้องพระเอกจากปัญหาต่างๆ",
+    "rating": 6.7,
+    "genres": [
+      "พากย์ไทย",
+      "ซีรีส์เกาหลี",
+      "ซีรีส์เกาหลี พากย์ไทย",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 14 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8",
+      "ตอนที่ 9",
+      "ตอนที่ 10",
+      "ตอนที่ 11",
+      "ตอนที่ 12",
+      "ตอนที่ 13",
+      "ตอนที่ 14"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/232a57920de6c50936d40944cf8e29f5",
+      "2": "https://getplay-cdn.com/embed/a38301ea84bfc37d2a433fb49c9895db",
+      "3": "https://getplay-cdn.com/embed/4903beb5ab4ce2bd5f9798ac2d2c28f8",
+      "4": "https://getplay-cdn.com/embed/122798c2c3fa708290631395af076269",
+      "5": "https://getplay-cdn.com/embed/4b6b6b5759c9593f4fc67ea314a70a4a",
+      "6": "https://getplay-cdn.com/embed/b7eb69ceb5eb699ad6d33c11d58791d6",
+      "7": "https://getplay-cdn.com/embed/ff858e39e2ba169291cfc196332fdd5f",
+      "8": "https://getplay-cdn.com/embed/6d66301a09260d60d21997056db39c02",
+      "9": "https://getplay-cdn.com/embed/bca5d36c422c74c5b31ab5641ef44ea7",
+      "10": "https://getplay-cdn.com/embed/049ab9e6e010b423d74ef6bab849d8f5",
+      "11": "https://getplay-cdn.com/embed/f4afacf201af976ea45c257786c18730",
+      "12": "https://getplay-cdn.com/embed/b42c71b322612d9b7e5a8a7e11a28b85",
+      "13": "https://getplay-cdn.com/embed/3829512da64a27b01e49c985d6a80845",
+      "14": "https://getplay-cdn.com/embed/325c341f93baceb2faa09c0ec08bd854"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-110251",
+    "postId": "110251",
+    "originalUrl": "https://wow-drama.com/oh-my-guard-2026/"
+  },
+  {
+    "titleTh": "One of a Kind Romance พี่ดาราเขาเป็นติ่งหนู",
+    "titleEn": "One of a Kind Romance พี่ดาราเขาเป็นติ่งหนู",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-111910.jpg",
+    "backdrop": "images/clean_posters/wow-111910.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/1168ff9c603b5832eac63dbc2813f6ee",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ One of a Kind Romance พี่ดาราเขาเป็นติ่งหนู นางเอกล้มเลิกความฝันเดิมในการเป็นนักเขียนเพื่อเป็นผู้จัดให้กับดาราอย่างพระเอก",
+    "rating": 6.2,
+    "genres": [
+      "พากย์ไทย",
+      "ซีรีส์เกาหลี",
+      "ซีรีส์เกาหลี พากย์ไทย",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 9 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8",
+      "ตอนที่ 9"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/1168ff9c603b5832eac63dbc2813f6ee",
+      "2": "https://getplay-cdn.com/embed/15ef6e4887899232c5bdce009691f7c8",
+      "3": "https://getplay-cdn.com/embed/2a71fe085ddb62d9d5127a550acec3b1",
+      "4": "https://getplay-cdn.com/embed/fa4d01d829fe8989ce14952409b5f99c",
+      "5": "https://getplay-cdn.com/embed/b7a54b174e3f3129631b30fc89ca2aae",
+      "6": "https://getplay-cdn.com/embed/2ccd078ec9700f6b937914ea96ab4b56",
+      "7": "https://getplay-cdn.com/embed/72b1c9b78c592dc080e586f7dd96427f",
+      "8": "https://getplay-cdn.com/embed/82453aa3189ff99b0a59a5f0c24fd0b7",
+      "9": "https://getplay-cdn.com/embed/836f14e11cb3a0edcf3690fc8375c791"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-111910",
+    "postId": "111910",
+    "originalUrl": "https://wow-drama.com/one-of-a-kind-romance-2026/"
+  },
+  {
+    "titleTh": "Signal 2 (2026) สัญญาณลับ ล่าข้ามเวลา 2",
+    "titleEn": "Signal 2 (2026) สัญญาณลับ ล่าข้ามเวลา 2",
+    "year": 2026,
+    "poster": "images/clean_posters/wow-113994.jpg",
+    "backdrop": "images/clean_posters/wow-113994.jpg",
+    "videoUrl": "https://getplay-cdn.com/embed/04cbbe72e3fd5ac587534c0d0277ce06",
+    "sourceType": "embed",
+    "description": "ซีรี่ส์ Signal 2 (2026) สัญญาณลับ ล่าข้ามเวลา 2 พระเอกในตอนนี้นั้นกำลังเผชิญกับปัญหาใหญ่เมื่อเพื่อนที่ตัวเองเคยสนิทกลับเปลี่ยนแปลงกระทันหัน",
+    "rating": 8.4,
+    "genres": [
+      "พากย์ไทย",
+      "ซีรีส์เกาหลี",
+      "ซีรีส์เกาหลี พากย์ไทย",
+      "ซีรีส์ใหม่ 2026"
+    ],
+    "duration": "ซีรีส์ 8 ตอนจบ",
+    "trailerUrl": "",
+    "cast": [],
+    "source": "WOW-DRAMA",
+    "episodes": [
+      "ตอนที่ 1",
+      "ตอนที่ 2",
+      "ตอนที่ 3",
+      "ตอนที่ 4",
+      "ตอนที่ 5",
+      "ตอนที่ 6",
+      "ตอนที่ 7",
+      "ตอนที่ 8"
+    ],
+    "episodeUrls": {
+      "1": "https://getplay-cdn.com/embed/04cbbe72e3fd5ac587534c0d0277ce06",
+      "2": "https://getplay-cdn.com/embed/affccca23cd51aa576a1c3077d7000ef",
+      "3": "https://getplay-cdn.com/embed/59258f880aaf8baf054ed0adcfc160ce",
+      "4": "https://getplay-cdn.com/embed/a76f0b544a884e02e63547b149fc1a21",
+      "5": "https://getplay-cdn.com/embed/a6abc5a76b3751f69b94098013dde45b",
+      "6": "https://getplay-cdn.com/embed/f053db0f97183bcddeea56aefb412ff9",
+      "7": "https://getplay-cdn.com/embed/81af4a41bc24ccc710f434e03bc48dc2",
+      "8": "https://getplay-cdn.com/embed/cdc98db37bc4a6811e9bb70223c740e1"
+    },
+    "languages": [
+      "Thai (พากย์ไทย)"
+    ],
+    "id": "wow-113994",
+    "postId": "113994",
+    "originalUrl": "https://wow-drama.com/signal-2-2026/"
   },
   {
     "titleTh": "Sacred Jewel (2026) ศึกชิงมณีศักดิ์สิทธิ์",
